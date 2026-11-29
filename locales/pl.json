@@ -2108,7 +2108,11 @@
       "sub": "Za darmo. Filtry rangi, roli i regionu. Dopasowanie głosu i harmonogramu.",
       "subNoRoles": "Za darmo. Filtry rangi i regionu. Dopasowanie głosu i harmonogramu.",
       "subNoRanks": "Za darmo. Filtry roli i regionu. Dopasowanie głosu i harmonogramu.",
-      "subNeither": "Za darmo. Filtry regionu. Dopasowanie głosu i harmonogramu."
+      "subNeither": "Za darmo. Filtry regionu. Dopasowanie głosu i harmonogramu.",
+      "subNoRegion": "Za darmo. Filtry rangi i roli. Dopasowanie głosu i harmonogramu.",
+      "subNoRolesNoRegion": "Za darmo. Filtry rangi. Dopasowanie głosu i harmonogramu.",
+      "subNoRanksNoRegion": "Za darmo. Filtry roli. Dopasowanie głosu i harmonogramu.",
+      "subNeitherNoRegion": "Za darmo. Dopasowanie głosu i harmonogramu."
     },
     "cta_final": {
       "label": "Zdobądź Jynx",

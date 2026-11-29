@@ -2108,7 +2108,11 @@
       "sub": "Gratis. Filter rank, role, dan region. Match voice + jadwal.",
       "subNoRoles": "Gratis. Filter rank dan region. Match voice + jadwal.",
       "subNoRanks": "Gratis. Filter role dan region. Match voice + jadwal.",
-      "subNeither": "Gratis. Filter region. Match voice + jadwal."
+      "subNeither": "Gratis. Filter region. Match voice + jadwal.",
+      "subNoRegion": "Gratis. Filter rank dan role. Match voice + jadwal.",
+      "subNoRolesNoRegion": "Gratis. Filter rank. Match voice + jadwal.",
+      "subNoRanksNoRegion": "Gratis. Filter role. Match voice + jadwal.",
+      "subNeitherNoRegion": "Gratis. Match voice + jadwal."
     },
     "cta_final": {
       "label": "Dapatkan Jynx",

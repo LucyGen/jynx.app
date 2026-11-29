@@ -2108,7 +2108,11 @@
       "sub": "Ücretsiz. Rütbe, rol ve bölge filtreleri. Sesli + program eşleştirmesi.",
       "subNoRoles": "Ücretsiz. Rütbe ve bölge filtreleri. Sesli + program eşleştirmesi.",
       "subNoRanks": "Ücretsiz. Rol ve bölge filtreleri. Sesli + program eşleştirmesi.",
-      "subNeither": "Ücretsiz. Bölge filtreleri. Sesli + program eşleştirmesi."
+      "subNeither": "Ücretsiz. Bölge filtreleri. Sesli + program eşleştirmesi.",
+      "subNoRegion": "Ücretsiz. Rütbe ve rol filtreleri. Sesli + program eşleştirmesi.",
+      "subNoRolesNoRegion": "Ücretsiz. Rütbe filtreleri. Sesli + program eşleştirmesi.",
+      "subNoRanksNoRegion": "Ücretsiz. Rol filtreleri. Sesli + program eşleştirmesi.",
+      "subNeitherNoRegion": "Ücretsiz. Sesli + program eşleştirmesi."
     },
     "cta_final": {
       "label": "Jynx'i Edinin",

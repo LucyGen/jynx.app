@@ -2108,7 +2108,11 @@
       "sub": "Gratuit. Filtres de rang, rôle et région. Match vocal et par disponibilités.",
       "subNoRoles": "Gratuit. Filtres de rang et région. Match vocal et par disponibilités.",
       "subNoRanks": "Gratuit. Filtres de rôle et région. Match vocal et par disponibilités.",
-      "subNeither": "Gratuit. Filtres de région. Match vocal et par disponibilités."
+      "subNeither": "Gratuit. Filtres de région. Match vocal et par disponibilités.",
+      "subNoRegion": "Gratuit. Filtres de rang et rôle. Match vocal et par disponibilités.",
+      "subNoRolesNoRegion": "Gratuit. Filtres de rang. Match vocal et par disponibilités.",
+      "subNoRanksNoRegion": "Gratuit. Filtres de rôle. Match vocal et par disponibilités.",
+      "subNeitherNoRegion": "Gratuit. Match vocal et par disponibilités."
     },
     "cta_final": {
       "label": "Télécharger Jynx",

@@ -2108,7 +2108,11 @@
       "sub": "Miễn phí. Bộ lọc rank, vai trò và khu vực. Ghép đôi qua giọng nói + lịch trình.",
       "subNoRoles": "Miễn phí. Bộ lọc rank và khu vực. Ghép đôi qua giọng nói + lịch trình.",
       "subNoRanks": "Miễn phí. Bộ lọc vai trò và khu vực. Ghép đôi qua giọng nói + lịch trình.",
-      "subNeither": "Miễn phí. Bộ lọc khu vực. Ghép đôi qua giọng nói + lịch trình."
+      "subNeither": "Miễn phí. Bộ lọc khu vực. Ghép đôi qua giọng nói + lịch trình.",
+      "subNoRegion": "Miễn phí. Bộ lọc rank và vai trò. Ghép đôi qua giọng nói + lịch trình.",
+      "subNoRolesNoRegion": "Miễn phí. Bộ lọc rank. Ghép đôi qua giọng nói + lịch trình.",
+      "subNoRanksNoRegion": "Miễn phí. Bộ lọc vai trò. Ghép đôi qua giọng nói + lịch trình.",
+      "subNeitherNoRegion": "Miễn phí. Ghép đôi qua giọng nói + lịch trình."
     },
     "cta_final": {
       "label": "Tải Jynx",

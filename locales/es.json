@@ -2108,7 +2108,11 @@
       "sub": "Gratis. Filtros de rango, rol y región. Matching por voz y horario.",
       "subNoRoles": "Gratis. Filtros de rango y región. Matching por voz y horario.",
       "subNoRanks": "Gratis. Filtros de rol y región. Matching por voz y horario.",
-      "subNeither": "Gratis. Filtros de región. Matching por voz y horario."
+      "subNeither": "Gratis. Filtros de región. Matching por voz y horario.",
+      "subNoRegion": "Gratis. Filtros de rango y rol. Matching por voz y horario.",
+      "subNoRolesNoRegion": "Gratis. Filtros de rango. Matching por voz y horario.",
+      "subNoRanksNoRegion": "Gratis. Filtros de rol. Matching por voz y horario.",
+      "subNeitherNoRegion": "Gratis. Matching por voz y horario."
     },
     "cta_final": {
       "label": "Consigue Jynx",

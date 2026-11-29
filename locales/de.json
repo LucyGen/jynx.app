@@ -2108,7 +2108,11 @@
       "sub": "Kostenlos. Rang-, Rollen- und Regionsfilter. Voice- und Zeitplan-Matching.",
       "subNoRoles": "Kostenlos. Rang- und Regionsfilter. Voice- und Zeitplan-Matching.",
       "subNoRanks": "Kostenlos. Rollen- und Regionsfilter. Voice- und Zeitplan-Matching.",
-      "subNeither": "Kostenlos. Regionsfilter. Voice- und Zeitplan-Matching."
+      "subNeither": "Kostenlos. Regionsfilter. Voice- und Zeitplan-Matching.",
+      "subNoRegion": "Kostenlos. Rang- und Rollenfilter. Voice- und Zeitplan-Matching.",
+      "subNoRolesNoRegion": "Kostenlos. Rangfilter. Voice- und Zeitplan-Matching.",
+      "subNoRanksNoRegion": "Kostenlos. Rollenfilter. Voice- und Zeitplan-Matching.",
+      "subNeitherNoRegion": "Kostenlos. Voice- und Zeitplan-Matching."
     },
     "cta_final": {
       "label": "Hol dir Jynx",

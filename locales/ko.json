@@ -2108,7 +2108,11 @@
       "sub": "무료. 랭크, 역할, 지역 필터. 음성 + 일정 매칭.",
       "subNoRoles": "무료. 랭크, 지역 필터. 음성 + 일정 매칭.",
       "subNoRanks": "무료. 역할, 지역 필터. 음성 + 일정 매칭.",
-      "subNeither": "무료. 지역 필터. 음성 + 일정 매칭."
+      "subNeither": "무료. 지역 필터. 음성 + 일정 매칭.",
+      "subNoRegion": "무료. 랭크, 역할 필터. 음성 + 일정 매칭.",
+      "subNoRolesNoRegion": "무료. 랭크 필터. 음성 + 일정 매칭.",
+      "subNoRanksNoRegion": "무료. 역할 필터. 음성 + 일정 매칭.",
+      "subNeitherNoRegion": "무료. 음성 + 일정 매칭."
     },
     "cta_final": {
       "label": "Jynx 받기",
