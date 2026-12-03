@@ -13,6 +13,22 @@ Conseils d'experts pour trouver des coéquipiers, construire des communautés et
 
 ## Tous les guides
 
+[![](../assets/images/blog/fr-cards/rangs-brawl-stars-1200.webp)Classé et rangs Publié le 30 novembre 2026Rangs Brawl Stars : comment fonctionne le mode classéLes rangs Brawl Stars du mode classé, de Bronze à Pro : différence avec les trophées, Elo, bannissements, draft, groupes et baisse de rang en fin de saison. Équipe Jynx5 min de lecture](/fr/blog/guides-ranked/rangs-brawl-stars/)
+
+[![](../assets/images/blog/fr-cards/rangs-free-fire-1200.webp)Classé et rangs Publié le 30 novembre 2026Rangs Free Fire : l'ordre des paliers et comment monterLes rangs Free Fire de Bronze à Grandmaster, la différence entre BR classé et Escouade de combat, le reset de saison et une méthode pour monter palier par palier. Équipe Jynx7 min de lecture](/fr/blog/guides-ranked/rangs-free-fire/)
+
+[![](../assets/images/blog/fr-cards/rangs-honor-of-kings-1200.webp)Classé et rangs Publié le 30 novembre 2026Rangs Honor of Kings : paliers, étoiles et fin de saisonLes rangs Honor of Kings de Bronze à Grand Maître, les étoiles par palier, les points de bravoure, les paliers Mythique à Légende et la fin de saison. Équipe Jynx5 min de lecture](/fr/blog/guides-ranked/rangs-honor-of-kings/)
+
+[![](../assets/images/blog/fr-cards/rangs-mobile-legends-1200.webp)Classé et rangs Publié le 30 novembre 2026Rangs Mobile Legends : l'ordre, les étoiles et les paliers MythicLes rangs Mobile Legends dans l'ordre, de Guerrier à Mythical Immortal : divisions, étoiles par division, seuils Mythic, draft, groupes et fin de saison. Équipe Jynx5 min de lecture](/fr/blog/guides-ranked/rangs-mobile-legends/)
+
+[![](../assets/images/blog/fr-cards/rangs-wild-rift-1200.webp)Classé et rangs Publié le 30 novembre 2026Rangs Wild Rift : les onze paliers et les marques de classementLes 11 rangs de Wild Rift de Fer à Monarque, les marques de classement par division, les règles de groupe en classé et les différences avec LoL sur PC. Équipe Jynx5 min de lecture](/fr/blog/guides-ranked/rangs-wild-rift/)
+
+[![](../assets/images/blog/fr-cards/sbmm-1200.webp)Classé et rangs Publié le 31 octobre 2026 · Mis à jour le 30 novembre 2026Le SBMM, c'est quoi et pourquoi ça vous agace ?SBMM : définition, jeux concernés et raisons de la polémique. Comprenez comment le matchmaking par niveau fonctionne et ce qui vous aide vraiment à jouer. Équipe Jynx4 min de lecture](/fr/blog/guides-ranked/sbmm/)
+
+[![](../assets/images/blog/fr-cards/serveurs-discord-apex-1200.webp)Discord Publié le 30 novembre 2026Serveur Discord Apex : trouver une communauté francophone activeServeur Discord Apex Legends FR : pourquoi Google trompe, comment repérer un serveur francophone actif et rédiger une annonce de trio par plateforme et classe. Équipe Jynx4 min de lecture](/fr/blog/discord/serveurs-discord-apex/)
+
+[![](../assets/images/blog/fr-cards/serveurs-discord-warzone-1200.webp)Discord Publié le 30 novembre 2026Serveur Discord Warzone FR : comment trouver le bonServeur Discord Warzone FR : les serveurs visibles dans Google, les annuaires, une méthode pour vérifier l'activité et une annonce LFG prête pour duo ou squad. Équipe Jynx4 min de lecture](/fr/blog/discord/serveurs-discord-warzone/)
+
 [![](../assets/images/blog/fr-cards/bots-lfg-discord-1200.webp)Discord Publié le 22 novembre 2026 · Mis à jour le 24 novembre 2026Meilleur bot LFG Discord : comparatif et limitesQuel bot LFG Discord choisir ? LFG Hub, Apollo, Sesh et Raid-Helper comparés, leurs limites, et quand passer à une app dédiée comme Jynx pour vos soirées. Équipe Jynx4 min de lecture](/fr/blog/discord/bots-lfg-discord/)
 
 [![](../assets/images/blog/fr-cards/rangs-lol-1200.webp)Classé et rangs Publié le 22 novembre 2026 · Mis à jour le 24 novembre 2026Rangs LoL : tous les paliers, divisions et files classéesLes 10 rangs de League of Legends de Fer à Challenger, leurs divisions, les files Solo/Duo et Flexible et les règles de duo selon votre rang. Équipe Jynx4 min de lecture](/fr/blog/guides-ranked/rangs-lol/)
@@ -60,5 +76,3 @@ Conseils d'experts pour trouver des coéquipiers, construire des communautés et
 [![](../assets/images/blog/fr-cards/memes-horaires-1200.webp)Communauté Publié le 31 octobre 2026Jouer avec des gens qui ont les mêmes horaires que vousComment trouver des coéquipiers qui jouent aux mêmes heures que vous ? Méthode en 5 étapes et applis qui croisent les disponibilités avant de se contacter. Équipe Jynx2 min de lecture](/fr/blog/communaute/memes-horaires/)
 
 [![](../assets/images/blog/fr-cards/monter-en-ranked-solo-1200.webp)Classé et rangs Publié le 31 octobre 2026Pourquoi votre rang ne monte pas en solo (et comment y remédier)Vous stagnez en ranked en solo ? 5 vraies raisons (SBMM, tilt, mauvaise pratique, taux de victoire) et une méthode pour reprendre la progression. Équipe Jynx2 min de lecture](/fr/blog/guides-ranked/monter-en-ranked-solo/)
-
-[![](../assets/images/blog/fr-cards/sbmm-1200.webp)Classé et rangs Publié le 31 octobre 2026Le SBMM, c'est quoi et pourquoi ça vous agace ?SBMM : définition, jeux concernés et raisons de la polémique. Comprenez comment le matchmaking par niveau fonctionne et ce qui vous aide vraiment à jouer. Équipe Jynx2 min de lecture](/fr/blog/guides-ranked/sbmm/)

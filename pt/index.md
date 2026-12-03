@@ -15,7 +15,7 @@ MATCH. TALK. PLAY. — salas de voz nativas onde a squad se formou.
 
 App para Mac a caminho.
 
-Nota 4,4 no Google Play no Brasil (119 avaliações, 10K+ instalações) · Novo na App Store · atualizado em novembro de 2026.
+Nota 4,4 no Google Play no Brasil (118 avaliações, 10K+ instalações) · Novo na App Store · atualizado em novembro de 2026.
 
 ## Jogue Melhor, Juntos
 
@@ -58,7 +58,7 @@ OS TIPOS DE JOGADOR QUE FAZEMOS MATCH
 
 4,4 de 5 estrelas
 
-4,4 119 avaliações no Google Play no Brasil atualizado em novembro de 2026
+4,4 118 avaliações no Google Play no Brasil atualizado em novembro de 2026
 
 [Ver todas as avaliações no Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 
@@ -158,3 +158,13 @@ Movido pela comunidade
 Obrigado pelo seu feedback!
 
 Sem spam. Só entraremos em contato com novidades importantes sobre o Jynx.
+
+## Encontrar jogadores de outro jeito
+
+Guias e comparativos para **encontrar companheiros de squad**: pelo seu jogo, seu nível ou seu jeito de jogar.
+
+- [As melhores alternativas ao Discord para encontrar jogadores](/pt/comparativo/alternativas-discord/) O Discord não basta para encontrar companheiros de squad? Veja 5 alternativas para procurar jogadores: apps dedicados, sites de recrutamento e bots de LFG.
+- [Jynx ou Discord LFG: qual escolher para encontrar jogadores?](/pt/comparativo/discord-lfg/) Discord LFG ou um app dedicado para achar companheiros de squad? Compare a busca, o nível exibido e a organização das partidas com o app da Jynx.
+- [Os melhores apps para conhecer gamers e encontrar companheiros de squad](/pt/comparativo/melhores-apps-conhecer-gamers/) Qual app escolher para conhecer gamers e encontrar companheiros de squad? Comparativo de 5 soluções, do Discord à Jynx, conforme a sua necessidade e o seu nível.
+
+[Comparar todas as soluções para encontrar jogadores](/pt/comparativo/)
