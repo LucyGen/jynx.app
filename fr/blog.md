@@ -13,7 +13,7 @@ Conseils d'experts pour trouver des coéquipiers, construire des communautés et
 
 ## Tous les guides
 
-[![](../assets/images/blog/fr-cards/serveurs-discord-marvel-rivals-1200.webp)Discord Publié le 5 décembre 2026Serveur Discord Marvel Rivals FR : où trouver vos coéquipiersServeur Discord Marvel Rivals FR : serveur officiel, communautés francophones, liaison du compte Discord en jeu et annonce LFG adaptée aux règles de groupe. Équipe Jynx5 min de lecture](/fr/blog/discord/serveurs-discord-marvel-rivals/)
+[![](../assets/images/blog/fr-cards/serveurs-discord-marvel-rivals-1200.webp)Discord Publié le 5 décembre 2026Serveur Discord Marvel Rivals FR : où trouver vos coéquipiersServeur Discord Marvel Rivals FR : serveur officiel, communautés francophones, liaison du compte Discord en jeu et annonce LFG adaptée aux règles de groupe. Équipe Jynx6 min de lecture](/fr/blog/discord/serveurs-discord-marvel-rivals/)
 
 [![](../assets/images/blog/fr-cards/serveurs-discord-trouver-des-joueurs-1200.webp)Discord Publié le 22 novembre 2026 · Mis à jour le 5 décembre 2026Les meilleurs serveurs Discord pour trouver des joueurs (et comment les choisir)Quel serveur Discord choisir pour trouver des joueurs ? Annuaires utiles, critères pour trier, annonce LFG efficace et limites de Discord (novembre 2026). Équipe Jynx6 min de lecture](/fr/blog/discord/serveurs-discord-trouver-des-joueurs/)
 
