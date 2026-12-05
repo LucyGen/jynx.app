@@ -13,6 +13,10 @@ Conseils d'experts pour trouver des coéquipiers, construire des communautés et
 
 ## Tous les guides
 
+[![](../assets/images/blog/fr-cards/serveurs-discord-marvel-rivals-1200.webp)Discord Publié le 5 décembre 2026Serveur Discord Marvel Rivals FR : où trouver vos coéquipiersServeur Discord Marvel Rivals FR : serveur officiel, communautés francophones, liaison du compte Discord en jeu et annonce LFG adaptée aux règles de groupe. Équipe Jynx5 min de lecture](/fr/blog/discord/serveurs-discord-marvel-rivals/)
+
+[![](../assets/images/blog/fr-cards/serveurs-discord-trouver-des-joueurs-1200.webp)Discord Publié le 22 novembre 2026 · Mis à jour le 5 décembre 2026Les meilleurs serveurs Discord pour trouver des joueurs (et comment les choisir)Quel serveur Discord choisir pour trouver des joueurs ? Annuaires utiles, critères pour trier, annonce LFG efficace et limites de Discord (novembre 2026). Équipe Jynx6 min de lecture](/fr/blog/discord/serveurs-discord-trouver-des-joueurs/)
+
 [![](../assets/images/blog/fr-cards/rangs-brawl-stars-1200.webp)Classé et rangs Publié le 30 novembre 2026Rangs Brawl Stars : comment fonctionne le mode classéLes rangs Brawl Stars du mode classé, de Bronze à Pro : différence avec les trophées, Elo, bannissements, draft, groupes et baisse de rang en fin de saison. Équipe Jynx5 min de lecture](/fr/blog/guides-ranked/rangs-brawl-stars/)
 
 [![](../assets/images/blog/fr-cards/rangs-free-fire-1200.webp)Classé et rangs Publié le 30 novembre 2026Rangs Free Fire : l'ordre des paliers et comment monterLes rangs Free Fire de Bronze à Grandmaster, la différence entre BR classé et Escouade de combat, le reset de saison et une méthode pour monter palier par palier. Équipe Jynx7 min de lecture](/fr/blog/guides-ranked/rangs-free-fire/)
@@ -56,8 +60,6 @@ Conseils d'experts pour trouver des coéquipiers, construire des communautés et
 [![](../assets/images/blog/fr-cards/serveurs-discord-lol-1200.webp)Discord Publié le 22 novembre 2026Meilleur serveur Discord LoL : comment le choisirQuel est le meilleur serveur Discord LoL ? Critères de choix (rôles, EUW, modération, 18+), usage des salons LFG et limites de Discord pour le duo ranked. Équipe Jynx3 min de lecture](/fr/blog/discord/serveurs-discord-lol/)
 
 [![](../assets/images/blog/fr-cards/serveurs-discord-r6-1200.webp)Discord Publié le 22 novembre 2026Serveurs Discord R6 : comment choisir celui qui vous convientDiscord R6 : comment choisir un serveur Rainbow Six Siege (règles, modération, salons LFG, plateforme), éviter les pièges et trouver des mates fiables. Équipe Jynx3 min de lecture](/fr/blog/discord/serveurs-discord-r6/)
-
-[![](../assets/images/blog/fr-cards/serveurs-discord-trouver-des-joueurs-1200.webp)Discord Publié le 22 novembre 2026Les meilleurs serveurs Discord pour trouver des joueurs (et comment les choisir)Quel serveur Discord choisir pour trouver des joueurs ? Annuaires utiles, critères pour trier, annonce LFG efficace et limites de Discord (novembre 2026). Équipe Jynx6 min de lecture](/fr/blog/discord/serveurs-discord-trouver-des-joueurs/)
 
 [![](../assets/images/blog/fr-cards/serveurs-discord-valorant-1200.webp)Discord Publié le 22 novembre 2026Discord Valorant : comment choisir son serveurDiscord Valorant : choisir un serveur sûr et actif, lier son compte Riot à Discord, utiliser les salons LFG par rang et rôle, et connaître les limites. Équipe Jynx3 min de lecture](/fr/blog/discord/serveurs-discord-valorant/)
 

@@ -24,3 +24,31 @@ Insights especializados para encontrar companheiros, construir comunidades e dom
 [![Gamers comparando plataformas diferentes em várias telas](../assets/images/blog/featured/where-to-find-gaming-teams/hero-1200.webp)Comunidades de Jogos 28 de outubro de 2025Atualizado em 26 de novembro de 2026Onde Achar Time para Jogar: Discord, Grupo de Zap ou App?Onde achar time para jogar, rápido: como rodar LFG no Discord, Reddit e fóruns, o que o crossplay muda e qual caminho resolve o seu objetivo hoje. Jynx Team11 min de leitura](/pt/blog/onde-achar-time-para-jogar.html)
 
 Page 1 of 1
+
+## Todos os guias
+
+[![](../assets/images/blog/fr-cards/joueurs-adultes-1200.webp)Comunidade Publicado em 31 de outubro de 2026 · Atualizado em 4 de dezembro de 2026Encontrar jogadores adultos (30 anos ou mais) para jogar de boaComo encontrar jogadores adultos e de boa para jogar no período da noite? Os critérios, as comunidades e os reflexos para evitar os lobbies tóxicos. Equipe Jynx2 min de leitura](/pt/blog/comunidade/jogadores-adultes/)
+
+[![](../assets/images/blog/fr-cards/joueurs-toxiques-1200.webp)Comunidade Publicado em 31 de outubro de 2026 · Atualizado em 4 de dezembro de 2026Como evitar jogadores tóxicos na ranqueadaMute, denúncia, escolha do modo de jogo e do parceiro: 6 reflexos para evitar jogadores tóxicos na ranqueada e proteger o seu rank e o seu moral. Equipe Jynx2 min de leitura](/pt/blog/comunidade/jogadores-toxicos/)
+
+[![](../assets/images/blog/fr-cards/matchmaking-competitif-1200.webp)Ranqueada e ranks Publicado em 31 de outubro de 2026 · Atualizado em 4 de dezembro de 2026MMR, Elo, SBMM e duo queue: o matchmaking competitivo explicadoMMR, Elo, LP, rank visível: qual é a diferença? Guia claro do matchmaking competitivo com exemplos de League of Legends, Valorant e Counter-Strike 2. Equipe Jynx3 min de leitura](/pt/blog/ranqueada/matchmaking-competitivo/)
+
+[![](../assets/images/blog/fr-cards/mates-serieux-ranked-1200.webp)Ranqueada e ranks Publicado em 31 de outubro de 2026 · Atualizado em 4 de dezembro de 2026Como achar parceiros sérios para subir na ranqueadaComo achar parceiros sérios para subir na ranqueada? 5 critérios para escolher um parceiro de duo ou de time que faz você evoluir de verdade. Equipe Jynx2 min de leitura](/pt/blog/ranqueada/duo-serio-ranqueada/)
+
+[![](../assets/images/blog/fr-cards/memes-horaires-1200.webp)Comunidade Publicado em 31 de outubro de 2026 · Atualizado em 4 de dezembro de 2026Jogar com gente que tem os mesmos horários que vocêComo encontrar companheiros de squad que jogam nos mesmos horários que você? Método em 5 passos e apps que cruzam as disponibilidades antes de entrar em contato. Equipe Jynx2 min de leitura](/pt/blog/comunidade/mesmos-horarios/)
+
+[![](../assets/images/blog/fr-cards/monter-en-ranked-solo-1200.webp)Ranqueada e ranks Publicado em 31 de outubro de 2026 · Atualizado em 4 de dezembro de 2026Por que o seu rank não sobe jogando solo (e como resolver)Você está estagnando no ranked solo? 5 motivos reais (SBMM, tilt, treino errado, taxa de vitória) e um método para retomar a progressão do rank. Equipe Jynx2 min de leitura](/pt/blog/ranqueada/subir-ranked-solo/)
+
+[![](../assets/images/blog/fr-cards/rangs-brawl-stars-1200.webp)Ranqueada e ranks Publicado em 30 de novembro de 2026 · Atualizado em 4 de dezembro de 2026Ranks Brawl Stars: como funciona o modo ranqueadoOs ranks do modo ranqueado de Brawl Stars, de Bronze a Pro: diferença para troféus, Elo, banimentos, draft, grupos e queda de rank no fim da temporada. Equipe Jynx5 min de leitura](/pt/blog/ranqueada/ranks-brawl-stars/)
+
+[![](../assets/images/blog/fr-cards/rangs-honor-of-kings-1200.webp)Ranqueada e ranks Publicado em 30 de novembro de 2026 · Atualizado em 4 de dezembro de 2026Ranks de Honor of Kings: patamares, estrelas e fim de temporadaOs ranks de Honor of Kings de Bronze a Grão-Mestre, as estrelas por patamar, os pontos de bravura, os patamares Mítico a Lenda e o fim de temporada. Equipe Jynx5 min de leitura](/pt/blog/ranqueada/ranks-honor-of-kings/)
+
+[![](../assets/images/blog/fr-cards/rangs-lol-1200.webp)Ranqueada e ranks Publicado em 22 de novembro de 2026 · Atualizado em 4 de dezembro de 2026Ranks LoL: todos os tiers, divisões e filas ranqueadasOs 10 ranks de League of Legends, de Ferro a Desafiante, suas divisões, as filas Solo/Duo e Flexível e as regras para jogar em duo conforme o seu rank. Equipe Jynx4 min de leitura](/pt/blog/ranqueada/ranks-lol/)
+
+[![](../assets/images/blog/fr-cards/amis-gamers-1200.webp)Comunidade Publicado em 22 de novembro de 2026 · Atualizado em 3 de dezembro de 2026Como encontrar amigos gamers e fazer amigos nos jogos eletrônicosComo fazer amigos nos jogos eletrônicos: onde procurar, o que dizer e como passar de parceiro de jogo a amigo, mesmo se você for introvertido. Equipe Jynx3 min de leitura](/pt/blog/comunidade/amigos-gamers/)
+
+[![](../assets/images/blog/fr-cards/bots-lfg-discord-1200.webp)Discord Publicado em 22 de novembro de 2026 · Atualizado em 3 de dezembro de 2026Melhor bot de LFG no Discord: comparativo e limitesQual bot de LFG no Discord escolher? LFG Hub, Apollo, Sesh e Raid-Helper comparados, seus limites e quando passar para um app dedicado como a Jynx nas suas noites. Equipe Jynx4 min de leitura](/pt/blog/discord/bots-lfg-discord/)
+
+[![](../assets/images/blog/fr-cards/creer-sa-team-1200.webp)Esporte amador Publicado em 22 de novembro de 2026 · Atualizado em 3 de dezembro de 2026Como criar um time de esports: as etapas para montar um time amadorComo criar um time de esports: objetivo, jogo, recrutamento, funções, identidade, Discord, scrims, torneios e pontos de atenção sobre a associação. Equipe Jynx4 min de leitura](/pt/blog/esporte-amador/criar-time-esports/)
+
+[![](../assets/images/blog/fr-cards/creer-salon-lfg-1200.webp)Discord Publicado em 22 de novembro de 2026 · Atualizado em 3 de dezembro de 2026Como criar um canal LFG no Discord: guia passo a passoComo criar um canal LFG no Discord em 6 etapas: tipo de canal, permissões, regras, modelo de mensagem, cargos para mencionar e um bot opcional para a limpeza. Equipe Jynx4 min de leitura](/pt/blog/discord/criar-canal-lfg/)
