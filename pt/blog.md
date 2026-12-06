@@ -27,6 +27,12 @@ Page 1 of 1
 
 ## Todos os guias
 
+[![](../assets/images/blog/fr-cards/rangs-fortnite-1200.webp)Ranqueada e ranks Publicado em 22 de novembro de 2026 · Atualizado em 6 de dezembro de 2026Ranks Fortnite: a lista completa e como progredirTodos os ranks de Fortnite, do Bronze ao Unreal, como os pontos são calculados, como desbloquear o modo ranqueado e como subir jogando solo ou em duo. Equipe Jynx3 min de leitura](/pt/blog/ranqueada/ranks-fortnite/)
+
+[![](../assets/images/blog/fr-cards/rangs-free-fire-1200.webp)Ranqueada e ranks Publicado em 30 de novembro de 2026 · Atualizado em 6 de dezembro de 2026Ranks Free Fire: a ordem dos tiers e como subirOs ranks de Free Fire de Bronze a Grandmaster, a diferença entre BR Ranqueado e Esquadrão de Combate, o reset de temporada e um método para subir tier por tier. Equipe Jynx6 min de leitura](/pt/blog/ranqueada/ranks-free-fire/)
+
+[![](../assets/images/blog/fr-cards/rangs-mobile-legends-1200.webp)Ranqueada e ranks Publicado em 30 de novembro de 2026 · Atualizado em 6 de dezembro de 2026Ranks Mobile Legends: a ordem, as estrelas e as faixas do MíticoOs ranks de Mobile Legends em ordem, de Guerreiro a Imortal Mítico: divisões, estrelas por divisão, limites do Mítico, draft, grupos e fim de temporada. Equipe Jynx5 min de leitura](/pt/blog/ranqueada/ranks-mobile-legends/)
+
 [![](../assets/images/blog/fr-cards/joueurs-adultes-1200.webp)Comunidade Publicado em 31 de outubro de 2026 · Atualizado em 4 de dezembro de 2026Encontrar jogadores adultos (30 anos ou mais) para jogar de boaComo encontrar jogadores adultos e de boa para jogar no período da noite? Os critérios, as comunidades e os reflexos para evitar os lobbies tóxicos. Equipe Jynx2 min de leitura](/pt/blog/comunidade/jogadores-adultes/)
 
 [![](../assets/images/blog/fr-cards/joueurs-toxiques-1200.webp)Comunidade Publicado em 31 de outubro de 2026 · Atualizado em 4 de dezembro de 2026Como evitar jogadores tóxicos na ranqueadaMute, denúncia, escolha do modo de jogo e do parceiro: 6 reflexos para evitar jogadores tóxicos na ranqueada e proteger o seu rank e o seu moral. Equipe Jynx2 min de leitura](/pt/blog/comunidade/jogadores-toxicos/)
