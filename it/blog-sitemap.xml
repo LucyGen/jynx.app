@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://jynx.app/it/blog.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog.html" />
+      <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog.html" />
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog.html" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog.html" />
+      <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog.html" />
+      <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog.html" />
+      <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog.html" />
+      <xhtml:link rel="alternate" hreflang="pl" href="https://jynx.app/pl/blog.html" />
+      <xhtml:link rel="alternate" hreflang="uk" href="https://jynx.app/uk/blog.html" />
+      <xhtml:link rel="alternate" hreflang="ko" href="https://jynx.app/ko/blog.html" />
+      <xhtml:link rel="alternate" hreflang="it" href="https://jynx.app/it/blog.html" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog.html" />
+  </url>
+  <url>
+    <loc>https://jynx.app/it/blog/guida-matchmaking-ia-gaming.html</loc>
+    <lastmod>2025-10-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+      <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ki-gaming-matchmaking-leitfaden.html" />
+      <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/ai-gaming-matchmaking-guide.html" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/guia-emparejamiento-juegos-ia.html" />
+      <xhtml:link rel="alternate" hreflang="it" href="https://jynx.app/it/blog/guida-matchmaking-ia-gaming.html" />
+      <xhtml:link rel="alternate" hreflang="ko" href="https://jynx.app/ko/blog/ai-gaming-matchmaking-guide.html" />
+      <xhtml:link rel="alternate" hreflang="pl" href="https://jynx.app/pl/blog/przewodnik-matchmaking-ai-gry.html" />
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/guia-matchmaking-ia-jogos.html" />
+      <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/rukovodstvo-matchmaking-ai-igry.html" />
+      <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/yapay-zeka-oyun-eslestirme-rehberi.html" />
+      <xhtml:link rel="alternate" hreflang="uk" href="https://jynx.app/uk/blog/posibnik-matchmaking-ai-igri.html" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ai-gaming-matchmaking-guide.html" />
+    <image:image>
+      <image:loc>https://jynx.app/assets/images/blog/featured/ai-gaming-matchmaking-guide/hero.webp</image:loc>
+      <image:caption>Interfaccia di matchmaking gaming basato su IA che mostra punteggi di compatibilità tra giocatori</image:caption>
+      <image:title>La Guida Completa al Matchmaking Gaming Basato su IA</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://jynx.app/it/blog/halo-campaign-evolved-coop-guida-2026.html</loc>
+    <lastmod>2025-10-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/halo-campaign-evolved-koop-guide-2026.html" />
+      <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/halo-campaign-evolved-coop-guide-2026.html" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/halo-campaign-evolved-cooperativo-guia-2026.html" />
+      <xhtml:link rel="alternate" hreflang="it" href="https://jynx.app/it/blog/halo-campaign-evolved-coop-guida-2026.html" />
+      <xhtml:link rel="alternate" hreflang="ko" href="https://jynx.app/ko/blog/halo-campaign-evolved-coop-guide-2026.html" />
+      <xhtml:link rel="alternate" hreflang="pl" href="https://jynx.app/pl/blog/halo-campaign-evolved-wspolpraca-przewodnik-2026.html" />
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/halo-campanha-evoluida-guia-coop-2026.html" />
+      <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/halo-campaign-evolved-kooperativ-gajd-2026.html" />
+      <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/halo-campaign-evolved-koop-rehberi-2026.html" />
+      <xhtml:link rel="alternate" hreflang="uk" href="https://jynx.app/uk/blog/halo-campaign-evolved-kooperatyvnyi-gid-2026.html" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/halo-campaign-evolved-coop-guide-2026.html" />
+    <image:image>
+      <image:loc>https://jynx.app/assets/images/blog/featured/halo-campaign-evolved-coop-guide-2026/hero.webp</image:loc>
+      <image:caption>Master Chief e squadra nel gameplay co-op di Halo Campaign Evolved</image:caption>
+      <image:title>Halo Campaign Evolved Co-op: La Tua Squadra Perfetta 2026</image:title>
+    </image:image>
+  </url>
+</urlset>

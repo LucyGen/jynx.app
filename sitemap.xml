@@ -19,6 +19,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://jynx.app/pl/about.html" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://jynx.app/uk/about.html" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://jynx.app/ko/about.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jynx.app/it/about.html" />
     <image:image>
       <image:loc>https://jynx.app/assets/images/splash/jynx_character-display.webp</image:loc>
       <image:caption>Meet the Jynx team</image:caption>
@@ -58,6 +59,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://jynx.app/pl/contact.html" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://jynx.app/uk/contact.html" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://jynx.app/ko/contact.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jynx.app/it/contact.html" />
   </url>
 
   <url>
@@ -76,6 +78,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://jynx.app/pl/download.html" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://jynx.app/uk/download.html" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://jynx.app/ko/download.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jynx.app/it/download.html" />
     <image:image>
       <image:loc>https://jynx.app/assets/images/splash/landing-page-display.webp</image:loc>
       <image:caption>Download Jynx gaming app</image:caption>
@@ -99,6 +102,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://jynx.app/pl/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://jynx.app/uk/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://jynx.app/ko/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jynx.app/it/" />
     <image:image>
       <image:loc>https://jynx.app/assets/images/splash/jynx_character-display.webp</image:loc>
       <image:caption>Jynx Gaming Platform Character</image:caption>
@@ -142,6 +146,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://jynx.app/pl/privacy.html" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://jynx.app/uk/privacy.html" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://jynx.app/ko/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jynx.app/it/privacy.html" />
   </url>
 
   <url>
@@ -168,6 +173,7 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://jynx.app/pl/terms.html" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://jynx.app/uk/terms.html" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://jynx.app/ko/terms.html" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://jynx.app/it/terms.html" />
   </url>
 
 </urlset>

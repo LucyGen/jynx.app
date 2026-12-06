@@ -14,7 +14,7 @@
   </sitemap>
   <sitemap>
     <loc>https://jynx.app/games-sitemap.xml</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://jynx.app/glossary-sitemap.xml</loc>
@@ -47,6 +47,14 @@
   <sitemap>
     <loc>https://jynx.app/fr/sitemap.xml</loc>
     <lastmod>2026-12-05</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://jynx.app/it/blog-sitemap.xml</loc>
+    <lastmod>2026-11-26</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://jynx.app/it/sitemap.xml</loc>
+    <lastmod>2026-11-19</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://jynx.app/ko/blog-sitemap.xml</loc>
