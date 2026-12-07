@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "gitSha": "2274c60e73cf2981d243ea51ca04d5c40c9c8f96",
+  "gitSha": "1ed52cb5d6446ca64842f1a2b24abecf9be1af02",
   "generatedFrom": [
     {
       "source": "games",
@@ -52,13 +52,13 @@
         "it": 12,
         "ko": 12,
         "pl": 12,
-        "pt": 71,
+        "pt": 75,
         "ru": 12,
         "tr": 12,
         "uk": 12,
         "vi": 12
       },
-      "total": 1556
+      "total": 1560
     },
     "sitemaps": {
       "blog-sitemap.xml": 18,
@@ -78,7 +78,7 @@
       "pl/blog-sitemap.xml": 3,
       "pl/sitemap.xml": 6,
       "pt/blog-sitemap.xml": 7,
-      "pt/sitemap.xml": 53,
+      "pt/sitemap.xml": 57,
       "ru/blog-sitemap.xml": 3,
       "ru/sitemap.xml": 6,
       "sitemap-index.xml": 26,
@@ -95,5 +95,5 @@
     "js": 24,
     "css": 26
   },
-  "distBytes": 150174338
+  "distBytes": 150321103
 }

@@ -575,4 +575,40 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://jynx.app/pt/blog/ranqueada/ranks-valorant/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/guides-ranked/rangs-valorant/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/ranqueada/ranks-valorant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/guides-ranked/rangs-valorant/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/pt/blog/ranqueada/ranks-wild-rift/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/guides-ranked/rangs-wild-rift/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/ranqueada/ranks-wild-rift/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/guides-ranked/rangs-wild-rift/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/pt/blog/esporte-amador/entrar-time-esports/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/esport-amateur/rejoindre-une-team/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/esporte-amador/entrar-time-esports/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/esport-amateur/rejoindre-une-team/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/pt/blog/ranqueada/sbmm/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/guides-ranked/sbmm/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/ranqueada/sbmm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/guides-ranked/sbmm/" />
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

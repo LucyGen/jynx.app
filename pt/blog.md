@@ -27,6 +27,14 @@ Page 1 of 1
 
 ## Todos os guias
 
+[![](../assets/images/blog/fr-cards/rangs-valorant-1200.webp)Ranqueada e ranks Publicado em 22 de novembro de 2026 · Atualizado em 7 de dezembro de 2026Ranks Valorant: a lista completa e as regras da ranqueadaOs 9 ranks do Valorant, de Ferro a Radiante, a Classificação Ranqueada (CR), o rank de ato e as regras para jogar em duo, trio ou em cinco conforme o seu rank. Equipe Jynx3 min de leitura](/pt/blog/ranqueada/ranks-valorant/)
+
+[![](../assets/images/blog/fr-cards/rangs-wild-rift-1200.webp)Ranqueada e ranks Publicado em 30 de novembro de 2026 · Atualizado em 7 de dezembro de 2026Ranks Wild Rift: os onze tiers e as marcas ranqueadasOs 11 ranks de Wild Rift, de Ferro a Soberano, as marcas ranqueadas por divisão, as regras de grupo na ranqueada e as diferenças em relação ao LoL para PC. Equipe Jynx5 min de leitura](/pt/blog/ranqueada/ranks-wild-rift/)
+
+[![](../assets/images/blog/fr-cards/rejoindre-une-team-1200.webp)Esporte amador Publicado em 22 de novembro de 2026 · Atualizado em 7 de dezembro de 2026Como entrar em um time de esports: as etapas práticasComo entrar em um time de esports: perfil gamer, onde procurar, candidatura, tryout e erros a evitar, além da opção de montar o seu próprio time. Equipe Jynx4 min de leitura](/pt/blog/esporte-amador/entrar-time-esports/)
+
+[![](../assets/images/blog/fr-cards/sbmm-1200.webp)Ranqueada e ranks Publicado em 31 de outubro de 2026 · Atualizado em 7 de dezembro de 2026O que é o SBMM e por que ele irrita você?SBMM: definição, jogos envolvidos e motivos da polêmica. Entenda como o matchmaking baseado no nível funciona e o que realmente ajuda você a jogar. Equipe Jynx4 min de leitura](/pt/blog/ranqueada/sbmm/)
+
 [![](../assets/images/blog/fr-cards/rangs-fortnite-1200.webp)Ranqueada e ranks Publicado em 22 de novembro de 2026 · Atualizado em 6 de dezembro de 2026Ranks Fortnite: a lista completa e como progredirTodos os ranks de Fortnite, do Bronze ao Unreal, como os pontos são calculados, como desbloquear o modo ranqueado e como subir jogando solo ou em duo. Equipe Jynx3 min de leitura](/pt/blog/ranqueada/ranks-fortnite/)
 
 [![](../assets/images/blog/fr-cards/rangs-free-fire-1200.webp)Ranqueada e ranks Publicado em 30 de novembro de 2026 · Atualizado em 6 de dezembro de 2026Ranks Free Fire: a ordem dos tiers e como subirOs ranks de Free Fire de Bronze a Grandmaster, a diferença entre BR Ranqueado e Esquadrão de Combate, o reset de temporada e um método para subir tier por tier. Equipe Jynx6 min de leitura](/pt/blog/ranqueada/ranks-free-fire/)
