@@ -13,9 +13,11 @@ Conseils d'experts pour trouver des coéquipiers, construire des communautés et
 
 ## Tous les guides
 
-[![](../assets/images/blog/fr-cards/serveurs-discord-marvel-rivals-1200.webp)Discord Publié le 5 décembre 2026Serveur Discord Marvel Rivals FR : où trouver vos coéquipiersServeur Discord Marvel Rivals FR : serveur officiel, communautés francophones, liaison du compte Discord en jeu et annonce LFG adaptée aux règles de groupe. Équipe Jynx6 min de lecture](/fr/blog/discord/serveurs-discord-marvel-rivals/)
+[![](../assets/images/blog/fr-cards/serveurs-discord-overwatch-2-1200.webp)Discord Publié le 7 décembre 2026Serveur Discord Overwatch FR : trouver des coéquipiers fiablesServeur Discord Overwatch 2 FR : La Cavalerie, annuaires, rang par rôle, files souris ou manette, annonce LFG et scrims pour trouver des coéquipiers fiables. Équipe Jynx6 min de lecture](/fr/blog/discord/serveurs-discord-overwatch-2/)
 
-[![](../assets/images/blog/fr-cards/serveurs-discord-trouver-des-joueurs-1200.webp)Discord Publié le 22 novembre 2026 · Mis à jour le 5 décembre 2026Les meilleurs serveurs Discord pour trouver des joueurs (et comment les choisir)Quel serveur Discord choisir pour trouver des joueurs ? Annuaires utiles, critères pour trier, annonce LFG efficace et limites de Discord (novembre 2026). Équipe Jynx6 min de lecture](/fr/blog/discord/serveurs-discord-trouver-des-joueurs/)
+[![](../assets/images/blog/fr-cards/serveurs-discord-trouver-des-joueurs-1200.webp)Discord Publié le 22 novembre 2026 · Mis à jour le 7 décembre 2026Les meilleurs serveurs Discord pour trouver des joueurs (et comment les choisir)Quel serveur Discord choisir pour trouver des joueurs ? Annuaires utiles, critères pour trier, annonce LFG efficace et limites de Discord (novembre 2026). Équipe Jynx6 min de lecture](/fr/blog/discord/serveurs-discord-trouver-des-joueurs/)
+
+[![](../assets/images/blog/fr-cards/serveurs-discord-marvel-rivals-1200.webp)Discord Publié le 5 décembre 2026Serveur Discord Marvel Rivals FR : où trouver vos coéquipiersServeur Discord Marvel Rivals FR : serveur officiel, communautés francophones, liaison du compte Discord en jeu et annonce LFG adaptée aux règles de groupe. Équipe Jynx6 min de lecture](/fr/blog/discord/serveurs-discord-marvel-rivals/)
 
 [![](../assets/images/blog/fr-cards/rangs-brawl-stars-1200.webp)Classé et rangs Publié le 30 novembre 2026Rangs Brawl Stars : comment fonctionne le mode classéLes rangs Brawl Stars du mode classé, de Bronze à Pro : différence avec les trophées, Elo, bannissements, draft, groupes et baisse de rang en fin de saison. Équipe Jynx5 min de lecture](/fr/blog/guides-ranked/rangs-brawl-stars/)
 
