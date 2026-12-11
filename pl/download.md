@@ -3,7 +3,7 @@ title: "Pobierz Jynx - Społecznościowa Platforma Gaming"
 description: "Pobierz Jynx - Łącz się z graczami, znajdź kolegów, dołączaj do społeczności. Dostępne na iOS, Android i w przeglądarce."
 canonical: "https://jynx.app/pl/download.html"
 locale: "pl"
-dateModified: "2026-11-17"
+dateModified: "2026-12-11"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -19,7 +19,7 @@ Dopasuj się do kompatybilnych teammates i duosów do swoich gier — za darmo n
 
 Jynx to next-genowa aplikacja towarzysząca dla graczy — darmowa aplikacja LFG, która dopasowuje cię do kompatybilnych teammates według gry, rangi i stylu gry, zamiast nieskończonego scrollowania kanałów LFG.
 
-Ocena 4,4 w Google Play w Brazylia (118 ocen, 10K+ instalacji) · Nowość w App Store · stan na grudzień 2026.
+Ocena 4,4 w Google Play w Brazylia (120 ocen, 10K+ instalacji) · Nowość w App Store · stan na grudzień 2026.
 
 ## Zdobądź Jynx na iOS, Androida, Windows albo w przeglądarce
 
@@ -31,9 +31,11 @@ Jynx jest dostępny we wszystkich trzech sklepach i w twojej przeglądarce — w
 - Jynx na Maca już wkrótce Aplikacja na Maca jest w rozwoju na Mac App Store. Chcesz dostać powiadomienie, gdy wyląduje? Napisz przez formularz opinii. W rozwoju [Powiadomcie mnie](#feedback)
 - Graj w przeglądarce Otwórz aplikację webową Jynx w przeglądarce i zacznij dopasowywanie od razu — bez pobierania, bez instalacji. Działa na komputerze i na telefonie. [Graj w przeglądarce](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
-## Darmowa aplikacja LFG — za darmo na zawsze, bez haczyka
+## Darmowa aplikacja LFG — darmowa w użyciu, Jynx+ opcjonalnie
 
-Jynx to darmowa aplikacja do znajdowania gamingowych znajomych: konto, matchmaking, czat i społeczności nic nie kosztują, a między tobą a kolejnym duo nie ma paywalla.
+Jynx to darmowa aplikacja do gamingowych znajomych: konto, matchmaking, czat i społeczności nic nie kosztują. Dzienne limity obejmują polubienia, przewijanie, cofnięcia i prośby o czat, a opcjonalne plany Jynx+ dodają więcej.
+
+[Zobacz plany Jynx+](/pl/feature/subscription-tiers.html)
 
 ## FAQ POBIERANIA
 

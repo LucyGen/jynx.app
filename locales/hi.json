@@ -793,9 +793,9 @@
         "client_label": "क्लाइंट-साइड:",
         "client": "प्रति मिनट 10 messages (sliding window)",
         "burst_label": "सर्वर-साइड बर्स्ट प्रोटेक्शन:",
-        "burst": "प्रति सेकंड 1 message",
+        "burst": "लगातार 5 messages तक, फिर हर 200 ms पर 1",
         "daily_label": "सर्वर-साइड डेली लिमिट:",
-        "daily": "प्रति दिन 500 messages (midnight UTC पर reset होता है)",
+        "daily": "Community chats में 2,000 messages और private messages में 5,000 (midnight UTC पर reset होता है)",
         "warning": "इन limits को bypass करने का प्रयास करने पर account suspension हो सकता है।"
       },
       "moderation": {
@@ -915,31 +915,6 @@
     },
     "section6": {
       "title": "6. Communities और Gaming Features",
-      "community": {
-        "title": "6.1. Community Creation और Management",
-        "intro": "Users गेमिंग और सामाजिक interaction के लिए communities बना और join कर सकते हैं।",
-        "freemium_title": "फ्रीमियम लिमिटेशन्स:",
-        "free_label": "फ्री यूज़र्स:",
-        "free": {
-          "li1": "Create: अधिकतम 1 community",
-          "li2": "Join: अधिकतम 5 communities तक",
-          "li3": "Community Member Limits: Communities अपने boost level के आधार पर member caps के अधीन हैं"
-        },
-        "premium_label": "प्रीमियम यूज़र्स (Jynx+):",
-        "premium": {
-          "li1": "बनाएं: अनलिमिटेड कम्युनिटीज़",
-          "li2": "जुड़ें: अनलिमिटेड कम्युनिटीज़",
-          "li3": "Exclusive Benefits: आपकी पसंदीदा communities को support करने के लिए प्रति माह 2 free community boosts"
-        },
-        "boost_title": "कम्युनिटी बूस्ट सिस्टम:",
-        "boost_intro": "Communities अपनी member capacity बढ़ा सकती हैं और community boosts के माध्यम से additional features unlock कर सकती हैं:",
-        "boost": {
-          "level0": "Level 0 (Base): 30 members तक",
-          "level1": "Level 1 (5 boosts): 100 members तक + Custom community wallpapers",
-          "level2": "Level 2 (15 boosts): 250 members तक + Custom role creation",
-          "level3": "Level 3 (30 boosts): 500 members तक + Advanced community features"
-        }
-      },
       "automatch": {
         "title": "6.2. ऑटो-मैच सिस्टम",
         "intro": "Jynx एक इंटेलिजेंट ऑटो-मैच सिस्टम इस्तेमाल करता है जो इन आधारों पर प्लेयर्स को जोड़ता है:",
@@ -1033,25 +1008,6 @@
     },
     "section8": {
       "title": "8. Premium Services और Payments",
-      "freemium": {
-        "title": "8.1. फ्रीमियम मॉडल",
-        "intro": "Jynx एक freemium model पर operate करता है जहाँ सभी core features मुफ्त में accessible हैं, optional premium enhancements के साथ।",
-        "free_title": "फ्री टियर लिमिटेशन्स:",
-        "free": {
-          "li1": "Match Queue: प्रति दिन 20 likes, प्रति दिन 200 profile views",
-          "li2": "Chat Requests: Match queue से प्रति दिन 3 requests, globally प्रति दिन 5 requests",
-          "li3": "Communities: 1 community create करें, 5 communities तक join करें",
-          "li4": "Cosmetics: Free tier cosmetic items तक access (badges, avatar borders)"
-        },
-        "premium": {
-          "li1": "Unlimited Communities: Unlimited communities create और join करें",
-          "li2": "Community Boosts: आपकी पसंदीदा communities को support करने के लिए प्रति माह 2 free community boosts",
-          "li3": "Unlimited Matching: Likes, profile views, या chat requests पर कोई daily limits नहीं",
-          "li4": "Priority Support: Support inquiries के लिए faster response times",
-          "li5": "Premium Badge: अपनी profile पर एक special premium badge display करें",
-          "li6": "Exclusive Cosmetics: Premium-tier cosmetic items तक access"
-        }
-      },
       "cosmetics": {
         "title": "8.2. Cosmetics और Virtual Items",
         "intro": "Jynx अपनी profile को personalize करने के लिए optional cosmetic items offer करेगा, जिसमें badges, avatar borders, और hero borders शामिल हैं।",
@@ -1428,7 +1384,8 @@
       "blog": "ब्लॉग",
       "games": "गेम्स",
       "glossary": "ग्लॉसरी",
-      "search": "खोजें"
+      "search": "खोजें",
+      "tiers": "Jynx+ प्लान्स"
     },
     "support": {
       "title": "सहायता",
@@ -1595,8 +1552,9 @@
       }
     },
     "free": {
-      "title": "फ्री LFG ऐप — हमेशा फ्री, कोई लुक्का चिक्का नहीं",
-      "description": "Jynx एक फ्री गेमिंग फ्रेंड्स ऐप है: आपका अकाउंट, मैचमेकिंग, चैट और कम्युनिटीज़ सब मुफ्त, और आपके अगले डुओ तक कोई पेवॉल नहीं।"
+      "title": "एक फ्री LFG ऐप — यूज़ करना फ्री, Jynx+ ऑप्शनल",
+      "description": "Jynx एक फ्री गेमिंग फ्रेंड्स ऐप है: आपका अकाउंट, मैचमेकिंग, चैट और कम्युनिटीज़ पर कोई खर्च नहीं। लाइक्स, स्क्रॉल्स, रीवाइंड्स और चैट रिक्वेस्ट पर रोज़ाना लिमिट लागू है, और ऑप्शनल Jynx+ प्लान्स और भी जोड़ते हैं।",
+      "tiers_link": "Jynx+ प्लान्स देखें"
     },
     "faq": {
       "cta_heading": "डाउनलोड FAQ",
@@ -1760,7 +1718,7 @@
     },
     "q5": {
       "question": "क्या free gaming matchmaking apps और platforms हैं?",
-      "answer": "हां, और टीममेट्स ढूंढने के लिए तुम्हें पे नहीं करना चाहिए। कई प्लेटफॉर्म्स रोबस्ट फ्री टियर्स ऑफर करते हैं जिनमें ज़रूरी चीज़ें शामिल हैं: प्लेयर डिस्कवरी, प्रोफाइल ब्राउज़िंग, चैट और सेशन प्लानिंग।<br><br><strong>फ्री टियर्स से क्या एक्सपेक्ट करें:</strong><br>• कोर मैचमेकिंग फीचर्स (सर्च, फिल्टर, कनेक्ट)<br>• स्टैट्स वाली प्लेयर प्रोफाइल्स<br>• बेसिक मैसेजिंग और सेशन शेड्यूलिंग<br><br><strong>प्रीमियम टियर्स आमतौर पर क्या ऐड करते हैं:</strong><br>• अनलिमिटेड डेली मैचेज/स्वाइप्स<br>• एडवांस्ड फिल्टर्स (बहुत स्पेसिफिक क्राइटेरिया)<br>• कॉस्मेटिक अपग्रेड्स (बैजेज, प्रोफाइल कस्टमाइज़ेशन)<br><br><strong>रेड फ्लैग्स जिनसे बचो:</strong><br>• बेसिक फीचर्स जैसे मैसेजिंग या देखना कि किसने मैच किया को पेवॉल करना<br>• अपने मैचेज देखने या टीममेट्स को मैसेज करने के लिए पे करने पर मजबूर करना<br>• कोई फ्री टियर ही नहीं (अगर वो अपने प्रोडक्ट में कॉन्फिडेंट हैं, तो तुम्हें ट्राई करने देना चाहिए)<br><br>तुम्हारा टाइम सब्सक्रिप्शन फीस से ज़्यादा वैल्यूएबल है। जनरस फ्री टियर्स वाले प्लेटफॉर्म्स पर फोकस करो ताकि कमिट करने से पहले टेस्ट कर सको।"
+      "answer": "हां। Jynx यूज़ करना फ्री है: आपका अकाउंट, मैचमेकिंग, चैट और कम्युनिटीज़ पर कोई खर्च नहीं, लाइक्स, स्क्रॉल्स, रीवाइंड्स और चैट रिक्वेस्ट पर रोज़ाना लिमिट के साथ।<br><br>ऑप्शनल Jynx+ प्लान्स — Basic, Classic और Elite — वे लिमिट हटाते हैं और इनके ऊपर और भी जोड़ते हैं, और दो ऐड-ऑन्स किसी भी टियर के साथ स्टैक होते हैं।<br><br>हर फ़ायदा साथ-साथ देखने के लिए <a href=\"/feature/subscription-tiers.html\">Jynx+ प्लान्स</a> देखें।"
     }
   },
   "how_it_works": {
@@ -2155,5 +2113,118 @@
     "accept_aria": "साइट की भाषा {{localeName}} में बदलें",
     "dismiss": "नहीं, धन्यवाद",
     "dismiss_aria": "भाषा सुझाव हटाएँ"
+  },
+  "tiers": {
+    "meta": {
+      "title": "क्या Jynx ऐप फ्री है? Jynx प्लान और सब्सक्रिप्शन टियर | Jynx",
+      "description": "क्या Jynx ऐप फ्री है? हां — Jynx फ्री है, ऑप्शनल Jynx+ प्लान्स के साथ। Jynx ऐप के सब्सक्रिप्शन टियर्स, हर प्लान में क्या शामिल है और फ़ाउंडर पैक्स तुलना करें।",
+      "og_title": "क्या Jynx ऐप फ्री है? Jynx+ प्लान्स और हर टियर क्या जोड़ता है",
+      "og_description": "क्या Jynx ऐप फ्री है? हां — Jynx फ्री है, ऑप्शनल Jynx+ प्लान्स के साथ। Jynx ऐप के सब्सक्रिप्शन टियर्स, हर प्लान में क्या शामिल है और फ़ाउंडर पैक्स तुलना करें।",
+      "og_image_alt": "Jynx+ प्लान्स की व्याख्या",
+      "twitter_title": "क्या Jynx ऐप फ्री है? Jynx+ प्लान्स और हर टियर क्या जोड़ता है",
+      "twitter_description": "क्या Jynx ऐप फ्री है? हां — Jynx यूज़ करना फ्री है, ऑप्शनल Jynx+ प्लान्स के साथ। Jynx ऐप के सब्सक्रिप्शन टियर्स और हर प्लान में क्या शामिल है तुलना करें।",
+      "twitter_image_alt": "Jynx+ प्लान्स की व्याख्या"
+    },
+    "breadcrumb": {
+      "current": "Jynx+ प्लान्स"
+    },
+    "hero": {
+      "title": "क्या Jynx ऐप फ्री है? Jynx+ प्लान्स और हर टियर क्या जोड़ता है",
+      "lede": "हां — Jynx ऐप यूज़ करना फ्री है: आपका अकाउंट, मैचमेकिंग, चैट और कम्युनिटीज़ पर कोई खर्च नहीं, लाइक्स, स्क्रॉल्स, रीवाइंड्स और चैट रिक्वेस्ट पर रोज़ाना लिमिट के साथ, और ऑप्शनल Jynx+ प्लान्स इनके ऊपर और भी जोड़ते हैं।",
+      "cta": "Jynx डाउनलोड करें"
+    },
+    "glance": {
+      "title": "प्लान्स एक नज़र में",
+      "sub": "चार प्लान्स, एक लैडर — फ्री टियर से Jynx+ Elite तक।",
+      "free": "अकाउंट, मैचमेकिंग, चैट और कम्युनिटीज़ बिना किसी खर्च के — लाइक्स, स्क्रॉल्स, रीवाइंड्स और चैट रिक्वेस्ट पर रोज़ाना लिमिट के साथ।",
+      "basic": "अनलिमिटेड लाइक्स, स्क्रॉल्स, चैट रिक्वेस्ट और रीवाइंड्स, पाए गए लाइक्स की पूरी लिस्ट, और एक कस्टम कार्ड बैकग्राउंड।",
+      "classic": "Jynx+ Basic की हर चीज़, साथ में प्रायोरिटी लाइक्स और प्रोफ़ाइल बूस्ट।",
+      "elite": "Jynx+ Classic की हर चीज़, साथ में रीड रिसीट्स, देखें किसने आपकी प्रोफ़ाइल देखी, लाइक्स ग्रिड, इनकॉग्निटो मोड, लंबे मैसेज और प्रति दिन ज़्यादा अवतार रीफ़ोर्ज।",
+      "cta": "हर फ़ायदे की तुलना करें"
+    },
+    "table": {
+      "title": "हर फ़ायदा, साथ-साथ",
+      "sub": "मार्क्स दिखाते हैं कि आज हर प्लान में क्या शामिल है।",
+      "caption": "Free, Jynx+ Basic, Jynx+ Classic और Jynx+ Elite प्लान्स में फ़ायदों की तुलना",
+      "perk": "फ़ायदा",
+      "note": "फ़ीचर्स बदल सकते हैं: ऐप हमेशा दिखाता है कि आपके अकाउंट पर क्या एक्टिव है।"
+    },
+    "addons": {
+      "title": "ऐड-ऑन्स",
+      "sub": "दो ऑप्शनल ऐड-ऑन्स किसी भी Jynx+ टियर के साथ स्टैक होते हैं।",
+      "cosmetics": "सब्सक्राइब रहने तक हर बॉर्डर और बैज रेंट करें, प्रति दिन ज़्यादा अवतार रीफ़ोर्ज पाएं, और एक कस्टम कार्ड बैकग्राउंड सेट करें।",
+      "creator": "लंबे मैसेज भेजें, एनिमेटेड यूज़रनेम और Creator बैज दिखाएं, और एक कस्टम कार्ड बैकग्राउंड सेट करें।"
+    },
+    "founder": {
+      "eyebrow": "वन-टाइम पैक्स",
+      "name": "Founder Pack",
+      "intro": "एक वन-टाइम खरीद, सब्सक्रिप्शन नहीं।",
+      "entry": "एंट्री टियर कॉस्मेटिक्स सेट और फ़ाउंडर बैज जोड़ता है।",
+      "elite": "1-महीने वाला टियर Jynx+ Elite का 1 महीना जोड़ता है।",
+      "classic": "6- और 12-महीने वाले टियर Jynx+ Classic के 6 या 12 महीने जोड़ते हैं।"
+    },
+    "faq": {
+      "heading": "Jynx+ FAQ — अक्सर पूछे जाने वाले सवाल",
+      "sub": "छोटे जवाब",
+      "ask": "अभी भी सवाल हैं?",
+      "button": "हमसे पूछो",
+      "q1": {
+        "q": "क्या Jynx फ्री है?",
+        "a": "हां। आपका अकाउंट, मैचमेकिंग, चैट और कम्युनिटीज़ फ्री हैं। फ्री अकाउंट्स पर लाइक्स, स्क्रॉल्स, रीवाइंड्स और चैट रिक्वेस्ट पर रोज़ाना लिमिट लगती है, और चैट रिक्वेस्ट पर एक ग्लोबल रोज़ाना एंटी-स्पैम कैप हर अकाउंट पर लागू होती है। ऑप्शनल Jynx+ प्लान्स इनके ऊपर और भी जोड़ते हैं।"
+      },
+      "q2": {
+        "q": "Jynx+ क्या है?",
+        "a": "Jynx+ फ्री ऐप के ऊपर ऑप्शनल पेड लेयर है। यह टियर्स की एक लैडर है — Jynx+ Basic, Jynx+ Classic और Jynx+ Elite — साथ में दो ऐड-ऑन्स, Jynx+ Cosmetics और Jynx+ Creator। सब्सक्रिप्शन्स App Store और Google Play के ज़रिए वीकली, मंथली या एनुअली बिल होती हैं।"
+      },
+      "q3": {
+        "q": "Basic, Classic और Elite में क्या फ़र्क है?",
+        "a": "Jynx+ Basic अनलिमिटेड लाइक्स, स्क्रॉल्स, चैट रिक्वेस्ट और रीवाइंड्स, पाए गए लाइक्स की पूरी लिस्ट और एक कस्टम कार्ड बैकग्राउंड अनलॉक करता है। Jynx+ Classic Basic की हर चीज़ है, साथ में प्रायोरिटी लाइक्स और प्रोफ़ाइल बूस्ट। Jynx+ Elite Classic की हर चीज़ है, साथ में रीड रिसीट्स, देखें किसने आपकी प्रोफ़ाइल देखी, लाइक्स ग्रिड, इनकॉग्निटो मोड, लंबे मैसेज और प्रति दिन ज़्यादा अवतार रीफ़ोर्ज।"
+      },
+      "q4": {
+        "q": "क्या ऐड-ऑन्स किसी Jynx+ टियर के साथ स्टैक होते हैं?",
+        "a": "हां। Jynx+ Cosmetics और Jynx+ Creator किसी भी Jynx+ टियर के साथ स्टैक होते हैं। Cosmetics हर बॉर्डर और बैज रेंट करना, प्रति दिन ज़्यादा अवतार रीफ़ोर्ज और एक कस्टम कार्ड बैकग्राउंड जोड़ता है; Creator लंबे मैसेज, एनिमेटेड यूज़रनेम और Creator बैज, और एक कस्टम कार्ड बैकग्राउंड जोड़ता है।"
+      },
+      "q5": {
+        "q": "कैंसल कैसे करें?",
+        "a": "जिस स्टोर से आपने सब्सक्राइब किया था — App Store या Google Play — उसकी सब्सक्रिप्शन सेटिंग्स खोलें और वहीं कैंसल करें। आपका प्लान पेड पीरियड के अंत तक एक्टिव रहता है।"
+      },
+      "q6": {
+        "q": "Founder Pack क्या है?",
+        "a": "एक वन-टाइम खरीद, सब्सक्रिप्शन नहीं। एंट्री टियर कॉस्मेटिक्स सेट और फ़ाउंडर बैज जोड़ता है, 1-महीने वाला टियर Jynx+ Elite का 1 महीना जोड़ता है, और 6- और 12-महीने वाले टियर Jynx+ Classic के 6 या 12 महीने जोड़ते हैं।"
+      }
+    },
+    "cta": {
+      "heading": "अपना प्लान ऐप में चुनें",
+      "text": "Jynx ऐप डाउनलोड करें और अपना प्लान, अपने फ़ायदे और अपना JynXP अपने अकाउंट से मैनेज करें।"
+    },
+    "plan": {
+      "free": { "name": "फ्री" },
+      "basic": { "name": "Jynx+ Basic" },
+      "classic": { "name": "Jynx+ Classic" },
+      "elite": { "name": "Jynx+ Elite" },
+      "cosmetics": { "name": "Jynx+ Cosmetics" },
+      "creator": { "name": "Jynx+ Creator" }
+    },
+    "state": {
+      "included": "शामिल",
+      "locked": "शामिल नहीं",
+      "daily-limit": "रोज़ाना लिमिट"
+    },
+    "perk": {
+      "unlimited_engagement": "अनलिमिटेड लाइक्स, स्क्रॉल्स, चैट रिक्वेस्ट और रीवाइंड्स",
+      "likes_received_list": "पाए गए लाइक्स की पूरी लिस्ट",
+      "priority_likes": "प्रायोरिटी लाइक्स",
+      "profile_boost": "प्रोफ़ाइल बूस्ट",
+      "read_receipts": "रीड रिसीट्स",
+      "view_feed": "देखें किसने आपकी प्रोफ़ाइल देखी",
+      "likes_grid": "लाइक्स ग्रिड",
+      "incognito": "इनकॉग्निटो मोड",
+      "longer_messages": "लंबे मैसेज",
+      "avatar_reforges": "प्रति दिन ज़्यादा अवतार रीफ़ोर्ज",
+      "cosmetics_rental": "हर बॉर्डर और बैज रेंट करें",
+      "creator_mark": "एनिमेटेड यूज़रनेम और Creator बैज",
+      "custom_card_background": "कस्टम कार्ड बैकग्राउंड",
+      "jynxp_stipend": "हर पेड पीरियड में JynXP क्रेडिट"
+    }
   }
 }

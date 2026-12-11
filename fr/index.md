@@ -3,7 +3,7 @@ title: "Application Matchmaking Gaming | Trouver des Coéquipiers LFG"
 description: "Trouvez vos coéquipiers gaming parfaits avec le matchmaking intelligent de Jynx. Matchez par compétence, style de jeu et disponibilités. Arrêtez de jouer seul."
 canonical: "https://jynx.app/fr/"
 locale: "fr"
-dateModified: "2026-11-19"
+dateModified: "2026-12-11"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -15,7 +15,7 @@ MATCH. TALK. PLAY. — salons vocaux natifs là où la squad s'est formée.
 
 Appli Mac en route.
 
-Noté 4,4 sur Google Play au Brésil (118 avis, 10K+ installations) · Nouveau sur l'App Store · à jour en décembre 2026.
+Noté 4,4 sur Google Play au Brésil (120 avis, 10K+ installations) · Nouveau sur l'App Store · à jour en décembre 2026.
 
 ## Jouez Mieux, Ensemble
 
@@ -58,7 +58,7 @@ LES TYPES DE JOUEURS QUE NOUS MATCHONS
 
 4,4 sur 5 étoiles
 
-4,4 118 avis sur Google Play au Brésil au décembre 2026
+4,4 120 avis sur Google Play au Brésil au décembre 2026
 
 [Lire tous les avis sur Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 
@@ -148,7 +148,7 @@ Discord est génial pour chatter avec des coéquipiers que vous avez DÉJÀ. Pou
 
 ### Existe-t-il des applications et plateformes de matchmaking gaming gratuites ?
 
-Oui, et vous ne devriez pas avoir à payer juste pour trouver des coéquipiers. Beaucoup de plateformes offrent des niveaux gratuits solides incluant l'essentiel : découverte de joueurs, parcours de profils, chat et planification de sessions. **Ce à quoi s'attendre des niveaux gratuits :** • Fonctionnalités de matchmaking principales (recherche, filtrage, connexion) • Profils de joueurs avec stats • Messagerie basique et planification de sessions **Ce que les niveaux premium ajoutent généralement :** • Matchs/swipes quotidiens illimités • Filtres avancés (critères très spécifiques) • Améliorations cosmétiques (badges, personnalisation de profil) **Signaux d'alarme à éviter :** • Mettre derrière un paywall des fonctionnalités basiques comme la messagerie ou voir qui vous a matché • Vous forcer à payer pour voir vos matchs ou écrire à vos coéquipiers • Aucun niveau gratuit du tout (s'ils ont confiance en leur produit, ils devraient vous laisser essayer) Votre temps vaut plus que des frais d'abonnement. Concentrez-vous sur des plateformes avec des niveaux gratuits généreux pour pouvoir tester avant de vous engager.
+Oui. Jynx est gratuite : votre compte, le matchmaking, le chat et les communautés ne coûtent rien, avec des limites quotidiennes sur les likes, les scrolls, les rewinds et les demandes de chat. Les offres Jynx+ optionnelles — Basic, Classic et Elite — retirent ces limites et apportent plus, et deux modules complémentaires s'ajoutent à n'importe quel palier. Voir les [offres Jynx+](/fr/feature/subscription-tiers.html) pour chaque avantage, côte à côte.
 
 Gratuit pour toujours
 

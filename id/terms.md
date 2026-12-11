@@ -3,17 +3,21 @@ title: "Ketentuan Layanan"
 description: "Baca Ketentuan Layanan untuk Jynx. Ketentuan ini menguraikan hak dan tanggung jawab Anda saat menggunakan platform komunitas gaming kami."
 canonical: "https://jynx.app/id/terms.html"
 locale: "id"
-dateModified: "2026-11-14"
+dateModified: "2026-12-11"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
 # Ketentuan Layanan - Jynx
 
-**Terakhir Diperbarui:** November 14, 2026
+**Terakhir Diperbarui:** December 11, 2026
 
 **Effective Date:** November 14, 2026
 
-**Versi:** 1.9
+**Versi:** 1.10
+
+### Changes in Version 1.10 (December 11, 2026)
+
+- Sections 6.1 and 8 aligned with the app: community creation and join rules; daily limits stated without numbers; the Jynx+ perk list corrected (priority support, early access and enhanced matching removed); the JynXP allocation per billing period; weekly, monthly and annual billing.
 
 ### Changes in Version 1.9 (November 14, 2026)
 
@@ -201,8 +205,8 @@ Saat menggunakan Jynx, Anda setuju untuk TIDAK:
 Untuk melindungi platform dan pengalaman pengguna, kami menegakkan batasan rate:
 
 - **Sisi klien:** 10 pesan per menit (sliding window)
-- **Perlindungan burst sisi server:** 1 pesan per detik
-- **Batas harian sisi server:** 500 pesan per hari (reset pada tengah malam UTC)
+- **Perlindungan burst sisi server:** hingga 5 pesan berturut-turut, lalu 1 setiap 200 ms
+- **Batas harian sisi server:** 2.000 pesan di komunitas dan 5.000 di chat pribadi (reset pada tengah malam UTC)
 
 Mencoba membypass batasan ini dapat mengakibatkan penangguhan akun.
 
@@ -341,14 +345,13 @@ Users can create and join communities for gaming and social interaction.
 
 **Free Users:**
 
-- Create: 1 community maximum
-- Join: Up to 5 communities maximum
+- Create: Your first community is free to create, and each additional community costs JynXP (Community Slots)
+- Join: No limit on the number of communities you can join, subject to the account-wide ceiling of 50 community memberships in total (owned and joined combined)
 - Community Member Limits: Communities are subject to a default member capacity, which may be adjusted by Jynx from time to time
 
 **Premium Users (Jynx+):**
 
-- Create: Unlimited communities
-- Join: Unlimited communities
+- Communities: Jynx+ does not change community creation or join rules — joins are unlimited for everyone, and creation follows the same rules for every account (your first community is free to create, and each additional community costs JynXP — Community Slots)
 
 For the full list of current Jynx+ benefits, see Section 8.1. (The previous community-boost and boost-level mechanic is no longer offered.)
 
@@ -467,18 +470,16 @@ Jynx operates on a freemium model where all core features are accessible for fre
 
 #### Free Tier Limitations:
 
-- Match Queue: 100 likes per day, 200 profile views (scrolls) per day, 3 rewinds per day
-- Chat Requests: In the match queue, chat requests share your daily like budget (100/day). Outside the match queue (home/global chat, profile, community, relationship, and game-session contexts), chat requests are subject to a universal daily cap of 100/day with no premium bypass
-- Communities: Create 1 community, join up to 5 communities
-- Cosmetics: Earned via JynXP (see Section 8.3); no cosmetic item is locked behind a paid tier
+- Match Queue: Free accounts have daily limits on likes, profile scrolls and rewinds; a Jynx+ Basic, Classic or Elite subscription removes those limits
+- Chat Requests: In the match queue, chat requests share your daily like budget. Profile chat requests are limited per day for free accounts and unlimited with a Jynx+ Basic, Classic or Elite subscription. Outside the match queue (home/global chat, profile, community, relationship, and game-session contexts), chat requests are also subject to a global daily anti-spam cap that applies to every account, with no premium bypass
+- Communities: Your first community is free to create, each additional community costs JynXP (Community Slots), and there is no limit on the number of communities you can join (subject to the account-wide ceiling of 50 community memberships in total, owned and joined combined)
+- Cosmetics: The Jynx+ Cosmetics add-on lets subscribers rent borders and badges while subscribed; other cosmetics are earned via JynXP (see Section 8.3)
 
 #### Jynx+ Premium Benefits:
 
-- Unlimited Matching: No daily limits on likes, profile views, or rewinds in the match queue
-- Unlimited Communities: Create and join unlimited communities
-- JynXP Allocation: A fixed monthly JynXP allocation credited to your account on each renewal of your subscription (the amount is shown in the app), for use in the Shard Shop (see Section 8.3)
-- Priority Support: Faster response times for support inquiries
-- Advanced Features: Early access to new features and enhanced matching algorithms
+- Unlimited Matching: With a Jynx+ Basic, Classic or Elite subscription, no daily limits on likes, profile scrolls or rewinds in the match queue
+- Communities: Joins are unlimited; community creation follows the same rules for every account (your first community is free, additional communities cost JynXP)
+- JynXP Allocation: A JynXP allocation credited to your account with each billing period of your Jynx+ Basic, Classic or Elite subscription or of your Jynx+ Cosmetics add-on (the amount and schedule are shown in the app), for use in the Shard Shop (see Section 8.3)
 
 The exact set of Jynx+ features may evolve over time; the features available at any moment are those presented in the app. Certain features shown in the app as "coming soon" may not yet be available.
 
@@ -504,7 +505,7 @@ Important: Cosmetics are purely decorative digital items with no real-world valu
 
 Jynx+ is an automatically renewing paid subscription.
 
-- **Billing:** Jynx+ is billed through and processed by the App Store or Google Play. The subscription auto-renews at the end of each billing cycle (currently monthly) until you cancel.
+- **Billing:** Jynx+ is billed through and processed by the App Store or Google Play. The subscription auto-renews at the end of each billing cycle (weekly, monthly or annual) until you cancel.
 - **Price:** The price of Jynx+ in your currency and region is displayed in the app and confirmed by the App Store / Google Play before you are charged. The price applicable to your purchase is the price displayed at the moment you confirm. Prices are inclusive of applicable VAT/sales tax; the rate depends on your country and is shown by the store at checkout.
 - **Cancellation:** You can cancel your Jynx+ subscription at any time from your App Store or Google Play subscription settings. To avoid being charged for the next period, you must cancel at least 24 hours before the end of the current billing period. Cancelling stops the auto-renewal; you retain Jynx+ access until the end of the period you have already paid for. The cancellation mechanism is governed by the App Store / Google Play terms, which provide a cancellation process at least as straightforward as subscribing.
 - **Changes:** We may change the Jynx+ price or features on renewal as described in Section 11.

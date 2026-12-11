@@ -3,7 +3,7 @@ title: "App de Matchmaking Gaming | Encontre Companheiros LFG"
 description: "O Jynx é o app companheiro de nova geração para gamers: filtros de rank por jogo, match por função, voz e horário real substituem a roleta do matchmaking."
 canonical: "https://jynx.app/pt/"
 locale: "pt"
-dateModified: "2026-11-19"
+dateModified: "2026-12-11"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -15,7 +15,7 @@ MATCH. TALK. PLAY. — salas de voz nativas onde a squad se formou.
 
 App para Mac a caminho.
 
-Nota 4,4 no Google Play no Brasil (118 avaliações, 10K+ instalações) · Novo na App Store · atualizado em dezembro de 2026.
+Nota 4,4 no Google Play no Brasil (120 avaliações, 10K+ instalações) · Novo na App Store · atualizado em dezembro de 2026.
 
 ## Jogue Melhor, Juntos
 
@@ -58,7 +58,7 @@ OS TIPOS DE JOGADOR QUE FAZEMOS MATCH
 
 4,4 de 5 estrelas
 
-4,4 118 avaliações no Google Play no Brasil atualizado em dezembro de 2026
+4,4 120 avaliações no Google Play no Brasil atualizado em dezembro de 2026
 
 [Ver todas as avaliações no Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 
@@ -143,7 +143,7 @@ Discord é ótimo pra conversar com companheiros que você JÁ tem. Pra encontra
 
 ### Existem apps e plataformas de matchmaking gaming gratuitos?
 
-Sim, e você não deveria ter que pagar só pra encontrar companheiros. Muitas plataformas oferecem níveis gratuitos sólidos que incluem o essencial: descoberta de jogadores, navegação de perfis, chat e planejamento de sessões. **O que esperar dos níveis gratuitos:** • Recursos principais de matchmaking (buscar, filtrar, conectar) • Perfis de jogadores com estatísticas • Mensagens básicas e agendamento de sessões **O que níveis premium geralmente adicionam:** • Correspondências/deslizamentos diários ilimitados • Filtros avançados (critérios muito específicos) • Melhorias cosméticas (emblemas, personalização de perfil) **Sinais de alerta a evitar:** • Colocar recursos básicos como mensagens ou ver quem correspondeu com você atrás de paywall • Forçar você a pagar para ver suas partidas ou conversar com companheiros • Sem nível gratuito de jeito nenhum (se eles confiam no produto, deveriam deixar você testar) Seu tempo vale mais do que taxas de assinatura. Foque em plataformas com níveis gratuitos generosos para que você possa testar antes de se comprometer.
+Sim. O Jynx é grátis para usar: sua conta, matchmaking, chat e comunidades não custam nada, com limites diários de curtidas, swipes, rewinds e solicitações de chat. Os planos Jynx+ opcionais — Basic, Classic e Elite — elevam esses limites e adicionam mais, e dois adicionais podem ser combinados com qualquer nível. Veja os [planos Jynx+](/pt/feature/subscription-tiers.html) com todos os recursos, lado a lado.
 
 Grátis para sempre
 
@@ -163,6 +163,8 @@ Sem spam. Só entraremos em contato com novidades importantes sobre o Jynx.
 
 Guias e comparativos para **encontrar companheiros de squad**: pelo seu jogo, seu nível ou seu jeito de jogar.
 
+- [Time de esports: achar um time ou montar o seu](/pt/time-esports/) Time de esports amador: como achar um time que está recrutando, montar o seu e saber o que os times esperam de um candidato. Guia de novembro de 2026.
+- [Tinder dos gamers: dê swipe para achar companheiros de jogo](/pt/tinder-gamers/) Um Tinder de gamers para achar companheiros de jogo, e não um parceiro amoroso: swipe, match, sala de voz e sessões de jogo, tudo dentro de um só app.
 - [As melhores alternativas ao Discord para encontrar jogadores](/pt/comparativo/alternativas-discord/) O Discord não basta para encontrar companheiros de squad? Veja 5 alternativas para procurar jogadores: apps dedicados, sites de recrutamento e bots de LFG.
 - [Jynx ou Discord LFG: qual escolher para encontrar jogadores?](/pt/comparativo/discord-lfg/) Discord LFG ou um app dedicado para achar companheiros de squad? Compare a busca, o nível exibido e a organização das partidas com o app da Jynx.
 - [Os melhores apps para conhecer gamers e encontrar companheiros de squad](/pt/comparativo/melhores-apps-conhecer-gamers/) Qual app escolher para conhecer gamers e encontrar companheiros de squad? Comparativo de 5 soluções, do Discord à Jynx, conforme a sua necessidade e o seu nível.

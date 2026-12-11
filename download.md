@@ -3,7 +3,7 @@ title: "Download Jynx - Gaming Social Platform"
 description: "Download Jynx - Connect with gamers, find teammates, join communities. Available on iOS, Android, and the web."
 canonical: "https://jynx.app/download.html"
 locale: "en"
-dateModified: "2026-11-17"
+dateModified: "2026-12-11"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -19,7 +19,7 @@ Match with compatible teammates and duos for your games — free on iOS, Android
 
 Jynx is the next-gen companion app for gamers — a free LFG app that matches you with compatible teammates by game, rank, and play style, instead of endless LFG channel scrolling.
 
-Rated 4.4 on Google Play in Brazil (118 ratings, 10K+ installs) · New on the App Store · as of December 2026.
+Rated 4.4 on Google Play in Brazil (120 ratings, 10K+ installs) · New on the App Store · as of December 2026.
 
 ## Get Jynx on iOS, Android, Windows, or the web
 
@@ -31,9 +31,11 @@ Jynx is available on all three app stores and in your browser — pick your plat
 - Jynx for Mac is on the way The Mac app is in development for the Mac App Store. Want to hear when it lands? Tell us on the feedback form. In development [Get notified](#feedback)
 - Play on the web Open the Jynx web app in your browser and start matching right away — no download, no install. Works on desktop and mobile. [Play on the web](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
-## A free LFG app — free forever, no catch
+## A free LFG app — free to use, Jynx+ optional
 
-Jynx is a free gaming friends app: your account, matchmaking, chat and communities cost nothing, and there is no paywall between you and your next duo.
+Jynx is a free gaming friends app: your account, matchmaking, chat and communities cost nothing. Daily limits apply to likes, scrolls, rewinds and chat requests, and the optional Jynx+ plans add more.
+
+[See the Jynx+ plans](/feature/subscription-tiers.html)
 
 ## DOWNLOAD FAQ
 

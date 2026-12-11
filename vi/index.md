@@ -3,7 +3,7 @@ title: "Ứng Dụng Ghép Đôi Gaming | Tìm Đồng Đội LFG"
 description: "Tìm đồng đội game hoàn hảo với hệ thống ghép đôi thông minh của Jynx. Kết nối theo kỹ năng, phong cách chơi và lịch trình. Đừng chơi một mình nữa."
 canonical: "https://jynx.app/vi/"
 locale: "vi"
-dateModified: "2026-11-19"
+dateModified: "2026-12-11"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -15,7 +15,7 @@ GHÉP ĐÔI. TRÒ CHUYỆN. CHƠI. — phòng thoại native ngay nơi team đư
 
 Ứng dụng Mac sắp ra mắt.
 
-Đạt 4,4 trên Google Play tại Brazil (118 lượt đánh giá, 10K+ lượt cài đặt) · Mới trên App Store · tính đến tháng 12 năm 2026.
+Đạt 4,4 trên Google Play tại Brazil (120 lượt đánh giá, 10K+ lượt cài đặt) · Mới trên App Store · tính đến tháng 12 năm 2026.
 
 ## Chơi Game Tốt Hơn, Cùng Nhau
 
@@ -58,7 +58,7 @@ MỌI KIỂU NGƯỜI CHƠI CHÚNG TÔI GHÉP ĐÔI
 
 4,4 trên 5 sao
 
-4,4 118 lượt đánh giá trên Google Play tại Brazil tính đến tháng 12 năm 2026
+4,4 120 lượt đánh giá trên Google Play tại Brazil tính đến tháng 12 năm 2026
 
 [Đọc tất cả đánh giá trên Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 
@@ -136,7 +136,7 @@ Discord tuyệt vời để chat với đồng đội bạn ĐÃ CÓ. Để tìm
 
 ### Có ứng dụng và nền tảng ghép đôi game miễn phí không?
 
-Có, và bạn không nên phải trả tiền chỉ để tìm đồng đội. Nhiều nền tảng cung cấp gói miễn phí mạnh mẽ bao gồm những thứ cốt lõi: tìm kiếm người chơi, duyệt hồ sơ, chat và lên lịch phiên. **Những gì mong đợi từ gói miễn phí:** • Tính năng ghép đôi cốt lõi (tìm kiếm, lọc, kết nối) • Hồ sơ người chơi với thống kê • Tin nhắn cơ bản và lên lịch phiên **Gói premium thường thêm:** • Ghép đôi/vuốt hàng ngày không giới hạn • Bộ lọc nâng cao (tiêu chí rất cụ thể) • Nâng cấp vật phẩm trang trí (huy hiệu, tùy chỉnh hồ sơ) **Cờ đỏ cần tránh:** • Paywall tính năng cơ bản như nhắn tin hoặc xem ai đã match với bạn • Buộc trả tiền để xem các match của bạn hoặc nhắn tin cho đồng đội • Không có gói miễn phí (nếu họ tự tin vào sản phẩm, họ nên để bạn thử) Thời gian của bạn quý hơn phí đăng ký. Tập trung vào nền tảng có gói miễn phí hào phóng để bạn test trước khi cam kết.
+Có. Jynx miễn phí để sử dụng: tài khoản, ghép cặp, chat và cộng đồng của bạn không tốn gì, với giới hạn hàng ngày cho lượt thích, lượt lướt, lượt hoàn tác và yêu cầu trò chuyện. Các gói Jynx+ tùy chọn — Basic, Classic và Elite — dỡ bỏ những giới hạn đó và thêm nhiều hơn, và hai tiện ích bổ sung kết hợp với bất kỳ bậc nào. Xem [các gói Jynx+](/vi/feature/subscription-tiers.html) với mọi quyền lợi được so sánh song song.
 
 Miễn phí mãi mãi
 

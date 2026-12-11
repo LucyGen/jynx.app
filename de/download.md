@@ -3,7 +3,7 @@ title: "Jynx herunterladen - Gaming Social Plattform"
 description: "Lade Jynx herunter - Verbinde dich mit Gamern, finde Teamkollegen, tritt Communities bei. Verfügbar auf iOS, Android und im Web."
 canonical: "https://jynx.app/de/download.html"
 locale: "de"
-dateModified: "2026-11-17"
+dateModified: "2026-12-11"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -19,7 +19,7 @@ Matche mit kompatiblen Teamkollegen und Duos für deine Games — kostenlos auf 
 
 Jynx ist die Companion-App der nächsten Generation für Gamer — eine kostenlose LFG-App, die dich nach Spiel, Rang und Spielstil mit kompatiblen Teamkollegen matcht, statt endlosem Scrollen durch LFG-Kanäle.
 
-Mit 4,4 bewertet auf Google Play in Brasilien (118 Bewertungen, 10K+ Installationen) · Neu im App Store · Stand Dezember 2026.
+Mit 4,4 bewertet auf Google Play in Brasilien (120 Bewertungen, 10K+ Installationen) · Neu im App Store · Stand Dezember 2026.
 
 ## Hol dir Jynx auf iOS, Android, Windows oder im Web
 
@@ -31,9 +31,11 @@ Jynx ist in allen drei App-Stores und im Browser verfügbar — wähle deine Pla
 - Jynx für Mac ist auf dem Weg Die Mac-App ist in Entwicklung für den Mac App Store. Willst du Bescheid bekommen, wenn sie startet? Gib uns über das Feedback-Formular Bescheid. In Entwicklung [Benachrichtigen lassen](#feedback)
 - Spiele im Web Öffne die Jynx-Web-App in deinem Browser und starte sofort mit dem Matchen — kein Download, keine Installation. Funktioniert auf Desktop und Mobilgeräten. [Im Web spielen](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
-## Eine kostenlose LFG-App — für immer kostenlos, ohne Haken
+## Eine kostenlose LFG-App — kostenlos nutzbar, Jynx+ optional
 
-Jynx ist eine kostenlose Gaming-Freunde-App: Konto, Matchmaking, Chat und Communities kosten nichts, und es gibt keine Paywall zwischen dir und deinem nächsten Duo.
+Jynx ist eine kostenlose Gaming-Freunde-App: Dein Konto, Matchmaking, Chat und Communities kosten nichts. Tägliche Limits gelten für Likes, Profil-Scrolls, Rewinds und Chat-Anfragen, und die optionalen Jynx+ Pläne bieten mehr.
+
+[Zu den Jynx+ Plänen](/de/feature/subscription-tiers.html)
 
 ## DOWNLOAD-FAQ
 

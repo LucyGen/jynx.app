@@ -793,9 +793,9 @@
         "client_label": "Côté client :",
         "client": "10 messages par minute (fenêtre glissante)",
         "burst_label": "Protection burst côté serveur :",
-        "burst": "1 message par seconde",
+        "burst": "jusqu'à 5 messages d'affilée, puis 1 toutes les 200 ms",
         "daily_label": "Limite quotidienne côté serveur :",
-        "daily": "500 messages par jour (réinitialisation à minuit UTC)",
+        "daily": "2 000 messages dans les chats communautaires et 5 000 dans les conversations privées (réinitialisation à minuit UTC)",
         "warning": "Tenter de contourner ces limites peut entraîner une suspension de compte."
       },
       "moderation": {
@@ -915,31 +915,6 @@
     },
     "section6": {
       "title": "6. Communautés & Fonctionnalités de Jeu",
-      "community": {
-        "title": "6.1. Création & Gestion de Communauté",
-        "intro": "Les utilisateurs peuvent créer et rejoindre des communautés pour le jeu et l'interaction sociale.",
-        "freemium_title": "Limitations Freemium :",
-        "free_label": "Utilisateurs Gratuits :",
-        "free": {
-          "li1": "Créer : 1 communauté maximum",
-          "li2": "Rejoindre : Jusqu'à 5 communautés maximum",
-          "li3": "Limites de Membres Communautaires : Les communautés sont soumises à des plafonds de membres basés sur leur niveau de boost"
-        },
-        "premium_label": "Utilisateurs Premium (Jynx+) :",
-        "premium": {
-          "li1": "Créer : Communautés illimitées",
-          "li2": "Rejoindre : Communautés illimitées",
-          "li3": "Avantages Exclusifs : 2 boosts communautaires gratuits par mois pour soutenir vos communautés favorites"
-        },
-        "boost_title": "Système de Boost Communautaire :",
-        "boost_intro": "Les communautés peuvent augmenter leur capacité de membres et débloquer des fonctionnalités supplémentaires via les boosts communautaires :",
-        "boost": {
-          "level0": "Niveau 0 (Base) : Jusqu'à 30 membres",
-          "level1": "Niveau 1 (5 boosts) : Jusqu'à 100 membres + Fonds d'écran communautaires personnalisés",
-          "level2": "Niveau 2 (15 boosts) : Jusqu'à 250 membres + Création de rôles personnalisés",
-          "level3": "Niveau 3 (30 boosts) : Jusqu'à 500 membres + Fonctionnalités communautaires avancées"
-        }
-      },
       "automatch": {
         "title": "6.2. Système Auto-Match",
         "intro": "Jynx utilise un système d'auto-match intelligent pour connecter les joueurs basé sur :",
@@ -1033,25 +1008,6 @@
     },
     "section8": {
       "title": "8. Services Premium & Paiements",
-      "freemium": {
-        "title": "8.1. Modèle Freemium",
-        "intro": "Jynx opère sur un modèle freemium où toutes les fonctionnalités principales sont accessibles gratuitement, avec des améliorations premium optionnelles.",
-        "free_title": "Limitations Niveau Gratuit :",
-        "free": {
-          "li1": "File de Match : 20 likes par jour, 200 vues de profils par jour",
-          "li2": "Demandes de Chat : 3 demandes par jour depuis la file de match, 5 demandes par jour globalement",
-          "li3": "Communautés : Créer 1 communauté, rejoindre jusqu'à 5 communautés",
-          "li4": "Cosmétiques : Accès aux articles cosmétiques niveau gratuit (badges, bordures d'avatar)"
-        },
-        "premium": {
-          "li1": "Communautés Illimitées : Créer et rejoindre des communautés illimitées",
-          "li2": "Boosts Communautaires : 2 boosts communautaires gratuits par mois pour soutenir vos communautés favorites",
-          "li3": "Matching Illimité : Aucune limite quotidienne sur les likes, vues de profils ou demandes de chat",
-          "li4": "Support Prioritaire : Temps de réponse plus rapides pour les demandes de support",
-          "li5": "Badge Premium : Afficher un badge premium spécial sur votre profil",
-          "li6": "Cosmétiques Exclusifs : Accès aux articles cosmétiques niveau premium"
-        }
-      },
       "cosmetics": {
         "title": "8.2. Cosmétiques & Articles Virtuels",
         "intro": "Jynx offrira des articles cosmétiques optionnels pour personnaliser votre profil, incluant badges, bordures d'avatar et bordures de héros.",
@@ -1428,7 +1384,8 @@
       "blog": "Blog",
       "games": "Jeux",
       "glossary": "Glossaire",
-      "search": "Rechercher"
+      "search": "Rechercher",
+      "tiers": "Offres Jynx+"
     },
     "support": {
       "title": "Assistance",
@@ -1502,7 +1459,7 @@
     },
     "q5": {
       "question": "Existe-t-il des applications et plateformes de matchmaking gaming gratuites ?",
-      "answer": "Oui, et vous ne devriez pas avoir à payer juste pour trouver des coéquipiers. Beaucoup de plateformes offrent des niveaux gratuits solides incluant l'essentiel : découverte de joueurs, parcours de profils, chat et planification de sessions.<br><br><strong>Ce à quoi s'attendre des niveaux gratuits :</strong><br>• Fonctionnalités de matchmaking principales (recherche, filtrage, connexion)<br>• Profils de joueurs avec stats<br>• Messagerie basique et planification de sessions<br><br><strong>Ce que les niveaux premium ajoutent généralement :</strong><br>• Matchs/swipes quotidiens illimités<br>• Filtres avancés (critères très spécifiques)<br>• Améliorations cosmétiques (badges, personnalisation de profil)<br><br><strong>Signaux d'alarme à éviter :</strong><br>• Mettre derrière un paywall des fonctionnalités basiques comme la messagerie ou voir qui vous a matché<br>• Vous forcer à payer pour voir vos matchs ou écrire à vos coéquipiers<br>• Aucun niveau gratuit du tout (s'ils ont confiance en leur produit, ils devraient vous laisser essayer)<br><br>Votre temps vaut plus que des frais d'abonnement. Concentrez-vous sur des plateformes avec des niveaux gratuits généreux pour pouvoir tester avant de vous engager."
+      "answer": "Oui. Jynx est gratuite : votre compte, le matchmaking, le chat et les communautés ne coûtent rien, avec des limites quotidiennes sur les likes, les scrolls, les rewinds et les demandes de chat.<br><br>Les offres Jynx+ optionnelles — Basic, Classic et Elite — retirent ces limites et apportent plus, et deux modules complémentaires s'ajoutent à n'importe quel palier.<br><br>Voir les <a href=\"/feature/subscription-tiers.html\">offres Jynx+</a> pour chaque avantage, côte à côte."
     }
   },
   "how_it_works": {
@@ -1655,8 +1612,9 @@
       }
     },
     "free": {
-      "title": "Une appli LFG gratuite — gratuite pour toujours, sans piège",
-      "description": "Jynx est une appli gratuite pour se faire des amis gamers : votre compte, le matchmaking, le chat et les communautés ne coûtent rien, et aucun paywall ne vous sépare de votre prochain duo."
+      "title": "Une app LFG gratuite — Jynx+ en option",
+      "description": "Jynx est une appli gratuite pour se faire des amis gamers : votre compte, le matchmaking, le chat et les communautés ne coûtent rien. Des limites quotidiennes s'appliquent aux likes, aux scrolls, aux rewinds et aux demandes de chat, et les offres Jynx+ optionnelles apportent encore plus.",
+      "tiers_link": "Voir les offres Jynx+"
     },
     "faq": {
       "cta_heading": "FAQ TÉLÉCHARGEMENT",
@@ -2155,5 +2113,118 @@
     "accept_aria": "Changer la langue du site en {{localeName}}",
     "dismiss": "Non merci",
     "dismiss_aria": "Fermer la suggestion de langue"
+  },
+  "tiers": {
+    "meta": {
+      "title": "L'app Jynx est-elle gratuite ? Offres Jynx+ et abonnement | Jynx",
+      "description": "L'app Jynx est-elle gratuite ? Oui — Jynx est gratuite, avec des offres Jynx+ optionnelles. Comparez les paliers, ce que chacun inclut et les Founder Packs.",
+      "og_title": "L'app Jynx est-elle gratuite ? Les offres Jynx+ et ce que chaque palier ajoute",
+      "og_description": "L'app Jynx est-elle gratuite ? Oui — Jynx est gratuite, avec des offres Jynx+ optionnelles. Comparez les paliers, ce que chacun inclut et les Founder Packs.",
+      "og_image_alt": "Les offres Jynx+ expliquées",
+      "twitter_title": "L'app Jynx est-elle gratuite ? Les offres Jynx+ et ce que chaque palier ajoute",
+      "twitter_description": "L'app Jynx est-elle gratuite ? Oui — Jynx est gratuite, avec des offres Jynx+ optionnelles. Comparez les paliers Jynx+ et leur contenu.",
+      "twitter_image_alt": "Les offres Jynx+ expliquées"
+    },
+    "breadcrumb": {
+      "current": "Offres Jynx+"
+    },
+    "hero": {
+      "title": "L'application Jynx est-elle gratuite ? Les offres Jynx+ et ce que chaque palier ajoute",
+      "lede": "Oui — l'application Jynx est gratuite : votre compte, le matchmaking, le chat et les communautés ne coûtent rien, avec des limites quotidiennes sur les likes, les scrolls, les rewinds et les demandes de chat, et les offres Jynx+ optionnelles ajoutent encore plus par-dessus.",
+      "cta": "Télécharger Jynx"
+    },
+    "glance": {
+      "title": "Les offres en un coup d'œil",
+      "sub": "Quatre offres, une seule progression — du palier gratuit jusqu'à Jynx+ Elite.",
+      "free": "Compte, matchmaking, chat et communautés sans frais, avec des limites quotidiennes sur les likes, les scrolls, les rewinds et les demandes de chat.",
+      "basic": "Likes, scrolls, demandes de chat et rewinds illimités, la liste complète des likes reçus, et un arrière-plan de carte personnalisé.",
+      "classic": "Tout ce qu'offre Jynx+ Basic, plus les likes prioritaires et un boost de profil.",
+      "elite": "Tout ce qu'offre Jynx+ Classic, plus les accusés de lecture, la liste des personnes qui ont consulté votre profil, la grille des likes, le mode incognito, des messages plus longs et plus de reforges d'avatar par jour.",
+      "cta": "Comparer tous les avantages"
+    },
+    "table": {
+      "title": "Tous les avantages, côte à côte",
+      "sub": "Les marques indiquent ce que chaque offre inclut aujourd'hui.",
+      "caption": "Comparaison des avantages entre les offres Gratuit, Jynx+ Basic, Jynx+ Classic et Jynx+ Elite",
+      "perk": "Avantage",
+      "note": "Les fonctionnalités peuvent évoluer : l'application affiche toujours ce qui est actif sur votre compte."
+    },
+    "addons": {
+      "title": "Modules complémentaires",
+      "sub": "Deux modules complémentaires optionnels s'ajoutent à n'importe quel palier Jynx+.",
+      "cosmetics": "Louez toutes les bordures et tous les badges tant que vous êtes abonné, obtenez plus de reforges d'avatar par jour et définissez un arrière-plan de carte personnalisé.",
+      "creator": "Envoyez des messages plus longs, affichez un nom d'utilisateur animé et le badge Creator, et définissez un arrière-plan de carte personnalisé."
+    },
+    "founder": {
+      "eyebrow": "Packs à achat unique",
+      "name": "Founder Pack",
+      "intro": "Un achat unique, pas un abonnement.",
+      "entry": "Le palier d'entrée ajoute l'ensemble de cosmétiques et le badge Founder.",
+      "elite": "Le palier 1 mois ajoute 1 mois de Jynx+ Elite.",
+      "classic": "Les paliers 6 et 12 mois ajoutent 6 ou 12 mois de Jynx+ Classic."
+    },
+    "faq": {
+      "heading": "FAQ Jynx+",
+      "sub": "Les réponses courtes",
+      "ask": "Encore des questions ?",
+      "button": "Écrivez-nous",
+      "q1": {
+        "q": "Jynx est-elle gratuite ?",
+        "a": "Oui. Votre compte, le matchmaking, le chat et les communautés sont gratuits. Les comptes gratuits ont des limites quotidiennes sur les likes, les scrolls, les rewinds et les demandes de chat, et un plafond anti-spam quotidien global sur les demandes de chat s'applique à chaque compte. Les offres Jynx+ optionnelles ajoutent encore plus par-dessus."
+      },
+      "q2": {
+        "q": "Qu'est-ce que Jynx+ ?",
+        "a": "Jynx+ est la couche payante optionnelle par-dessus l'application gratuite. C'est une progression de paliers — Jynx+ Basic, Jynx+ Classic et Jynx+ Elite — plus deux modules complémentaires, Jynx+ Cosmetics et Jynx+ Creator. Les abonnements sont facturés chaque semaine, chaque mois ou chaque année via l'App Store et Google Play."
+      },
+      "q3": {
+        "q": "Quelle différence entre Basic, Classic et Elite ?",
+        "a": "Jynx+ Basic débloque des likes, des scrolls, des demandes de chat et des rewinds illimités, la liste complète des likes reçus et un arrière-plan de carte personnalisé. Jynx+ Classic comprend tout ce qu'offre Basic, plus les likes prioritaires et un boost de profil. Jynx+ Elite comprend tout ce qu'offre Classic, plus les accusés de lecture, la liste des personnes qui ont consulté votre profil, la grille des likes, le mode incognito, des messages plus longs et plus de reforges d'avatar par jour."
+      },
+      "q4": {
+        "q": "Les modules complémentaires s'ajoutent-ils à un palier Jynx+ ?",
+        "a": "Oui. Jynx+ Cosmetics et Jynx+ Creator s'ajoutent à n'importe quel palier Jynx+. Cosmetics ajoute la location de toutes les bordures et de tous les badges, plus de reforges d'avatar par jour et un arrière-plan de carte personnalisé ; Creator ajoute des messages plus longs, un nom d'utilisateur animé et le badge Creator, et un arrière-plan de carte personnalisé."
+      },
+      "q5": {
+        "q": "Comment annuler ?",
+        "a": "Ouvrez les réglages d'abonnement de la boutique où vous vous êtes abonné — l'App Store ou Google Play — et annulez depuis cet endroit. Votre offre reste active jusqu'à la fin de la période déjà payée."
+      },
+      "q6": {
+        "q": "Qu'est-ce qu'un Founder Pack ?",
+        "a": "Un achat unique, pas un abonnement. Le palier d'entrée ajoute l'ensemble de cosmétiques et le badge Founder, le palier 1 mois ajoute 1 mois de Jynx+ Elite, et les paliers 6 et 12 mois ajoutent 6 ou 12 mois de Jynx+ Classic."
+      }
+    },
+    "cta": {
+      "heading": "Choisissez votre offre dans l'application",
+      "text": "Téléchargez l'application Jynx et gérez votre offre, vos avantages et vos JynXP depuis votre compte."
+    },
+    "plan": {
+      "free": { "name": "Gratuit" },
+      "basic": { "name": "Jynx+ Basic" },
+      "classic": { "name": "Jynx+ Classic" },
+      "elite": { "name": "Jynx+ Elite" },
+      "cosmetics": { "name": "Jynx+ Cosmetics" },
+      "creator": { "name": "Jynx+ Creator" }
+    },
+    "state": {
+      "included": "Inclus",
+      "locked": "Non inclus",
+      "daily-limit": "Limite quotidienne"
+    },
+    "perk": {
+      "unlimited_engagement": "Likes, scrolls, demandes de chat et rewinds illimités",
+      "likes_received_list": "Liste complète des likes reçus",
+      "priority_likes": "Likes prioritaires",
+      "profile_boost": "Boost de profil",
+      "read_receipts": "Accusés de lecture",
+      "view_feed": "Voir qui a consulté votre profil",
+      "likes_grid": "Grille des likes",
+      "incognito": "Mode incognito",
+      "longer_messages": "Messages plus longs",
+      "avatar_reforges": "Plus de reforges d'avatar par jour",
+      "cosmetics_rental": "Location de toutes les bordures et de tous les badges",
+      "creator_mark": "Nom d'utilisateur animé et badge Creator",
+      "custom_card_background": "Arrière-plan de carte personnalisé",
+      "jynxp_stipend": "JynXP crédité à chaque période payée"
+    }
   }
 }

@@ -3,7 +3,7 @@ title: "Descargar Jynx - Plataforma Social Gaming"
 description: "Descargar Jynx - Conéctate con gamers, encuentra compañeros, únete a comunidades. Disponible en iOS, Android y la web."
 canonical: "https://jynx.app/es/download.html"
 locale: "es"
-dateModified: "2026-11-17"
+dateModified: "2026-12-11"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -19,7 +19,7 @@ Empareja con compañeros y dúos compatibles para tus juegos — gratis en iOS, 
 
 Jynx es la app de compañía de nueva generación para gamers — una app LFG gratuita que te empareja con compañeros compatibles por juego, rango y estilo de juego, en lugar del scroll infinito por canales de LFG.
 
-Valorada 4,4 en Google Play en Brasil (118 valoraciones, 10K+ instalaciones) · Nueva en el App Store · a fecha de diciembre de 2026.
+Valorada 4,4 en Google Play en Brasil (120 valoraciones, 10K+ instalaciones) · Nueva en el App Store · a fecha de diciembre de 2026.
 
 ## Consigue Jynx en iOS, Android, Windows o la web
 
@@ -31,9 +31,11 @@ Jynx está disponible en las tres tiendas de apps y en tu navegador — elige tu
 - Jynx para Mac está en camino La app para Mac está en desarrollo para el Mac App Store. ¿Quieres saber cuándo llega? Cuéntanos en el formulario de comentarios. En desarrollo [Avisarme](#feedback)
 - Juega en la web Abre la app web de Jynx en tu navegador y empieza a emparejar de inmediato — sin descargas, sin instalaciones. Funciona en escritorio y móvil. [Juega en la web](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
-## Una app LFG gratuita — gratis para siempre, sin trampas
+## Una app LFG gratuita — gratis para usar, con Jynx+ opcional
 
-Jynx es una app gratuita de amigos gaming: tu cuenta, el matchmaking, el chat y las comunidades no cuestan nada, y no hay muro de pago entre tú y tu próximo dúo.
+Jynx es una app gratuita de amigos gaming: tu cuenta, el matchmaking, el chat y las comunidades no cuestan nada. Hay límites diarios de me gusta, deslizamientos, rewinds y solicitudes de chat, y los planes opcionales de Jynx+ añaden más.
+
+[Ver los planes de Jynx+](/es/feature/subscription-tiers.html)
 
 ## FAQ DE DESCARGA
 

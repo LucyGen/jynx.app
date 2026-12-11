@@ -793,9 +793,9 @@
         "client_label": "İstemci tarafı:",
         "client": "Dakikada 10 mesaj (kayan pencere)",
         "burst_label": "Sunucu tarafı patlama koruması:",
-        "burst": "Saniyede 1 mesaj",
+        "burst": "Arka arkaya 5 mesaja kadar, ardından her 200 ms'de 1 mesaj",
         "daily_label": "Sunucu tarafı günlük limit:",
-        "daily": "Günde 500 mesaj (gece yarısı UTC'de sıfırlanır)",
+        "daily": "Topluluklarda 2.000, özel sohbetlerde 5.000 mesaj (gece yarısı UTC'de sıfırlanır)",
         "warning": "Bu sınırları atlatmaya çalışmak hesap askıya alınmasıyla sonuçlanabilir."
       },
       "moderation": {
@@ -915,31 +915,6 @@
     },
     "section6": {
       "title": "6. Topluluklar ve Oyun Özellikleri",
-      "community": {
-        "title": "6.1. Topluluk Oluşturma ve Yönetimi",
-        "intro": "Kullanıcılar oyun ve sosyal etkileşim için topluluklar oluşturabilir ve katılabilir.",
-        "freemium_title": "Freemium Sınırlamaları:",
-        "free_label": "Ücretsiz Kullanıcılar:",
-        "free": {
-          "li1": "Oluştur: Maksimum 1 topluluk",
-          "li2": "Katıl: Maksimum 5 topluluğa kadar",
-          "li3": "Topluluk Üye Limitleri: Topluluklar, güçlendirme seviyelerine göre üye üst sınırlarına tabidir"
-        },
-        "premium_label": "Premium Kullanıcılar (Jynx+):",
-        "premium": {
-          "li1": "Oluştur: Sınırsız topluluk",
-          "li2": "Katıl: Sınırsız topluluk",
-          "li3": "Özel Avantajlar: Favori topluluklarınızı desteklemek için ayda 2 ücretsiz topluluk güçlendirme"
-        },
-        "boost_title": "Topluluk Güçlendirme Sistemi:",
-        "boost_intro": "Topluluklar, topluluk güçlendirmeleri yoluyla üye kapasitelerini artırabilir ve ek özelliklerin kilidini açabilir:",
-        "boost": {
-          "level0": "Seviye 0 (Temel): 30 üyeye kadar",
-          "level1": "Seviye 1 (5 güçlendirme): 100 üyeye kadar + Özel topluluk duvar kağıtları",
-          "level2": "Seviye 2 (15 güçlendirme): 250 üyeye kadar + Özel rol oluşturma",
-          "level3": "Seviye 3 (30 güçlendirme): 500 üyeye kadar + Gelişmiş topluluk özellikleri"
-        }
-      },
       "automatch": {
         "title": "6.2. Otomatik Eşleştirme Sistemi",
         "intro": "Jynx, oyuncuları şunlara göre bağlamak için akıllı bir otomatik eşleştirme sistemi kullanır:",
@@ -1033,25 +1008,6 @@
     },
     "section8": {
       "title": "8. Premium Hizmetler ve Ödemeler",
-      "freemium": {
-        "title": "8.1. Freemium Modeli",
-        "intro": "Jynx, tüm temel özelliklerin ücretsiz olarak erişilebilir olduğu, isteğe bağlı premium iyileştirmelerle bir freemium modelinde çalışır.",
-        "free_title": "Ücretsiz Katman Sınırlamaları:",
-        "free": {
-          "li1": "Eşleşme Kuyruğu: Günde 20 beğeni, günde 200 profil görüntüleme",
-          "li2": "Sohbet İstekleri: Eşleşme kuyruğundan günde 3 istek, küresel olarak günde 5 istek",
-          "li3": "Topluluklar: 1 topluluk oluştur, 5 topluluğa kadar katıl",
-          "li4": "Kozmetikler: Ücretsiz katman kozmetik öğelerine erişim (rozetler, avatar kenarlıkları)"
-        },
-        "premium": {
-          "li1": "Sınırsız Topluluklar: Sınırsız topluluk oluştur ve katıl",
-          "li2": "Topluluk Güçlendirmeleri: Favori topluluklarınızı desteklemek için ayda 2 ücretsiz topluluk güçlendirme",
-          "li3": "Sınırsız Eşleştirme: Beğeniler, profil görüntülemeleri veya sohbet istekleri için günlük limit yok",
-          "li4": "Öncelikli Destek: Destek sorguları için daha hızlı yanıt süreleri",
-          "li5": "Premium Rozet: Profilinizde özel premium rozet görüntüleme",
-          "li6": "Özel Kozmetikler: Premium katman kozmetik öğelerine erişim"
-        }
-      },
       "cosmetics": {
         "title": "8.2. Kozmetikler ve Sanal Öğeler",
         "intro": "Jynx, rozetler, avatar kenarlıkları ve kahraman kenarlıkları dahil olmak üzere profilinizi kişiselleştirmek için isteğe bağlı kozmetik öğeler sunacaktır.",
@@ -1428,7 +1384,8 @@
       "blog": "Blog",
       "games": "Oyunlar",
       "glossary": "Sözlük",
-      "search": "Ara"
+      "search": "Ara",
+      "tiers": "Jynx+ planları"
     },
     "support": {
       "title": "Destek",
@@ -1595,8 +1552,9 @@
       }
     },
     "free": {
-      "title": "Ücretsiz bir LFG uygulaması — sonsuza kadar ücretsiz, sürpriz yok",
-      "description": "Jynx ücretsiz bir oyun arkadaşlığı uygulamasıdır: hesabınız, eşleştirme, sohbet ve topluluklar hiçbir şeye mal olmaz; sizinle bir sonraki duo'nuz arasında ücretli bir duvar yoktur."
+      "title": "Ücretsiz bir LFG uygulaması — kullanımı ücretsiz, Jynx+ isteğe bağlı",
+      "description": "Jynx ücretsiz bir oyun arkadaşlığı uygulamasıdır: hesabınız, eşleştirme, sohbet ve topluluklar hiçbir şeye mal olmaz. Beğeniler, kaydırma, geri sarma ve sohbet isteklerinde günlük limitler uygulanır; isteğe bağlı Jynx+ planları daha fazlasını ekler.",
+      "tiers_link": "Jynx+ planlarına göz atın"
     },
     "faq": {
       "cta_heading": "İNDİRME SSS",
@@ -1760,7 +1718,7 @@
     },
     "q5": {
       "question": "Ücretsiz oyun eşleştirme uygulamaları ve platformları var mı?",
-      "answer": "Evet, ve sadece takım arkadaşı bulmak için ödeme yapmanız gerekmemeli. Birçok platform temel özellikleri içeren sağlam ücretsiz katmanlar sunar: oyuncu keşfi, profil tarama, sohbet ve seans planlaması.<br><br><strong>Ücretsiz katmanlardan beklenecekler:</strong><br>• Temel eşleştirme özellikleri (arama, filtreleme, bağlanma)<br>• İstatistiklerle oyuncu profilleri<br>• Temel mesajlaşma ve seans planlaması<br><br><strong>Premium katmanlar genellikle şunları ekler:</strong><br>• Sınırsız günlük eşleşme/kaydırma<br>• Gelişmiş filtreler (çok spesifik kriterler)<br>• Kozmetik yükseltmeler (rozetler, profil özelleştirme)<br><br><strong>Kaçınılması gereken kırmızı bayraklar:</strong><br>• Mesajlaşma veya kiminle eşleştiğinizi görme gibi temel özellikleri ücretli yapma<br>• Eşleşmelerinizi görmek veya takım arkadaşlarınıza mesaj göndermek için ödeme yapmaya zorlama<br>• Hiç ücretsiz katman yok (ürüne güveniyorlarsa, denemenize izin vermeliler)<br><br>Zamanınız abonelik ücretlerinden daha değerlidir. Taahhütte bulunmadan önce test edebilmeniz için cömert ücretsiz katmanlara sahip platformlara odaklanın."
+      "answer": "Evet. Jynx ücretsiz kullanılır: hesabınız, eşleştirme, sohbet ve topluluklar hiçbir şeye mal olmaz; beğeniler, kaydırma, geri sarma ve sohbet isteklerinde günlük limitler vardır.<br><br>İsteğe bağlı Jynx+ planları — Basic, Classic ve Elite — bu limitleri kaldırır ve daha fazlasını ekler; iki ek paket herhangi bir katmanla birleşir.<br><br>Her avantajı yan yana görmek için <a href=\"/feature/subscription-tiers.html\">Jynx+ planları</a> sayfasına bakın."
     }
   },
   "how_it_works": {
@@ -2155,5 +2113,118 @@
     "accept_aria": "Site dilini {{localeName}} olarak değiştir",
     "dismiss": "Hayır, teşekkürler",
     "dismiss_aria": "Dil önerisini kapat"
+  },
+  "tiers": {
+    "meta": {
+      "title": "Jynx uygulaması ücretsiz mi? Jynx+ planları ve abonelik | Jynx",
+      "description": "Jynx uygulaması ücretsiz mi? Evet — Jynx ücretsizdir; isteğe bağlı Jynx+ planları vardır. Abonelik katmanlarını, içerikleri ve Founder Pack'leri karşılaştırın.",
+      "og_title": "Jynx uygulaması ücretsiz mi? Jynx+ planları ve her katmanın ekledikleri",
+      "og_description": "Jynx uygulaması ücretsiz mi? Evet — Jynx ücretsizdir; isteğe bağlı Jynx+ planları vardır. Abonelik katmanlarını, içerikleri ve Founder Pack'leri karşılaştırın.",
+      "og_image_alt": "Jynx+ planları açıklandı",
+      "twitter_title": "Jynx uygulaması ücretsiz mi? Jynx+ planları ve her katmanın ekledikleri",
+      "twitter_description": "Jynx uygulaması ücretsiz mi? Evet — Jynx ücretsizdir; isteğe bağlı Jynx+ planları vardır. Abonelik katmanlarını ve plan içeriklerini karşılaştırın.",
+      "twitter_image_alt": "Jynx+ planları açıklandı"
+    },
+    "breadcrumb": {
+      "current": "Jynx+ planları"
+    },
+    "hero": {
+      "title": "Jynx uygulaması ücretsiz mi? Jynx+ planları ve her katmanın ekledikleri",
+      "lede": "Evet — Jynx uygulaması ücretsizdir: hesabınız, eşleştirme, sohbet ve topluluklar hiçbir şeye mal olmaz; beğeniler, kaydırma, geri sarma ve sohbet isteklerinde günlük limitler vardır ve isteğe bağlı Jynx+ planları bunlara ek olarak daha fazlasını sunar.",
+      "cta": "Jynx'i indir"
+    },
+    "glance": {
+      "title": "Planlar bir bakışta",
+      "sub": "Dört plan, tek bir merdiven — ücretsiz katmandan Jynx+ Elite'e kadar.",
+      "free": "Hesap, eşleştirme, sohbet ve topluluklar ücretsizdir; beğeniler, kaydırma, geri sarma ve sohbet isteklerinde günlük limitler uygulanır.",
+      "basic": "Sınırsız beğeni, kaydırma, sohbet isteği ve geri sarma; gelen beğenilerin tam listesi ve özel bir kart arka planı.",
+      "classic": "Jynx+ Basic'teki her şey, ayrıca öncelikli beğeniler ve profil yükseltmesi.",
+      "elite": "Jynx+ Classic'teki her şey, ayrıca okundu bilgileri, profilinizi kimin görüntülediğini görme, beğeni ızgarası, gizli mod, daha uzun mesajlar ve günde daha fazla avatar yeniden şekillendirme.",
+      "cta": "Her avantajı karşılaştırın"
+    },
+    "table": {
+      "title": "Her avantaj, yan yana",
+      "sub": "İşaretler, her planın bugün neleri içerdiğini gösterir.",
+      "caption": "Ücretsiz, Jynx+ Basic, Jynx+ Classic ve Jynx+ Elite planlarında avantaj karşılaştırması",
+      "perk": "Avantaj",
+      "note": "Özellikler değişebilir: uygulama her zaman hesabınızda aktif olanı gösterir."
+    },
+    "addons": {
+      "title": "Ek paketler",
+      "sub": "İki isteğe bağlı ek paket, herhangi bir Jynx+ katmanıyla birleşir.",
+      "cosmetics": "Abonelik süresince tüm kenarlıkları ve rozetleri kiralayın, günde daha fazla avatar yeniden şekillendirme alın ve özel bir kart arka planı belirleyin.",
+      "creator": "Daha uzun mesajlar gönderin, animasyonlu bir kullanıcı adı ve Creator rozeti gösterin ve özel bir kart arka planı belirleyin."
+    },
+    "founder": {
+      "eyebrow": "Tek seferlik paketler",
+      "name": "Founder Pack",
+      "intro": "Tek seferlik bir satın alma, abonelik değil.",
+      "entry": "Giriş katmanı, kozmetik seti ve Founder rozetini ekler.",
+      "elite": "1 aylık katman, 1 aylık Jynx+ Elite ekler.",
+      "classic": "6 ve 12 aylık katmanlar, 6 veya 12 aylık Jynx+ Classic ekler."
+    },
+    "faq": {
+      "heading": "Jynx+ hakkında sık sorulan sorular",
+      "sub": "Kısa yanıtlar",
+      "ask": "Hâlâ sorunuz mu var?",
+      "button": "Bize sorun",
+      "q1": {
+        "q": "Jynx ücretsiz mi?",
+        "a": "Evet. Hesabınız, eşleştirme, sohbet ve topluluklar ücretsizdir. Ücretsiz hesaplarda beğeniler, kaydırma, geri sarma ve sohbet isteklerinde günlük limitler vardır; sohbet isteklerine uygulanan küresel günlük anti-spam sınırı her hesaba uygulanır. İsteğe bağlı Jynx+ planları bunlara ek olarak daha fazlasını sunar."
+      },
+      "q2": {
+        "q": "Jynx+ nedir?",
+        "a": "Jynx+, ücretsiz uygulamanın üzerindeki isteğe bağlı ücretli katmandır. Bir katman merdivenidir — Jynx+ Basic, Jynx+ Classic ve Jynx+ Elite — artı iki ek paket: Jynx+ Cosmetics ve Jynx+ Creator. Abonelikler, App Store ve Google Play üzerinden haftalık, aylık veya yıllık faturalandırılır."
+      },
+      "q3": {
+        "q": "Basic, Classic ve Elite arasındaki fark nedir?",
+        "a": "Jynx+ Basic; sınırsız beğeni, kaydırma, sohbet isteği ve geri sarmayı, gelen beğenilerin tam listesini ve özel bir kart arka planını açar. Jynx+ Classic, Basic'teki her şeye ek olarak öncelikli beğeniler ve profil yükseltmesi sunar. Jynx+ Elite, Classic'teki her şeye ek olarak okundu bilgileri, profilinizi kimin görüntülediğini görme, beğeni ızgarası, gizli mod, daha uzun mesajlar ve günde daha fazla avatar yeniden şekillendirme sunar."
+      },
+      "q4": {
+        "q": "Ek paketler bir Jynx+ katmanıyla birleşir mi?",
+        "a": "Evet. Jynx+ Cosmetics ve Jynx+ Creator, herhangi bir Jynx+ katmanıyla birleşir. Cosmetics; tüm kenarlıkların ve rozetlerin kiralanmasını, günde daha fazla avatar yeniden şekillendirme ve özel bir kart arka planı ekler; Creator ise daha uzun mesajlar, animasyonlu bir kullanıcı adı ve Creator rozeti ile özel bir kart arka planı ekler."
+      },
+      "q5": {
+        "q": "Nasıl iptal ederim?",
+        "a": "Abone olduğunuz mağazanın — App Store veya Google Play — abonelik ayarlarını açın ve oradan iptal edin. Planınız, ücretli dönemin sonuna kadar aktif kalır."
+      },
+      "q6": {
+        "q": "Founder Pack nedir?",
+        "a": "Tek seferlik bir satın alma, abonelik değil. Giriş katmanı kozmetik seti ve Founder rozetini ekler; 1 aylık katman 1 aylık Jynx+ Elite ekler; 6 ve 12 aylık katmanlar 6 veya 12 aylık Jynx+ Classic ekler."
+      }
+    },
+    "cta": {
+      "heading": "Planınızı uygulamada seçin",
+      "text": "Jynx uygulamasını indirin; planınızı, avantajlarınızı ve JynXP'nizi hesabınızdan yönetin."
+    },
+    "plan": {
+      "free": { "name": "Ücretsiz" },
+      "basic": { "name": "Jynx+ Basic" },
+      "classic": { "name": "Jynx+ Classic" },
+      "elite": { "name": "Jynx+ Elite" },
+      "cosmetics": { "name": "Jynx+ Cosmetics" },
+      "creator": { "name": "Jynx+ Creator" }
+    },
+    "state": {
+      "included": "Dahil",
+      "locked": "Dahil değil",
+      "daily-limit": "Günlük limit"
+    },
+    "perk": {
+      "unlimited_engagement": "Sınırsız beğeni, kaydırma, sohbet isteği ve geri sarma",
+      "likes_received_list": "Gelen beğenilerin tam listesi",
+      "priority_likes": "Öncelikli beğeniler",
+      "profile_boost": "Profil yükseltmesi",
+      "read_receipts": "Okundu bilgileri",
+      "view_feed": "Profilinizi kimin görüntülediğini görün",
+      "likes_grid": "Beğeni ızgarası",
+      "incognito": "Gizli mod",
+      "longer_messages": "Daha uzun mesajlar",
+      "avatar_reforges": "Günde daha fazla avatar yeniden şekillendirme",
+      "cosmetics_rental": "Tüm kenarlıkları ve rozetleri kiralayın",
+      "creator_mark": "Animasyonlu kullanıcı adı ve Creator rozeti",
+      "custom_card_background": "Özel kart arka planı",
+      "jynxp_stipend": "Her ücretli dönemde JynXP tanımlanır"
+    }
   }
 }

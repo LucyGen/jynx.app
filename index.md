@@ -3,7 +3,7 @@ title: "Gaming Matchmaking App | Find LFG Teammates"
 description: "Find your perfect gaming teammates with Jynx's smart matchmaking. Match by skill, playstyle & schedule. Stop playing alone."
 canonical: "https://jynx.app/"
 locale: "en"
-dateModified: "2026-11-19"
+dateModified: "2026-12-11"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -15,7 +15,7 @@ MATCH. TALK. PLAY. — native voice rooms where the squad formed.
 
 Mac app on the way.
 
-Rated 4.4 on Google Play in Brazil (118 ratings, 10K+ installs) · New on the App Store · as of December 2026.
+Rated 4.4 on Google Play in Brazil (120 ratings, 10K+ installs) · New on the App Store · as of December 2026.
 
 ## Game Better, Together
 
@@ -58,7 +58,7 @@ THE PLAYER TYPES WE MATCH
 
 4.4 out of 5 stars
 
-4.4 118 ratings on Google Play in Brazil as of December 2026
+4.4 120 ratings on Google Play in Brazil as of December 2026
 
 [Read all reviews on Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 
@@ -136,7 +136,7 @@ Discord is great for chatting with teammates you ALREADY have. For finding new o
 
 ### Are there free gaming matchmaking apps and platforms?
 
-Yes, and you shouldn't have to pay just to find teammates. Many platforms offer robust free tiers that include the essentials: player discovery, profile browsing, chat, and session planning. **What to expect from free tiers:** • Core matchmaking features (search, filter, connect) • Player profiles with stats • Basic messaging and session scheduling **What premium tiers usually add:** • Unlimited daily matches/swipes • Advanced filters (very specific criteria) • Cosmetic upgrades (badges, profile customization) **Red flags to avoid:** • Paywalling basic features like messaging or seeing who matched with you • Forcing you to pay to see your matches or message teammates • No free tier at all (if they're confident in their product, they should let you try it) Your time is more valuable than subscription fees. Focus on platforms with generous free tiers so you can test before committing.
+Yes. Jynx is free to use: your account, matchmaking, chat and communities cost nothing, with daily limits on likes, scrolls, rewinds and chat requests. The optional Jynx+ plans — Basic, Classic and Elite — lift those limits and add more, and two add-ons stack with any tier. See the [Jynx+ plans](/feature/subscription-tiers.html) for every perk, side by side.
 
 Free Forever
 

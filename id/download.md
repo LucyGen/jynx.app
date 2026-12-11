@@ -3,7 +3,7 @@ title: "Unduh Jynx - Platform Sosial Gaming"
 description: "Unduh Jynx - Terhubung dengan gamer, temukan rekan tim, bergabung dengan komunitas. Tersedia di iOS, Android, dan web."
 canonical: "https://jynx.app/id/download.html"
 locale: "id"
-dateModified: "2026-11-17"
+dateModified: "2026-12-11"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -19,7 +19,7 @@ Match dengan rekan tim dan duo yang kompatibel untuk game Anda — gratis di iOS
 
 Jynx adalah aplikasi pendamping gamer generasi baru — aplikasi LFG gratis yang memadankan Anda dengan rekan tim yang kompatibel berdasarkan game, rank, dan gaya bermain, alih-alih menggulir channel LFG tanpa akhir.
 
-Dinilai 4,4 di Google Play di Brasil (118 rating, 10K+ instalasi) · Baru di App Store · per Desember 2026.
+Dinilai 4,4 di Google Play di Brasil (120 rating, 10K+ instalasi) · Baru di App Store · per Desember 2026.
 
 ## Dapatkan Jynx di iOS, Android, Windows, atau web
 
@@ -31,9 +31,11 @@ Jynx tersedia di ketiga app store dan di peramban Anda — pilih platform Anda d
 - Jynx untuk Mac sedang meluncur Aplikasi Mac sedang dikembangkan untuk Mac App Store. Ingin diberi tahu saat hadir? Sampaikan lewat formulir umpan balik. Dalam pengembangan [Beri tahu saya](#feedback)
 - Main di web Buka aplikasi web Jynx di peramban Anda dan langsung mulai match — tanpa unduh, tanpa instal. Berfungsi di desktop dan mobile. [Main di web](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
-## Aplikasi LFG gratis — gratis selamanya, tanpa syarat tersembunyi
+## Aplikasi LFG gratis — gratis dipakai, Jynx+ opsional
 
-Jynx adalah aplikasi teman gaming gratis: akun, matchmaking, chat, dan komunitas Anda gratis, dan tidak ada paywall antara Anda dan duo berikutnya.
+Jynx adalah aplikasi teman gaming gratis: akun, matchmaking, chat, dan komunitas Anda tidak berbayar. Batasan harian berlaku untuk like, scroll profil, rewind, dan permintaan chat, dan paket Jynx+ opsional menambahkan lebih banyak.
+
+[Lihat paket Jynx+](/id/feature/subscription-tiers.html)
 
 ## FAQ UNDUH
 

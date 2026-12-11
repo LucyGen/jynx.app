@@ -793,9 +793,9 @@
         "client_label": "Phía máy khách:",
         "client": "10 tin nhắn mỗi phút (cửa sổ trượt)",
         "burst_label": "Bảo vệ burst phía máy chủ:",
-        "burst": "1 tin nhắn mỗi giây",
+        "burst": "tối đa 5 tin nhắn liên tiếp, sau đó 1 tin mỗi 200 ms",
         "daily_label": "Giới hạn hàng ngày phía máy chủ:",
-        "daily": "500 tin nhắn mỗi ngày (đặt lại lúc nửa đêm UTC)",
+        "daily": "2.000 tin nhắn trong cộng đồng và 5.000 trong các cuộc trò chuyện riêng tư (đặt lại lúc nửa đêm UTC)",
         "warning": "Cố gắng vượt qua các giới hạn này có thể dẫn đến tạm ngưng tài khoản."
       },
       "moderation": {
@@ -915,31 +915,6 @@
     },
     "section6": {
       "title": "6. Cộng Đồng & Tính Năng Game",
-      "community": {
-        "title": "6.1. Tạo & Quản Lý Cộng Đồng",
-        "intro": "Người dùng có thể tạo và tham gia cộng đồng để chơi game và tương tác xã hội.",
-        "freemium_title": "Giới Hạn Freemium:",
-        "free_label": "Người Dùng Miễn Phí:",
-        "free": {
-          "li1": "Tạo: Tối đa 1 cộng đồng",
-          "li2": "Tham gia: Tối đa 5 cộng đồng",
-          "li3": "Giới Hạn Thành Viên Cộng Đồng: Cộng đồng có giới hạn thành viên dựa trên cấp độ boost của họ"
-        },
-        "premium_label": "Người Dùng Cao Cấp (Jynx+):",
-        "premium": {
-          "li1": "Tạo: Không giới hạn cộng đồng",
-          "li2": "Tham gia: Không giới hạn cộng đồng",
-          "li3": "Lợi Ích Độc Quyền: 2 boost cộng đồng miễn phí mỗi tháng để hỗ trợ cộng đồng yêu thích của bạn"
-        },
-        "boost_title": "Hệ Thống Boost Cộng Đồng:",
-        "boost_intro": "Cộng đồng có thể tăng sức chứa thành viên và mở khóa tính năng bổ sung thông qua boost cộng đồng:",
-        "boost": {
-          "level0": "Cấp 0 (Cơ bản): Tối đa 30 thành viên",
-          "level1": "Cấp 1 (5 boost): Tối đa 100 thành viên + Hình nền cộng đồng tùy chỉnh",
-          "level2": "Cấp 2 (15 boost): Tối đa 250 thành viên + Tạo vai trò tùy chỉnh",
-          "level3": "Cấp 3 (30 boost): Tối đa 500 thành viên + Tính năng cộng đồng nâng cao"
-        }
-      },
       "automatch": {
         "title": "6.2. Hệ Thống Ghép Cặp Tự Động",
         "intro": "Jynx sử dụng hệ thống ghép cặp tự động thông minh để kết nối người chơi dựa trên:",
@@ -1033,25 +1008,6 @@
     },
     "section8": {
       "title": "8. Dịch Vụ Cao Cấp & Thanh Toán",
-      "freemium": {
-        "title": "8.1. Mô Hình Freemium",
-        "intro": "Jynx hoạt động trên mô hình freemium trong đó tất cả tính năng cốt lõi đều có thể truy cập miễn phí, với cải tiến cao cấp tùy chọn.",
-        "free_title": "Giới Hạn Cấp Miễn Phí:",
-        "free": {
-          "li1": "Hàng Đợi Ghép Cặp: 20 lượt thích mỗi ngày, 200 lượt xem hồ sơ mỗi ngày",
-          "li2": "Yêu Cầu Trò Chuyện: 3 yêu cầu mỗi ngày từ hàng đợi ghép cặp, 5 yêu cầu mỗi ngày trên toàn cầu",
-          "li3": "Cộng Đồng: Tạo 1 cộng đồng, tham gia tối đa 5 cộng đồng",
-          "li4": "Vật Phẩm Trang Trí: Truy cập các vật phẩm trang trí cấp miễn phí (huy hiệu, viền avatar)"
-        },
-        "premium": {
-          "li1": "Cộng Đồng Không Giới Hạn: Tạo và tham gia không giới hạn cộng đồng",
-          "li2": "Boost Cộng Đồng: 2 boost cộng đồng miễn phí mỗi tháng để hỗ trợ cộng đồng yêu thích của bạn",
-          "li3": "Ghép Cặp Không Giới Hạn: Không giới hạn hàng ngày về lượt thích, xem hồ sơ hoặc yêu cầu trò chuyện",
-          "li4": "Hỗ Trợ Ưu Tiên: Thời gian phản hồi nhanh hơn cho yêu cầu hỗ trợ",
-          "li5": "Huy Hiệu Cao Cấp: Hiển thị huy hiệu cao cấp đặc biệt trên hồ sơ của bạn",
-          "li6": "Vật Phẩm Trang Trí Độc Quyền: Truy cập các vật phẩm trang trí cấp cao cấp"
-        }
-      },
       "cosmetics": {
         "title": "8.2. Vật Phẩm Trang Trí & Vật Phẩm Ảo",
         "intro": "Jynx sẽ cung cấp các vật phẩm trang trí tùy chọn để cá nhân hóa hồ sơ của bạn, bao gồm huy hiệu, viền avatar và viền hero.",
@@ -1428,7 +1384,8 @@
       "blog": "Blog",
       "games": "Trò chơi",
       "glossary": "Thuật ngữ",
-      "search": "Tìm kiếm"
+      "search": "Tìm kiếm",
+      "tiers": "Các gói Jynx+"
     },
     "support": {
       "title": "Hỗ trợ",
@@ -1595,8 +1552,9 @@
       }
     },
     "free": {
-      "title": "Ứng dụng LFG miễn phí — miễn phí mãi mãi, không có điều kiện kèm theo",
-      "description": "Jynx là ứng dụng kết bạn gaming miễn phí: tài khoản, matchmaking, chat và cộng đồng của bạn không tốn gì, và không có bức tường trả phí nào giữa bạn và duo kế tiếp."
+      "title": "Ứng dụng LFG miễn phí — miễn phí để sử dụng, Jynx+ tùy chọn",
+      "description": "Jynx là ứng dụng kết bạn gaming miễn phí: tài khoản, ghép cặp, chat và cộng đồng của bạn không tốn gì. Giới hạn hàng ngày áp dụng cho lượt thích, lượt lướt, lượt hoàn tác và yêu cầu trò chuyện, và các gói Jynx+ tùy chọn thêm nhiều hơn.",
+      "tiers_link": "Xem các gói Jynx+"
     },
     "faq": {
       "cta_heading": "FAQ TẢI ỨNG DỤNG",
@@ -1760,7 +1718,7 @@
     },
     "q5": {
       "question": "Có ứng dụng và nền tảng ghép đôi game miễn phí không?",
-      "answer": "Có, và bạn không nên phải trả tiền chỉ để tìm đồng đội. Nhiều nền tảng cung cấp gói miễn phí mạnh mẽ bao gồm những thứ cốt lõi: tìm kiếm người chơi, duyệt hồ sơ, chat và lên lịch phiên.<br><br><strong>Những gì mong đợi từ gói miễn phí:</strong><br>• Tính năng ghép đôi cốt lõi (tìm kiếm, lọc, kết nối)<br>• Hồ sơ người chơi với thống kê<br>• Tin nhắn cơ bản và lên lịch phiên<br><br><strong>Gói premium thường thêm:</strong><br>• Ghép đôi/vuốt hàng ngày không giới hạn<br>• Bộ lọc nâng cao (tiêu chí rất cụ thể)<br>• Nâng cấp vật phẩm trang trí (huy hiệu, tùy chỉnh hồ sơ)<br><br><strong>Cờ đỏ cần tránh:</strong><br>• Paywall tính năng cơ bản như nhắn tin hoặc xem ai đã match với bạn<br>• Buộc trả tiền để xem các match của bạn hoặc nhắn tin cho đồng đội<br>• Không có gói miễn phí (nếu họ tự tin vào sản phẩm, họ nên để bạn thử)<br><br>Thời gian của bạn quý hơn phí đăng ký. Tập trung vào nền tảng có gói miễn phí hào phóng để bạn test trước khi cam kết."
+      "answer": "Có. Jynx miễn phí để sử dụng: tài khoản, ghép cặp, chat và cộng đồng của bạn không tốn gì, với giới hạn hàng ngày cho lượt thích, lượt lướt, lượt hoàn tác và yêu cầu trò chuyện.<br><br>Các gói Jynx+ tùy chọn — Basic, Classic và Elite — dỡ bỏ những giới hạn đó và thêm nhiều hơn, và hai tiện ích bổ sung kết hợp với bất kỳ bậc nào.<br><br>Xem <a href=\"/feature/subscription-tiers.html\">các gói Jynx+</a> với mọi quyền lợi được so sánh song song."
     }
   },
   "how_it_works": {
@@ -2155,5 +2113,118 @@
     "accept_aria": "Đổi ngôn ngữ trang web sang {{localeName}}",
     "dismiss": "Không, cảm ơn",
     "dismiss_aria": "Bỏ qua gợi ý ngôn ngữ"
+  },
+  "tiers": {
+    "meta": {
+      "title": "Ứng dụng Jynx có miễn phí không? Các gói đăng ký Jynx+ | Jynx",
+      "description": "Ứng dụng Jynx có miễn phí không? Có — Jynx miễn phí, với các gói Jynx+ tùy chọn. So sánh các bậc đăng ký, nội dung từng gói và các Founder Pack.",
+      "og_title": "Ứng dụng Jynx có miễn phí không? Các gói Jynx+ và những gì từng bậc thêm vào",
+      "og_description": "Ứng dụng Jynx có miễn phí không? Có — Jynx miễn phí, với các gói Jynx+ tùy chọn. So sánh các bậc đăng ký, nội dung từng gói và các Founder Pack.",
+      "og_image_alt": "Giải thích các gói Jynx+",
+      "twitter_title": "Ứng dụng Jynx có miễn phí không? Các gói Jynx+ và những gì từng bậc thêm vào",
+      "twitter_description": "Ứng dụng Jynx có miễn phí không? Có — Jynx miễn phí, với các gói Jynx+ tùy chọn. So sánh các bậc đăng ký và những gì từng gói bao gồm.",
+      "twitter_image_alt": "Giải thích các gói Jynx+"
+    },
+    "breadcrumb": {
+      "current": "Các gói Jynx+"
+    },
+    "hero": {
+      "title": "Ứng dụng Jynx có miễn phí không? Các gói Jynx+ và những gì từng bậc thêm vào",
+      "lede": "Có — ứng dụng Jynx miễn phí để sử dụng: tài khoản, ghép cặp, chat và cộng đồng của bạn không tốn gì, với giới hạn hàng ngày cho lượt thích, lượt lướt, lượt hoàn tác và yêu cầu trò chuyện, và các gói Jynx+ tùy chọn thêm nhiều hơn nữa bên trên.",
+      "cta": "Tải xuống Jynx"
+    },
+    "glance": {
+      "title": "Tổng quan các gói",
+      "sub": "Bốn gói, một nấc thang — từ bậc miễn phí lên Jynx+ Elite.",
+      "free": "Tài khoản, ghép cặp, chat và cộng đồng không tốn gì, với giới hạn hàng ngày cho lượt thích, lượt lướt, lượt hoàn tác và yêu cầu trò chuyện.",
+      "basic": "Không giới hạn lượt thích, lượt lướt, yêu cầu trò chuyện và lượt hoàn tác, danh sách đầy đủ những lượt thích đã nhận, và hình nền thẻ tùy chỉnh.",
+      "classic": "Mọi thứ trong Jynx+ Basic, cộng thêm lượt thích ưu tiên và boost hồ sơ.",
+      "elite": "Mọi thứ trong Jynx+ Classic, cộng thêm thông báo đã đọc, xem ai đã xem hồ sơ của bạn, lưới lượt thích, chế độ ẩn danh, tin nhắn dài hơn và nhiều lượt tái tạo avatar hơn mỗi ngày.",
+      "cta": "So sánh mọi quyền lợi"
+    },
+    "table": {
+      "title": "Mọi quyền lợi, so sánh song song",
+      "sub": "Các dấu hiển thị những gì mỗi gói bao gồm hiện nay.",
+      "caption": "So sánh quyền lợi giữa các gói Miễn phí, Jynx+ Basic, Jynx+ Classic và Jynx+ Elite",
+      "perk": "Quyền lợi",
+      "note": "Tính năng có thể thay đổi: ứng dụng luôn hiển thị những gì đang hoạt động trên tài khoản của bạn."
+    },
+    "addons": {
+      "title": "Tiện ích bổ sung",
+      "sub": "Hai tiện ích bổ sung tùy chọn có thể kết hợp với bất kỳ bậc Jynx+ nào.",
+      "cosmetics": "Thuê mọi viền và huy hiệu trong thời gian đăng ký, nhận thêm lượt tái tạo avatar mỗi ngày, và đặt hình nền thẻ tùy chỉnh.",
+      "creator": "Gửi tin nhắn dài hơn, hiển thị tên người dùng động và huy hiệu Creator, và đặt hình nền thẻ tùy chỉnh."
+    },
+    "founder": {
+      "eyebrow": "Gói mua một lần",
+      "name": "Founder Pack",
+      "intro": "Mua một lần, không phải đăng ký.",
+      "entry": "Bậc khởi đầu thêm bộ vật phẩm trang trí và huy hiệu Founder.",
+      "elite": "Bậc 1 tháng thêm 1 tháng Jynx+ Elite.",
+      "classic": "Các bậc 6 và 12 tháng thêm 6 hoặc 12 tháng Jynx+ Classic."
+    },
+    "faq": {
+      "heading": "Câu hỏi thường gặp về Jynx+",
+      "sub": "Những câu trả lời ngắn gọn",
+      "ask": "Vẫn còn câu hỏi?",
+      "button": "Hỏi chúng tôi",
+      "q1": {
+        "q": "Jynx có miễn phí không?",
+        "a": "Có. Tài khoản, ghép cặp, chat và cộng đồng của bạn đều miễn phí. Tài khoản miễn phí có giới hạn hàng ngày cho lượt thích, lượt lướt, lượt hoàn tác và yêu cầu trò chuyện, và một trần chống spam toàn cầu hàng ngày cho yêu cầu trò chuyện áp dụng cho mọi tài khoản. Các gói Jynx+ tùy chọn thêm nhiều hơn bên trên."
+      },
+      "q2": {
+        "q": "Jynx+ là gì?",
+        "a": "Jynx+ là lớp trả phí tùy chọn bên trên ứng dụng miễn phí. Đây là một nấc thang các bậc — Jynx+ Basic, Jynx+ Classic và Jynx+ Elite — cùng hai tiện ích bổ sung, Jynx+ Cosmetics và Jynx+ Creator. Đăng ký được tính phí theo tuần, theo tháng hoặc theo năm qua App Store và Google Play."
+      },
+      "q3": {
+        "q": "Basic, Classic và Elite khác nhau thế nào?",
+        "a": "Jynx+ Basic mở khóa không giới hạn lượt thích, lượt lướt, yêu cầu trò chuyện và lượt hoàn tác, danh sách đầy đủ những lượt thích đã nhận và hình nền thẻ tùy chỉnh. Jynx+ Classic là mọi thứ trong Basic cộng thêm lượt thích ưu tiên và boost hồ sơ. Jynx+ Elite là mọi thứ trong Classic cộng thêm thông báo đã đọc, xem ai đã xem hồ sơ của bạn, lưới lượt thích, chế độ ẩn danh, tin nhắn dài hơn và nhiều lượt tái tạo avatar hơn mỗi ngày."
+      },
+      "q4": {
+        "q": "Tiện ích bổ sung có kết hợp được với bậc Jynx+ không?",
+        "a": "Có. Jynx+ Cosmetics và Jynx+ Creator kết hợp với bất kỳ bậc Jynx+ nào. Cosmetics thêm thuê mọi viền và huy hiệu, nhiều lượt tái tạo avatar hơn mỗi ngày và hình nền thẻ tùy chỉnh; Creator thêm tin nhắn dài hơn, tên người dùng động và huy hiệu Creator, và hình nền thẻ tùy chỉnh."
+      },
+      "q5": {
+        "q": "Làm thế nào để hủy đăng ký?",
+        "a": "Mở cài đặt đăng ký của cửa hàng bạn đã đăng ký qua — App Store hoặc Google Play — và hủy tại đó. Gói của bạn vẫn hoạt động đến hết chu kỳ đã trả phí."
+      },
+      "q6": {
+        "q": "Founder Pack là gì?",
+        "a": "Một lần mua duy nhất, không phải đăng ký. Bậc khởi đầu thêm bộ vật phẩm trang trí và huy hiệu Founder, bậc 1 tháng thêm 1 tháng Jynx+ Elite, và các bậc 6 và 12 tháng thêm 6 hoặc 12 tháng Jynx+ Classic."
+      }
+    },
+    "cta": {
+      "heading": "Chọn gói của bạn trong ứng dụng",
+      "text": "Tải ứng dụng Jynx và quản lý gói, quyền lợi và JynXP của bạn từ tài khoản."
+    },
+    "plan": {
+      "free": { "name": "Miễn phí" },
+      "basic": { "name": "Jynx+ Basic" },
+      "classic": { "name": "Jynx+ Classic" },
+      "elite": { "name": "Jynx+ Elite" },
+      "cosmetics": { "name": "Jynx+ Cosmetics" },
+      "creator": { "name": "Jynx+ Creator" }
+    },
+    "state": {
+      "included": "Đã bao gồm",
+      "locked": "Không bao gồm",
+      "daily-limit": "Giới hạn hàng ngày"
+    },
+    "perk": {
+      "unlimited_engagement": "Không giới hạn lượt thích, lượt lướt, yêu cầu trò chuyện và lượt hoàn tác",
+      "likes_received_list": "Danh sách đầy đủ những lượt thích đã nhận",
+      "priority_likes": "Lượt thích ưu tiên",
+      "profile_boost": "Boost hồ sơ",
+      "read_receipts": "Thông báo đã đọc",
+      "view_feed": "Xem ai đã xem hồ sơ của bạn",
+      "likes_grid": "Lưới lượt thích",
+      "incognito": "Chế độ ẩn danh",
+      "longer_messages": "Tin nhắn dài hơn",
+      "avatar_reforges": "Nhiều lượt tái tạo avatar hơn mỗi ngày",
+      "cosmetics_rental": "Thuê mọi viền và huy hiệu",
+      "creator_mark": "Tên người dùng động và huy hiệu Creator",
+      "custom_card_background": "Hình nền thẻ tùy chỉnh",
+      "jynxp_stipend": "JynXP được cộng vào mỗi chu kỳ trả phí"
+    }
   }
 }

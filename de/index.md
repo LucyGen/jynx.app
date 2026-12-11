@@ -3,7 +3,7 @@ title: "Gaming Matchmaking App | LFG-Teamkollegen finden"
 description: "Finde deine perfekten Gaming-Teamkollegen mit Jynx' intelligentem Matchmaking. Matche nach Skill, Spielstil & Zeitplan. Hör auf, allein zu spielen."
 canonical: "https://jynx.app/de/"
 locale: "de"
-dateModified: "2026-11-19"
+dateModified: "2026-12-11"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -15,7 +15,7 @@ MATCH. TALK. PLAY. — native Sprachräume, dort, wo das Squad entsteht.
 
 Mac-App in Vorbereitung.
 
-Mit 4,4 bewertet auf Google Play in Brasilien (118 Bewertungen, 10K+ Installationen) · Neu im App Store · Stand Dezember 2026.
+Mit 4,4 bewertet auf Google Play in Brasilien (120 Bewertungen, 10K+ Installationen) · Neu im App Store · Stand Dezember 2026.
 
 ## Besser spielen, zusammen
 
@@ -58,7 +58,7 @@ DER SPIELER TYPEN, DIE WIR MATCHEN
 
 4,4 von 5 Sternen
 
-4,4 118 Bewertungen auf Google Play in Brasilien Stand Dezember 2026
+4,4 120 Bewertungen auf Google Play in Brasilien Stand Dezember 2026
 
 [Alle Bewertungen auf Google Play lesen](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 
@@ -136,7 +136,7 @@ Discord ist großartig zum Chatten mit Teamkollegen, die du BEREITS hast. Zum Fi
 
 ### Gibt es kostenlose Gaming-Matchmaking-Apps und -Plattformen?
 
-Ja, und du solltest nicht zahlen müssen, nur um Teamkollegen zu finden. Viele Plattformen bieten robuste kostenlose Stufen an, die das Wesentliche beinhalten: Spielerentdeckung, Profil-Browsing, Chat und Session-Planung. **Was man von kostenlosen Stufen erwarten kann:** • Kern-Matchmaking-Funktionen (Suchen, Filtern, Verbinden) • Spielerprofile mit Stats • Basis-Messaging und Session-Planung **Was Premium-Stufen normalerweise hinzufügen:** • Unbegrenzte tägliche Matches/Swipes • Erweiterte Filter (sehr spezifische Kriterien) • Kosmetische Upgrades (Abzeichen, Profil-Anpassung) **Warnsignale, die du meiden solltest:** • Paywall für Basisfunktionen wie Messaging oder sehen, wer mit dir gematcht hat • Dich zum Bezahlen zwingen, um deine Matches zu sehen oder Teamkollegen anzuschreiben • Überhaupt keine kostenlose Stufe (wenn sie von ihrem Produkt überzeugt sind, sollten sie dich testen lassen) Deine Zeit ist wertvoller als Abogebühren. Konzentriere dich auf Plattformen mit großzügigen kostenlosen Stufen, damit du testen kannst, bevor du dich festlegst.
+Ja. Jynx ist kostenlos nutzbar: Dein Konto, Matchmaking, Chat und Communities kosten nichts, mit täglichen Limits für Likes, Profil-Scrolls, Rewinds und Chat-Anfragen. Die optionalen Jynx+ Pläne — Basic, Classic und Elite — heben diese Limits auf und bieten mehr, und zwei Add-ons stapeln sich mit jeder Stufe. Alle Vorteile im direkten Vergleich findest du auf der Seite zu den [Jynx+ Plänen](/de/feature/subscription-tiers.html).
 
 Für immer kostenlos
 

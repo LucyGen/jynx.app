@@ -3,7 +3,7 @@ title: "Scarica Jynx - Piattaforma Social Gaming"
 description: "Scarica Jynx - Connettiti con gamer, trova compagni, unisciti a community. Disponibile su iOS, Android e sul web."
 canonical: "https://jynx.app/it/download.html"
 locale: "it"
-dateModified: "2026-11-17"
+dateModified: "2026-12-11"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -19,7 +19,7 @@ Abbina compagni e duo compatibili per i tuoi giochi — gratis su iOS, Android, 
 
 Jynx è l'app companion di nuova generazione per gamer — un'app LFG gratuita che ti abbina a compagni compatibili per gioco, rank e stile di gioco, invece dello scorrimento infinito dei canali LFG.
 
-Valutata 4,4 su Google Play in Brasile (118 valutazioni, 10K+ installazioni) · Novità sull'App Store · aggiornato a dicembre 2026.
+Valutata 4,4 su Google Play in Brasile (120 valutazioni, 10K+ installazioni) · Novità sull'App Store · aggiornato a dicembre 2026.
 
 ## Ottieni Jynx su iOS, Android, Windows o sul web
 
@@ -31,9 +31,11 @@ Jynx è disponibile su tutti e tre gli store e nel tuo browser — scegli la tua
 - Jynx per Mac è in arrivo L'app Mac è in sviluppo per il Mac App Store. Vuoi sapere quando arriva? Scrivici tramite il modulo di feedback. In sviluppo [Avvisami](#feedback)
 - Gioca sul web Apri l'app web di Jynx nel tuo browser e inizia ad abbinarti subito — nessun download, nessuna installazione. Funziona su desktop e mobile. [Gioca sul web](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
-## Un'app LFG gratuita — gratis per sempre, senza insidie
+## Un'app LFG gratuita — gratis, con Jynx+ opzionale
 
-Jynx è un'app gratuita per amici gamer: account, matchmaking, chat e community non costano nulla, e non c'è nessun paywall tra te e il tuo prossimo duo.
+Jynx è un'app gratuita per amici gamer: account, matchmaking, chat e community non costano nulla. Si applicano limiti giornalieri a like, scroll, rewind e richieste di chat, e i piani opzionali Jynx+ aggiungono altro.
+
+[Vedi i piani Jynx+](/it/feature/subscription-tiers.html)
 
 ## FAQ SCARICAMENTO
 

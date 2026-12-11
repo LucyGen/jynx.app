@@ -3,7 +3,7 @@ title: "Oyun Eşleştirme Uygulaması | LFG Takım Arkadaşları Bul"
 description: "Jynx'in akıllı eşleştirmesiyle mükemmel oyun takım arkadaşlarınızı bulun. Yetenek, oyun tarzı ve programa göre eşleşin. Artık yalnız oynamayı bırakın."
 canonical: "https://jynx.app/tr/"
 locale: "tr"
-dateModified: "2026-11-19"
+dateModified: "2026-12-11"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -15,7 +15,7 @@ EŞLEŞ. KONUŞ. OYNA. — kadronun kurulduğu yerleşik sesli odalar.
 
 Mac uygulaması yolda.
 
-Brezilya pazarında Google Play'de 4,4 puan (118 değerlendirme, 10K+ yükleme) · App Store'da yeni · Aralık 2026 itibarıyla.
+Brezilya pazarında Google Play'de 4,4 puan (120 değerlendirme, 10K+ yükleme) · App Store'da yeni · Aralık 2026 itibarıyla.
 
 ## Birlikte Daha İyi Oyun
 
@@ -58,7 +58,7 @@ EŞLEŞTİĞİMİZ OYUNCU TİPLERİ
 
 5 üzerinden 4,4 yıldız
 
-4,4 Brezilya pazarında Google Play'de 118 değerlendirme Aralık 2026 itibarıyla
+4,4 Brezilya pazarında Google Play'de 120 değerlendirme Aralık 2026 itibarıyla
 
 [Tüm yorumları Google Play'de okuyun](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 
@@ -136,7 +136,7 @@ Discord ZATEN sahip olduğunuz takım arkadaşlarıyla sohbet etmek için harika
 
 ### Ücretsiz oyun eşleştirme uygulamaları ve platformları var mı?
 
-Evet, ve sadece takım arkadaşı bulmak için ödeme yapmanız gerekmemeli. Birçok platform temel özellikleri içeren sağlam ücretsiz katmanlar sunar: oyuncu keşfi, profil tarama, sohbet ve seans planlaması. **Ücretsiz katmanlardan beklenecekler:** • Temel eşleştirme özellikleri (arama, filtreleme, bağlanma) • İstatistiklerle oyuncu profilleri • Temel mesajlaşma ve seans planlaması **Premium katmanlar genellikle şunları ekler:** • Sınırsız günlük eşleşme/kaydırma • Gelişmiş filtreler (çok spesifik kriterler) • Kozmetik yükseltmeler (rozetler, profil özelleştirme) **Kaçınılması gereken kırmızı bayraklar:** • Mesajlaşma veya kiminle eşleştiğinizi görme gibi temel özellikleri ücretli yapma • Eşleşmelerinizi görmek veya takım arkadaşlarınıza mesaj göndermek için ödeme yapmaya zorlama • Hiç ücretsiz katman yok (ürüne güveniyorlarsa, denemenize izin vermeliler) Zamanınız abonelik ücretlerinden daha değerlidir. Taahhütte bulunmadan önce test edebilmeniz için cömert ücretsiz katmanlara sahip platformlara odaklanın.
+Evet. Jynx ücretsiz kullanılır: hesabınız, eşleştirme, sohbet ve topluluklar hiçbir şeye mal olmaz; beğeniler, kaydırma, geri sarma ve sohbet isteklerinde günlük limitler vardır. İsteğe bağlı Jynx+ planları — Basic, Classic ve Elite — bu limitleri kaldırır ve daha fazlasını ekler; iki ek paket herhangi bir katmanla birleşir. Her avantajı yan yana görmek için [Jynx+ planları](/tr/feature/subscription-tiers.html) sayfasına bakın.
 
 Sonsuza kadar ücretsiz
 

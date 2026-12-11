@@ -3,7 +3,7 @@ title: "Jynx 다운로드 - 게임 소셜 플랫폼"
 description: "Jynx를 다운로드하세요 - 게이머와 연결하고, 팀원을 찾고, 커뮤니티에 참여하세요. iOS, Android, 웹에서 이용 가능."
 canonical: "https://jynx.app/ko/download.html"
 locale: "ko"
-dateModified: "2026-11-17"
+dateModified: "2026-12-11"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -19,7 +19,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Jynx는 게이머를 위한 차세대 컴패니언 앱입니다 — 게임, 랭크, 플레이 스타일이 맞는 팀원으로 매치해 주는 무료 LFG 앱. LFG 채널을 무한히 스크롤하는 대신 말이죠.
 
-브라질의 Google Play 평점 4.4 (118개 평가, 10K+회 설치) · App Store 신규 등록 · 2026년 12월 기준.
+브라질의 Google Play 평점 4.4 (120개 평가, 10K+회 설치) · App Store 신규 등록 · 2026년 12월 기준.
 
 ## iOS, Android, Windows 또는 웹에서 Jynx 만나기
 
@@ -31,9 +31,11 @@ Jynx는 세 개의 앱스토어와 브라우저에서 이용할 수 있습니다
 - Mac용 Jynx가 곧 나옵니다 Mac 앱은 Mac App Store용으로 개발 중입니다. 출시 소식을 받고 싶으신가요? 피드백 양식으로 알려 주세요. 개발 중 [출시 소식 받기](#feedback)
 - 웹에서 플레이 브라우저에서 Jynx 웹 앱을 열고 바로 매칭을 시작하세요 — 다운로드도 설치도 없습니다. 데스크톱과 모바일에서 작동합니다. [웹에서 플레이](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
-## 무료 LFG 앱 — 영원히 무료, 조건 없음
+## 무료 LFG 앱 — 무료로 이용하고, Jynx+는 선택
 
-Jynx는 무료 게임 친구 앱입니다: 계정, 매칭, 채팅, 커뮤니티가 모두 무료이며, 다음 듀오 앞에 유료 벽은 없습니다.
+Jynx는 무료 게임 친구 앱입니다: 계정, 매칭, 채팅, 커뮤니티는 비용이 들지 않습니다. 좋아요, 프로필 스크롤, 리와인드, 채팅 요청에는 일일 제한이 적용되며, 선택적인 Jynx+ 플랜이 더 많은 혜택을 더합니다.
+
+[Jynx+ 플랜 보기](/ko/feature/subscription-tiers.html)
 
 ## 다운로드 FAQ
 

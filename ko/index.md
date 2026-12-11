@@ -3,7 +3,7 @@ title: "게임 매칭 앱 | LFG 팀원 찾기"
 description: "Jynx의 스마트 매칭으로 완벽한 게임 팀원을 찾으세요. 실력, 플레이 스타일, 일정별로 매칭. 혼자 플레이하지 마세요."
 canonical: "https://jynx.app/ko/"
 locale: "ko"
-dateModified: "2026-11-19"
+dateModified: "2026-12-11"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -15,7 +15,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Mac 앱이 곧 나옵니다.
 
-브라질의 Google Play 평점 4.4 (118개 평가, 10K+회 설치) · App Store 신규 등록 · 2026년 12월 기준.
+브라질의 Google Play 평점 4.4 (120개 평가, 10K+회 설치) · App Store 신규 등록 · 2026년 12월 기준.
 
 ## 함께, 더 나은 게임
 
@@ -58,7 +58,7 @@ Jynx는 기존 LFG가 망가졌기 때문에 존재합니다 — 그래서 우�
 
 5점 만점에 4.4점
 
-4.4 브라질의 Google Play 평가 118개 2026년 12월 기준
+4.4 브라질의 Google Play 평가 120개 2026년 12월 기준
 
 [Google Play에서 모든 리뷰 보기](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 
@@ -136,7 +136,7 @@ Discord는 이미 있는 팀원과 소통하기에 좋습니다. 새 팀원을 �
 
 ### 무료 게임 매칭 앱과 플랫폼이 있나요?
 
-네, 그리고 팀원을 찾는 데 돈을 내야 할 이유는 없습니다. 많은 플랫폼이 핵심 기능을 담은 탄탄한 무료 플랜을 제공합니다: 플레이어 발견, 프로필 탐색, 채팅, 세션 예약. **무료 플랜에서 기대할 것:** • 핵심 매칭 기능 (검색, 필터, 연결) • 통계가 담긴 플레이어 프로필 • 기본 메시징과 세션 예약 **프리미엄 플랜이 보통 더하는 것:** • 무제한 일일 매치/스와이프 • 고급 필터 (매우 구체적인 기준) • 코스메틱 업그레이드 (배지, 프로필 꾸미기) **피해야 할 위험 신호:** • 메시징이나 매치 상대 확인 같은 기본 기능의 유료화 • 매치를 확인하거나 팀원에게 메시지를 보내려면 돈을 내라는 강요 • 무료 플랜이 아예 없음 (제품에 자신이 있다면 써보게 해줘야죠) 당신의 시간은 구독료보다 가치 있습니다. 연결하기 전에 테스트할 수 있도록 넉넉한 무료 플랜을 둔 플랫폼을 고르세요.
+네. Jynx는 무료로 이용할 수 있습니다: 계정, 매칭, 채팅, 커뮤니티는 비용이 들지 않으며, 좋아요, 프로필 스크롤, 리와인드, 채팅 요청에는 일일 제한이 적용됩니다. 선택적인 Jynx+ 플랜 — Basic, Classic, Elite—은 이러한 제한을 풀고 더 많은 혜택을 더하며, 두 가지 애드온은 어떤 티어와도 함께 사용할 수 있습니다. 모든 혜택을 한눈에 비교하려면 [Jynx+ 플랜](/ko/feature/subscription-tiers.html) 페이지를 확인하세요.
 
 영원 무료
 

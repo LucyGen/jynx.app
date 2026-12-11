@@ -3,7 +3,7 @@ title: "Aplikasi Matchmaking Gaming | Temukan Rekan LFG"
 description: "Temukan rekan tim gaming sempurna dengan matchmaking cerdas Jynx. Cocokkan berdasarkan skill, gaya bermain & jadwal. Berhenti bermain sendirian."
 canonical: "https://jynx.app/id/"
 locale: "id"
-dateModified: "2026-11-19"
+dateModified: "2026-12-11"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -15,7 +15,7 @@ MATCH. NGOBROL. MAIN. — ruang voice native tempat squad terbentuk.
 
 Aplikasi Mac sedang meluncur.
 
-Dinilai 4,4 di Google Play di Brasil (118 rating, 10K+ instalasi) · Baru di App Store · per Desember 2026.
+Dinilai 4,4 di Google Play di Brasil (120 rating, 10K+ instalasi) · Baru di App Store · per Desember 2026.
 
 ## Bermain Lebih Baik, Bersama
 
@@ -58,7 +58,7 @@ TIPE PEMAIN YANG KAMI MATCHKAN
 
 4,4 dari 5 bintang
 
-4,4 118 rating di Google Play di Brasil per Desember 2026
+4,4 120 rating di Google Play di Brasil per Desember 2026
 
 [Baca semua ulasan di Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 
@@ -136,7 +136,7 @@ Discord bagus untuk chatting dengan rekan tim yang SUDAH kamu punya. Untuk menem
 
 ### Apakah ada aplikasi dan platform matchmaking gaming gratis?
 
-Ya, dan kamu tidak seharusnya harus bayar hanya untuk menemukan rekan tim. Banyak platform menawarkan tier gratis yang kuat yang mencakup hal-hal penting: penemuan pemain, penjelajahan profil, chat, dan perencanaan sesi. **Yang diharapkan dari tier gratis:** • Fitur matchmaking inti (cari, filter, terhubung) • Profil pemain dengan statistik • Pesan dasar dan penjadwalan sesi **Yang biasanya ditambahkan tier premium:** • Match/swipe harian tak terbatas • Filter lanjutan (kriteria sangat spesifik) • Upgrade kosmetik (badge, kustomisasi profil) **Red flag yang harus dihindari:** • Memblokir fitur dasar seperti pesan atau melihat siapa yang match denganmu di balik paywall • Memaksa kamu bayar untuk melihat match-mu atau mengirim pesan ke rekan tim • Tidak ada tier gratis sama sekali (jika mereka percaya diri dengan produknya, mereka harus membiarkan kamu mencoba) Waktumu lebih berharga daripada biaya langganan. Fokus pada platform dengan tier gratis yang dermawan sehingga kamu bisa tes sebelum berkomitmen.
+Ya. Jynx gratis digunakan: akun, matchmaking, chat, dan komunitas Anda tidak berbayar, dengan batasan harian untuk like, scroll profil, rewind, dan permintaan chat. Paket Jynx+ opsional — Basic, Classic, dan Elite — mengangkat batasan tersebut dan menambahkan lebih banyak, serta dua add-on dapat ditumpuk dengan tingkat mana pun. Lihat [paket Jynx+](/id/feature/subscription-tiers.html) untuk setiap manfaat, berdampingan.
 
 Gratis selamanya
 

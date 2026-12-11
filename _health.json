@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "gitSha": "61ed95e4d9d3b3b568253d2edc043568f03bd6eb",
+  "gitSha": "00fea28c99d675a8dcdcdc015383d009fbddddae",
   "generatedFrom": [
     {
       "source": "games",
@@ -37,63 +37,71 @@
       }
     },
     "htmlPages": {
-      "main": 180,
+      "main": 189,
       "blog": 50,
       "games": 10,
       "glossary": 150,
       "localeDirs": {
-        "ar": 12,
-        "bn": 12,
-        "de": 12,
-        "es": 12,
-        "fr": 82,
-        "hi": 12,
-        "id": 13,
-        "it": 12,
-        "ko": 12,
-        "pl": 12,
-        "pt": 75,
-        "ru": 12,
-        "tr": 12,
-        "uk": 12,
-        "vi": 12
+        "ar": 13,
+        "bn": 13,
+        "de": 13,
+        "es": 20,
+        "fr": 83,
+        "hi": 13,
+        "id": 14,
+        "it": 13,
+        "ko": 13,
+        "pl": 13,
+        "pt": 90,
+        "ru": 13,
+        "tr": 13,
+        "uk": 13,
+        "vi": 13
       },
-      "total": 1561
+      "total": 1598
     },
     "sitemaps": {
       "blog-sitemap.xml": 18,
+      "bn/blog-sitemap.xml": 3,
+      "bn/sitemap.xml": 7,
       "communities-sitemap.xml": 1,
       "comparisons-sitemap.xml": 2,
       "de/blog-sitemap.xml": 3,
-      "de/sitemap.xml": 6,
+      "de/sitemap.xml": 7,
       "es/blog-sitemap.xml": 3,
-      "es/sitemap.xml": 6,
-      "fr/sitemap.xml": 79,
+      "es/sitemap.xml": 14,
+      "fr/sitemap.xml": 80,
       "games-sitemap.xml": 13,
       "glossary-sitemap.xml": 149,
+      "hi/blog-sitemap.xml": 3,
+      "hi/sitemap.xml": 7,
+      "id/blog-sitemap.xml": 4,
+      "id/sitemap.xml": 7,
       "it/blog-sitemap.xml": 3,
-      "it/sitemap.xml": 6,
+      "it/sitemap.xml": 7,
       "ko/blog-sitemap.xml": 3,
-      "ko/sitemap.xml": 6,
+      "ko/sitemap.xml": 7,
       "pl/blog-sitemap.xml": 3,
-      "pl/sitemap.xml": 6,
+      "pl/sitemap.xml": 7,
       "pt/blog-sitemap.xml": 7,
-      "pt/sitemap.xml": 57,
+      "pt/sitemap.xml": 72,
       "ru/blog-sitemap.xml": 3,
-      "ru/sitemap.xml": 6,
-      "sitemap-index.xml": 26,
-      "sitemap.xml": 9,
+      "ru/sitemap.xml": 7,
+      "sitemap-index.xml": 34,
+      "sitemap.xml": 10,
       "stats-sitemap.xml": 2,
       "tr/blog-sitemap.xml": 3,
-      "tr/sitemap.xml": 6,
+      "tr/sitemap.xml": 7,
       "uk/blog-sitemap.xml": 3,
-      "uk/sitemap.xml": 6
+      "uk/sitemap.xml": 7,
+      "vi/blog-sitemap.xml": 3,
+      "vi/sitemap.xml": 7
     }
   },
   "assets": {
     "images": 9233,
     "js": 24,
-    "css": 26
+    "css": 28
   },
-  "distBytes": 150602725
+  "distBytes": 152472773
 }

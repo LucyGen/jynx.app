@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-11",
   "fetch": {
     "status": "ok",
     "per_source": {
@@ -36,17 +36,17 @@
       "us": {
         "rating": 0,
         "count": 0,
-        "as_of": "2026-12-06"
+        "as_of": "2026-12-11"
       },
       "br": {
         "rating": 5,
         "count": 4,
-        "as_of": "2026-12-06"
+        "as_of": "2026-12-11"
       },
       "fr": {
         "rating": 4.59999,
         "count": 5,
-        "as_of": "2026-12-06"
+        "as_of": "2026-12-11"
       }
     }
   },
@@ -55,21 +55,21 @@
       "us": {
         "rating": null,
         "count": null,
-        "as_of": "2026-12-06"
+        "as_of": "2026-12-11"
       },
       "br": {
-        "rating": 4.409999847412109,
-        "count": 118,
-        "as_of": "2026-12-06"
+        "rating": 4.369999885559082,
+        "count": 120,
+        "as_of": "2026-12-11"
       },
       "fr": {
         "rating": null,
         "count": null,
-        "as_of": "2026-12-06"
+        "as_of": "2026-12-11"
       }
     },
     "downloads_display": "10K+",
-    "downloads_as_of": "2026-12-06",
+    "downloads_as_of": "2026-12-11",
     "reviews": [
       {
         "id": "5f7ec224-055b-4c41-8fd3-7f6a595fc9a9",

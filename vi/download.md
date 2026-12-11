@@ -3,7 +3,7 @@ title: "Tải Xuống Jynx | Game Trở Nên Xã Hội Trên Thiết Bị Của 
 description: "Tải Jynx - Kết nối với game thủ, tìm đồng đội, tham gia cộng đồng. Có trên iOS, Android và web."
 canonical: "https://jynx.app/vi/download.html"
 locale: "vi"
-dateModified: "2026-11-17"
+dateModified: "2026-12-11"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -19,7 +19,7 @@ Ghép đôi với đồng đội và duo tương thích cho các game của bạ
 
 Jynx là ứng dụng bạn đồng hành thế hệ mới cho game thủ — một ứng dụng LFG miễn phí ghép bạn với đồng đội tương thích theo game, rank và phong cách chơi, thay vì cuộn vô hạn các kênh LFG.
 
-Đạt 4,4 trên Google Play tại Brazil (118 lượt đánh giá, 10K+ lượt cài đặt) · Mới trên App Store · tính đến tháng 12 năm 2026.
+Đạt 4,4 trên Google Play tại Brazil (120 lượt đánh giá, 10K+ lượt cài đặt) · Mới trên App Store · tính đến tháng 12 năm 2026.
 
 ## Tải Jynx trên iOS, Android, Windows hay web
 
@@ -31,9 +31,11 @@ Jynx có trên cả ba cửa hàng ứng dụng và trong trình duyệt của b
 - Jynx cho Mac sắp ra mắt Ứng dụng Mac đang được phát triển cho Mac App Store. Muốn nhận tin khi nó ra mắt? Hãy nói với chúng tôi qua form phản hồi. Đang phát triển [Nhận thông báo](#feedback)
 - Chơi trên web Mở ứng dụng web Jynx trong trình duyệt và bắt đầu ghép đôi ngay — không tải xuống, không cài đặt. Hoạt động trên desktop và di động. [Chơi trên web](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
-## Ứng dụng LFG miễn phí — miễn phí mãi mãi, không có điều kiện kèm theo
+## Ứng dụng LFG miễn phí — miễn phí để sử dụng, Jynx+ tùy chọn
 
-Jynx là ứng dụng kết bạn gaming miễn phí: tài khoản, matchmaking, chat và cộng đồng của bạn không tốn gì, và không có bức tường trả phí nào giữa bạn và duo kế tiếp.
+Jynx là ứng dụng kết bạn gaming miễn phí: tài khoản, ghép cặp, chat và cộng đồng của bạn không tốn gì. Giới hạn hàng ngày áp dụng cho lượt thích, lượt lướt, lượt hoàn tác và yêu cầu trò chuyện, và các gói Jynx+ tùy chọn thêm nhiều hơn.
+
+[Xem các gói Jynx+](/vi/feature/subscription-tiers.html)
 
 ## FAQ TẢI ỨNG DỤNG
 

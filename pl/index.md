@@ -3,7 +3,7 @@ title: "Aplikacja Matchmaking Gaming | Znajdź Kolegów LFG"
 description: "Znajdź idealnych współgraczy dzięki inteligentnemu matchmakingowi Jynx. Dopasowanie po umiejętnościach, stylu gry i harmonogramie. Przestań grać solo."
 canonical: "https://jynx.app/pl/"
 locale: "pl"
-dateModified: "2026-11-19"
+dateModified: "2026-12-11"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -15,7 +15,7 @@ DOPASUJ. ROZMAWIAJ. GRAJ. — natywne pokoje głosowe tam, gdzie formuje się sq
 
 Aplikacja na Maca już wkrótce.
 
-Ocena 4,4 w Google Play w Brazylia (118 ocen, 10K+ instalacji) · Nowość w App Store · stan na grudzień 2026.
+Ocena 4,4 w Google Play w Brazylia (120 ocen, 10K+ instalacji) · Nowość w App Store · stan na grudzień 2026.
 
 ## Graj Lepiej, Razem
 
@@ -58,7 +58,7 @@ TYPY GRACZY KTÓRYCH DOPASOWUJEMY
 
 4,4 na 5 gwiazdek
 
-4,4 118 ocen w Google Play w Brazylia stan na grudzień 2026
+4,4 120 ocen w Google Play w Brazylia stan na grudzień 2026
 
 [Przeczytaj wszystkie opinie w Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 
@@ -136,7 +136,7 @@ Discord jest świetny do czatowania ze współgraczami, których JUŻ masz. Do z
 
 ### Czy istnieją darmowe aplikacje i platformy matchmaking gaming?
 
-Tak, i nie powinieneś płacić tylko po to, żeby znaleźć współgraczy. Wiele platform oferuje solidne darmowe plany z podstawami: odkrywaniem graczy, przeglądaniem profili, czatem i planowaniem sesji. **Czego oczekiwać od darmowych planów:** • Podstawowe funkcje matchmakingu (wyszukiwanie, filtrowanie, łączenie) • Profile graczy ze statystykami • Podstawowe wiadomości i planowanie sesji **Co zwykle dodają plany premium:** • Nieograniczone dzienne dopasowania/swipe'y • Zaawansowane filtry (bardzo szczegółowe kryteria) • Ulepszenia kosmetyczne (odznaki, personalizacja profilu) **Czerwone flagi, których unikaj:** • Stawiania paywalla na podstawowe funkcje, jak wiadomości czy podgląd, kto cię dopasował • Zmuszania do płacenia, żeby zobaczyć swoje dopasowania albo napisać do współgraczy • Braku darmowego planu w ogóle (jeśli wierzą w swój produkt, niech pozwolą go przetestować) Twój czas jest cenniejszy niż opłaty za subskrypcję. Skup się na platformach z hojnymi darmowymi planami, żeby przetestować przed decyzją.
+Tak. Jynx jest darmowy w użyciu: konto, matchmaking, czat i społeczności nic nie kosztują, przy dziennych limitach polubień, przewijania, cofnięć i próśb o czat. Opcjonalne plany Jynx+ — Basic, Classic i Elite — podnoszą te limity i dodają więcej, a dwa dodatki łączą się z każdym poziomem. Zobacz [plany Jynx+](/pl/feature/subscription-tiers.html) i porównaj wszystkie korzyści obok siebie.
 
 Zawsze za darmo
 

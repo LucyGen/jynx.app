@@ -3,7 +3,7 @@ title: "Jynx Download करें - Gaming Social Platform"
 description: "Jynx Download करें - Gamers के साथ connect करें, teammates खोजें, communities में शामिल हों। iOS, Android और वेब पर उपलब्ध।"
 canonical: "https://jynx.app/hi/download.html"
 locale: "hi"
-dateModified: "2026-11-17"
+dateModified: "2026-12-11"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -19,7 +19,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Jynx गेमर्स के लिए नेक्स्ट-जेन कंपेनियन ऐप है — एक फ्री LFG ऐप जो आपको गेम, रैंक और प्लेस्टाइल के हिसाब से कॉम्पैटिबल टीममेट्स से मैच कराता है, बेकार के LFG चैनल स्क्रॉलिंग की जगह।
 
-ब्राज़ील में Google Play पर 4.4 रेटिंग (118 रेटिंग्स, 10K+ इंस्टॉल) · App Store पर नया · दिसंबर 2026 तक।
+ब्राज़ील में Google Play पर 4.4 रेटिंग (120 रेटिंग्स, 10K+ इंस्टॉल) · App Store पर नया · दिसंबर 2026 तक।
 
 ## iOS, Android, Windows या वेब पर Jynx पाएं
 
@@ -31,9 +31,11 @@ Jynx तीनों ऐप स्टोर्स और आपके ब्र�
 - Mac के लिए Jynx आ रहा है Mac ऐप Mac App Store के लिए डेवलपमेंट में है। जब लॉन्च हो तो खबर पाना चाहते हो? फीडबैक फॉर्म पर बता दो। डेवलपमेंट में [नोटिफिकेशन पाएं](#feedback)
 - वेब पर खेलो अपने ब्राउज़र में Jynx वेब ऐप खोलो और झट मैचिंग शुरू करो — न डाउनलोड, न इंस्टॉल। डेस्कटॉप और मोबाइल दोनों पर चलता है। [वेब पर खेलो](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
-## फ्री LFG ऐप — हमेशा फ्री, कोई लुक्का चिक्का नहीं
+## एक फ्री LFG ऐप — यूज़ करना फ्री, Jynx+ ऑप्शनल
 
-Jynx एक फ्री गेमिंग फ्रेंड्स ऐप है: आपका अकाउंट, मैचमेकिंग, चैट और कम्युनिटीज़ सब मुफ्त, और आपके अगले डुओ तक कोई पेवॉल नहीं।
+Jynx एक फ्री गेमिंग फ्रेंड्स ऐप है: आपका अकाउंट, मैचमेकिंग, चैट और कम्युनिटीज़ पर कोई खर्च नहीं। लाइक्स, स्क्रॉल्स, रीवाइंड्स और चैट रिक्वेस्ट पर रोज़ाना लिमिट लागू है, और ऑप्शनल Jynx+ प्लान्स और भी जोड़ते हैं।
+
+[Jynx+ प्लान्स देखें](/hi/feature/subscription-tiers.html)
 
 ## डाउनलोड FAQ
 

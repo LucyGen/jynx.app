@@ -793,9 +793,9 @@
         "client_label": "Sisi klien:",
         "client": "10 pesan per menit (sliding window)",
         "burst_label": "Perlindungan burst sisi server:",
-        "burst": "1 pesan per detik",
+        "burst": "hingga 5 pesan berturut-turut, lalu 1 setiap 200 ms",
         "daily_label": "Batas harian sisi server:",
-        "daily": "500 pesan per hari (reset pada tengah malam UTC)",
+        "daily": "2.000 pesan di komunitas dan 5.000 di chat pribadi (reset pada tengah malam UTC)",
         "warning": "Mencoba membypass batasan ini dapat mengakibatkan penangguhan akun."
       },
       "moderation": {
@@ -915,31 +915,6 @@
     },
     "section6": {
       "title": "6. Komunitas & Fitur Gaming",
-      "community": {
-        "title": "6.1. Pembuatan & Manajemen Komunitas",
-        "intro": "Pengguna dapat membuat dan bergabung dengan komunitas untuk gaming dan interaksi sosial.",
-        "freemium_title": "Batasan Freemium:",
-        "free_label": "Pengguna Gratis:",
-        "free": {
-          "li1": "Buat: Maksimal 1 komunitas",
-          "li2": "Bergabung: Maksimal hingga 5 komunitas",
-          "li3": "Batas Anggota Komunitas: Komunitas tunduk pada batas anggota berdasarkan level boost mereka"
-        },
-        "premium_label": "Pengguna Premium (Jynx+):",
-        "premium": {
-          "li1": "Buat: Komunitas tak terbatas",
-          "li2": "Bergabung: Komunitas tak terbatas",
-          "li3": "Manfaat Eksklusif: 2 boost komunitas gratis per bulan untuk mendukung komunitas favorit Anda"
-        },
-        "boost_title": "Sistem Boost Komunitas:",
-        "boost_intro": "Komunitas dapat meningkatkan kapasitas anggota mereka dan membuka fitur tambahan melalui boost komunitas:",
-        "boost": {
-          "level0": "Level 0 (Dasar): Hingga 30 anggota",
-          "level1": "Level 1 (5 boost): Hingga 100 anggota + Wallpaper komunitas custom",
-          "level2": "Level 2 (15 boost): Hingga 250 anggota + Pembuatan role custom",
-          "level3": "Level 3 (30 boost): Hingga 500 anggota + Fitur komunitas lanjutan"
-        }
-      },
       "automatch": {
         "title": "6.2. Sistem Auto-Match",
         "intro": "Jynx menggunakan sistem auto-match cerdas untuk menghubungkan pemain berdasarkan:",
@@ -1033,25 +1008,6 @@
     },
     "section8": {
       "title": "8. Layanan Premium & Pembayaran",
-      "freemium": {
-        "title": "8.1. Model Freemium",
-        "intro": "Jynx beroperasi pada model freemium di mana semua fitur inti dapat diakses secara gratis, dengan peningkatan premium opsional.",
-        "free_title": "Batasan Tier Gratis:",
-        "free": {
-          "li1": "Match Queue: 20 like per hari, 200 tampilan profil per hari",
-          "li2": "Chat Request: 3 permintaan per hari dari match queue, 5 permintaan per hari secara global",
-          "li3": "Komunitas: Buat 1 komunitas, bergabung hingga 5 komunitas",
-          "li4": "Kosmetik: Akses ke item kosmetik tier gratis (badge, border avatar)"
-        },
-        "premium": {
-          "li1": "Komunitas Tak Terbatas: Buat dan bergabung dengan komunitas tak terbatas",
-          "li2": "Boost Komunitas: 2 boost komunitas gratis per bulan untuk mendukung komunitas favorit Anda",
-          "li3": "Matching Tak Terbatas: Tidak ada batasan harian untuk like, tampilan profil, atau permintaan chat",
-          "li4": "Dukungan Prioritas: Waktu respons lebih cepat untuk pertanyaan dukungan",
-          "li5": "Badge Premium: Tampilkan badge premium khusus di profil Anda",
-          "li6": "Kosmetik Eksklusif: Akses ke item kosmetik tier premium"
-        }
-      },
       "cosmetics": {
         "title": "8.2. Kosmetik & Item Virtual",
         "intro": "Jynx akan menawarkan item kosmetik opsional untuk mempersonalisasi profil Anda, termasuk badge, border avatar, dan border hero.",
@@ -1428,7 +1384,8 @@
       "blog": "Blog",
       "games": "Game",
       "glossary": "Glosarium",
-      "search": "Cari"
+      "search": "Cari",
+      "tiers": "Paket Jynx+"
     },
     "support": {
       "title": "Dukungan",
@@ -1502,7 +1459,7 @@
     },
     "q5": {
       "question": "Apakah ada aplikasi dan platform matchmaking gaming gratis?",
-      "answer": "Ya, dan kamu tidak seharusnya harus bayar hanya untuk menemukan rekan tim. Banyak platform menawarkan tier gratis yang kuat yang mencakup hal-hal penting: penemuan pemain, penjelajahan profil, chat, dan perencanaan sesi.<br><br><strong>Yang diharapkan dari tier gratis:</strong><br>• Fitur matchmaking inti (cari, filter, terhubung)<br>• Profil pemain dengan statistik<br>• Pesan dasar dan penjadwalan sesi<br><br><strong>Yang biasanya ditambahkan tier premium:</strong><br>• Match/swipe harian tak terbatas<br>• Filter lanjutan (kriteria sangat spesifik)<br>• Upgrade kosmetik (badge, kustomisasi profil)<br><br><strong>Red flag yang harus dihindari:</strong><br>• Memblokir fitur dasar seperti pesan atau melihat siapa yang match denganmu di balik paywall<br>• Memaksa kamu bayar untuk melihat match-mu atau mengirim pesan ke rekan tim<br>• Tidak ada tier gratis sama sekali (jika mereka percaya diri dengan produknya, mereka harus membiarkan kamu mencoba)<br><br>Waktumu lebih berharga daripada biaya langganan. Fokus pada platform dengan tier gratis yang dermawan sehingga kamu bisa tes sebelum berkomitmen."
+      "answer": "Ya. Jynx gratis digunakan: akun, matchmaking, chat, dan komunitas Anda tidak berbayar, dengan batasan harian untuk like, scroll profil, rewind, dan permintaan chat.<br><br>Paket Jynx+ opsional — Basic, Classic, dan Elite — mengangkat batasan tersebut dan menambahkan lebih banyak, serta dua add-on dapat ditumpuk dengan tingkat mana pun.<br><br>Lihat <a href=\"/feature/subscription-tiers.html\">paket Jynx+</a> untuk setiap manfaat, berdampingan."
     }
   },
   "how_it_works": {
@@ -1655,8 +1612,9 @@
       }
     },
     "free": {
-      "title": "Aplikasi LFG gratis — gratis selamanya, tanpa syarat tersembunyi",
-      "description": "Jynx adalah aplikasi teman gaming gratis: akun, matchmaking, chat, dan komunitas Anda gratis, dan tidak ada paywall antara Anda dan duo berikutnya."
+      "title": "Aplikasi LFG gratis — gratis dipakai, Jynx+ opsional",
+      "description": "Jynx adalah aplikasi teman gaming gratis: akun, matchmaking, chat, dan komunitas Anda tidak berbayar. Batasan harian berlaku untuk like, scroll profil, rewind, dan permintaan chat, dan paket Jynx+ opsional menambahkan lebih banyak.",
+      "tiers_link": "Lihat paket Jynx+"
     },
     "faq": {
       "cta_heading": "FAQ UNDUH",
@@ -2155,5 +2113,118 @@
     "accept_aria": "Ubah bahasa situs ke {{localeName}}",
     "dismiss": "Tidak, terima kasih",
     "dismiss_aria": "Tutup saran bahasa"
+  },
+  "tiers": {
+    "meta": {
+      "title": "Apakah Aplikasi Jynx Gratis? Paket Langganan Aplikasi Jynx | Jynx",
+      "description": "Apakah aplikasi Jynx gratis? Ya — Jynx gratis digunakan, dengan paket Jynx+ opsional. Bandingkan tingkat langganan Jynx, isi setiap paket, dan Founder Packs.",
+      "og_title": "Apakah Aplikasi Jynx Gratis? Paket Jynx+ dan Yang Ditambahkan Setiap Tingkat",
+      "og_description": "Apakah aplikasi Jynx gratis? Ya — Jynx gratis digunakan, dengan paket Jynx+ opsional. Bandingkan tingkat langganan Jynx, isi setiap paket, dan Founder Packs.",
+      "og_image_alt": "Penjelasan paket Jynx+",
+      "twitter_title": "Apakah Aplikasi Jynx Gratis? Paket Jynx+ dan Yang Ditambahkan Setiap Tingkat",
+      "twitter_description": "Apakah aplikasi Jynx gratis? Ya — Jynx gratis digunakan, dengan paket Jynx+ opsional. Bandingkan tingkat langganan aplikasi Jynx dan isi setiap paket.",
+      "twitter_image_alt": "Penjelasan paket Jynx+"
+    },
+    "breadcrumb": {
+      "current": "Paket Jynx+"
+    },
+    "hero": {
+      "title": "Apakah aplikasi Jynx gratis? Paket Jynx+ dan yang ditambahkan setiap tingkat",
+      "lede": "Ya — aplikasi Jynx gratis digunakan: akun, matchmaking, chat, dan komunitas Anda tidak berbayar, dengan batasan harian untuk like, scroll profil, rewind, dan permintaan chat, dan paket Jynx+ opsional menambahkan lebih banyak lagi di atasnya.",
+      "cta": "Unduh Jynx"
+    },
+    "glance": {
+      "title": "Paket-paket dalam sekilas pandang",
+      "sub": "Empat paket, satu tangga — dari tingkat gratis hingga Jynx+ Elite.",
+      "free": "Akun, matchmaking, chat, dan komunitas tanpa biaya, dengan batasan harian untuk like, scroll profil, rewind, dan permintaan chat.",
+      "basic": "Like, scroll profil, permintaan chat, dan rewind tanpa batas, daftar lengkap like yang diterima, serta latar belakang kartu kustom.",
+      "classic": "Semua yang ada di Jynx+ Basic, plus like prioritas dan boost profil.",
+      "elite": "Semua yang ada di Jynx+ Classic, plus tanda pesan telah dibaca, lihat siapa yang melihat profil Anda, grid like, mode incognito, pesan lebih panjang, dan lebih banyak reforge avatar per hari.",
+      "cta": "Bandingkan setiap manfaat"
+    },
+    "table": {
+      "title": "Setiap manfaat, berdampingan",
+      "sub": "Tanda menunjukkan apa yang termasuk dalam setiap paket saat ini.",
+      "caption": "Perbandingan manfaat di seluruh paket Gratis, Jynx+ Basic, Jynx+ Classic, dan Jynx+ Elite",
+      "perk": "Manfaat",
+      "note": "Fitur bisa berubah: aplikasi selalu menampilkan apa yang aktif di akun Anda."
+    },
+    "addons": {
+      "title": "Add-on",
+      "sub": "Dua add-on opsional dapat ditumpuk dengan tingkat Jynx+ mana pun.",
+      "cosmetics": "Sewa semua border dan badge selama berlangganan, dapatkan lebih banyak reforge avatar per hari, dan atur latar belakang kartu kustom.",
+      "creator": "Kirim pesan lebih panjang, tampilkan nama pengguna beranimasi dan badge Creator, serta atur latar belakang kartu kustom."
+    },
+    "founder": {
+      "eyebrow": "Paket sekali beli",
+      "name": "Founder Pack",
+      "intro": "Pembelian sekali, bukan langganan.",
+      "entry": "Tingkat dasar menambahkan set kosmetik dan badge Founder.",
+      "elite": "Tingkat 1 bulan menambahkan 1 bulan Jynx+ Elite.",
+      "classic": "Tingkat 6 dan 12 bulan menambahkan 6 atau 12 bulan Jynx+ Classic."
+    },
+    "faq": {
+      "heading": "FAQ Jynx+",
+      "sub": "Jawaban singkatnya",
+      "ask": "Masih ada pertanyaan?",
+      "button": "Tanya kami",
+      "q1": {
+        "q": "Apakah Jynx gratis?",
+        "a": "Ya. Akun, matchmaking, chat, dan komunitas Anda gratis. Akun gratis memiliki batasan harian untuk like, scroll profil, rewind, dan permintaan chat, dan batas harian global anti-spam untuk permintaan chat berlaku untuk setiap akun. Paket Jynx+ opsional menambahkan lebih banyak lagi di atasnya."
+      },
+      "q2": {
+        "q": "Apa itu Jynx+?",
+        "a": "Jynx+ adalah lapisan berbayar opsional di atas aplikasi gratis. Ini adalah tangga tingkat — Jynx+ Basic, Jynx+ Classic, dan Jynx+ Elite — plus dua add-on, Jynx+ Cosmetics dan Jynx+ Creator. Langganan ditagih mingguan, bulanan, atau tahunan melalui App Store dan Google Play."
+      },
+      "q3": {
+        "q": "Apa perbedaan antara Basic, Classic, dan Elite?",
+        "a": "Jynx+ Basic membuka like, scroll profil, permintaan chat, dan rewind tanpa batas, daftar lengkap like yang diterima, serta latar belakang kartu kustom. Jynx+ Classic adalah semua yang ada di Basic plus like prioritas dan boost profil. Jynx+ Elite adalah semua yang ada di Classic plus tanda pesan telah dibaca, lihat siapa yang melihat profil Anda, grid like, mode incognito, pesan lebih panjang, dan lebih banyak reforge avatar per hari."
+      },
+      "q4": {
+        "q": "Apakah add-on dapat ditumpuk dengan tingkat Jynx+?",
+        "a": "Ya. Jynx+ Cosmetics dan Jynx+ Creator dapat ditumpuk dengan tingkat Jynx+ mana pun. Cosmetics menambahkan penyewaan semua border dan badge, lebih banyak reforge avatar per hari, dan latar belakang kartu kustom; Creator menambahkan pesan lebih panjang, nama pengguna beranimasi dan badge Creator, serta latar belakang kartu kustom."
+      },
+      "q5": {
+        "q": "Bagaimana cara membatalkan langganan?",
+        "a": "Buka pengaturan langganan di toko tempat Anda berlangganan — App Store atau Google Play — dan batalkan di sana. Paket Anda tetap aktif sampai akhir periode berbayar."
+      },
+      "q6": {
+        "q": "Apa itu Founder Pack?",
+        "a": "Pembelian sekali, bukan langganan. Tingkat dasar menambahkan set kosmetik dan badge Founder, tingkat 1 bulan menambahkan 1 bulan Jynx+ Elite, dan tingkat 6 dan 12 bulan menambahkan 6 atau 12 bulan Jynx+ Classic."
+      }
+    },
+    "cta": {
+      "heading": "Pilih paket Anda di aplikasi",
+      "text": "Unduh aplikasi Jynx dan kelola paket, manfaat, dan JynXP Anda dari akun Anda."
+    },
+    "plan": {
+      "free": { "name": "Gratis" },
+      "basic": { "name": "Jynx+ Basic" },
+      "classic": { "name": "Jynx+ Classic" },
+      "elite": { "name": "Jynx+ Elite" },
+      "cosmetics": { "name": "Jynx+ Cosmetics" },
+      "creator": { "name": "Jynx+ Creator" }
+    },
+    "state": {
+      "included": "Termasuk",
+      "locked": "Tidak termasuk",
+      "daily-limit": "Batasan harian"
+    },
+    "perk": {
+      "unlimited_engagement": "Like, scroll profil, permintaan chat, dan rewind tanpa batas",
+      "likes_received_list": "Daftar lengkap like yang diterima",
+      "priority_likes": "Like prioritas",
+      "profile_boost": "Boost profil",
+      "read_receipts": "Tanda pesan telah dibaca",
+      "view_feed": "Lihat siapa yang melihat profil Anda",
+      "likes_grid": "Grid like",
+      "incognito": "Mode incognito",
+      "longer_messages": "Pesan lebih panjang",
+      "avatar_reforges": "Lebih banyak reforge avatar per hari",
+      "cosmetics_rental": "Sewa semua border dan badge",
+      "creator_mark": "Nama pengguna beranimasi dan badge Creator",
+      "custom_card_background": "Latar belakang kartu kustom",
+      "jynxp_stipend": "JynXP dikreditkan pada setiap periode berbayar"
+    }
   }
 }
