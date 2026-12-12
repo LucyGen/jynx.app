@@ -1253,8 +1253,7 @@
     "app_store_small": "Tải về",
     "app_store_large": "App Store",
     "play_store_small": "TẢI VỀ",
-    "play_store_large": "Google Play",
-    "macos_note": "Jynx cho Mac đã có trên Mac App Store"
+    "play_store_large": "Google Play"
   },
   "proof": {
     "summary": "Đạt {play_rating} trên Google Play tại {market} ({play_count} lượt đánh giá, {downloads} lượt cài đặt) · Mới trên App Store · tính đến {as_of_month_year}.",
@@ -1461,8 +1460,7 @@
       "h1_line1": "Tải Jynx",
       "h1_line2": "Ứng dụng LFG Miễn phí cho Đồng đội Gaming",
       "tagline": "Ghép đôi với đồng đội và duo tương thích cho các game của bạn — miễn phí trên iOS, Android, Windows, Mac và web.",
-      "web_cta": "Hoặc chơi ngay trên web",
-      "mac_cta": "Tải Jynx cho Mac trên Mac App Store"
+      "web_cta": "Hoặc chơi ngay trên web"
     },
     "features": {
       "title": "Những Gì Sẽ Có Trên Di Động",

@@ -1253,8 +1253,7 @@
     "app_store_small": "ডাউনলোড করুন",
     "app_store_large": "Apple iOS",
     "play_store_small": "পান",
-    "play_store_large": "Android",
-    "macos_note": "Mac-এর জন্য Jynx এখন Mac App Store-এ"
+    "play_store_large": "Android"
   },
   "proof": {
     "summary": "{market}-এ Google Play-তে রেটিং {play_rating} ({play_count} রেটিং, {downloads} ইনস্টল) · App Store-এ নতুন · {as_of_month_year} অনুযায়ী।",
@@ -1461,8 +1460,7 @@
       "h1_line1": "Jynx ডাউনলোড করুন",
       "h1_line2": "গেমিং সতীর্থদের জন্য ফ্রি LFG অ্যাপ",
       "tagline": "আপনার গেমের জন্য মানানসই সতীর্থ ও ডুওদের সাথে ম্যাচ করুন — iOS, Android, Windows, Mac ও ওয়েবে ফ্রি।",
-      "web_cta": "অথবা ওয়েবেই তাৎক্ষণিক খেলুন",
-      "mac_cta": "Mac App Store-এ Mac-এর জন্য Jynx নিন"
+      "web_cta": "অথবা ওয়েবেই তাৎক্ষণিক খেলুন"
     },
     "features": {
       "title": "মোবাইলে কী আসছে",

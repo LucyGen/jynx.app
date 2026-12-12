@@ -1253,8 +1253,7 @@
     "app_store_small": "Завантажити в",
     "app_store_large": "Apple iOS",
     "play_store_small": "Завантажити в",
-    "play_store_large": "Android",
-    "macos_note": "Jynx для Mac — тепер у Mac App Store"
+    "play_store_large": "Android"
   },
   "proof": {
     "summary": "Оцінка {play_rating} у Google Play в {market} ({play_count} оцінок, {downloads} встановлень) · Новинка в App Store · станом на {as_of_month_year}.",
@@ -1461,8 +1460,7 @@
       "h1_line1": "Завантажити Jynx",
       "h1_line2": "Безкоштовний LFG-Додаток для Ігрових Тіммейтів",
       "tagline": "Матчте з сумісними тіммейтами та дуо для ваших ігор — безкоштовно на iOS, Android, Windows, Mac та вебі.",
-      "web_cta": "Або грайте миттєво у вебі",
-      "mac_cta": "Отримайте Jynx для Mac у Mac App Store"
+      "web_cta": "Або грайте миттєво у вебі"
     },
     "store": {
       "app_store": {

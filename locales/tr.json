@@ -1253,8 +1253,7 @@
     "app_store_small": "İndir",
     "app_store_large": "App Store",
     "play_store_small": "İNDİR",
-    "play_store_large": "Google Play",
-    "macos_note": "Mac için Jynx Mac App Store'da"
+    "play_store_large": "Google Play"
   },
   "proof": {
     "summary": "{market} pazarında Google Play'de {play_rating} puan ({play_count} değerlendirme, {downloads} yükleme) · App Store'da yeni · {as_of_month_year} itibarıyla.",
@@ -1461,8 +1460,7 @@
       "h1_line1": "Jynx'i İndirin",
       "h1_line2": "Oyun Takım Arkadaşları için Ücretsiz LFG Uygulaması",
       "tagline": "Oyunlarınız için uyumlu takım arkadaşlarıyla ve duo'larla eşleşin — iOS, Android, Windows, Mac ve web'de ücretsiz.",
-      "web_cta": "Ya da anında web'de oynayın",
-      "mac_cta": "Mac için Jynx'i Mac App Store'dan edinin"
+      "web_cta": "Ya da anında web'de oynayın"
     },
     "store": {
       "app_store": {

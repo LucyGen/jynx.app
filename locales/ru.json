@@ -1253,8 +1253,7 @@
     "app_store_small": "Загрузить для",
     "app_store_large": "Apple iOS",
     "play_store_small": "Загрузить для",
-    "play_store_large": "Android",
-    "macos_note": "Jynx для Mac доступен в Mac App Store."
+    "play_store_large": "Android"
   },
   "proof": {
     "summary": "Оценка {play_rating} в Google Play в {market} ({play_count} оценок, {downloads} установок) · Новинка в App Store · по состоянию на {as_of_month_year}.",
@@ -1503,8 +1502,7 @@
       "h1_line1": "Скачать Jynx",
       "h1_line2": "Бесплатное LFG-приложение для поиска игровых тиммейтов",
       "tagline": "Матчтесь с совместимыми тиммейтами и дуо для ваших игр — бесплатно на iOS, Android, Windows, Mac и в вебе.",
-      "web_cta": "Или играйте сразу в вебе",
-      "mac_cta": "Скачайте Jynx для Mac в Mac App Store"
+      "web_cta": "Или играйте сразу в вебе"
     },
     "store": {
       "app_store": {

@@ -1253,8 +1253,7 @@
     "app_store_small": "Unduh untuk",
     "app_store_large": "Apple iOS",
     "play_store_small": "Unduh untuk",
-    "play_store_large": "Android",
-    "macos_note": "Jynx untuk Mac tersedia di Mac App Store."
+    "play_store_large": "Android"
   },
   "proof": {
     "summary": "Dinilai {play_rating} di Google Play di {market} ({play_count} rating, {downloads} instalasi) · Baru di App Store · per {as_of_month_year}.",
@@ -1521,8 +1520,7 @@
       "h1_line1": "Unduh Jynx",
       "h1_line2": "Aplikasi LFG Gratis untuk Rekan Tim Gaming",
       "tagline": "Match dengan rekan tim dan duo yang kompatibel untuk game Anda — gratis di iOS, Android, Windows, Mac, dan web.",
-      "web_cta": "Atau main langsung di web",
-      "mac_cta": "Dapatkan Jynx untuk Mac di Mac App Store"
+      "web_cta": "Atau main langsung di web"
     },
     "store": {
       "app_store": {

@@ -1253,8 +1253,7 @@
     "app_store_small": "Baixar na",
     "app_store_large": "App Store",
     "play_store_small": "BAIXE NO",
-    "play_store_large": "Google Play",
-    "macos_note": "O Jynx para Mac está na Mac App Store."
+    "play_store_large": "Google Play"
   },
   "proof": {
     "summary": "Nota {play_rating} no Google Play no {market} ({play_count} avaliações, {downloads} instalações) · Novo na App Store · atualizado em {as_of_month_year}.",
@@ -1521,8 +1520,7 @@
       "h1_line1": "Baixe o Jynx",
       "h1_line2": "O app de LFG grátis para achar teammates",
       "tagline": "Encontre teammates e duos compatíveis para os seus jogos — grátis no iOS, Android, Windows, Mac e na web.",
-      "web_cta": "Ou jogue direto na web",
-      "mac_cta": "Baixe o Jynx para Mac na Mac App Store"
+      "web_cta": "Ou jogue direto na web"
     },
     "store": {
       "app_store": {

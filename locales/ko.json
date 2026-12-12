@@ -1253,8 +1253,7 @@
     "app_store_small": "다운로드:",
     "app_store_large": "iOS",
     "play_store_small": "받기:",
-    "play_store_large": "Android",
-    "macos_note": "Mac App Store에서 Mac용 Jynx 만나기"
+    "play_store_large": "Android"
   },
   "proof": {
     "summary": "{market}의 Google Play 평점 {play_rating} ({play_count}개 평가, {downloads}회 설치) · App Store 신규 등록 · {as_of_month_year} 기준.",
@@ -1454,8 +1453,7 @@
       "h1_line1": "Jynx 다운로드",
       "h1_line2": "게임 팀원을 위한 무료 LFG 앱",
       "tagline": "하는 게임에 맞는 팀원과 듀오를 매치하세요 — iOS, Android, Windows, Mac, 웹에서 무료.",
-      "web_cta": "또는 웹에서 바로 플레이",
-      "mac_cta": "Mac App Store에서 Mac용 Jynx 받기"
+      "web_cta": "또는 웹에서 바로 플레이"
     },
     "features": {
       "title": "모바일에 올라올 기능들",

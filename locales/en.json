@@ -1253,8 +1253,7 @@
     "app_store_small": "Download For",
     "app_store_large": "Apple iOS",
     "play_store_small": "Download For",
-    "play_store_large": "Android",
-    "macos_note": "Jynx for Mac is on the Mac App Store"
+    "play_store_large": "Android"
   },
   "proof": {
     "summary": "Rated {play_rating} on Google Play in {market} ({play_count} ratings, {downloads} installs) · New on the App Store · as of {as_of_month_year}.",
@@ -1521,8 +1520,7 @@
       "h1_line1": "Download Jynx",
       "h1_line2": "The Free LFG App for Gaming Teammates",
       "tagline": "Match with compatible teammates and duos for your games — free on iOS, Android, Windows, Mac, and the web.",
-      "web_cta": "Or play instantly on the web",
-      "mac_cta": "Get Jynx for Mac on the Mac App Store"
+      "web_cta": "Or play instantly on the web"
     },
     "intro": {
       "title": "The companion app for gamers",

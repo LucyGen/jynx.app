@@ -1253,8 +1253,7 @@
     "app_store_small": "تنزيل من",
     "app_store_large": "آبل iOS",
     "play_store_small": "احصل عليه من",
-    "play_store_large": "أندرويد",
-    "macos_note": "Jynx لـ Mac متاح على Mac App Store."
+    "play_store_large": "أندرويد"
   },
   "proof": {
     "summary": "مقيّم {play_rating} على Google Play في {market} ({play_count} تقييمًا، {downloads} تثبيتًا) · جديد على App Store · حتى {as_of_month_year}.",
@@ -1461,8 +1460,7 @@
       "h1_line1": "نزّل Jynx",
       "h1_line2": "تطبيق LFG المجاني لإيجاد رفاق اللعب",
       "tagline": "طابق مع رفاق لعب وأفراد ديو متوافقين لألعابك — مجانًا على iOS وAndroid وWindows وMac والويب.",
-      "web_cta": "أو العب فورًا على الويب",
-      "mac_cta": "احصل على Jynx لـ Mac من Mac App Store"
+      "web_cta": "أو العب فورًا على الويب"
     },
     "store": {
       "app_store": {

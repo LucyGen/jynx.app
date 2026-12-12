@@ -13,6 +13,8 @@ Conseils d'experts pour trouver des coéquipiers, construire des communautés et
 
 ## Tous les guides
 
+[![](../assets/images/blog/fr-cards/rangs-r6-1200.webp)Classé et rangs Publié le 22 novembre 2026 · Mis à jour le 12 décembre 2026Rangs Rainbow Six Siege : la liste complète, du Cuivre au ChampionLes 8 rangs Rainbow Six Siege du Cuivre au Champion, leurs 5 divisions, le fonctionnement des points de rang (RP) et les règles de groupe en classé. Équipe Jynx4 min de lecture](/fr/blog/guides-ranked/rangs-r6/)
+
 [![](../assets/images/blog/fr-cards/serveurs-discord-overwatch-2-1200.webp)Discord Publié le 7 décembre 2026Serveur Discord Overwatch FR : trouver des coéquipiers fiablesServeur Discord Overwatch 2 FR : La Cavalerie, annuaires, rang par rôle, files souris ou manette, annonce LFG et scrims pour trouver des coéquipiers fiables. Équipe Jynx6 min de lecture](/fr/blog/discord/serveurs-discord-overwatch-2/)
 
 [![](../assets/images/blog/fr-cards/serveurs-discord-trouver-des-joueurs-1200.webp)Discord Publié le 22 novembre 2026 · Mis à jour le 7 décembre 2026Les meilleurs serveurs Discord pour trouver des joueurs (et comment les choisir)Quel serveur Discord choisir pour trouver des joueurs ? Annuaires utiles, critères pour trier, annonce LFG efficace et limites de Discord (novembre 2026). Équipe Jynx6 min de lecture](/fr/blog/discord/serveurs-discord-trouver-des-joueurs/)
@@ -48,8 +50,6 @@ Conseils d'experts pour trouver des coéquipiers, construire des communautés et
 [![](../assets/images/blog/fr-cards/rangs-cs2-1200.webp)Classé et rangs Publié le 22 novembre 2026Rangs CS2 : Premier, grades compétitifs et paliers de CS RatingRangs CS2 expliqués : CS Rating du mode Premier et ses couleurs, 18 grades compétitifs par map, Faceit et ESEA en bref, et comment trouver des coéquipiers. Équipe Jynx4 min de lecture](/fr/blog/guides-ranked/rangs-cs2/)
 
 [![](../assets/images/blog/fr-cards/rangs-fortnite-1200.webp)Classé et rangs Publié le 22 novembre 2026Rangs Fortnite : la liste complète et comment on progresseTous les rangs Fortnite du Bronze à Unreal, comment les points sont calculés, comment débloquer le classé et comment progresser en solo ou en duo. Équipe Jynx3 min de lecture](/fr/blog/guides-ranked/rangs-fortnite/)
-
-[![](../assets/images/blog/fr-cards/rangs-r6-1200.webp)Classé et rangs Publié le 22 novembre 2026Rangs Rainbow Six Siege : la liste complète, du Cuivre au ChampionLes 8 rangs Rainbow Six Siege du Cuivre au Champion, leurs 5 divisions, le fonctionnement des points de rang (RP) et les règles de groupe en classé. Équipe Jynx4 min de lecture](/fr/blog/guides-ranked/rangs-r6/)
 
 [![](../assets/images/blog/fr-cards/rangs-valorant-1200.webp)Classé et rangs Publié le 22 novembre 2026Rangs Valorant : la liste complète et les règles du classéLes 9 rangs Valorant du Fer au Radiant, le score de classement, le rang d'acte et les règles pour jouer en duo, trio ou à cinq selon votre rang. Équipe Jynx4 min de lecture](/fr/blog/guides-ranked/rangs-valorant/)
 
