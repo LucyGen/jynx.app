@@ -3,7 +3,7 @@ title: "Über uns"
 description: "Erfahre mehr über Jynx, die Gaming-Community-Plattform, die Solo-Gaming in ein soziales Erlebnis verwandelt."
 canonical: "https://jynx.app/de/about.html"
 locale: "de"
-dateModified: "2026-11-17"
+dateModified: "2026-12-12"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -53,6 +53,6 @@ Auf ins Spiel!
 
 ### Tritt der Jynx-Community bei
 
-Finde dein perfektes Gaming-Squad — Jynx ist auf iOS, Android, Windows und im Web verfügbar. Die Mac-App kommt.
+Finde dein perfektes Gaming-Squad — Jynx ist auf iOS, Android, Windows, Mac und im Web verfügbar.
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/app/jynx-find-teammates-lfg/id6755744762?ct=about&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=about) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dabout) [![Microsoft-Store-Download-Badge](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=about)
+[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/de/app/id6755744762?ct=about&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=about) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dabout) [![Microsoft-Store-Download-Badge](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=about)

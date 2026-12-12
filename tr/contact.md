@@ -3,7 +3,7 @@ title: "Jynx ile İletişim: Destek, Güvenlik ve Gizlilik E-posta Kanalları"
 description: "Jynx ekibine e-postayla ulaşın: hesap ve uygulama yardımı için destek, güvenlik açığı bildirmek için güvenlik, gizlilik talepleri için Veri Koruma Görevlimiz. Discord ve sosyal medya da var."
 canonical: "https://jynx.app/tr/contact.html"
 locale: "tr"
-dateModified: "2026-11-17"
+dateModified: "2026-12-12"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

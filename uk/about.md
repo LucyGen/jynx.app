@@ -3,7 +3,7 @@ title: "Про Нас"
 description: "Дізнайтеся більше про Jynx, платформу ігрової спільноти, яка перетворює одиночні ігри на соціальний досвід."
 canonical: "https://jynx.app/uk/about.html"
 locale: "uk"
-dateModified: "2026-11-17"
+dateModified: "2026-12-12"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -53,6 +53,6 @@ Jynx — це більше, ніж просто платформа — це зр
 
 ### Приєднуйся До Спільноти Jynx
 
-Знайди свою ідеальну ігрову команду — Jynx доступний на iOS, Android, Windows та вебі. Додаток для Mac уже на підході.
+Знайди свою ідеальну ігрову команду — Jynx доступний на iOS, Android, Windows, Mac та вебі.
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/app/jynx-find-teammates-lfg/id6755744762?ct=about&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=about) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dabout) [![Банер завантаження Microsoft Store](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=about)
+[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/ua/app/id6755744762?ct=about&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=about) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dabout) [![Банер завантаження Microsoft Store](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=about)

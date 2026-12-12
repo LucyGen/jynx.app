@@ -79,7 +79,7 @@
     },
     "cta": {
       "title": "Rejoignez la Communauté Jynx",
-      "description": "Trouvez votre squad gaming idéale — Jynx est disponible sur iOS, Android, Windows et le web. Une appli Mac est en route."
+      "description": "Trouvez votre squad gaming idéale — Jynx est disponible sur iOS, Android, Windows, Mac et le web."
     }
   },
   "contact": {
@@ -1254,7 +1254,7 @@
     "app_store_large": "App Store",
     "play_store_small": "DISPONIBLE SUR",
     "play_store_large": "Google Play",
-    "macos_note": "Appli Mac en route."
+    "macos_note": "Jynx pour Mac est sur le Mac App Store"
   },
   "proof": {
     "summary": "Noté {play_rating} sur Google Play au {market} ({play_count} avis, {downloads} installations) · Nouveau sur l'App Store · à jour en {as_of_month_year}.",
@@ -1423,7 +1423,8 @@
     "language_selector": "Sélectionner la langue",
     "close_modal": "Fermer la modale",
     "ms_store_badge_aria": "Téléchargez Jynx sur le Microsoft Store",
-    "ms_store_badge_alt": "Badge de téléchargement du Microsoft Store"
+    "ms_store_badge_alt": "Badge de téléchargement du Microsoft Store",
+    "mac_store_badge_aria": "Téléchargez Jynx sur le Mac App Store"
   },
   "breadcrumb": {
     "home": "Accueil",
@@ -1505,12 +1506,12 @@
   "download": {
     "meta": {
       "title": "Télécharger Jynx - Plateforme Sociale Gaming",
-      "description": "Téléchargez Jynx - Connectez-vous avec des gamers, trouvez des coéquipiers, rejoignez des communautés. Disponible sur iOS, Android et le web.",
+      "description": "Téléchargez Jynx sur iPhone, Android, Windows, Mac ou le web. Trouvez des coéquipiers, rejoignez des communautés et matchez avec votre squad.",
       "og_title": "Télécharger l'App Jynx - Trouvez Votre Équipe Gaming",
-      "og_description": "Obtenez l'app Jynx sur iOS, Android ou le web. Commencez à trouver des coéquipiers compatibles avec le matchmaking IA.",
+      "og_description": "Obtenez l'app Jynx sur iOS, Android, Windows, Mac ou le web. Commencez à trouver des coéquipiers compatibles avec le matchmaking IA.",
       "og_image_alt": "Télécharger l'Application Gaming Jynx",
       "twitter_title": "Télécharger l'App Jynx - Trouvez Votre Équipe Gaming",
-      "twitter_description": "Obtenez l'app Jynx sur iOS, Android ou le web. Trouvez des coéquipiers dès aujourd'hui.",
+      "twitter_description": "Obtenez l'app Jynx sur iOS, Android, Windows, Mac ou le web. Trouvez des coéquipiers dès aujourd'hui.",
       "twitter_image_alt": "Application Mobile Jynx"
     },
     "hero": {
@@ -1519,8 +1520,9 @@
       "title_line2": "Plateforme Sociale de Gaming",
       "h1_line1": "Téléchargez Jynx",
       "h1_line2": "L'appli LFG gratuite pour trouver des coéquipiers de jeu",
-      "tagline": "Trouvez des coéquipiers et des duos compatibles pour vos jeux — gratuit sur iOS, Android, Windows et le web. Une appli Mac est en préparation.",
-      "web_cta": "Ou jouez directement sur le web"
+      "tagline": "Trouvez des coéquipiers et des duos compatibles pour vos jeux — gratuit sur iOS, Android, Windows, Mac et le web.",
+      "web_cta": "Ou jouez directement sur le web",
+      "mac_cta": "Téléchargez Jynx pour Mac sur le Mac App Store"
     },
     "store": {
       "app_store": {
@@ -1585,11 +1587,11 @@
       "description": "Jynx est l'application compagnon nouvelle génération pour gamers — une app LFG gratuite qui vous met en relation avec des coéquipiers compatibles selon votre jeu, votre rang et votre style de jeu, sans scroller des heures dans les canaux LFG."
     },
     "install": {
-      "title": "Jynx sur iOS, Android, Windows ou le web",
-      "subtitle": "Jynx est disponible sur les trois stores d'apps et dans votre navigateur — choisissez votre plateforme et commencez à matcher en quelques minutes.",
+      "title": "Jynx sur iOS, Android, Windows, Mac ou le web",
+      "subtitle": "Jynx est disponible sur tous les stores d'apps majeurs et dans votre navigateur — choisissez votre plateforme et commencez à matcher en quelques minutes.",
       "ios": {
         "title": "Trouvez des coéquipiers sur iOS",
-        "description": "Téléchargez l'appli pour trouver des coéquipiers de jeu sur l'App Store et jouez avec des joueurs proches de votre niveau. Nécessite iOS 13.0 ou ultérieur."
+        "description": "Téléchargez l'appli pour trouver des coéquipiers de jeu sur l'App Store et jouez avec des joueurs proches de votre niveau. Nécessite iOS 15.5 ou ultérieur."
       },
       "android": {
         "title": "Trouvez votre duo sur Android",
@@ -1600,10 +1602,8 @@
         "description": "Récupérez l'appli de recherche de duo sur le Microsoft Store et rencontrez des amis gamers en quelques minutes."
       },
       "macos": {
-        "title": "Jynx pour Mac est en route",
-        "description": "L'appli Mac est en développement pour le Mac App Store. Envie d'être prévenu de sa sortie ? Dites-le-nous via le formulaire.",
-        "status": "En développement",
-        "cta": "Me prévenir"
+        "title": "Trouvez des coéquipiers sur Mac",
+        "description": "Récupérez l'appli Mac sur le Mac App Store et rencontrez des amis gamers depuis votre desktop. Nécessite macOS 12.0 ou ultérieur."
       },
       "web": {
         "title": "Jouez sur le web",
@@ -1623,7 +1623,7 @@
       "cta_button": "Écrivez-nous",
       "devices": {
         "q": "Sur quels appareils Jynx est-il disponible ?",
-        "a": "Jynx est disponible sur iOS, Android, Windows et le web — la même app dans votre navigateur sur web.jynx.app. Une appli Mac est en développement."
+        "a": "Jynx est disponible sur iOS, Android, Windows, Mac et le web — la même app dans votre navigateur sur web.jynx.app."
       },
       "how": {
         "q": "Comment télécharger Jynx ?",
@@ -1631,11 +1631,15 @@
       },
       "requirements": {
         "q": "Quelle est la configuration requise ?",
-        "a": "Jynx nécessite iOS 13.0 ou ultérieur pour iPhone, et Android 8.0 ou ultérieur pour les appareils Android."
+        "a": "Jynx nécessite iOS 15.5 ou ultérieur pour iPhone, macOS 12.0 ou ultérieur pour Mac, et Android 8.0 ou ultérieur pour les appareils Android."
       },
       "apk": {
         "q": "Peut-on télécharger un APK de Jynx ?",
-        "a": "Non. Jynx est disponible uniquement via les fiches officielles de l'App Store d'Apple et de Google Play. Nous ne publions pas d'APK, et les sites tiers d'APK ne sont pas des sources officielles — ils peuvent distribuer des versions obsolètes ou modifiées."
+        "a": "Non. Jynx est disponible uniquement via les fiches officielles de l'App Store, du Mac App Store, de Google Play et du Microsoft Store. Nous ne publions pas d'APK, et les sites tiers d'APK ne sont pas des sources officielles — ils peuvent distribuer des versions obsolètes ou modifiées."
+      },
+      "mac": {
+        "q": "Existe-t-il une appli Jynx pour Mac ?",
+        "a": "Oui. Jynx pour Mac est disponible sur le Mac App Store et nécessite macOS 12.0 ou ultérieur."
       }
     }
   },
@@ -2093,7 +2097,7 @@
     }
   },
   "entity": {
-    "description": "Jynx est l'application compagnon nouvelle génération pour gamers : filtres de rang, de rôle et de région par jeu, vocal et disponibilités réelles remplacent la loterie du matchmaking — swipez, matchez et jouez avec des duos et squads qui vous correspondent. Gratuit sur le web, Android et iOS.",
+    "description": "Jynx est l'application compagnon nouvelle génération pour gamers : filtres de rang, de rôle et de région par jeu, vocal et disponibilités réelles remplacent la loterie du matchmaking — swipez, matchez et jouez avec des duos et squads qui vous correspondent. Gratuit sur le web, Windows, Mac, Android et iOS.",
     "canonical_phrase": "application compagnon nouvelle génération pour gamers"
   },
   "consent": {

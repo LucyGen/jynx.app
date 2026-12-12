@@ -79,7 +79,7 @@
     },
     "cta": {
       "title": "Jynx Community में शामिल हों",
-      "description": "अपना परफेक्ट गेमिंग स्क्वाड खोजो — Jynx iOS, Android, Windows और वेब पर उपलब्ध है। Mac ऐप आ रहा है।"
+      "description": "अपना परफेक्ट गेमिंग स्क्वाड खोजो — Jynx iOS, Android, Windows, Mac और वेब पर उपलब्ध है।"
     }
   },
   "contact": {
@@ -1254,7 +1254,7 @@
     "app_store_large": "Apple iOS",
     "play_store_small": "डाउनलोड करें",
     "play_store_large": "Android",
-    "macos_note": "Mac ऐप आ रहा है।"
+    "macos_note": "Mac के लिए Jynx Mac App Store पर है।"
   },
   "proof": {
     "summary": "{market} में Google Play पर {play_rating} रेटिंग ({play_count} रेटिंग्स, {downloads} इंस्टॉल) · App Store पर नया · {as_of_month_year} तक।",
@@ -1423,7 +1423,8 @@
     "language_selector": "भाषा चुनें",
     "close_modal": "Modal बंद करें",
     "ms_store_badge_aria": "Microsoft Store पर Jynx डाउनलोड करें",
-    "ms_store_badge_alt": "Microsoft Store डाउनलोड बैज"
+    "ms_store_badge_alt": "Microsoft Store डाउनलोड बैज",
+    "mac_store_badge_aria": "Mac App Store पर Jynx डाउनलोड करें"
   },
   "breadcrumb": {
     "home": "होम",
@@ -1445,12 +1446,12 @@
   "download": {
     "meta": {
       "title": "Jynx Download करें - Gaming Social Platform",
-      "description": "Jynx Download करें - Gamers के साथ connect करें, teammates खोजें, communities में शामिल हों। iOS, Android और वेब पर उपलब्ध।",
+      "description": "Jynx Download करें - Gamers के साथ connect करें, teammates खोजें, communities में शामिल हों। iPhone, Android, Windows, Mac और वेब पर अभी उपलब्ध।",
       "og_title": "Jynx ऐप डाउनलोड करें - अपना गेमिंग स्क्वाड खोजें",
-      "og_description": "iOS, Android या वेब पर Jynx ऐप प्राप्त करें। एआई मैचमेकिंग के साथ संगत टीममेट्स खोजना शुरू करें।",
+      "og_description": "iOS, Android, Windows, Mac या वेब पर Jynx ऐप प्राप्त करें। एआई मैचमेकिंग के साथ संगत टीममेट्स खोजना शुरू करें।",
       "og_image_alt": "Jynx गेमिंग ऐप डाउनलोड करें",
       "twitter_title": "Jynx ऐप डाउनलोड करें - अपना गेमिंग स्क्वाड खोजें",
-      "twitter_description": "iOS, Android या वेब पर Jynx ऐप प्राप्त करें। आज टीममेट्स खोजना शुरू करें।",
+      "twitter_description": "iOS, Android, Windows, Mac या वेब पर Jynx ऐप प्राप्त करें। आज टीममेट्स खोजना शुरू करें।",
       "twitter_image_alt": "Jynx मोबाइल ऐप"
     },
     "hero": {
@@ -1459,8 +1460,9 @@
       "title_line2": "गेमिंग सोशल प्लेटफॉर्म",
       "h1_line1": "Jynx डाउनलोड करें",
       "h1_line2": "गेमिंग टीममेट्स के लिए फ्री LFG ऐप",
-      "tagline": "अपने गेम्स के लिए कॉम्पैटिबल टीममेट्स और डुओज़ से मैच करो — iOS, Android, Windows और वेब पर फ्री। Mac ऐप आ रहा है।",
-      "web_cta": "या वेब पर तुरंत खेलो"
+      "tagline": "अपने गेम्स के लिए कॉम्पैटिबल टीममेट्स और डुओज़ से मैच करो — iOS, Android, Windows, Mac और वेब पर फ्री।",
+      "web_cta": "या वेब पर तुरंत खेलो",
+      "mac_cta": "Mac के लिए Jynx Mac App Store पर पाएं"
     },
     "store": {
       "app_store": {
@@ -1525,11 +1527,11 @@
       "description": "Jynx गेमर्स के लिए नेक्स्ट-जेन कंपेनियन ऐप है — एक फ्री LFG ऐप जो आपको गेम, रैंक और प्लेस्टाइल के हिसाब से कॉम्पैटिबल टीममेट्स से मैच कराता है, बेकार के LFG चैनल स्क्रॉलिंग की जगह।"
     },
     "install": {
-      "title": "iOS, Android, Windows या वेब पर Jynx पाएं",
-      "subtitle": "Jynx तीनों ऐप स्टोर्स और आपके ब्राउज़र में उपलब्ध है — अपना प्लेटफॉर्म चुनो और मिनटों में मैचिंग शुरू करो।",
+      "title": "iOS, Android, Windows, Mac या वेब पर Jynx पाएं",
+      "subtitle": "Jynx हर बड़े ऐप स्टोर और आपके ब्राउज़र में उपलब्ध है — अपना प्लेटफॉर्म चुनो और मिनटों में मैचिंग शुरू करो।",
       "ios": {
         "title": "iOS पर टीममेट्स खोजो",
-        "description": "App Store से ऐप डाउनलोड करो और अपने स्किल लेवल के करीब के प्लेयर्स से मैच करो। iOS 13.0 या बाद का वर्ज़न चाहिए।"
+        "description": "App Store से ऐप डाउनलोड करो और अपने स्किल लेवल के करीब के प्लेयर्स से मैच करो। iOS 15.5 या बाद का वर्ज़न चाहिए।"
       },
       "android": {
         "title": "Android पर अपना डुओ खोजो",
@@ -1545,10 +1547,8 @@
         "description": "Microsoft Store से डुओ फाइंडर ऐप पाओ और मिनटों में गेमिंग दोस्त बनाओ।"
       },
       "macos": {
-        "title": "Mac के लिए Jynx आ रहा है",
-        "description": "Mac ऐप Mac App Store के लिए डेवलपमेंट में है। जब लॉन्च हो तो खबर पाना चाहते हो? फीडबैक फॉर्म पर बता दो।",
-        "status": "डेवलपमेंट में",
-        "cta": "नोटिफिकेशन पाएं"
+        "title": "Mac पर टीममेट्स खोजो",
+        "description": "Mac App Store से Mac ऐप पाओ और अपने डेस्कटॉप से गेमिंग दोस्त बनाओ। macOS 12.0 या बाद का वर्ज़न चाहिए।"
       }
     },
     "free": {
@@ -1563,7 +1563,7 @@
       "cta_button": "हमसे पूछो",
       "devices": {
         "q": "Jynx किन डिवाइसेज़ पर उपलब्ध है?",
-        "a": "Jynx iOS, Android, Windows और वेब पर उपलब्ध है — ब्राउज़र में web.jynx.app पर वही ऐप। Mac ऐप डेवलपमेंट में है।"
+        "a": "Jynx iOS, Android, Windows, Mac और वेब पर उपलब्ध है — ब्राउज़र में web.jynx.app पर वही ऐप।"
       },
       "how": {
         "q": "Jynx कैसे डाउनलोड करें?",
@@ -1571,11 +1571,15 @@
       },
       "requirements": {
         "q": "सिस्टम रिक्वायरमेंट्स क्या हैं?",
-        "a": "Jynx को iPhone के लिए iOS 13.0 या बाद का, और Android डिवाइसेज़ के लिए Android 8.0 या बाद का वर्ज़न चाहिए।"
+        "a": "Jynx को iPhone के लिए iOS 15.5 या बाद का, Mac के लिए macOS 12.0 या बाद का, और Android डिवाइसेज़ के लिए Android 8.0 या बाद का वर्ज़न चाहिए।"
       },
       "apk": {
         "q": "क्या डाउनलोड करने को कोई Jynx APK है?",
-        "a": "नहीं। Jynx सिर्फ़ ऑफिशियल Apple App Store और Google Play लिस्टिंग्स के ज़रिए मिलता है। हम कोई APK पब्लिश नहीं करते, और थर्ड-पार्टी APK साइट्स ऑफिशियल सोर्स नहीं हैं — वहां पुराने या मॉडिफाइड बिल्ड्स मिल सकते हैं।"
+        "a": "नहीं। Jynx सिर्फ़ ऑफिशियल App Store, Mac App Store, Google Play और Microsoft Store लिस्टिंग्स के ज़रिए मिलता है। हम कोई APK पब्लिश नहीं करते, और थर्ड-पार्टी APK साइट्स ऑफिशियल सोर्स नहीं हैं — वहां पुराने या मॉडिफाइड बिल्ड्स मिल सकते हैं।"
+      },
+      "mac": {
+        "q": "क्या Mac के लिए Jynx ऐप है?",
+        "a": "हां। Mac के लिए Jynx Mac App Store पर उपलब्ध है और इसे macOS 12.0 या बाद का वर्ज़न चाहिए।"
       }
     }
   },
@@ -2093,7 +2097,7 @@
     }
   },
   "entity": {
-    "description": "Jynx गेमर्स के लिए नेक्स्ट-जेन कंपेनियन ऐप है। हर गेम के हिसाब से रैंक, रोल और रीजन फिल्टर्स, वॉइस इंटेंट और असली शेड्यूल ओवरलैप लॉबी रूलेट की जगह लेते हैं — स्वाइप करो, मैच करो और उन डुओज़ और स्क्वाड्स के साथ क्यू करो जो तुम्हारे खेले जाने वाले गेम्स में फिट हैं, फिर ऐप छोड़े बिना नेटिव वॉइस रूम्स में बात करो। वेब, Android और iOS पर फ्री।",
+    "description": "Jynx गेमर्स के लिए नेक्स्ट-जेन कंपेनियन ऐप है। हर गेम के हिसाब से रैंक, रोल और रीजन फिल्टर्स, वॉइस इंटेंट और असली शेड्यूल ओवरलैप लॉबी रूलेट की जगह लेते हैं — स्वाइप करो, मैच करो और उन डुओज़ और स्क्वाड्स के साथ क्यू करो जो तुम्हारे खेले जाने वाले गेम्स में फिट हैं, फिर ऐप छोड़े बिना नेटिव वॉइस रूम्स में बात करो। वेब, Windows, Mac, Android और iOS पर फ्री।",
     "canonical_phrase": "गेमर्स के लिए नेक्स्ट-जेन कंपेनियन ऐप"
   },
   "consent": {

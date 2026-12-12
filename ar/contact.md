@@ -3,7 +3,7 @@ title: "اتصل بـ Jynx: قنوات البريد الإلكتروني للد�
 description: "تواصل مع فريق Jynx عبر البريد الإلكتروني: الدعم لمساعدة الحساب والتطبيق، والأمان للإبلاغ عن ثغرة، ومسؤول حماية البيانات لطلبات الخصوصية. وكذلك Discord وحسابات التواصل الاجتماعي."
 canonical: "https://jynx.app/ar/contact.html"
 locale: "ar"
-dateModified: "2026-11-17"
+dateModified: "2026-12-12"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

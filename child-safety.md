@@ -3,7 +3,7 @@ title: "Child Safety Policy"
 description: "Learn about Jynx's commitment to child safety. Our policies and measures to protect minors on our gaming social platform."
 canonical: "https://jynx.app/child-safety.html"
 locale: "en"
-dateModified: "2026-11-14"
+dateModified: "2026-12-12"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

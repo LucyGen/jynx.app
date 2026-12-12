@@ -79,7 +79,7 @@
     },
     "cta": {
       "title": "Tham Gia Cộng Đồng Jynx",
-      "description": "Tìm team gaming hoàn hảo của bạn — Jynx có trên iOS, Android, Windows và web. Ứng dụng Mac sắp ra mắt."
+      "description": "Tìm team gaming hoàn hảo của bạn — Jynx có trên iOS, Android, Windows, Mac và web."
     }
   },
   "contact": {
@@ -1254,7 +1254,7 @@
     "app_store_large": "App Store",
     "play_store_small": "TẢI VỀ",
     "play_store_large": "Google Play",
-    "macos_note": "Ứng dụng Mac sắp ra mắt."
+    "macos_note": "Jynx cho Mac đã có trên Mac App Store"
   },
   "proof": {
     "summary": "Đạt {play_rating} trên Google Play tại {market} ({play_count} lượt đánh giá, {downloads} lượt cài đặt) · Mới trên App Store · tính đến {as_of_month_year}.",
@@ -1423,7 +1423,8 @@
     "theme_toggle": "Bật/tắt chế độ tối",
     "close_modal": "Đóng hộp thoại",
     "ms_store_badge_aria": "Tải Jynx trên Microsoft Store",
-    "ms_store_badge_alt": "Huy hiệu tải Microsoft Store"
+    "ms_store_badge_alt": "Huy hiệu tải Microsoft Store",
+    "mac_store_badge_aria": "Tải Jynx trên Mac App Store"
   },
   "breadcrumb": {
     "home": "Trang chủ",
@@ -1445,12 +1446,12 @@
   "download": {
     "meta": {
       "title": "Tải Xuống Jynx | Game Trở Nên Xã Hội Trên Thiết Bị Của Bạn",
-      "description": "Tải Jynx - Kết nối với game thủ, tìm đồng đội, tham gia cộng đồng. Có trên iOS, Android và web.",
+      "description": "Tải Jynx trên iPhone, Android, Windows, Mac hay trình duyệt. Kết nối với game thủ, tìm đồng đội, tham gia cộng đồng và ghép đôi với team của bạn.",
       "og_title": "Tải ứng dụng Jynx - Tìm Team Gaming của bạn",
-      "og_description": "Tải ứng dụng Jynx trên iOS, Android hay web. Bắt đầu tìm đồng đội tương thích với matchmaking AI.",
+      "og_description": "Tải ứng dụng Jynx trên iOS, Android, Windows, Mac hay web. Bắt đầu tìm đồng đội tương thích với matchmaking AI.",
       "og_image_alt": "Trang Tải Xuống Jynx",
       "twitter_title": "Tải ứng dụng Jynx - Tìm Team Gaming của bạn",
-      "twitter_description": "Tải ứng dụng Jynx trên iOS, Android hay web. Bắt đầu tìm đồng đội ngay hôm nay.",
+      "twitter_description": "Tải ứng dụng Jynx trên iOS, Android, Windows, Mac hay web. Bắt đầu tìm đồng đội ngay hôm nay.",
       "twitter_image_alt": "Tải Xuống Jynx"
     },
     "hero": {
@@ -1459,8 +1460,9 @@
       "title_line2": "Nền Tảng Xã Hội Gaming",
       "h1_line1": "Tải Jynx",
       "h1_line2": "Ứng dụng LFG Miễn phí cho Đồng đội Gaming",
-      "tagline": "Ghép đôi với đồng đội và duo tương thích cho các game của bạn — miễn phí trên iOS, Android, Windows và web. Ứng dụng Mac sắp ra mắt.",
-      "web_cta": "Hoặc chơi ngay trên web"
+      "tagline": "Ghép đôi với đồng đội và duo tương thích cho các game của bạn — miễn phí trên iOS, Android, Windows, Mac và web.",
+      "web_cta": "Hoặc chơi ngay trên web",
+      "mac_cta": "Tải Jynx cho Mac trên Mac App Store"
     },
     "features": {
       "title": "Những Gì Sẽ Có Trên Di Động",
@@ -1525,11 +1527,11 @@
       "description": "Jynx là ứng dụng bạn đồng hành thế hệ mới cho game thủ — một ứng dụng LFG miễn phí ghép bạn với đồng đội tương thích theo game, rank và phong cách chơi, thay vì cuộn vô hạn các kênh LFG."
     },
     "install": {
-      "title": "Tải Jynx trên iOS, Android, Windows hay web",
-      "subtitle": "Jynx có trên cả ba cửa hàng ứng dụng và trong trình duyệt của bạn — chọn nền tảng và bắt đầu ghép đôi trong vài phút.",
+      "title": "Tải Jynx trên iOS, Android, Windows, Mac hay web",
+      "subtitle": "Jynx có trên mọi cửa hàng ứng dụng lớn và trong trình duyệt của bạn — chọn nền tảng và bắt đầu ghép đôi trong vài phút.",
       "ios": {
         "title": "Tìm đồng đội trên iOS",
-        "description": "Tải ứng dụng để tìm đồng đội gaming từ App Store và ghép đôi với người chơi gần trình độ của bạn. Yêu cầu iOS 13.0 trở lên."
+        "description": "Tải ứng dụng để tìm đồng đội gaming từ App Store và ghép đôi với người chơi gần trình độ của bạn. Yêu cầu iOS 15.5 trở lên."
       },
       "android": {
         "title": "Tìm duo của bạn trên Android",
@@ -1545,10 +1547,8 @@
         "description": "Tải ứng dụng tìm duo từ Microsoft Store và kết bạn gaming trong vài phút."
       },
       "macos": {
-        "title": "Jynx cho Mac sắp ra mắt",
-        "description": "Ứng dụng Mac đang được phát triển cho Mac App Store. Muốn nhận tin khi nó ra mắt? Hãy nói với chúng tôi qua form phản hồi.",
-        "status": "Đang phát triển",
-        "cta": "Nhận thông báo"
+        "title": "Tìm đồng đội trên Mac",
+        "description": "Tải ứng dụng Mac trên Mac App Store và kết bạn gaming ngay từ máy tính của bạn. Yêu cầu macOS 12.0 trở lên."
       }
     },
     "free": {
@@ -1563,7 +1563,7 @@
       "cta_button": "Hỏi chúng tôi",
       "devices": {
         "q": "Jynx có sẵn trên những thiết bị nào?",
-        "a": "Jynx có trên iOS, Android, Windows và web — cùng một ứng dụng trong trình duyệt của bạn tại web.jynx.app. Ứng dụng Mac đang được phát triển."
+        "a": "Jynx có trên iOS, Android, Windows, Mac và web — cùng một ứng dụng trong trình duyệt của bạn tại web.jynx.app."
       },
       "how": {
         "q": "Làm cách nào để tải Jynx?",
@@ -1571,11 +1571,15 @@
       },
       "requirements": {
         "q": "Yêu cầu hệ thống là gì?",
-        "a": "Jynx yêu cầu iOS 13.0 trở lên cho iPhone, và Android 8.0 trở lên cho thiết bị Android."
+        "a": "Jynx yêu cầu iOS 15.5 trở lên cho iPhone, macOS 12.0 trở lên cho Mac, và Android 8.0 trở lên cho thiết bị Android."
       },
       "apk": {
         "q": "Có file APK của Jynx để tải không?",
-        "a": "Không. Jynx chỉ có trên các kênh chính thức Apple App Store và Google Play. Chúng tôi không phát hành APK, và các trang APK bên thứ ba không phải nguồn chính thức — chúng có thể cung cấp bản dựng cũ hoặc đã bị sửa đổi."
+        "a": "Không. Jynx chỉ có trên các kênh chính thức App Store, Mac App Store, Google Play và Microsoft Store. Chúng tôi không phát hành APK, và các trang APK bên thứ ba không phải nguồn chính thức — chúng có thể cung cấp bản dựng cũ hoặc đã bị sửa đổi."
+      },
+      "mac": {
+        "q": "Có ứng dụng Jynx cho Mac không?",
+        "a": "Có. Jynx cho Mac đã có trên Mac App Store và yêu cầu macOS 12.0 trở lên."
       }
     }
   },
@@ -2093,7 +2097,7 @@
     }
   },
   "entity": {
-    "description": "Jynx là ứng dụng bạn đồng hành thế hệ mới cho game thủ. Bộ lọc rank, vai trò và khu vực theo từng game, ý định voice và lịch trình trùng khớp thực sự thay thế sảnh ngẫu nhiên — vuốt, ghép đôi và vào hàng với các duo và team phù hợp với những game bạn đã chơi, rồi trò chuyện trong phòng thoại native mà không rời ứng dụng. Miễn phí trên web, Android và iOS.",
+    "description": "Jynx là ứng dụng bạn đồng hành thế hệ mới cho game thủ. Bộ lọc rank, vai trò và khu vực theo từng game, ý định voice và lịch trình trùng khớp thực sự thay thế sảnh ngẫu nhiên — vuốt, ghép đôi và vào hàng với các duo và team phù hợp với những game bạn đã chơi, rồi trò chuyện trong phòng thoại native mà không rời ứng dụng. Miễn phí trên web, Windows, Mac, Android và iOS.",
     "canonical_phrase": "ứng dụng bạn đồng hành thế hệ mới cho game thủ"
   },
   "consent": {

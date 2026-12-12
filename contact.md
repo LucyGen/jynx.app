@@ -3,7 +3,7 @@ title: "Contact Jynx: Support, Security and Privacy Email Channels"
 description: "Reach the Jynx team by email: support for account and app help, security to report a vulnerability, and our DPO for privacy requests. Discord and socials too."
 canonical: "https://jynx.app/contact.html"
 locale: "en"
-dateModified: "2026-11-17"
+dateModified: "2026-12-12"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

@@ -3,7 +3,7 @@ title: "Security & Vulnerability Disclosure Policy"
 description: "How to report a security vulnerability in Jynx: contact address, safe harbour, what is in and out of scope, and how contributors are credited."
 canonical: "https://jynx.app/security.html"
 locale: "en"
-dateModified: "2026-10-12"
+dateModified: "2026-12-12"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

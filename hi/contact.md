@@ -3,7 +3,7 @@ title: "Jynx संपर्क: सपोर्ट, सिक्योरिट
 description: "ईमेल से Jynx टीम तक पहुंचें: अकाउंट और ऐप मदद के लिए सपोर्ट, कोई कमज़ोरी रिपोर्ट करने के लिए सिक्योरिटी, और प्राइवेसी रिक्वेस्ट्स के लिए हमारा DPO। Discord और सोशल भी।"
 canonical: "https://jynx.app/hi/contact.html"
 locale: "hi"
-dateModified: "2026-11-17"
+dateModified: "2026-12-12"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

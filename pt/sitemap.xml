@@ -5,7 +5,7 @@
 
   <url>
     <loc>https://jynx.app/pt/about.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/about.html" />
@@ -33,7 +33,7 @@
 
   <url>
     <loc>https://jynx.app/pt/contact.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/contact.html" />
@@ -56,7 +56,7 @@
 
   <url>
     <loc>https://jynx.app/pt/download.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/download.html" />
@@ -84,7 +84,7 @@
 
   <url>
     <loc>https://jynx.app/pt/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/" />
@@ -178,7 +178,7 @@
 
   <url>
     <loc>https://jynx.app/pt/feature/subscription-tiers.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/feature/subscription-tiers.html" />
@@ -274,7 +274,7 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/trouver-des-joueurs/" />
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -787,7 +787,7 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/tinder-des-gamers/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/tinder-gamers/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/tinder-des-gamers/" />
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

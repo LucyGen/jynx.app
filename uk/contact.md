@@ -3,7 +3,7 @@ title: "Контакти Jynx: Канали Email для Підтримки, Б�
 description: "Зв'яжіться з командою Jynx електронною поштою: підтримка для допомоги з акаунтом і додатком, безпека для повідомлень про вразливості, наш DPO для запитів щодо приватності. Ще Discord і соцмережі."
 canonical: "https://jynx.app/uk/contact.html"
 locale: "uk"
-dateModified: "2026-11-17"
+dateModified: "2026-12-12"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

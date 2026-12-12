@@ -3,7 +3,7 @@ title: "हमारे बारे में"
 description: "Jynx के बारे में और जानें, गेमिंग कम्युनिटी प्लेटफॉर्म जो सोलो गेमिंग को एक सोशल अनुभव में बदल देता है।"
 canonical: "https://jynx.app/hi/about.html"
 locale: "hi"
-dateModified: "2026-11-17"
+dateModified: "2026-12-12"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -53,6 +53,6 @@ Jynx सिर्फ एक प्लेटफॉर्म से बढ़क�
 
 ### Jynx Community में शामिल हों
 
-अपना परफेक्ट गेमिंग स्क्वाड खोजो — Jynx iOS, Android, Windows और वेब पर उपलब्ध है। Mac ऐप आ रहा है।
+अपना परफेक्ट गेमिंग स्क्वाड खोजो — Jynx iOS, Android, Windows, Mac और वेब पर उपलब्ध है।
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/app/jynx-find-teammates-lfg/id6755744762?ct=about&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=about) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dabout) [![Microsoft Store डाउनलोड बैज](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=about)
+[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/in/app/id6755744762?ct=about&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=about) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dabout) [![Microsoft Store डाउनलोड बैज](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=about)

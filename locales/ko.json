@@ -79,7 +79,7 @@
     },
     "cta": {
       "title": "Jynx 커뮤니티에 가입하세요",
-      "description": "완벽한 게임 스쿼드를 찾아보세요 — Jynx는 iOS, Android, Windows, 웹에서 이용할 수 있습니다. Mac 앱도 곧 출시됩니다."
+      "description": "완벽한 게임 스쿼드를 찾아보세요 — Jynx는 iOS, Android, Windows, Mac, 웹에서 이용할 수 있습니다."
     }
   },
   "contact": {
@@ -1254,7 +1254,7 @@
     "app_store_large": "iOS",
     "play_store_small": "받기:",
     "play_store_large": "Android",
-    "macos_note": "Mac 앱이 곧 나옵니다."
+    "macos_note": "Mac App Store에서 Mac용 Jynx 만나기"
   },
   "proof": {
     "summary": "{market}의 Google Play 평점 {play_rating} ({play_count}개 평가, {downloads}회 설치) · App Store 신규 등록 · {as_of_month_year} 기준.",
@@ -1423,7 +1423,8 @@
     "theme_toggle": "다크 모드 전환",
     "close_modal": "모달 닫기",
     "ms_store_badge_aria": "Microsoft Store에서 Jynx 다운로드",
-    "ms_store_badge_alt": "Microsoft Store 다운로드 배지"
+    "ms_store_badge_alt": "Microsoft Store 다운로드 배지",
+    "mac_store_badge_aria": "Mac App Store에서 Jynx 다운로드"
   },
   "breadcrumb": {
     "home": "홈",
@@ -1438,12 +1439,12 @@
   "download": {
     "meta": {
       "title": "Jynx 다운로드 - 게임 소셜 플랫폼",
-      "description": "Jynx를 다운로드하세요 - 게이머와 연결하고, 팀원을 찾고, 커뮤니티에 참여하세요. iOS, Android, 웹에서 이용 가능.",
+      "description": "Jynx를 iPhone, Android, Windows, Mac 또는 브라우저에서 무료로 다운로드하세요. 게이머들과 연결하고, 함께할 팀원을 찾고, 커뮤니티에 참여하고, 나와 잘 맞는 스쿼드와 바로 매치하세요. 웹 버전은 설치 없이 브라우저에서 바로 이용할 수 있습니다.",
       "og_title": "Jynx 앱 다운로드 - 나만의 게임 스쿼드 찾기",
-      "og_description": "iOS, Android 또는 웹에서 Jynx 앱을 만나보세요. AI 매칭으로 잘 맞는 팀원 찾기를 시작하세요.",
+      "og_description": "iOS, Android, Windows, Mac 또는 웹에서 Jynx 앱을 만나보세요. AI 매칭으로 잘 맞는 팀원 찾기를 시작하세요.",
       "og_image_alt": "Jynx 게임 앱 다운로드",
       "twitter_title": "Jynx 앱 다운로드 - 나만의 게임 스쿼드 찾기",
-      "twitter_description": "iOS, Android 또는 웹에서 Jynx 앱을 만나보세요. 오늘 바로 팀원 찾기를 시작하세요.",
+      "twitter_description": "iOS, Android, Windows, Mac 또는 웹에서 Jynx 앱을 만나보세요. 오늘 바로 팀원 찾기를 시작하세요.",
       "twitter_image_alt": "Jynx 모바일 앱"
     },
     "hero": {
@@ -1452,8 +1453,9 @@
       "title_line2": "게임 소셜 플랫폼",
       "h1_line1": "Jynx 다운로드",
       "h1_line2": "게임 팀원을 위한 무료 LFG 앱",
-      "tagline": "하는 게임에 맞는 팀원과 듀오를 매치하세요 — iOS, Android, Windows, 웹에서 무료. Mac 앱도 곧 나옵니다.",
-      "web_cta": "또는 웹에서 바로 플레이"
+      "tagline": "하는 게임에 맞는 팀원과 듀오를 매치하세요 — iOS, Android, Windows, Mac, 웹에서 무료.",
+      "web_cta": "또는 웹에서 바로 플레이",
+      "mac_cta": "Mac App Store에서 Mac용 Jynx 받기"
     },
     "features": {
       "title": "모바일에 올라올 기능들",
@@ -1518,11 +1520,11 @@
       "description": "Jynx는 게이머를 위한 차세대 컴패니언 앱입니다 — 게임, 랭크, 플레이 스타일이 맞는 팀원으로 매치해 주는 무료 LFG 앱. LFG 채널을 무한히 스크롤하는 대신 말이죠."
     },
     "install": {
-      "title": "iOS, Android, Windows 또는 웹에서 Jynx 만나기",
-      "subtitle": "Jynx는 세 개의 앱스토어와 브라우저에서 이용할 수 있습니다 — 플랫폼을 고르고 몇 분 만에 매칭을 시작하세요.",
+      "title": "iOS, Android, Windows, Mac 또는 웹에서 Jynx 만나기",
+      "subtitle": "Jynx는 모든 주요 앱스토어와 브라우저에서 이용할 수 있습니다 — 플랫폼을 고르고 몇 분 만에 매칭을 시작하세요.",
       "ios": {
         "title": "iOS에서 팀원 찾기",
-        "description": "앱스토어에서 앱을 다운로드하고 실력이 비슷한 플레이어와 매치하세요. iOS 13.0 이상 필요."
+        "description": "App Store에서 앱을 다운로드해 게임 팀원을 찾고, 실력이 비슷한 플레이어와 매치하세요. iOS 15.5 이상 필요."
       },
       "android": {
         "title": "Android에서 듀오 찾기",
@@ -1538,10 +1540,8 @@
         "description": "Microsoft Store에서 듀오 파인더 앱을 받고 몇 분 만에 게임 친구를 만나세요."
       },
       "macos": {
-        "title": "Mac용 Jynx가 곧 나옵니다",
-        "description": "Mac 앱은 Mac App Store용으로 개발 중입니다. 출시 소식을 받고 싶으신가요? 피드백 양식으로 알려 주세요.",
-        "status": "개발 중",
-        "cta": "출시 소식 받기"
+        "title": "Mac에서 팀원 찾기",
+        "description": "Mac App Store에서 Mac 앱을 받고 데스크톱에서 게임 친구를 만나보세요. macOS 12.0 이상 필요."
       }
     },
     "free": {
@@ -1556,7 +1556,7 @@
       "cta_button": "문의하기",
       "devices": {
         "q": "Jynx는 어떤 기기에서 이용할 수 있나요?",
-        "a": "Jynx는 iOS, Android, Windows, 웹 — web.jynx.app 에서 같은 앱을 브라우저로 — 에서 이용할 수 있습니다. Mac 앱은 개발 중입니다."
+        "a": "Jynx는 iOS, Android, Windows, Mac, 웹에서 이용할 수 있습니다 — web.jynx.app 에서 브라우저로 같은 앱을 이용할 수 있습니다."
       },
       "how": {
         "q": "Jynx는 어떻게 다운로드하나요?",
@@ -1564,11 +1564,15 @@
       },
       "requirements": {
         "q": "시스템 요구 사항은 무엇인가요?",
-        "a": "Jynx는 iPhone에서는 iOS 13.0 이상, Android 기기에서는 Android 8.0 이상이 필요합니다."
+        "a": "Jynx는 iPhone에서는 iOS 15.5 이상, Mac에서는 macOS 12.0 이상, Android 기기에서는 Android 8.0 이상이 필요합니다."
       },
       "apk": {
         "q": "다운로드할 수 있는 Jynx APK가 있나요?",
-        "a": "아니요. Jynx는 공식 Apple 앱스토어와 Google Play 등록정보로만 이용할 수 있습니다. 당사는 APK를 배포하지 않으며, 제3자 APK 사이트는 공식 출처가 아닙니다 — 오래되었거나 수정된 빌드를 제공할 수 있습니다."
+        "a": "아니요. Jynx는 공식 App Store, Mac App Store, Google Play, Microsoft Store 등록정보로만 이용할 수 있습니다. 당사는 APK를 배포하지 않으며, 제3자 APK 사이트는 공식 출처가 아닙니다 — 오래되었거나 수정된 빌드를 제공할 수 있습니다."
+      },
+      "mac": {
+        "q": "Mac용 Jynx 앱이 있나요?",
+        "a": "네. Mac용 Jynx가 Mac App Store에서 이용 가능하며 macOS 12.0 이상이 필요합니다."
       }
     }
   },
@@ -2093,7 +2097,7 @@
     }
   },
   "entity": {
-    "description": "Jynx는 게이머를 위한 차세대 컴패니언 앱입니다. 게임별 랭크·역할·지역 필터, 음성 의도, 실제 일정 겹침이 로비 룰렛을 대체합니다 — 스와이프하고, 매치하고, 지금 하는 게임에 맞는 듀오와 스쿼드와 함께 큐에 들어가고, 앱을 떠나지 않고 네이티브 음성 채팅방에서 대화하세요. 웹, Android, iOS에서 무료.",
+    "description": "Jynx는 게이머를 위한 차세대 컴패니언 앱입니다. 게임별 랭크·역할·지역 필터, 음성 의도, 실제 일정 겹침이 로비 룰렛을 대체합니다 — 스와이프하고, 매치하고, 지금 하는 게임에 맞는 듀오와 스쿼드와 함께 큐에 들어가고, 앱을 떠나지 않고 네이티브 음성 채팅방에서 대화하세요. 웹, Windows, Mac, Android, iOS에서 무료.",
     "canonical_phrase": "게이머를 위한 차세대 컴패니언 앱"
   },
   "consent": {

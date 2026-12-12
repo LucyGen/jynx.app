@@ -79,7 +79,7 @@
     },
     "cta": {
       "title": "Jynx Topluluğuna Katılın",
-      "description": "Mükemmel oyun kadronuzu bulun — Jynx; iOS, Android, Windows ve web'de mevcut. Mac uygulaması yolda."
+      "description": "Mükemmel oyun kadronuzu bulun — Jynx; iOS, Android, Windows, Mac ve web'de mevcut."
     }
   },
   "contact": {
@@ -1254,7 +1254,7 @@
     "app_store_large": "App Store",
     "play_store_small": "İNDİR",
     "play_store_large": "Google Play",
-    "macos_note": "Mac uygulaması yolda."
+    "macos_note": "Mac için Jynx Mac App Store'da"
   },
   "proof": {
     "summary": "{market} pazarında Google Play'de {play_rating} puan ({play_count} değerlendirme, {downloads} yükleme) · App Store'da yeni · {as_of_month_year} itibarıyla.",
@@ -1423,7 +1423,8 @@
     "language_selector": "Dil seç",
     "close_modal": "Pencereyi kapat",
     "ms_store_badge_aria": "Jynx'i Microsoft Store'dan indirin",
-    "ms_store_badge_alt": "Microsoft Store indirme rozeti"
+    "ms_store_badge_alt": "Microsoft Store indirme rozeti",
+    "mac_store_badge_aria": "Jynx'i Mac App Store'dan indirin"
   },
   "breadcrumb": {
     "home": "Ana Sayfa",
@@ -1445,12 +1446,12 @@
   "download": {
     "meta": {
       "title": "Jynx'i İndirin - Oyun Sosyal Platformu",
-      "description": "Jynx'i indirin - oyuncularla bağlantı kurun, takım arkadaşları bulun, topluluklara katılın. iOS, Android ve web'de mevcut.",
+      "description": "Jynx'i iPhone, Android, Windows, Mac veya tarayıcınızda indirin. Oyuncularla bağlantı kurun, takım arkadaşları bulun, topluluklara katılın ve kadronuzla eşleşin.",
       "og_title": "Jynx Uygulamasını İndirin - Oyun Kadronuzu Bulun",
-      "og_description": "Jynx uygulamasını iOS, Android veya web'de edinin. Yapay zekâ eşleştirmesiyle uyumlu takım arkadaşları bulmaya başlayın.",
+      "og_description": "Jynx uygulamasını iOS, Android, Windows, Mac veya web'de edinin. Yapay zekâ eşleştirmesiyle uyumlu takım arkadaşları bulmaya başlayın.",
       "og_image_alt": "Jynx Oyun Uygulamasını İndirin",
       "twitter_title": "Jynx Uygulamasını İndirin - Oyun Kadronuzu Bulun",
-      "twitter_description": "Jynx uygulamasını iOS, Android veya web'de edinin. Bugün takım arkadaşları bulmaya başlayın.",
+      "twitter_description": "Jynx uygulamasını iOS, Android, Windows, Mac veya web'de edinin. Bugün takım arkadaşları bulmaya başlayın.",
       "twitter_image_alt": "Jynx Mobil Uygulaması"
     },
     "hero": {
@@ -1459,8 +1460,9 @@
       "title_line2": "Oyun Sosyal Platformu",
       "h1_line1": "Jynx'i İndirin",
       "h1_line2": "Oyun Takım Arkadaşları için Ücretsiz LFG Uygulaması",
-      "tagline": "Oyunlarınız için uyumlu takım arkadaşlarıyla ve duo'larla eşleşin — iOS, Android, Windows ve web'de ücretsiz. Mac uygulaması yolda.",
-      "web_cta": "Ya da anında web'de oynayın"
+      "tagline": "Oyunlarınız için uyumlu takım arkadaşlarıyla ve duo'larla eşleşin — iOS, Android, Windows, Mac ve web'de ücretsiz.",
+      "web_cta": "Ya da anında web'de oynayın",
+      "mac_cta": "Mac için Jynx'i Mac App Store'dan edinin"
     },
     "store": {
       "app_store": {
@@ -1525,11 +1527,11 @@
       "description": "Jynx, oyuncuların yeni nesil yardımcı uygulamasıdır — sonsuz LFG kanalı kaydırmak yerine oyun, rütbe ve oyun tarzına göre uyumlu takım arkadaşlarıyla eşleştiren ücretsiz bir LFG uygulaması."
     },
     "install": {
-      "title": "Jynx'i iOS, Android, Windows veya web'de edinin",
-      "subtitle": "Jynx, üç uygulama mağazasının tamamında ve tarayıcınızda mevcuttur — platformunuzu seçin ve dakikalar içinde eşleşmeye başlayın.",
+      "title": "Jynx'i iOS, Android, Windows, Mac veya web'de edinin",
+      "subtitle": "Jynx, tüm büyük uygulama mağazalarında ve tarayıcınızda mevcuttur — platformunuzu seçin ve dakikalar içinde eşleşmeye başlayın.",
       "ios": {
         "title": "iOS'ta takım arkadaşları bulun",
-        "description": "Uygulamayı App Store'dan indirin, oyun takım arkadaşları bulun ve yetenek seviyenize yakın oyuncularla eşleşin. iOS 13.0 veya üstü gerekir."
+        "description": "Uygulamayı App Store'dan indirin, oyun takım arkadaşları bulun ve yetenek seviyenize yakın oyuncularla eşleşin. iOS 15.5 veya üstü gerekir."
       },
       "android": {
         "title": "Android'de duo'nuzu bulun",
@@ -1545,10 +1547,8 @@
         "description": "Duo bulucu uygulamayı Microsoft Store'dan edinin ve dakikalar içinde oyun arkadaşlarıyla tanışın."
       },
       "macos": {
-        "title": "Mac için Jynx yolda",
-        "description": "Mac uygulaması, Mac App Store için geliştirilme aşamasında. Çıktığında haber almak ister misiniz? Geri bildirim formundan bize yazın.",
-        "status": "Geliştirme aşamasında",
-        "cta": "Haberdar ol"
+        "title": "Mac'te takım arkadaşları bulun",
+        "description": "Mac uygulamasını Mac App Store'dan edinin ve oyun arkadaşlarınızla masaüstünde tanışın. macOS 12.0 veya üstü gerekir."
       }
     },
     "free": {
@@ -1563,7 +1563,7 @@
       "cta_button": "Bize sorun",
       "devices": {
         "q": "Jynx hangi cihazlarda mevcut?",
-        "a": "Jynx; iOS, Android, Windows ve web'de mevcuttur — tarayıcınızda web.jynx.app adresindeki aynı uygulama. Mac uygulaması geliştirilme aşamasında."
+        "a": "Jynx; iOS, Android, Windows, Mac ve web'de mevcuttur — tarayıcınızda web.jynx.app adresindeki aynı uygulama."
       },
       "how": {
         "q": "Jynx'i nasıl indiririm?",
@@ -1571,11 +1571,15 @@
       },
       "requirements": {
         "q": "Sistem gereksinimleri nelerdir?",
-        "a": "Jynx, iPhone için iOS 13.0 veya üstünü, Android cihazlar için Android 8.0 veya üstünü gerektirir."
+        "a": "Jynx, iPhone için iOS 15.5 veya üstünü, Mac için macOS 12.0 veya üstünü, Android cihazlar için Android 8.0 veya üstünü gerektirir."
       },
       "apk": {
         "q": "İndirilebilecek bir Jynx APK'sı var mı?",
-        "a": "Hayır. Jynx yalnızca resmî Apple App Store ve Google Play listelemeleri üzerinden sunulur. APK yayımlamıyoruz; üçüncü taraf APK siteleri resmî kaynak değildir — güncel olmayan veya değiştirilmiş sürümler sunabilirler."
+        "a": "Hayır. Jynx yalnızca resmî App Store, Mac App Store, Google Play ve Microsoft Store listelemeleri üzerinden sunulur. APK yayımlamıyoruz; üçüncü taraf APK siteleri resmî kaynak değildir — güncel olmayan veya değiştirilmiş sürümler sunabilirler."
+      },
+      "mac": {
+        "q": "Mac için bir Jynx uygulaması var mı?",
+        "a": "Evet. Mac için Jynx, Mac App Store'da mevcuttur ve macOS 12.0 veya üstünü gerektirir."
       }
     }
   },
@@ -2093,7 +2097,7 @@
     }
   },
   "entity": {
-    "description": "Jynx, oyuncuların yeni nesil yardımcı uygulamasıdır. Oyun başına rütbe, rol ve bölge filtreleri, ses niyeti ve gerçek program örtüşmesi lobi ruletini tarihe gömer — kaydırın, eşleşin ve oynadığınız oyunlara uyan duo'lar ve kadrolarla kuyruğa girin; ardından uygulamadan çıkmadan yerleşik sesli odalarda konuşun. Web, Android ve iOS'ta ücretsiz.",
+    "description": "Jynx, oyuncuların yeni nesil yardımcı uygulamasıdır. Oyun başına rütbe, rol ve bölge filtreleri, ses niyeti ve gerçek program örtüşmesi lobi ruletini tarihe gömer — kaydırın, eşleşin ve oynadığınız oyunlara uyan duo'lar ve kadrolarla kuyruğa girin; ardından uygulamadan çıkmadan yerleşik sesli odalarda konuşun. Web, Windows, Mac, Android ve iOS'ta ücretsiz.",
     "canonical_phrase": "oyuncular için yeni nesil yardımcı uygulama"
   },
   "consent": {

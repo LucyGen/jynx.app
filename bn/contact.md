@@ -3,7 +3,7 @@ title: "Jynx যোগাযোগ: সাপোর্ট, নিরাপত্
 description: "ইমেলে Jynx দলের সাথে যোগাযোগ করুন: অ্যাকাউন্ট ও অ্যাপ সহায়তার জন্য সাপোর্ট, দুর্বলতা রিপোর্টের জন্য নিরাপত্তা, আর গোপনীয়তা অনুরোধের জন্য আমাদের DPO। Discord ও সোশ্যাল মিডিয়াও আছে।"
 canonical: "https://jynx.app/bn/contact.html"
 locale: "bn"
-dateModified: "2026-11-17"
+dateModified: "2026-12-12"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

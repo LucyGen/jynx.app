@@ -3,7 +3,7 @@ title: "Kontak Jynx: Kanal Email Dukungan, Keamanan, dan Privasi"
 description: "Hubungi tim Jynx lewat email: dukungan untuk bantuan akun dan aplikasi, keamanan untuk melaporkan kerentanan, serta DPO kami untuk permintaan privasi. Discord dan media sosial juga tersedia."
 canonical: "https://jynx.app/id/contact.html"
 locale: "id"
-dateModified: "2026-11-17"
+dateModified: "2026-12-12"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

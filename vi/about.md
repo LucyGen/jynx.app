@@ -3,7 +3,7 @@ title: "Về Chúng Tôi | Jynx - Game Trở Nên Xã Hội"
 description: "Tìm hiểu cách Jynx đang chuyển đổi game thông qua kết nối xã hội. Khám phá sứ mệnh, đội ngũ và hành trình tạo ra một cộng đồng sôi động cho game thủ."
 canonical: "https://jynx.app/vi/about.html"
 locale: "vi"
-dateModified: "2026-11-17"
+dateModified: "2026-12-12"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -53,6 +53,6 @@ Chơi game thôi!
 
 ### Tham Gia Cộng Đồng Jynx
 
-Tìm team gaming hoàn hảo của bạn — Jynx có trên iOS, Android, Windows và web. Ứng dụng Mac sắp ra mắt.
+Tìm team gaming hoàn hảo của bạn — Jynx có trên iOS, Android, Windows, Mac và web.
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/app/jynx-find-teammates-lfg/id6755744762?ct=about&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=about) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dabout) [![Huy hiệu tải Microsoft Store](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=about)
+[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/vn/app/id6755744762?ct=about&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=about) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dabout) [![Huy hiệu tải Microsoft Store](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=about)

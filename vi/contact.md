@@ -3,7 +3,7 @@ title: "Liên hệ Jynx: Các kênh email Hỗ trợ, Bảo mật và Quyền ri
 description: "Liên hệ đội Jynx qua email: hỗ trợ về tài khoản và ứng dụng, báo cáo lỗ hổng bảo mật, hoặc gửi yêu cầu quyền riêng tư đến DPO của chúng tôi. Còn có Discord và mạng xã hội."
 canonical: "https://jynx.app/vi/contact.html"
 locale: "vi"
-dateModified: "2026-11-17"
+dateModified: "2026-12-12"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

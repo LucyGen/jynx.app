@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "gitSha": "00fea28c99d675a8dcdcdc015383d009fbddddae",
+  "gitSha": "7c01557920d163a6a12094bf28e705472f303544",
   "generatedFrom": [
     {
       "source": "games",
@@ -99,9 +99,9 @@
     }
   },
   "assets": {
-    "images": 9233,
+    "images": 9237,
     "js": 24,
-    "css": 28
+    "css": 27
   },
-  "distBytes": 152472773
+  "distBytes": 152177401
 }

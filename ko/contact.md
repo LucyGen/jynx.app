@@ -3,7 +3,7 @@ title: "Jynx 문의: 지원, 보안 및 개인정보 이메일 채널"
 description: "이메일로 Jynx 팀에 문의하세요: 계정·앱 도움은 지원, 취약점 제보는 보안, 개인정보 요청은 DPO입니다. Discord와 소셜 채널도 있습니다."
 canonical: "https://jynx.app/ko/contact.html"
 locale: "ko"
-dateModified: "2026-11-17"
+dateModified: "2026-12-12"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

@@ -3,7 +3,7 @@ title: "Связаться с Jynx: email-каналы поддержки, бе�
 description: "Напишите команде Jynx по email: поддержка поможет с аккаунтом и приложением, на security можно сообщить об уязвимости, а наш DPO ждет запросов о приватности. Есть и Discord с соцсетями."
 canonical: "https://jynx.app/ru/contact.html"
 locale: "ru"
-dateModified: "2026-11-17"
+dateModified: "2026-12-12"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
