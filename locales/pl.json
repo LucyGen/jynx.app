@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Aplikacja Matchmaking Gaming | Znajdź Kolegów LFG | Jynx",
-    "description": "Znajdź idealnych współgraczy dzięki inteligentnemu matchmakingowi Jynx. Dopasowanie po umiejętnościach, stylu gry i harmonogramie. Przestań grać solo.",
+    "description": "Znajdź idealnych współgraczy dzięki inteligentnemu matchmakingowi Jynx. Dopasowanie po umiejętnościach, roli i stylu gry. Przestań grać solo.",
     "keywords": "aplikacja matchmaking gaming, inteligentne dopasowywanie, znaleźć kolegów gaming, społecznościowa platforma gaming, alternatywa LFG, wyszukiwarka drużyny gaming, gaming kompetytywny, społeczność gaming, matchmaking esports, koledzy League of Legends, matchmaking Valorant",
     "og_title": "Jynx - Inteligentna Aplikacja Matchmaking Gaming | Gdzie Gaming Staje Się Społeczny",
     "og_description": "Znajdź idealną drużynę gaming dzięki inteligentnemu matchmakingowi. Przestań grać solo.",
@@ -1262,7 +1262,7 @@
   "features": {
     "title": "Graj Lepiej, Razem",
     "subtitle": "Inteligentne narzędzia społeczności gaming zaprojektowane dla współczesnych graczy",
-    "description": "Przestań krzyczeć w próżnię. Jynx przekształca samotne granie w doświadczenie społeczne, inteligentnie łącząc współgraczy na podstawie preferencji gaming, stylów gry i kompatybilności harmonogramu",
+    "description": "Przestań krzyczeć w próżnię. Jynx przekształca samotne granie w doświadczenie społeczne, inteligentnie łącząc współgraczy na podstawie preferencji gaming, stylów gry i poziomu umiejętności",
     "destination": "Szukaj, dopasowuj się i rozmawiaj w jednym miejscu: Jynx łączy matchmaking z natywnymi pokojami głosowymi, więc squad formuje się i gra w tej samej aplikacji.",
     "cards": {
       "scheduling": {
@@ -1287,7 +1287,7 @@
   "gaming_sections": {
     "intelligent_matchmaking": {
       "title": "Inteligentne Matchmaking",
-      "subtitle": "Znajdź idealnych współgraczy w sekundy. Dopasowanie na podstawie poziomu umiejętności, stylu gry i kompatybilności harmonogramu. Koniec ze spamem LFG.",
+      "subtitle": "Znajdź idealnych współgraczy w sekundy. Dopasowanie na podstawie poziomu umiejętności, stylu gry i preferowanych ról. Koniec ze spamem LFG.",
       "title_seo": "Inteligentne Matchmaking Gaming",
       "subtitle_header": "Znajdź Kolegów Pasujących do Twojego Poziomu Umiejętności i Stylu Gry",
       "subtitle_seo": "Nasze inteligentne algorytmy matchmaking analizują twój profil gaming, poziom umiejętności (ELO), preferowany styl gry i dostępność, aby znaleźć twoją idealną drużynę gaming w sekundy. Koniec z przeglądaniem niekończących się postów LFG lub czekaniem w pustych lobby. Pozwól naszemu systemowi wykonać pracę i automatycznie połączyć cię z kompatybilnymi kolegami."
@@ -1443,7 +1443,7 @@
     "cta_button": "Skontaktuj się!",
     "q1": {
       "question": "Czy istnieje aplikacja podobna do Tinder dla graczy do znajdowania kolegów?",
-      "answer": "Tak, i najwyższy czas. Tradycyjne LFG jest zepsute — spamujesz kanały LFG, piszesz na subredditach sprzed 3 dni i masz nadzieję, że ktoś, kto mówi twoim językiem i gra na twoim poziomie, jest akurat online, kiedy ty jesteś. To nie jest system, to hazard z twoim czasem.<br><br>Jynx pozwala filtrować to, co naprawdę ma znaczenie: kompatybilne harmonogramy, podobne poziomy umiejętności i wspólne preferencje gamingowe. Przesuwasz potencjalnych współgraczy, którzy spełniają TWOJE kryteria, omijasz niezręczne zaczynanie od zera i łączysz się tylko z graczami, którzy są naprawdę dostępni, gdy chcesz grać.<br><br>Różnica? Nie krzyczysz w próżnię, mając nadzieję, że ktoś odpowie. Widzisz tylko ludzi, którzy już pasują do twojej dostępności, mówią twoim językiem i grają w twoje gry. Mniej czasu na spamowanie „LFG” na czacie, więcej czasu w grze z ludźmi, z którymi naprawdę będziesz chciał zagrać ponownie. A gdy oboje przesuniecie w prawo, pokój głosowy jest jedno dotknięcie dalej — wewnątrz aplikacji."
+      "answer": "Tak, i najwyższy czas. Tradycyjne LFG jest zepsute — spamujesz kanały LFG, piszesz na subredditach sprzed 3 dni i masz nadzieję, że ktoś, kto mówi twoim językiem i gra na twoim poziomie, jest akurat online, kiedy ty jesteś. To nie jest system, to hazard z twoim czasem.<br><br>Jynx pozwala filtrować to, co naprawdę ma znaczenie: podobne poziomy umiejętności, role, język i wspólne preferencje gamingowe. Przesuwasz potencjalnych współgraczy, którzy spełniają TWOJE kryteria, i omijasz niezręczne zaczynanie od zera.<br><br>Różnica? Nie krzyczysz w próżnię, mając nadzieję, że ktoś odpowie. Widzisz tylko ludzi, którzy już pasują do twojej rangi, mówią twoim językiem i grają w twoje gry. Mniej czasu na spamowanie „LFG” na czacie, więcej czasu w grze z ludźmi, z którymi naprawdę będziesz chciał zagrać ponownie. A gdy oboje przesuniecie w prawo, pokój głosowy jest jedno dotknięcie dalej — wewnątrz aplikacji."
     },
     "q2": {
       "question": "Jak poznać graczy online i zbudować grupę znajomych gaming?",
@@ -1451,11 +1451,11 @@
     },
     "q3": {
       "question": "Jak znaleźć kolegów do gier rankingowych w League of Legends i Valorant?",
-      "answer": "Znajdowanie dobrych współgraczy do rankedów to nie kwestia ilości — to kwestia kompatybilności. Granie z losowymi graczami, którzy nie komunikują się, wybuchają po pierwszej krwi albo grają role, z którymi się nie czują, kosztuje cię LP i nerwy.<br><br>Czego szukać we współgraczach do rankedów:<br><strong>• Realny poziom</strong> — Upewnij się, że naprawdę są na twoim ELO (nie smurfują ani nie są podciągnięci)<br><strong>• Kompatybilność ról</strong> — Sprawdź ich bohaterów i preferowane role, zanim wejdziesz do kolejki<br><strong>• Stała dostępność</strong> — Grindowanie rankedów wymaga regularnej gry — szukaj ludzi o podobnych harmonogramach<br><strong>• Styl komunikacji</strong> — Niektórzy wolą prowadzić (shotcalling), inni chcą minimalnego czatu. Dopasuj to z góry.<br><br>Najlepsze podejście? Korzystaj z platform z realnymi filtrami poziomu, roli i harmonogramu — filtr jest przed czatem. Spędzisz mniej czasu na unikaniu nietrafionych składów w champ select, a więcej na wspinaczce. <a href=\"/blog/league-of-legends-teammate-guide.html\">Napisaliśmy przewodnik o znajdowaniu współgraczy w League</a> — a tu <a href=\"/pl/blog/przewodnik-matchmaking-ai-gry.html\">jak matchmaking AI naprawdę działa pod maską</a>."
+      "answer": "Znajdowanie dobrych współgraczy do rankedów to nie kwestia ilości — to kwestia kompatybilności. Granie z losowymi graczami, którzy nie komunikują się, wybuchają po pierwszej krwi albo grają role, z którymi się nie czują, kosztuje cię LP i nerwy.<br><br>Czego szukać we współgraczach do rankedów:<br><strong>• Realny poziom</strong> — Upewnij się, że naprawdę są na twoim ELO (nie smurfują ani nie są podciągnięci)<br><strong>• Kompatybilność ról</strong> — Sprawdź ich bohaterów i preferowane role, zanim wejdziesz do kolejki<br><strong>• Stała dostępność</strong> — Grindowanie rankedów wymaga regularnej gry — szukaj ludzi o podobnych harmonogramach<br><strong>• Styl komunikacji</strong> — Niektórzy wolą prowadzić (shotcalling), inni chcą minimalnego czatu. Dopasuj to z góry.<br><br>Najlepsze podejście? Korzystaj z platform z realnymi filtrami poziomu i roli — filtr jest przed czatem. Spędzisz mniej czasu na unikaniu nietrafionych składów w champ select, a więcej na wspinaczce. <a href=\"/blog/league-of-legends-teammate-guide.html\">Napisaliśmy przewodnik o znajdowaniu współgraczy w League</a> — a tu <a href=\"/pl/blog/przewodnik-matchmaking-ai-gry.html\">jak matchmaking AI naprawdę działa pod maską</a>."
     },
     "q4": {
       "question": "Jakie są najlepsze alternatywy dla Discord do znajdowania kolegów gaming?",
-      "answer": "Discord jest świetny do czatowania ze współgraczami, których JUŻ masz. Do znajdowania nowych? To złe narzędzie.<br><br>Tak wygląda rzeczywistość: publikowanie „LFG” na serwerze z 10 000 członków oznacza, że twoja wiadomość zakopuje się w kilka minut. Nie masz jak przefiltrować według poziomu, dostępności ani stylu gry przed nawiązaniem kontaktu. I co najważniejsze — całą pracę wykonujesz sam. Spamujesz kanały, piszesz do obcych DM-y, liczysz, że ktoś odpowie.<br><br><strong>Czego naprawdę potrzebujesz, to platforma zaprojektowana do odkrywania:</strong><br><strong>• Profile graczy</strong> — Zobacz czyjś poziom, harmonogram i preferowane role, ZANIM napiszesz<br><strong>• Inteligentne filtrowanie</strong> — Szukaj według kryteriów, które mają znaczenie (język, strefa czasowa, poziom umiejętności)<br><strong>• Aktywne dopasowywanie</strong> — Dostawaj rekomendacje zamiast krzyczeć w próżnię<br><br>Jynx zamyka tę pętlę w jednej aplikacji: dopasuj się, otwórz razem pokój głosowy — grupowy, 1:1 albo zawsze włączony Chill Room — nie wychodząc z rozmowy, która zaczęła się od jednego przesunięcia. <a href=\"/blog/where-to-find-gaming-teams.html\">Zobacz, gdzie szukać zespołów do gier</a>. Pełne zestawienie obok siebie znajdziesz w naszym, pisanym przez założyciela, porównaniu <a href=\"/vs/jynx-vs-discord.html\">Jynx vs Discord LFG</a> — 16 funkcji, także tam, gdzie Discord wygrywa."
+      "answer": "Discord jest świetny do czatowania ze współgraczami, których JUŻ masz. Do znajdowania nowych? To złe narzędzie.<br><br>Tak wygląda rzeczywistość: publikowanie „LFG” na serwerze z 10 000 członków oznacza, że twoja wiadomość zakopuje się w kilka minut. Nie masz jak przefiltrować według poziomu, roli ani stylu gry przed nawiązaniem kontaktu. I co najważniejsze — całą pracę wykonujesz sam. Spamujesz kanały, piszesz do obcych DM-y, liczysz, że ktoś odpowie.<br><br><strong>Czego naprawdę potrzebujesz, to platforma zaprojektowana do odkrywania:</strong><br><strong>• Profile graczy</strong> — Zobacz czyjś poziom, harmonogram i preferowane role, ZANIM napiszesz<br><strong>• Inteligentne filtrowanie</strong> — Szukaj według kryteriów, które mają znaczenie (język, region, poziom umiejętności)<br><strong>• Aktywne dopasowywanie</strong> — Dostawaj rekomendacje zamiast krzyczeć w próżnię<br><br>Jynx zamyka tę pętlę w jednej aplikacji: dopasuj się, otwórz razem pokój głosowy — grupowy, 1:1 albo zawsze włączony Chill Room — nie wychodząc z rozmowy, która zaczęła się od jednego przesunięcia. <a href=\"/blog/where-to-find-gaming-teams.html\">Zobacz, gdzie szukać zespołów do gier</a>. Pełne zestawienie obok siebie znajdziesz w naszym, pisanym przez założyciela, porównaniu <a href=\"/vs/jynx-vs-discord.html\">Jynx vs Discord LFG</a> — 16 funkcji, także tam, gdzie Discord wygrywa."
     },
     "q5": {
       "question": "Czy istnieją darmowe aplikacje i platformy matchmaking gaming?",
@@ -2065,14 +2065,14 @@
     "cta": {
       "label": "Zdobądź Jynx",
       "heading": "Znajdź swojego duo w Jynx",
-      "sub": "Za darmo. Filtry rangi, roli i regionu. Dopasowanie głosu i harmonogramu.",
-      "subNoRoles": "Za darmo. Filtry rangi i regionu. Dopasowanie głosu i harmonogramu.",
-      "subNoRanks": "Za darmo. Filtry roli i regionu. Dopasowanie głosu i harmonogramu.",
-      "subNeither": "Za darmo. Filtry regionu. Dopasowanie głosu i harmonogramu.",
-      "subNoRegion": "Za darmo. Filtry rangi i roli. Dopasowanie głosu i harmonogramu.",
-      "subNoRolesNoRegion": "Za darmo. Filtry rangi. Dopasowanie głosu i harmonogramu.",
-      "subNoRanksNoRegion": "Za darmo. Filtry roli. Dopasowanie głosu i harmonogramu.",
-      "subNeitherNoRegion": "Za darmo. Dopasowanie głosu i harmonogramu."
+      "sub": "Za darmo. Filtry rangi, roli i regionu.",
+      "subNoRoles": "Za darmo. Filtry rangi i regionu.",
+      "subNoRanks": "Za darmo. Filtry roli i regionu.",
+      "subNeither": "Za darmo. Filtry regionu.",
+      "subNoRegion": "Za darmo. Filtry rangi i roli.",
+      "subNoRolesNoRegion": "Za darmo. Filtry rangi.",
+      "subNoRanksNoRegion": "Za darmo. Filtry roli.",
+      "subNeitherNoRegion": "Za darmo."
     },
     "cta_final": {
       "label": "Zdobądź Jynx",
@@ -2095,7 +2095,7 @@
     }
   },
   "entity": {
-    "description": "Jynx to next-genowa aplikacja towarzysząca dla graczy. Filtry rangi, roli i regionu dla konkretnej gry, deklarowany zamiar grania na głosie oraz realne pokrywanie się harmonogramów zastępują ruletkę w lobby — przesuwaj, dopasowuj się i graj w duosy oraz squady pasujące do gier, w które już grasz, a potem rozmawiaj w natywnych pokojach głosowych bez wychodzenia z aplikacji. Za darmo w przeglądarce, na Windows, Maca, Androida i iOS.",
+    "description": "Jynx to next-genowa aplikacja towarzysząca dla graczy. Filtry rangi, roli i regionu dla konkretnej gry zastępują ruletkę w lobby — przesuwaj, dopasowuj się i graj w duosy oraz squady pasujące do gier, w które już grasz, a potem rozmawiaj w natywnych pokojach głosowych bez wychodzenia z aplikacji. Za darmo w przeglądarce, na Windows, Maca, Androida i iOS.",
     "canonical_phrase": "next-genowa aplikacja towarzysząca dla graczy"
   },
   "consent": {

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "App de Matchmaking Gaming | Encontre Companheiros LFG | Jynx",
-    "description": "O Jynx é o app companheiro de nova geração para gamers: filtros de rank por jogo, match por função, voz e horário real substituem a roleta do matchmaking.",
+    "description": "O Jynx é o app companheiro de nova geração para gamers: filtros de rank, função e região por jogo substituem a roleta do matchmaking. Grátis na web e no celular.",
     "keywords": "app de matchmaking gaming, matchmaking inteligente, encontrar companheiros gaming, plataforma social gaming, alternativa LFG, localizador de esquadrão gaming, gaming competitivo, comunidade gaming, matchmaking esports, companheiros League of Legends, matchmaking Valorant",
     "og_title": "Jynx - App de Matchmaking Gaming Inteligente | Onde Gaming Fica Social",
     "og_description": "Encontre seu esquadrão gaming perfeito com matchmaking inteligente. Pare de jogar sozinho.",
@@ -1262,7 +1262,7 @@
   "features": {
     "title": "Jogue Melhor, Juntos",
     "subtitle": "Ferramentas de comunidade gaming inteligentes projetadas para jogadores modernos",
-    "description": "Pare de gritar no vazio. Jynx transforma o gaming solo em uma experiência social conectando inteligentemente companheiros com base em preferências gaming, estilos de jogo e compatibilidade de horários",
+    "description": "Pare de gritar no vazio. Jynx transforma o gaming solo em uma experiência social conectando inteligentemente companheiros com base em preferências gaming, estilos de jogo e nível de habilidade",
     "destination": "Achar, dar match e conversar no mesmo lugar: o Jynx junta o matchmaking com salas de voz nativas — a squad se forma e joga no mesmo app.",
     "cards": {
       "scheduling": {
@@ -1287,7 +1287,7 @@
   "gaming_sections": {
     "intelligent_matchmaking": {
       "title": "Matchmaking Inteligente",
-      "subtitle": "Encontre seus companheiros gaming perfeitos em segundos. Combine por nível de habilidade, estilo de jogo e compatibilidade de horário. Chega de spam LFG.",
+      "subtitle": "Encontre seus companheiros gaming perfeitos em segundos. Combine por nível de habilidade, estilo de jogo e funções preferidas. Chega de spam LFG.",
       "title_seo": "Matchmaking Gaming Inteligente",
       "subtitle_header": "Encontre Companheiros que Correspondam ao Seu Nível de Habilidade e Estilo de Jogo",
       "subtitle_seo": "Nossos algoritmos de matchmaking inteligentes analisam seu perfil de gaming, nível de habilidade (ELO), estilo de jogo preferido e disponibilidade para encontrar seu esquadrão gaming perfeito em segundos. Chega de navegar postagens infinitas de LFG ou esperar em lobbies vazios. Deixe nosso sistema fazer o trabalho e conectá-lo com companheiros compatíveis automaticamente."
@@ -1443,7 +1443,7 @@
     "cta_button": "Entre em Contato!",
     "q1": {
       "question": "Existe um app tipo Tinder para gamers encontrarem companheiros?",
-      "answer": "Sim, e já era hora. O LFG tradicional está quebrado — você fica fazendo spam em canais de LFG, postando em subreddits de 3 dias atrás, e torcendo pra que alguém que fale sua língua e jogue no seu rank esteja online quando você estiver. Isso não é um sistema, é apostar com seu tempo.<br><br>Jynx permite que você filtre pelo que realmente importa: horários compatíveis, níveis de habilidade similares e preferências gaming compartilhadas. Você desliza por companheiros potenciais que atendem SEUS critérios, pula as mensagens frias estranhas e só conecta com jogadores genuinamente disponíveis quando você quer jogar.<br><br>A diferença? Você não está gritando no vazio esperando que alguém responda. Você só vê pessoas que já correspondem à sua disponibilidade, falam seu idioma e jogam seus jogos. Menos tempo fazendo spam de 'LFG' no chat, mais tempo no jogo com gente com quem você realmente vai querer jogar de novo. E quando vocês dois dão swipe pra direita, a sala de voz fica a um toque — dentro do app."
+      "answer": "Sim, e já era hora. O LFG tradicional está quebrado — você fica fazendo spam em canais de LFG, postando em subreddits de 3 dias atrás, e torcendo pra que alguém que fale sua língua e jogue no seu rank esteja online quando você estiver. Isso não é um sistema, é apostar com seu tempo.<br><br>Jynx permite que você filtre pelo que realmente importa: níveis de habilidade similares, funções, idioma e preferências gaming compartilhadas. Você desliza por companheiros potenciais que atendem SEUS critérios e pula as mensagens frias estranhas.<br><br>A diferença? Você não está gritando no vazio esperando que alguém responda. Você só vê pessoas que já combinam com o seu rank, falam seu idioma e jogam seus jogos. Menos tempo fazendo spam de 'LFG' no chat, mais tempo no jogo com gente com quem você realmente vai querer jogar de novo. E quando vocês dois dão swipe pra direita, a sala de voz fica a um toque — dentro do app."
     },
     "q2": {
       "question": "Como conhecer gamers online e construir um grupo de amigos gaming?",
@@ -1451,11 +1451,11 @@
     },
     "q3": {
       "question": "Como encontrar companheiros para jogos ranqueados em League of Legends e Valorant?",
-      "answer": "Encontrar bons companheiros ranqueados não é questão de quantidade — é questão de compatibilidade. Jogar com randoms que não se comunicam, rage quit após first blood, ou jogam funções que não dominam custa LP e sanidade.<br><br>O que procurar em companheiros ranqueados:<br><strong>• Rank real</strong> — Certifique-se de que eles estão realmente no seu ELO (nada de smurf ou boost)<br><strong>• Compatibilidade de função</strong> — Confira o pool de campeões e funções preferidas antes de entrar na fila<br><strong>• Disponibilidade consistente</strong> — Grinding ranqueado requer jogo regular — encontre pessoas com horários similares<br><strong>• Estilo de comunicação</strong> — Alguns jogadores preferem shotcalling, outros querem chat mínimo. Alinhe isso desde o início.<br><br>A melhor abordagem? Use plataformas com filtros reais de rank, função e horário — o filtro vem antes do chat. Você passará menos tempo na seleção de campeões esquivando e mais tempo subindo de rank. <a href=\"/pt/blog/guia-procurar-duo-lol.html\">A gente escreveu o guia para encontrar companheiros de League</a> — e aqui está <a href=\"/pt/blog/guia-matchmaking-ia-jogos.html\">como o matchmaking com IA realmente funciona por baixo do capô</a>."
+      "answer": "Encontrar bons companheiros ranqueados não é questão de quantidade — é questão de compatibilidade. Jogar com randoms que não se comunicam, rage quit após first blood, ou jogam funções que não dominam custa LP e sanidade.<br><br>O que procurar em companheiros ranqueados:<br><strong>• Rank real</strong> — Certifique-se de que eles estão realmente no seu ELO (nada de smurf ou boost)<br><strong>• Compatibilidade de função</strong> — Confira o pool de campeões e funções preferidas antes de entrar na fila<br><strong>• Disponibilidade consistente</strong> — Grinding ranqueado requer jogo regular — encontre pessoas com horários similares<br><strong>• Estilo de comunicação</strong> — Alguns jogadores preferem shotcalling, outros querem chat mínimo. Alinhe isso desde o início.<br><br>A melhor abordagem? Use plataformas com filtros reais de rank e função — o filtro vem antes do chat. Você passará menos tempo na seleção de campeões esquivando e mais tempo subindo de rank. <a href=\"/pt/blog/guia-procurar-duo-lol.html\">A gente escreveu o guia para encontrar companheiros de League</a> — e aqui está <a href=\"/pt/blog/guia-matchmaking-ia-jogos.html\">como o matchmaking com IA realmente funciona por baixo do capô</a>."
     },
     "q4": {
       "question": "Quais são as melhores alternativas ao Discord para encontrar companheiros de gaming?",
-      "answer": "Discord é ótimo pra conversar com companheiros que você JÁ tem. Pra encontrar novos? É a ferramenta errada.<br><br>A realidade é essa: postar 'LFG' em um servidor com 10.000 membros significa que sua mensagem é enterrada em minutos. Você não tem como filtrar por nível de habilidade, disponibilidade ou estilo de jogo antes de entrar em contato. E o mais importante — você está fazendo todo o trabalho. Fazendo spam em canais, mandando DMs pra estranhos, torcendo pra alguém responder.<br><br><strong>O que você realmente precisa é de uma plataforma feita para descoberta:</strong><br><strong>• Perfis de jogadores</strong> — Veja rank, horário e funções preferidas de alguém ANTES de mandar mensagem<br><strong>• Filtragem inteligente</strong> — Busque por critérios que importam (idioma, fuso horário, nível de habilidade)<br><strong>• Correspondência ativa</strong> — Receba recomendações em vez de gritar no vazio<br><br>O Jynx fecha esse ciclo em um app só: dê o match, abra uma sala de voz juntos — em grupo, 1:1, ou numa Chill Room sempre aberta — sem sair da conversa que começou com um swipe. <a href=\"/pt/blog/onde-achar-time-para-jogar.html\">Discord, grupo de Zap ou app: a gente comparou onde achar time de verdade</a>. Para o comparativo completo, leia o nosso <a href=\"/pt/vs/jynx-vs-discord.html\">Jynx vs Discord LFG, recurso a recurso</a> — 16 recursos, incluindo onde o Discord ganha."
+      "answer": "Discord é ótimo pra conversar com companheiros que você JÁ tem. Pra encontrar novos? É a ferramenta errada.<br><br>A realidade é essa: postar 'LFG' em um servidor com 10.000 membros significa que sua mensagem é enterrada em minutos. Você não tem como filtrar por nível de habilidade, função ou estilo de jogo antes de entrar em contato. E o mais importante — você está fazendo todo o trabalho. Fazendo spam em canais, mandando DMs pra estranhos, torcendo pra alguém responder.<br><br><strong>O que você realmente precisa é de uma plataforma feita para descoberta:</strong><br><strong>• Perfis de jogadores</strong> — Veja rank, horário e funções preferidas de alguém ANTES de mandar mensagem<br><strong>• Filtragem inteligente</strong> — Busque por critérios que importam (idioma, região, nível de habilidade)<br><strong>• Correspondência ativa</strong> — Receba recomendações em vez de gritar no vazio<br><br>O Jynx fecha esse ciclo em um app só: dê o match, abra uma sala de voz juntos — em grupo, 1:1, ou numa Chill Room sempre aberta — sem sair da conversa que começou com um swipe. <a href=\"/pt/blog/onde-achar-time-para-jogar.html\">Discord, grupo de Zap ou app: a gente comparou onde achar time de verdade</a>. Para o comparativo completo, leia o nosso <a href=\"/pt/vs/jynx-vs-discord.html\">Jynx vs Discord LFG, recurso a recurso</a> — 16 recursos, incluindo onde o Discord ganha."
     },
     "q5": {
       "question": "Existem apps e plataformas de matchmaking gaming gratuitos?",
@@ -2065,14 +2065,14 @@
     "cta": {
       "label": "Baixar o Jynx",
       "heading": "Ache seu duo no Jynx",
-      "sub": "Grátis. Filtros de rank, função e região. Match por voz e horário.",
-      "subNoRoles": "Grátis. Filtros de rank e região. Match por voz e horário.",
-      "subNoRanks": "Grátis. Filtros de função e região. Match por voz e horário.",
-      "subNeither": "Grátis. Filtros de região. Match por voz e horário.",
-      "subNoRegion": "Grátis. Filtros de rank e função. Match por voz e horário.",
-      "subNoRolesNoRegion": "Grátis. Filtros de rank. Match por voz e horário.",
-      "subNoRanksNoRegion": "Grátis. Filtros de função. Match por voz e horário.",
-      "subNeitherNoRegion": "Grátis. Match por voz e horário."
+      "sub": "Grátis. Filtros de rank, função e região.",
+      "subNoRoles": "Grátis. Filtros de rank e região.",
+      "subNoRanks": "Grátis. Filtros de função e região.",
+      "subNeither": "Grátis. Filtros de região.",
+      "subNoRegion": "Grátis. Filtros de rank e função.",
+      "subNoRolesNoRegion": "Grátis. Filtros de rank.",
+      "subNoRanksNoRegion": "Grátis. Filtros de função.",
+      "subNeitherNoRegion": "Grátis."
     },
     "cta_final": {
       "label": "Baixar o Jynx",
@@ -2095,7 +2095,7 @@
     }
   },
   "entity": {
-    "description": "O Jynx é o app companheiro de nova geração para gamers: filtros de rank por jogo, match por função, voz e horário real substituem a roleta do matchmaking. Encontre duos e squads que encaixam no seu jogo. Grátis na web, no Windows, no Mac, no Android e no iOS.",
+    "description": "O Jynx é o app companheiro de nova geração para gamers: filtros de rank, função e região por jogo substituem a roleta do matchmaking. Encontre duos e squads que encaixam no seu jogo. Grátis na web, no Windows, no Mac, no Android e no iOS.",
     "canonical_phrase": "app companheiro de nova geração para gamers"
   },
   "consent": {

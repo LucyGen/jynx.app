@@ -24,6 +24,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://jynx.app/vi/about.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://jynx.app/hi/about.html" />
     <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/about.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/about.html" />
     <image:image>
       <image:loc>https://jynx.app/assets/images/splash/jynx_character-display.webp</image:loc>
       <image:caption>Meet the Jynx team</image:caption>
@@ -52,6 +53,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://jynx.app/vi/contact.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://jynx.app/hi/contact.html" />
     <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/contact.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/contact.html" />
   </url>
 
   <url>
@@ -75,6 +77,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://jynx.app/vi/download.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://jynx.app/hi/download.html" />
     <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/download.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/download.html" />
     <image:image>
       <image:loc>https://jynx.app/assets/images/splash/landing-page-display.webp</image:loc>
       <image:caption>Download Jynx gaming app</image:caption>
@@ -84,7 +87,7 @@
 
   <url>
     <loc>https://jynx.app/uk/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/" />
@@ -103,6 +106,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://jynx.app/vi/" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://jynx.app/hi/" />
     <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/" />
     <image:image>
       <image:loc>https://jynx.app/assets/images/splash/jynx_character-display.webp</image:loc>
       <image:caption>Jynx Gaming Platform Character</image:caption>
@@ -151,6 +155,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://jynx.app/vi/privacy.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://jynx.app/hi/privacy.html" />
     <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/privacy.html" />
   </url>
 
   <url>
@@ -174,6 +179,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://jynx.app/vi/terms.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://jynx.app/hi/terms.html" />
     <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/terms.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/terms.html" />
   </url>
 
   <url>
@@ -197,6 +203,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://jynx.app/vi/feature/subscription-tiers.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://jynx.app/hi/feature/subscription-tiers.html" />
     <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/feature/subscription-tiers.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/feature/subscription-tiers.html" />
   </url>
 
 </urlset>

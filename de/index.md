@@ -1,9 +1,9 @@
 ---
 title: "Gaming Matchmaking App | LFG-Teamkollegen finden"
-description: "Finde deine perfekten Gaming-Teamkollegen mit Jynx' intelligentem Matchmaking. Matche nach Skill, Spielstil & Zeitplan. Hör auf, allein zu spielen."
+description: "Finde deine perfekten Gaming-Teamkollegen mit Jynx' intelligentem Matchmaking. Matche nach Skill, Rolle & Spielstil. Hör auf, allein zu spielen."
 canonical: "https://jynx.app/de/"
 locale: "de"
-dateModified: "2026-12-12"
+dateModified: "2026-12-15"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -17,13 +17,13 @@ Mit 4,4 bewertet auf Google Play in Brasilien (120 Bewertungen, 10K+ Installatio
 
 ## Besser spielen, zusammen
 
-Hör auf, ins Leere zu schreien. Jynx verwandelt Solo-Gaming in ein soziales Erlebnis, indem es Teamkollegen intelligent basierend auf Gaming-Präferenzen, Spielstilen und Zeitplan-Kompatibilität verbindet
+Hör auf, ins Leere zu schreien. Jynx verwandelt Solo-Gaming in ein soziales Erlebnis, indem es Teamkollegen intelligent basierend auf Gaming-Präferenzen, Spielstilen und Skill-Level verbindet
 
 Finde, matche und sprich an einem Ort: Jynx kombiniert das Matchmaking mit nativen Sprachräumen, sodass das Squad in derselben App entsteht und spielt.
 
 ## Intelligentes Matchmaking
 
-Finde deine perfekten Gaming-Teamkollegen in Sekunden. Matche basierend auf Skill-Level, Spielstil und Zeitplan-Kompatibilität. Kein LFG-Spam mehr.
+Finde deine perfekten Gaming-Teamkollegen in Sekunden. Matche basierend auf Skill-Level, Spielstil und bevorzugten Rollen. Kein LFG-Spam mehr.
 
 ## Community-Aufbau
 
@@ -89,11 +89,14 @@ Willst du die vollständige Aufschlüsselung? Lies den von einem Gründer geschr
 
 Duo-Finder und LFG-Guides für die Games, die du spielst — finde dein Squad schneller.
 
-- [GTA OnlineGTA heists run on leader-fronted setups, prep chains, and payout cuts. Jynx brings crews together by language, region, platform, voice intent, and a standing weekly session before anyone fronts a setup cost.](/games/gta-online/duo-finder.html)
+- [GTA OnlineGTA heists run on leader-fronted setups, prep chains, and payout cuts. Jynx brings crews together by language and region, and platform, voice, and a weekly session get agreed in chat before anyone fronts a setup cost.](/games/gta-online/duo-finder.html)
 - [Counter-Strike 2Match on the ladder the client queues: Valve competitive rank from Silver I to Global Elite, language, region, and playstyle — Wingman duos through gold-band five-stacks.](/games/cs2/duo-finder.html)
-- [Marvel RivalsSeason 10.5's marquee mode fields fixed two-person squads. Jynx filters stacks on the ranked ladder from Bronze to One Above All, Vanguard/Duelist/Strategist role, language, and playstyle.](/games/marvel-rivals/duo-finder.html)
+- [Marvel RivalsSeason 11.5 added Dracula to the roster on December 11, 2026. Jynx filters stacks on the ranked ladder from Bronze to One Above All, Vanguard/Duelist/Strategist role, language, and playstyle.](/games/marvel-rivals/duo-finder.html)
 - [FortniteStop filling squads with randoms who drop solo. Match Fortnite duos, trios, and squads on the ranked ladder from Bronze to Unreal, plus language and playstyle.](/games/fortnite/duo-finder.html)
-- [Rainbow Six SiegeSkip the Discord shuffle. Jynx builds Siege stacks the queue will launch: rank from Copper to Champion inside Ubisoft's squad windows, roles from Hard Breach to Roamer, language, and region.](/games/rainbow-six-siege/duo-finder.html)
+- [Rainbow Six SiegeSkip the Discord shuffle. Jynx filters Siege stacks on declared rank from Copper to Champion, roles from Hard Breach to Roamer, language, and region.](/games/rainbow-six-siege/duo-finder.html)
+- [ValorantSkip the rank-gap roulette. Jynx pairs Valorant duos on declared rank tier, Duelist/Initiator/Controller/Sentinel role, region, and language — Iron through Radiant.](/games/valorant/duo-finder.html)
+- [League of LegendsSolo/Duo ranked only lets two climb when ranks and roles line up. Jynx pairs LoL duos by ladder rank, role, server region, and language — the ADC to your Support, or the reverse.](/games/league-of-legends/duo-finder.html)
+- [Free FireBR squads and Clash Squad fours form fast when everyone's ladder number, language, and region line up. Jynx pairs Free Fire squads on the ranked ladder from Bronze to Grandmaster.](/games/free-fire/duo-finder.html)
 
 [Alle Games](/games.html)
 
@@ -118,7 +121,7 @@ Schreib uns
 
 ### Gibt es eine Tinder-ähnliche App für Gamer, um Teamkollegen zu finden?
 
-Ja, und es wurde auch höchste Zeit. Traditionelles LFG ist kaputt — du spammst Discord-Kanäle, postest in Subreddits von vor 3 Tagen und hoffst, dass jemand, der deine Sprache spricht und in deinem Rang spielt, auch tatsächlich online ist, wenn du es bist. Das ist kein System, das ist Glücksspiel mit deiner Zeit. Jynx lässt dich nach dem filtern, was wirklich zählt: kompatible Zeitpläne, ähnliche Skill-Levels und gemeinsame Gaming-Präferenzen. Du swipst durch potenzielle Teamkollegen, die DEINEN Kriterien entsprechen, überspringst peinliches Cold-Messaging und verbindest dich nur mit Spielern, die wirklich verfügbar sind, wenn du spielen willst. Der Unterschied? Du schreist nicht ins Leere in der Hoffnung, dass jemand antwortet. Du siehst nur Leute, die bereits zu deiner Verfügbarkeit passen, deine Sprache sprechen und deine Spiele spielen. Weniger Zeit damit, 'LFG' im Chat zu spammen, mehr Zeit im Spiel mit Leuten, mit denen du wirklich wieder zusammenspielen willst.
+Ja, und es wurde auch höchste Zeit. Traditionelles LFG ist kaputt — du spammst Discord-Kanäle, postest in Subreddits von vor 3 Tagen und hoffst, dass jemand, der deine Sprache spricht und in deinem Rang spielt, auch tatsächlich online ist, wenn du es bist. Das ist kein System, das ist Glücksspiel mit deiner Zeit. Jynx lässt dich nach dem filtern, was wirklich zählt: ähnliche Skill-Levels, Rollen, Sprache und gemeinsame Gaming-Präferenzen. Du swipst durch potenzielle Teamkollegen, die DEINEN Kriterien entsprechen, und überspringst peinliches Cold-Messaging. Der Unterschied? Du schreist nicht ins Leere in der Hoffnung, dass jemand antwortet. Du siehst nur Leute, die bereits zu deinem Rang passen, deine Sprache sprechen und deine Spiele spielen. Weniger Zeit damit, 'LFG' im Chat zu spammen, mehr Zeit im Spiel mit Leuten, mit denen du wirklich wieder zusammenspielen willst.
 
 ### Wie trifft man Gamer online und baut eine Gaming-Freundesgruppe auf?
 
@@ -126,11 +129,11 @@ Gamer zu finden ist einfach. Die RICHTIGEN Gamer zu finden — daran scheitern a
 
 ### Wie findet man Teamkollegen für Ranked-Spiele in League of Legends und Valorant?
 
-Gute Ranked-Teamkollegen zu finden geht nicht um Quantität — es geht um Kompatibilität. Mit Randoms zu spielen, die nicht kommunizieren, nach First Blood rage-quitten oder Rollen spielen, auf denen sie sich nicht wohlfühlen, kostet dich LP und Nerven. Worauf man bei Ranked-Teamkollegen achten sollte: **• Echter Rang** — Stelle sicher, dass sie wirklich auf deinem ELO sind (nicht gesmurf oder geboosted) **• Rollen-Kompatibilität** — Überprüfe ihren Champion-Pool und bevorzugte Rollen, bevor du queust **• Konsistente Verfügbarkeit** — Ranked-Grinding erfordert regelmäßiges Spielen — finde Leute mit ähnlichen Zeitplänen **• Kommunikationsstil** — Einige Spieler bevorzugen Shotcalling, andere wollen minimalen Chat. Kläre das vorab. Der beste Ansatz? Nutze Plattformen mit echten Rang-, Rollen- und Zeitplan-Filtern — der Filter kommt vor dem Chat. Du wirst weniger Zeit im Champ-Select mit Dodgen verbringen und mehr Zeit mit Klettern. [Wir haben den Guide zum Finden von League-Teamkollegen geschrieben](/blog/league-of-legends-teammate-guide.html) — und hier ist, [wie KI-Matchmaking unter der Haube wirklich funktioniert](/de/blog/ki-gaming-matchmaking-leitfaden.html).
+Gute Ranked-Teamkollegen zu finden geht nicht um Quantität — es geht um Kompatibilität. Mit Randoms zu spielen, die nicht kommunizieren, nach First Blood rage-quitten oder Rollen spielen, auf denen sie sich nicht wohlfühlen, kostet dich LP und Nerven. Worauf man bei Ranked-Teamkollegen achten sollte: **• Echter Rang** — Stelle sicher, dass sie wirklich auf deinem ELO sind (nicht gesmurf oder geboosted) **• Rollen-Kompatibilität** — Überprüfe ihren Champion-Pool und bevorzugte Rollen, bevor du queust **• Konsistente Verfügbarkeit** — Ranked-Grinding erfordert regelmäßiges Spielen — finde Leute mit ähnlichen Zeitplänen **• Kommunikationsstil** — Einige Spieler bevorzugen Shotcalling, andere wollen minimalen Chat. Kläre das vorab. Der beste Ansatz? Nutze Plattformen mit echten Rang- und Rollen-Filtern — der Filter kommt vor dem Chat. Du wirst weniger Zeit im Champ-Select mit Dodgen verbringen und mehr Zeit mit Klettern. [Wir haben den Guide zum Finden von League-Teamkollegen geschrieben](/blog/league-of-legends-teammate-guide.html) — und hier ist, [wie KI-Matchmaking unter der Haube wirklich funktioniert](/de/blog/ki-gaming-matchmaking-leitfaden.html).
 
 ### Was sind die besten Alternativen zu Discord, um Gaming-Teamkollegen zu finden?
 
-Discord ist großartig zum Chatten mit Teamkollegen, die du BEREITS hast. Zum Finden neuer? Das falsche Tool. Die Realität: 'LFG' in einem Server mit 10.000 Mitgliedern zu posten bedeutet, dass deine Nachricht in Minuten begraben wird. Du hast keine Möglichkeit, nach Skill-Level, Verfügbarkeit oder Spielstil zu filtern, bevor du dich meldest. Und am wichtigsten — du machst die ganze Arbeit. Kanäle spammen, Fremde anschreiben, hoffen, dass jemand antwortet. **Was du wirklich brauchst, ist eine Plattform, die für Entdeckung gemacht ist:** **• Spielerprofile** — Sieh Rang, Zeitplan und bevorzugte Rollen einer Person BEVOR du eine Nachricht schreibst **• Intelligente Filterung** — Suche nach Kriterien, die zählen (Sprache, Zeitzone, Skill-Level) **• Aktives Matching** — Erhalte Empfehlungen, anstatt ins Leere zu schreien Jynx schließt diese Schleife in einer App: matchen, gemeinsam einen Sprachraum öffnen — Gruppe, 1:1 oder ein immer verfügbares Chill Room — ohne je das Gespräch zu verlassen, das mit einem Swipe begann. [Unser Guide: Wo du Gaming-Teams findest](/blog/where-to-find-gaming-teams.html). Für den kompletten Direktvergleich lies unseren von einem Gründer geschriebenen [Jynx-vs-Discord-LFG-Vergleich](/vs/jynx-vs-discord.html) — 16 Funktionen, einschließlich der Bereiche, in denen Discord gewinnt.
+Discord ist großartig zum Chatten mit Teamkollegen, die du BEREITS hast. Zum Finden neuer? Das falsche Tool. Die Realität: 'LFG' in einem Server mit 10.000 Mitgliedern zu posten bedeutet, dass deine Nachricht in Minuten begraben wird. Du hast keine Möglichkeit, nach Skill-Level, Rolle oder Spielstil zu filtern, bevor du dich meldest. Und am wichtigsten — du machst die ganze Arbeit. Kanäle spammen, Fremde anschreiben, hoffen, dass jemand antwortet. **Was du wirklich brauchst, ist eine Plattform, die für Entdeckung gemacht ist:** **• Spielerprofile** — Sieh Rang, Zeitplan und bevorzugte Rollen einer Person BEVOR du eine Nachricht schreibst **• Intelligente Filterung** — Suche nach Kriterien, die zählen (Sprache, Region, Skill-Level) **• Aktives Matching** — Erhalte Empfehlungen, anstatt ins Leere zu schreien Jynx schließt diese Schleife in einer App: matchen, gemeinsam einen Sprachraum öffnen — Gruppe, 1:1 oder ein immer verfügbares Chill Room — ohne je das Gespräch zu verlassen, das mit einem Swipe begann. [Unser Guide: Wo du Gaming-Teams findest](/blog/where-to-find-gaming-teams.html). Für den kompletten Direktvergleich lies unseren von einem Gründer geschriebenen [Jynx-vs-Discord-LFG-Vergleich](/vs/jynx-vs-discord.html) — 16 Funktionen, einschließlich der Bereiche, in denen Discord gewinnt.
 
 ### Gibt es kostenlose Gaming-Matchmaking-Apps und -Plattformen?
 
@@ -149,3 +152,15 @@ Community-getrieben
 Danke für dein Feedback!
 
 Kein Spam. Wir kontaktieren dich nur mit wichtigen Jynx-News und Updates.
+
+## Spieler finden auf anderem Weg
+
+Leitfäden und Vergleiche, um **Teamkollegen zu finden**: je nach Spiel, Level oder Spielstil.
+
+- [Esport-Team: ein Team finden oder dein eigenes gründen](/de/esport-team/) Amateur-Esport-Team: ein Team finden, das rekrutiert, dein eigenes gründen und wissen, was Teams von Bewerbern erwarten. Leitfaden von November 2026.
+- [Tinder für Gamer: Swipen, um Teamkollegen zu finden](/de/tinder-gamer/) Ein Tinder für Gamer, um Teamkollegen zu finden, nicht einen romantischen Partner: Swipe, Match, Voice-Chat und Spielsessions, alles in einer einzigen App.
+- [Die besten Alternativen zu Discord, um Spieler zu finden](/de/vergleich/discord-alternativen/) Discord allein reicht nicht aus, um Teamkollegen zu finden? Entdecke 5 Alternativen für die Spielersuche: spezielle Apps, Recruiting-Seiten und LFG-Bots.
+- [Jynx oder Discord-LFG: Was solltest du wählen, um Spieler zu finden?](/de/vergleich/discord-lfg/) Discord-LFG oder eine spezialisierte App, um Teamkollegen zu finden? Vergleiche mit Jynx die Suche, das angezeigte Level und die Organisation von Runden.
+- [Die besten Apps, um Gamer kennenzulernen und Teamkollegen zu finden](/de/vergleich/beste-apps-gamer-kennenlernen/) Welche App wählen, um Gamer kennenzulernen und Teamkollegen zu finden? Vergleich von 5 Lösungen, von Discord bis Jynx, je nach deinem Bedarf und deinem Level.
+
+[Alle Lösungen zum Finden von Spielern vergleichen](/de/vergleich/)

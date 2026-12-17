@@ -12,7 +12,8 @@
           { "/": "/chat/*" },
           { "/": "/game-sessions/*" },
           { "/": "/settings/*" },
-          { "/": "/growth/*" }
+          { "/": "/growth/*" },
+          { "/": "/tournaments/*" }
         ]
       }
     ]

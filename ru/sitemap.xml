@@ -24,6 +24,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://jynx.app/vi/about.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://jynx.app/hi/about.html" />
     <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/about.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/about.html" />
     <image:image>
       <image:loc>https://jynx.app/assets/images/splash/jynx_character-display.webp</image:loc>
       <image:caption>Meet the Jynx team</image:caption>
@@ -52,6 +53,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://jynx.app/vi/contact.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://jynx.app/hi/contact.html" />
     <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/contact.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/contact.html" />
   </url>
 
   <url>
@@ -75,6 +77,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://jynx.app/vi/download.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://jynx.app/hi/download.html" />
     <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/download.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/download.html" />
     <image:image>
       <image:loc>https://jynx.app/assets/images/splash/landing-page-display.webp</image:loc>
       <image:caption>Download Jynx gaming app</image:caption>
@@ -84,7 +87,7 @@
 
   <url>
     <loc>https://jynx.app/ru/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/" />
@@ -103,6 +106,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://jynx.app/vi/" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://jynx.app/hi/" />
     <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/" />
     <image:image>
       <image:loc>https://jynx.app/assets/images/splash/jynx_character-display.webp</image:loc>
       <image:caption>Jynx Gaming Platform Character</image:caption>
@@ -151,6 +155,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://jynx.app/vi/privacy.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://jynx.app/hi/privacy.html" />
     <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/privacy.html" />
   </url>
 
   <url>
@@ -174,6 +179,7 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://jynx.app/vi/terms.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://jynx.app/hi/terms.html" />
     <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/terms.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/terms.html" />
   </url>
 
   <url>
@@ -197,6 +203,866 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://jynx.app/vi/feature/subscription-tiers.html" />
     <xhtml:link rel="alternate" hreflang="hi" href="https://jynx.app/hi/feature/subscription-tiers.html" />
     <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/feature/subscription-tiers.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/feature/subscription-tiers.html" />
   </url>
 
+  <url>
+    <loc>https://jynx.app/ru/najti-igrokov/apex/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/find-players/apex/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/trouver-des-joueurs/apex/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/apex/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/apex/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/apex/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/apex/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/apex/" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/najti-igrokov/brawl-stars/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/find-players/brawl-stars/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/trouver-des-joueurs/brawl-stars/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/brawl-stars/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/brawl-stars/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/brawl-stars/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/brawl-stars/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/brawl-stars/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/brawl-stars/" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/najti-igrokov/cs2/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/trouver-des-joueurs/cs2/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/cs2/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/cs2/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/cs2/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/cs2/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/trouver-des-joueurs/cs2/" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/najti-igrokov/fortnite/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/trouver-des-joueurs/fortnite/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/fortnite/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/fortnite/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/fortnite/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/fortnite/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/trouver-des-joueurs/fortnite/" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/najti-igrokov/free-fire/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/find-players/free-fire/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/trouver-des-joueurs/free-fire/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/free-fire/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/free-fire/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/free-fire/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/free-fire/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/free-fire/" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/najti-igrokov/gta-online/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/trouver-des-joueurs/gta-online/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/gta-online/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/gta-online/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/gta-online/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/gta-online/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/trouver-des-joueurs/gta-online/" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/najti-igrokov/honor-of-kings/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/find-players/honor-of-kings/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/trouver-des-joueurs/honor-of-kings/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/honor-of-kings/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/honor-of-kings/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/honor-of-kings/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/honor-of-kings/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/honor-of-kings/" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/najti-igrokov/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/find-players/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/trouver-des-joueurs/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/najti-igrokov/lol/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/find-players/lol/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/trouver-des-joueurs/lol/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/lol/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/lol/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/lol/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/lol/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/lol/" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/najti-igrokov/marvel-rivals/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/trouver-des-joueurs/marvel-rivals/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/marvel-rivals/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/marvel-rivals/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/marvel-rivals/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/marvel-rivals/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/trouver-des-joueurs/marvel-rivals/" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/najti-igrokov/minecraft/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/find-players/minecraft/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/trouver-des-joueurs/minecraft/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/minecraft/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/minecraft/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/minecraft/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/minecraft/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/minecraft/" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/najti-igrokov/mobile-legends/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/find-players/mobile-legends/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/trouver-des-joueurs/mobile-legends/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/mobile-legends/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/mobile-legends/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/mobile-legends/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/mobile-legends/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/mobile-legends/" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/najti-igrokov/overwatch-2/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/find-players/overwatch-2/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/trouver-des-joueurs/overwatch-2/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/overwatch-2/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/overwatch-2/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/overwatch-2/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/overwatch-2/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/overwatch-2/" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/najti-igrokov/r6/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/trouver-des-joueurs/r6/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/r6/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/r6/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/r6/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/r6/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/trouver-des-joueurs/r6/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/najti-igrokov/roblox/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/find-players/roblox/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/trouver-des-joueurs/roblox/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/roblox/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/roblox/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/roblox/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/roblox/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/roblox/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/najti-igrokov/rocket-league/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/find-players/rocket-league/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/trouver-des-joueurs/rocket-league/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/rocket-league/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/rocket-league/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/rocket-league/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/rocket-league/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/rocket-league/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/najti-igrokov/valorant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/find-players/valorant/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/trouver-des-joueurs/valorant/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/valorant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/valorant/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/valorant/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/valorant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/valorant/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/najti-igrokov/warzone/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/find-players/warzone/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/trouver-des-joueurs/warzone/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/warzone/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/warzone/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/warzone/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/warzone/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/warzone/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/najti-igrokov/wild-rift/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/find-players/wild-rift/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/trouver-des-joueurs/wild-rift/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/wild-rift/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/wild-rift/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/wild-rift/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/wild-rift/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/wild-rift/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/najti-igrokov/wow/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/find-players/wow/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/trouver-des-joueurs/wow/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/encontrar-jogadores/wow/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/wow/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/wow/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/wow/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/wow/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/sravnenie/alternativy-discord/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/compare/discord-alternatives/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/comparatif/alternatives-discord/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/comparativo/alternativas-discord/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/alternativas-discord/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/discord-alternativen/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/alternativy-discord/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/discord-alternatives/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/sravnenie/discord-lfg/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/compare/discord-lfg/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/comparatif/discord-lfg/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/comparativo/discord-lfg/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/discord-lfg/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/discord-lfg/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/discord-lfg/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/discord-lfg/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/sravnenie/gamerlink/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/compare/gamerlink/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/comparatif/gamerlink/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/comparativo/gamerlink/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/gamerlink/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/gamerlink/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/gamerlink/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/gamerlink/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/sravnenie/gameverse/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/compare/gameverse/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/comparatif/gameverse/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/comparativo/gameverse/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/gameverse/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/gameverse/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/gameverse/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/gameverse/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/sravnenie/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/compare/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/comparatif/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/comparativo/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/sravnenie/mately/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/compare/mately/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/comparatif/mately/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/comparativo/mately/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/mately/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/mately/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/mately/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/mately/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/sravnenie/luchshie-prilozheniya-najti-gejmerov/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/compare/best-apps-to-meet-gamers/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/comparatif/meilleures-applis-rencontrer-gamers/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/comparativo/melhores-apps-conhecer-gamers/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/mejores-apps-conocer-gamers/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/beste-apps-gamer-kennenlernen/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/luchshie-prilozheniya-najti-gejmerov/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/best-apps-to-meet-gamers/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/sravnenie/plink/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/compare/plink/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/comparatif/plink/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/comparativo/plink/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/plink/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/plink/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/plink/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/plink/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/sravnenie/reddit-lfg/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/compare/reddit-lfg/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/comparatif/reddit-lfg/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/comparativo/reddit-lfg/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/reddit-lfg/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/reddit-lfg/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/reddit-lfg/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/reddit-lfg/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/sravnenie/seek-team/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/compare/seek-team/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/comparatif/seek-team/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/comparativo/seek-team/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/seek-team/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/seek-team/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/seek-team/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/seek-team/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/sravnenie/steam/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/compare/steam/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/comparatif/steam/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/comparativo/steam/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/steam/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/steam/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/steam/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/steam/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/soobschestvo/najti-druzej-gejmerov/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/community/make-gamer-friends/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/communaute/amis-gamers/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/comunidade/amigos-gamers/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/comunidad/amigos-gamers/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/community/gamer-freunde/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/soobschestvo/najti-druzej-gejmerov/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/community/make-gamer-friends/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/discord/boty-lfg-discord/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/discord/discord-lfg-bots/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/discord/bots-lfg-discord/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/discord/bots-lfg-discord/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/bots-lfg-discord/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/lfg-bots-discord/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/boty-lfg-discord/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/discord/discord-lfg-bots/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/lyubitelskij-kibersport/sozdat-kibersportivnuyu-komandu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/amateur-esports/build-your-own-team/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/esport-amateur/creer-sa-team/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/esporte-amador/criar-time-esports/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/esports-amateur/crear-equipo-esports/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/amateur-esport/esport-team-gruenden/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/lyubitelskij-kibersport/sozdat-kibersportivnuyu-komandu/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/amateur-esports/build-your-own-team/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/discord/sozdat-kanal-lfg/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/discord/create-lfg-channel/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/discord/creer-salon-lfg/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/discord/criar-canal-lfg/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/crear-canal-lfg/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/lfg-kanal-erstellen/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/sozdat-kanal-lfg/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/discord/create-lfg-channel/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/glossarij/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/glossaire/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/glossario/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/glosario/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/glossar/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/glossarij/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/glossaire/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/soobschestvo/vzroslye-igroki/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/community/adult-gamers/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/communaute/joueurs-adultes/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/comunidade/jogadores-adultes/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/comunidad/jugadores-adultos/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/community/erwachsene-spieler/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/soobschestvo/vzroslye-igroki/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/community/adult-gamers/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/soobschestvo/toksichnye-igroki/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/community/toxic-players/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/communaute/joueurs-toxiques/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/comunidade/jogadores-toxicos/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/comunidad/jugadores-toxicos/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/community/toxische-spieler/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/soobschestvo/toksichnye-igroki/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/community/toxic-players/" />
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/ranked/mmr-elo-sbmm/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/ranked-guides/competitive-matchmaking/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/guides-ranked/matchmaking-competitif/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/ranqueada/matchmaking-competitivo/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/matchmaking-competitivo/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/kompetitives-matchmaking/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/mmr-elo-sbmm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/competitive-matchmaking/" />
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/ranked/serjoznye-timmejty-ranked/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/ranked-guides/serious-ranked-teammates/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/guides-ranked/mates-serieux-ranked/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/ranqueada/duo-serio-ranqueada/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/companeros-serios-ranked/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/ernsthafte-mates-ranked/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/serjoznye-timmejty-ranked/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/serious-ranked-teammates/" />
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/soobschestvo/odinakovoe-vremya-igry/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/community/same-schedule-gamers/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/communaute/memes-horaires/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/comunidade/mesmos-horarios/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/comunidad/mismos-horarios/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/community/gleiche-spielzeiten/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/soobschestvo/odinakovoe-vremya-igry/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/community/same-schedule-gamers/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/ranked/pochemu-rang-ne-rastet-solo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/ranked-guides/climb-solo-ranked/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/guides-ranked/monter-en-ranked-solo/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/ranqueada/subir-ranked-solo/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/subir-ranked-solo/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/solo-ranked-aufsteigen/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/pochemu-rang-ne-rastet-solo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/climb-solo-ranked/" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/ranked/rangi-brawl-stars/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/ranked-guides/brawl-stars-ranks/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/guides-ranked/rangs-brawl-stars/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/ranqueada/ranks-brawl-stars/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/rangos-brawl-stars/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/brawl-stars-raenge/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-brawl-stars/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/brawl-stars-ranks/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/ranked/rangi-cs2/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/guides-ranked/rangs-cs2/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/ranqueada/ranks-cs2/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/rangos-cs2/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/cs2-raenge/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-cs2/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/guides-ranked/rangs-cs2/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/ranked/rangi-fortnite/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/guides-ranked/rangs-fortnite/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/ranqueada/ranks-fortnite/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/rangos-fortnite/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/fortnite-raenge/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-fortnite/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/guides-ranked/rangs-fortnite/" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/ranked/rangi-free-fire/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/ranked-guides/free-fire-ranks/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/guides-ranked/rangs-free-fire/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/ranqueada/ranks-free-fire/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/rangos-free-fire/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/free-fire-raenge/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-free-fire/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/free-fire-ranks/" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/ranked/rangi-honor-of-kings/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/ranked-guides/honor-of-kings-ranks/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/guides-ranked/rangs-honor-of-kings/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/ranqueada/ranks-honor-of-kings/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/rangos-honor-of-kings/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/honor-of-kings-raenge/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-honor-of-kings/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/honor-of-kings-ranks/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/ranked/rangi-lol/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/ranked-guides/lol-ranks/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/guides-ranked/rangs-lol/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/ranqueada/ranks-lol/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/rangos-lol/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/lol-raenge/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-lol/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/lol-ranks/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/ranked/rangi-mobile-legends/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/ranked-guides/mobile-legends-ranks/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/guides-ranked/rangs-mobile-legends/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/ranqueada/ranks-mobile-legends/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/rangos-mobile-legends/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/mobile-legends-raenge/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-mobile-legends/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/mobile-legends-ranks/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/ranked/rangi-r6/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/guides-ranked/rangs-r6/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/ranqueada/ranks-r6/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/rangos-r6/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/r6-raenge/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-r6/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/guides-ranked/rangs-r6/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/ranked/rangi-valorant/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/guides-ranked/rangs-valorant/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/ranqueada/ranks-valorant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/rangos-valorant/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/valorant-raenge/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-valorant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/guides-ranked/rangs-valorant/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/ranked/rangi-wild-rift/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/guides-ranked/rangs-wild-rift/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/ranqueada/ranks-wild-rift/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/rangos-wild-rift/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/wild-rift-raenge/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-wild-rift/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/guides-ranked/rangs-wild-rift/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/lyubitelskij-kibersport/vstupit-v-kibersportivnuyu-komandu/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/esport-amateur/rejoindre-une-team/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/esporte-amador/entrar-time-esports/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/esports-amateur/unirse-equipo-esports/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/amateur-esport/esport-team-beitreten/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/lyubitelskij-kibersport/vstupit-v-kibersportivnuyu-komandu/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/esport-amateur/rejoindre-une-team/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/ranked/sbmm/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/guides-ranked/sbmm/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/ranqueada/sbmm/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/sbmm/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/sbmm/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/sbmm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/guides-ranked/sbmm/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/discord/servery-discord-apex/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/discord/serveurs-discord-apex/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/discord/servidores-discord-apex/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/servidores-discord-apex/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/apex-discord-server/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-apex/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/discord/serveurs-discord-apex/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/discord/servery-discord-cs2/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/discord/serveurs-discord-cs2/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/discord/servidores-discord-cs2/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/servidores-discord-cs2/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/cs2-discord-server/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-cs2/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/discord/serveurs-discord-cs2/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/discord/servery-discord-fortnite/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/discord/serveurs-discord-fortnite/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/discord/servidores-discord-fortnite/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/servidores-discord-fortnite/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/fortnite-discord-server/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-fortnite/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/discord/serveurs-discord-fortnite/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/discord/servery-discord-lol/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/discord/serveurs-discord-lol/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/discord/servidores-discord-lol/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/servidores-discord-lol/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/lol-discord-server/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-lol/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/discord/serveurs-discord-lol/" />
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/discord/servery-discord-marvel-rivals/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/discord/serveurs-discord-marvel-rivals/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/discord/servidores-discord-marvel-rivals/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/servidores-discord-marvel-rivals/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/marvel-rivals-discord-server/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-marvel-rivals/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/discord/serveurs-discord-marvel-rivals/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/discord/servery-discord-overwatch-2/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/discord/serveurs-discord-overwatch-2/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/discord/servidores-discord-overwatch-2/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/servidores-discord-overwatch-2/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/overwatch-2-discord-server/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-overwatch-2/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/discord/serveurs-discord-overwatch-2/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/discord/servery-discord-r6/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/discord/serveurs-discord-r6/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/discord/servidores-discord-r6/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/servidores-discord-r6/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/r6-discord-server/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-r6/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/discord/serveurs-discord-r6/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/discord/servery-discord-najti-igrokov/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/discord/serveurs-discord-trouver-des-joueurs/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/discord/servidores-discord-encontrar-jogadores/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/servidores-discord-encontrar-jugadores/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/discord-server-spieler-finden/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-najti-igrokov/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/discord/serveurs-discord-trouver-des-joueurs/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/discord/servery-discord-valorant/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/discord/serveurs-discord-valorant/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/discord/servidores-discord-valorant/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/servidores-discord-valorant/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/valorant-discord-server/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-valorant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/discord/serveurs-discord-valorant/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/discord/servery-discord-warzone/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/discord/serveurs-discord-warzone/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/discord/servidores-discord-warzone/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/servidores-discord-warzone/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/warzone-discord-server/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-warzone/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/discord/serveurs-discord-warzone/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/ranked/solo-kyu-ili-duo-kyu/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/guides-ranked/solo-queue-vs-duo-queue/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/ranqueada/solo-queue-vs-duo-queue/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/solo-queue-vs-duo-queue/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/solo-queue-vs-duo-queue/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/solo-kyu-ili-duo-kyu/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/guides-ranked/solo-queue-vs-duo-queue/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/blog/soobschestvo/komandnaya-igra/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/communaute/teamwork/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/comunidade/jogar-em-equipe/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/comunidad/teamwork/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/community/teamwork/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/soobschestvo/komandnaya-igra/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/communaute/teamwork/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/kibersportivnaya-komanda/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/team-esport/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/time-esports/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/equipo-esports/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/esport-team/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/kibersportivnaya-komanda/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/team-esport/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/ru/tinder-dlya-gejmerov/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/tinder-des-gamers/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/tinder-gamers/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/tinder-gamers/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/tinder-gamer/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/tinder-dlya-gejmerov/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/tinder-des-gamers/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

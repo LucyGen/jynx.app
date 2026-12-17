@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Gaming Matchmaking App | Find LFG Teammates | Jynx",
-    "description": "Find your perfect gaming teammates with Jynx's smart matchmaking. Match by skill, playstyle & schedule. Stop playing alone.",
+    "description": "Find your perfect gaming teammates with Jynx's smart matchmaking. Match by skill, role & playstyle. Stop playing alone.",
     "keywords": "gaming matchmaking app, smart matchmaking, find gaming teammates, gaming social platform, LFG alternative, gaming squad finder, competitive gaming, gaming community, esports matchmaking, League of Legends teammates, Valorant matchmaking",
     "og_title": "Jynx - Smart Gaming Matchmaking App | Where Gaming Gets Social",
     "og_description": "Find your perfect gaming squad with intelligent matchmaking. Stop playing alone.",
@@ -1262,7 +1262,7 @@
   "features": {
     "title": "Game Better, Together",
     "subtitle": "Intelligent gaming community tools designed for modern players",
-    "description": "Stop shouting into the void. Jynx transforms solo gaming into a social experience by intelligently connecting teammates based on gaming preferences, play styles, and schedule compatibility",
+    "description": "Stop shouting into the void. Jynx transforms solo gaming into a social experience by intelligently connecting teammates based on gaming preferences, play styles, and skill level",
     "destination": "Find, match, and talk in one place: Jynx pairs the matchmaking with native voice rooms, so the squad forms and plays in the same app.",
     "cards": {
       "scheduling": {
@@ -1287,7 +1287,7 @@
   "gaming_sections": {
     "intelligent_matchmaking": {
       "title": "Intelligent Matchmaking",
-      "subtitle": "Find your perfect gaming teammates in seconds. Match based on skill level, play style, and schedule compatibility. No more LFG spam.",
+      "subtitle": "Find your perfect gaming teammates in seconds. Match based on skill level, play style, and preferred roles. No more LFG spam.",
       "title_seo": "Smart Gaming Matchmaking",
       "subtitle_header": "Find Teammates Who Match Your Skill Level & Play Style",
       "subtitle_seo": "Our smart matchmaking algorithms analyze your gaming profile, skill level (ELO), preferred play style, and availability to find your perfect gaming squad in seconds. No more browsing endless LFG posts or waiting in empty lobbies. Let our system do the work and connect you with compatible teammates automatically."
@@ -1443,7 +1443,7 @@
     "cta_button": "Contact Us!",
     "q1": {
       "question": "Is there a Tinder-like app for gamers to find teammates?",
-      "answer": "Yeah, and it's about time. Traditional LFG is broken — you're spamming LFG channels, posting in subreddits from 3 days ago, and hoping someone who speaks your language and plays your rank is actually online when you are. That's not a system, that's gambling with your time.<br><br>Jynx lets you filter for what actually matters: compatible schedules, similar skill levels, and shared gaming preferences. You swipe through potential teammates who meet YOUR criteria, skip awkward cold messaging, and only connect with players who are genuinely available when you want to play.<br><br>The difference? You're not shouting into a void hoping someone responds. You're seeing only people who already match your availability, speak your language, and play your games. Less time spamming 'LFG' in chat, more time in-game with people you'll actually want to team up with again. And when you both swipe right, the voice room is one tap away — inside the app."
+      "answer": "Yeah, and it's about time. Traditional LFG is broken — you're spamming LFG channels, posting in subreddits from 3 days ago, and hoping someone who speaks your language and plays your rank is actually online when you are. That's not a system, that's gambling with your time.<br><br>Jynx lets you filter for what actually matters: similar skill levels, roles, language, and shared gaming preferences. You swipe through potential teammates who meet YOUR criteria and skip awkward cold messaging.<br><br>The difference? You're not shouting into a void hoping someone responds. You're seeing only people who already fit your rank, speak your language, and play your games. Less time spamming 'LFG' in chat, more time in-game with people you'll actually want to team up with again. And when you both swipe right, the voice room is one tap away — inside the app."
     },
     "q2": {
       "question": "How to meet gamers online and build a gaming friend group?",
@@ -1451,11 +1451,11 @@
     },
     "q3": {
       "question": "How to find teammates for ranked games in League of Legends and Valorant?",
-      "answer": "Finding good ranked teammates isn't about quantity — it's about compatibility. Playing with randoms who don't communicate, rage quit after first blood, or play roles they're not comfortable with costs you LP and sanity.<br><br>What to look for in ranked teammates:<br><strong>• Real rank</strong> — Make sure they're actually at your ELO (not smurfing or boosted)<br><strong>• Role compatibility</strong> — Check their champion pool and preferred roles before queuing<br><strong>• Consistent availability</strong> — Ranked grinding requires regular play — find people with similar schedules<br><strong>• Communication style</strong> — Some players prefer shotcalling, others want minimal chat. Match this upfront.<br><br>The best approach? Use platforms with real rank, role, and schedule filters — the filter comes before the chat. You'll spend less time in champ select dodging and more time climbing. <a href=\"/blog/league-of-legends-teammate-guide.html\">We wrote the guide on finding League teammates</a> — and here's <a href=\"/blog/ai-gaming-matchmaking-guide.html\">how AI matchmaking actually works under the hood</a>."
+      "answer": "Finding good ranked teammates isn't about quantity — it's about compatibility. Playing with randoms who don't communicate, rage quit after first blood, or play roles they're not comfortable with costs you LP and sanity.<br><br>What to look for in ranked teammates:<br><strong>• Real rank</strong> — Make sure they're actually at your ELO (not smurfing or boosted)<br><strong>• Role compatibility</strong> — Check their champion pool and preferred roles before queuing<br><strong>• Consistent availability</strong> — Ranked grinding requires regular play — find people with similar schedules<br><strong>• Communication style</strong> — Some players prefer shotcalling, others want minimal chat. Match this upfront.<br><br>The best approach? Use platforms with real rank and role filters — the filter comes before the chat. You'll spend less time in champ select dodging and more time climbing. <a href=\"/blog/league-of-legends-teammate-guide.html\">We wrote the guide on finding League teammates</a> — and here's <a href=\"/blog/ai-gaming-matchmaking-guide.html\">how AI matchmaking actually works under the hood</a>."
     },
     "q4": {
       "question": "What are the best alternatives to Discord for finding gaming teammates?",
-      "answer": "Discord is great for chatting with teammates you ALREADY have. For finding new ones? It's the wrong tool.<br><br>Here's reality: Posting 'LFG' in a server with 10,000 members means your message gets buried in minutes. You have no way to filter by skill level, availability, or playstyle before reaching out. And most importantly — you're doing all the work. Spamming channels, DMing strangers, hoping someone responds.<br><br><strong>What you actually need is a platform designed for discovery:</strong><br><strong>• Player profiles</strong> — See someone's rank, schedule, and preferred roles BEFORE messaging<br><strong>• Smart filtering</strong> — Search by criteria that matter (language, timezone, skill level)<br><strong>• Active matching</strong> — Get recommendations instead of shouting into the void<br><br>Jynx closes that loop in one app: match, open a voice room together — group, 1:1, or an always-on Chill Room — without ever leaving the conversation that started with a swipe. <a href=\"/blog/where-to-find-gaming-teams.html\">See our guide on where to find gaming teams</a>. For the complete side-by-side, read our founder-written <a href=\"/vs/jynx-vs-discord.html\">Jynx vs Discord LFG comparison</a> — 16 features, including where Discord wins."
+      "answer": "Discord is great for chatting with teammates you ALREADY have. For finding new ones? It's the wrong tool.<br><br>Here's reality: Posting 'LFG' in a server with 10,000 members means your message gets buried in minutes. You have no way to filter by skill level, role, or playstyle before reaching out. And most importantly — you're doing all the work. Spamming channels, DMing strangers, hoping someone responds.<br><br><strong>What you actually need is a platform designed for discovery:</strong><br><strong>• Player profiles</strong> — See someone's rank, schedule, and preferred roles BEFORE messaging<br><strong>• Smart filtering</strong> — Search by criteria that matter (language, region, skill level)<br><strong>• Active matching</strong> — Get recommendations instead of shouting into the void<br><br>Jynx closes that loop in one app: match, open a voice room together — group, 1:1, or an always-on Chill Room — without ever leaving the conversation that started with a swipe. <a href=\"/blog/where-to-find-gaming-teams.html\">See our guide on where to find gaming teams</a>. For the complete side-by-side, read our founder-written <a href=\"/vs/jynx-vs-discord.html\">Jynx vs Discord LFG comparison</a> — 16 features, including where Discord wins."
     },
     "q5": {
       "question": "Are there free gaming matchmaking apps and platforms?",
@@ -2066,14 +2066,14 @@
     "cta": {
       "label": "Get Jynx",
       "heading": "Find your duo on Jynx",
-      "sub": "Free. Rank, role, and region filters. Voice + schedule matching.",
-      "subNoRoles": "Free. Rank and region filters. Voice + schedule matching.",
-      "subNoRanks": "Free. Role and region filters. Voice + schedule matching.",
-      "subNeither": "Free. Region filters. Voice + schedule matching.",
-      "subNoRegion": "Free. Rank and role filters. Voice + schedule matching.",
-      "subNoRolesNoRegion": "Free. Rank filters. Voice + schedule matching.",
-      "subNoRanksNoRegion": "Free. Role filters. Voice + schedule matching.",
-      "subNeitherNoRegion": "Free. Voice + schedule matching."
+      "sub": "Free. Rank, role, and region filters.",
+      "subNoRoles": "Free. Rank and region filters.",
+      "subNoRanks": "Free. Role and region filters.",
+      "subNeither": "Free. Region filters.",
+      "subNoRegion": "Free. Rank and role filters.",
+      "subNoRolesNoRegion": "Free. Rank filters.",
+      "subNoRanksNoRegion": "Free. Role filters.",
+      "subNeitherNoRegion": "Free."
     },
     "cta_final": {
       "label": "Get Jynx",
@@ -2096,7 +2096,7 @@
     }
   },
   "entity": {
-    "description": "Jynx is the next-gen companion app for gamers. Per-game rank, role, and region filters, voice intent, and real schedule overlap replace lobby roulette — swipe, match, and queue with duos and squads who fit the games you already play, then talk in native voice rooms without leaving the app. Free on the web, Windows, Mac, Android, and iOS.",
+    "description": "Jynx is the next-gen companion app for gamers. Per-game rank, role, and region filters replace lobby roulette — swipe, match, and queue with duos and squads who fit the games you already play, then talk in native voice rooms without leaving the app. Free on the web, Windows, Mac, Android, and iOS.",
     "canonical_phrase": "next-gen companion app for gamers"
   },
   "consent": {

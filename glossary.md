@@ -28,6 +28,8 @@ Last updated 2026-10-30
 - [Marvel Rivals](/glossary/marvel-rivals.html)
 - [Fortnite](/glossary/fortnite.html)
 - [Rainbow Six Siege](/glossary/rainbow-six-siege.html)
+- [League of Legends](/glossary/league-of-legends.html)
+- [Valorant](/glossary/valorant.html)
 
 Community Games Matchmaking Performance Social Gaming Stats Team Roles Valorant Roles
 

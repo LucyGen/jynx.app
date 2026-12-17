@@ -1,9 +1,9 @@
 ---
 title: "게임 매칭 앱 | LFG 팀원 찾기"
-description: "Jynx의 스마트 매칭으로 완벽한 게임 팀원을 찾으세요. 실력, 플레이 스타일, 일정별로 매칭. 혼자 플레이하지 마세요."
+description: "Jynx의 스마트 매칭으로 완벽한 게임 팀원을 찾으세요. 실력, 역할, 플레이 스타일별로 매칭. 혼자 플레이하지 마세요."
 canonical: "https://jynx.app/ko/"
 locale: "ko"
-dateModified: "2026-12-12"
+dateModified: "2026-12-15"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -17,13 +17,13 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 ## 함께, 더 나은 게임
 
-허공에 소리치는 건 그만. Jynx는 게임 선호도, 플레이 스타일, 일정 호환성을 기반으로 팀원을 지능적으로 연결하여 솔로 게임을 소셜 경험으로 바꿉니다
+허공에 소리치는 건 그만. Jynx는 게임 선호도, 플레이 스타일, 실력 수준을 기반으로 팀원을 지능적으로 연결하여 솔로 게임을 소셜 경험으로 바꿉니다
 
 찾고, 매치하고, 대화하는 것을 한곳에서: Jynx는 매칭과 네이티브 음성 채팅방을 함께 제공하므로 스쿼드가 만들어지고 플레이하는 것이 같은 앱 안에서 이뤄집니다.
 
 ## 지능형 매칭
 
-몇 초 안에 완벽한 게임 팀원을 찾으세요. 실력 수준, 플레이 스타일, 일정 호환성을 기반으로 매칭. 더 이상 LFG 스팸은 없습니다.
+몇 초 안에 완벽한 게임 팀원을 찾으세요. 실력 수준, 플레이 스타일, 선호 역할을 기반으로 매칭. 더 이상 LFG 스팸은 없습니다.
 
 ## 커뮤니티 구축
 
@@ -89,11 +89,14 @@ Jynx는 기존 LFG가 망가졌기 때문에 존재합니다 — 그래서 우�
 
 하는 게임의 듀오 파인더와 LFG 가이드 — 스쿼드를 더 빨리 찾으세요.
 
-- [GTA OnlineGTA heists run on leader-fronted setups, prep chains, and payout cuts. Jynx brings crews together by language, region, platform, voice intent, and a standing weekly session before anyone fronts a setup cost.](/games/gta-online/duo-finder.html)
+- [GTA OnlineGTA heists run on leader-fronted setups, prep chains, and payout cuts. Jynx brings crews together by language and region, and platform, voice, and a weekly session get agreed in chat before anyone fronts a setup cost.](/games/gta-online/duo-finder.html)
 - [Counter-Strike 2Match on the ladder the client queues: Valve competitive rank from Silver I to Global Elite, language, region, and playstyle — Wingman duos through gold-band five-stacks.](/games/cs2/duo-finder.html)
-- [Marvel RivalsSeason 10.5's marquee mode fields fixed two-person squads. Jynx filters stacks on the ranked ladder from Bronze to One Above All, Vanguard/Duelist/Strategist role, language, and playstyle.](/games/marvel-rivals/duo-finder.html)
+- [Marvel RivalsSeason 11.5 added Dracula to the roster on December 11, 2026. Jynx filters stacks on the ranked ladder from Bronze to One Above All, Vanguard/Duelist/Strategist role, language, and playstyle.](/games/marvel-rivals/duo-finder.html)
 - [FortniteStop filling squads with randoms who drop solo. Match Fortnite duos, trios, and squads on the ranked ladder from Bronze to Unreal, plus language and playstyle.](/games/fortnite/duo-finder.html)
-- [Rainbow Six SiegeSkip the Discord shuffle. Jynx builds Siege stacks the queue will launch: rank from Copper to Champion inside Ubisoft's squad windows, roles from Hard Breach to Roamer, language, and region.](/games/rainbow-six-siege/duo-finder.html)
+- [Rainbow Six SiegeSkip the Discord shuffle. Jynx filters Siege stacks on declared rank from Copper to Champion, roles from Hard Breach to Roamer, language, and region.](/games/rainbow-six-siege/duo-finder.html)
+- [ValorantSkip the rank-gap roulette. Jynx pairs Valorant duos on declared rank tier, Duelist/Initiator/Controller/Sentinel role, region, and language — Iron through Radiant.](/games/valorant/duo-finder.html)
+- [League of LegendsSolo/Duo ranked only lets two climb when ranks and roles line up. Jynx pairs LoL duos by ladder rank, role, server region, and language — the ADC to your Support, or the reverse.](/games/league-of-legends/duo-finder.html)
+- [Free FireBR squads and Clash Squad fours form fast when everyone's ladder number, language, and region line up. Jynx pairs Free Fire squads on the ranked ladder from Bronze to Grandmaster.](/games/free-fire/duo-finder.html)
 
 [모든 게임](/games.html)
 
@@ -118,7 +121,7 @@ Jynx는 기존 LFG가 망가졌기 때문에 존재합니다 — 그래서 우�
 
 ### 게이머가 팀원을 찾을 수 있는 틴더 같은 앱이 있나요?
 
-네, 이제는 나올 때가 됐죠. 기존 LFG는 망가져 있습니다 — Discord 채널에 스팸을 보내고, 3일 전 서브레딧에 글을 올리고, 당신의 언어를 사용하고 당신 랭크에서 플레이하는 누군가가 당신이 온라인일 때 실제로 접속해 있기를 바라는 거잖아요. 그건 시스템이 아닙니다. 시간을 가지고 도박하는 겁니다. Jynx는 진짜 중요한 것을 필터링할 수 있게 해줍니다: 호환되는 일정, 비슷한 실력 수준, 공유된 게임 선호도. 당신의 기준에 맞는 잠재적 팀원을 탐색하고, 어색한 콜드 메시지를 건너뛰고, 당신이 플레이하고 싶을 때 실제로 이용 가능한 플레이어들과만 연결됩니다. 차이점은? 허공에 소리치며 누군가 응답하길 바라지 않습니다. 이미 당신의 가용성과 일치하고, 당신의 언어를 말하며, 당신의 게임을 플레이하는 사람들만 보입니다. 채팅에 'LFG' 스팸하는 시간은 줄이고, 실제로 다시 팀 하고 싶은 사람들과 게임하는 시간은 늘립니다.
+네, 이제는 나올 때가 됐죠. 기존 LFG는 망가져 있습니다 — Discord 채널에 스팸을 보내고, 3일 전 서브레딧에 글을 올리고, 당신의 언어를 사용하고 당신 랭크에서 플레이하는 누군가가 당신이 온라인일 때 실제로 접속해 있기를 바라는 거잖아요. 그건 시스템이 아닙니다. 시간을 가지고 도박하는 겁니다. Jynx는 진짜 중요한 것을 필터링할 수 있게 해줍니다: 비슷한 실력 수준, 역할, 언어, 공유된 게임 선호도. 당신의 기준에 맞는 잠재적 팀원을 탐색하고, 어색한 콜드 메시지를 건너뜁니다. 차이점은? 허공에 소리치며 누군가 응답하길 바라지 않습니다. 이미 당신의 랭크와 맞고, 당신의 언어를 말하며, 당신의 게임을 플레이하는 사람들만 보입니다. 채팅에 'LFG' 스팸하는 시간은 줄이고, 실제로 다시 팀 하고 싶은 사람들과 게임하는 시간은 늘립니다.
 
 ### 온라인에서 게이머를 만나고 게임 친구 그룹을 만드는 방법은?
 
@@ -126,11 +129,11 @@ Jynx는 기존 LFG가 망가졌기 때문에 존재합니다 — 그래서 우�
 
 ### League of Legends와 Valorant의 랭크 게임을 위한 팀원을 어떻게 찾나요?
 
-랭크 게임에서 좋은 팀원을 찾는 것은 수량이 아니라 호환성의 문제입니다. 소통하지 않고, 퍼스트 블러드 후 탈주하거나, 익숙하지 않은 역할을 하는 랜덤과 함께하면 LP와 멘탈을 동시에 잃습니다. 랭크 팀원에게서 찾아야 할 것: **• 실제 랭크** — 실제로 당신의 ELO에 있는지 확인하세요 (스머핑이나 부스팅이 아닌지) **• 역할 호환성** — 큐에 들어가기 전에 챔피언 풀과 선호 역할을 확인하세요 **• 꾸준한 접속** — 랭크 그라인드는 정기적인 플레이가 필요합니다 — 비슷한 일정의 사람을 찾으세요 **• 소통 스타일** — 샷콜을 선호하는 사람도, 최소한의 채팅을 원하는 사람도 있습니다. 미리 맞추세요. 가장 좋은 방법은? 실제 랭크, 역할, 일정 필터가 있는 플랫폼을 쓰는 것 — 필터가 채팅보다 먼저입니다. 챔프 셀렉트에서 닷지하는 시간은 줄고 클라이밍하는 시간은 늘어납니다. [League 팀원 찾기 가이드를 써 두었습니다](/blog/league-of-legends-teammate-guide.html) — [AI 매칭이 실제로 어떻게 작동하는지](/ko/blog/ai-gaming-matchmaking-guide.html)도 여기 있습니다.
+랭크 게임에서 좋은 팀원을 찾는 것은 수량이 아니라 호환성의 문제입니다. 소통하지 않고, 퍼스트 블러드 후 탈주하거나, 익숙하지 않은 역할을 하는 랜덤과 함께하면 LP와 멘탈을 동시에 잃습니다. 랭크 팀원에게서 찾아야 할 것: **• 실제 랭크** — 실제로 당신의 ELO에 있는지 확인하세요 (스머핑이나 부스팅이 아닌지) **• 역할 호환성** — 큐에 들어가기 전에 챔피언 풀과 선호 역할을 확인하세요 **• 꾸준한 접속** — 랭크 그라인드는 정기적인 플레이가 필요합니다 — 비슷한 일정의 사람을 찾으세요 **• 소통 스타일** — 샷콜을 선호하는 사람도, 최소한의 채팅을 원하는 사람도 있습니다. 미리 맞추세요. 가장 좋은 방법은? 실제 랭크와 역할 필터가 있는 플랫폼을 쓰는 것 — 필터가 채팅보다 먼저입니다. 챔프 셀렉트에서 닷지하는 시간은 줄고 클라이밍하는 시간은 늘어납니다. [League 팀원 찾기 가이드를 써 두었습니다](/blog/league-of-legends-teammate-guide.html) — [AI 매칭이 실제로 어떻게 작동하는지](/ko/blog/ai-gaming-matchmaking-guide.html)도 여기 있습니다.
 
 ### 게임 팀원을 찾기 위한 Discord의 최고 대안은 무엇인가요?
 
-Discord는 이미 있는 팀원과 소통하기에 좋습니다. 새 팀원을 찾는 데는? 잘못된 도구입니다. 현실은 이렇습니다: 10,000명 서버에 'LFG'를 올리면 몇 분 안에 메시지가 묻힙니다. 연락하기 전에 실력, 접속 시간, 플레이 스타일로 필터링할 방법이 없습니다. 그리고 가장 중요한 것 — 모든 일을 하고 있는 건 당신입니다. 채널에 스팸하고, 모르는 사람에게 DM을 보내고, 답을 기다립니다. **진짜 필요한 것은 발견에 최적화된 플랫폼입니다:** **• 플레이어 프로필** — 메시지를 보내기 전에 랭크, 일정, 선호 역할을 확인하세요 **• 스마트 필터링** — 중요한 기준(언어, 시간대, 실력)으로 검색하세요 **• 능동적 매칭** — 허공에 외치는 대신 추천을 받으세요 Jynx는 이 루프를 한 앱에서 닫습니다: 매치하고, 함께 음성 채팅방을 엽니다 — 그룹, 1:1, 또는 상시 열려 있는 Chill Room — 스와이프로 시작한 대화를 떠나지 않고. [게임 팀을 찾는 방법 가이드를 확인하세요](/blog/where-to-find-gaming-teams.html). 전체 비교는 창립자가 직접 쓴 [Jynx vs Discord LFG 비교](/vs/jynx-vs-discord.html)를 읽어 보세요 — Discord가 이기는 항목을 포함한 16개 기능.
+Discord는 이미 있는 팀원과 소통하기에 좋습니다. 새 팀원을 찾는 데는? 잘못된 도구입니다. 현실은 이렇습니다: 10,000명 서버에 'LFG'를 올리면 몇 분 안에 메시지가 묻힙니다. 연락하기 전에 실력, 역할, 플레이 스타일로 필터링할 방법이 없습니다. 그리고 가장 중요한 것 — 모든 일을 하고 있는 건 당신입니다. 채널에 스팸하고, 모르는 사람에게 DM을 보내고, 답을 기다립니다. **진짜 필요한 것은 발견에 최적화된 플랫폼입니다:** **• 플레이어 프로필** — 메시지를 보내기 전에 랭크, 일정, 선호 역할을 확인하세요 **• 스마트 필터링** — 중요한 기준(언어, 지역, 실력)으로 검색하세요 **• 능동적 매칭** — 허공에 외치는 대신 추천을 받으세요 Jynx는 이 루프를 한 앱에서 닫습니다: 매치하고, 함께 음성 채팅방을 엽니다 — 그룹, 1:1, 또는 상시 열려 있는 Chill Room — 스와이프로 시작한 대화를 떠나지 않고. [게임 팀을 찾는 방법 가이드를 확인하세요](/blog/where-to-find-gaming-teams.html). 전체 비교는 창립자가 직접 쓴 [Jynx vs Discord LFG 비교](/vs/jynx-vs-discord.html)를 읽어 보세요 — Discord가 이기는 항목을 포함한 16개 기능.
 
 ### 무료 게임 매칭 앱과 플랫폼이 있나요?
 

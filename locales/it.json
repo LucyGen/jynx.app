@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "App di Matchmaking Gaming | Trova Compagni LFG | Jynx",
-    "description": "Trova i tuoi compagni di gaming perfetti con il matchmaking intelligente di Jynx. Abbina per abilità, stile di gioco e orario. Smetti di giocare da solo.",
+    "description": "Trova i tuoi compagni di gaming perfetti con il matchmaking intelligente di Jynx. Abbina per abilità, ruolo e stile di gioco. Smetti di giocare da solo.",
     "keywords": "app di matchmaking gaming, matchmaking intelligente, trovare compagni gaming, piattaforma social gaming, alternativa LFG, finder squadra gaming, gaming competitivo, community gaming, matchmaking esports, compagni League of Legends, matchmaking Valorant",
     "og_title": "Jynx - App di Matchmaking Gaming Intelligente | Dove il Gaming Diventa Sociale",
     "og_description": "Trova la tua squadra gaming perfetta con matchmaking intelligente. Smetti di giocare da solo.",
@@ -1262,7 +1262,7 @@
   "features": {
     "title": "Gioca Meglio, Insieme",
     "subtitle": "Strumenti di community gaming intelligenti progettati per giocatori moderni",
-    "description": "Smetti di urlare nel vuoto. Jynx trasforma il gaming in solitaria in un'esperienza sociale connettendo intelligentemente compagni basati su preferenze gaming, stili di gioco e compatibilità orari",
+    "description": "Smetti di urlare nel vuoto. Jynx trasforma il gaming in solitaria in un'esperienza sociale connettendo intelligentemente compagni basati su preferenze gaming, stili di gioco e livello di abilità",
     "destination": "Trova, abbina e parla in un unico posto: Jynx unisce il matchmaking alle stanze vocali native, così la squadra si forma e gioca nella stessa app.",
     "cards": {
       "scheduling": {
@@ -1287,7 +1287,7 @@
   "gaming_sections": {
     "intelligent_matchmaking": {
       "title": "Matchmaking Intelligente",
-      "subtitle": "Trova i tuoi compagni gaming perfetti in pochi secondi. Abbinati in base a livello di abilità, stile di gioco e compatibilità orari. Basta spam LFG.",
+      "subtitle": "Trova i tuoi compagni gaming perfetti in pochi secondi. Abbinati in base a livello di abilità, stile di gioco e ruoli preferiti. Basta spam LFG.",
       "title_seo": "Matchmaking Gaming Intelligente",
       "subtitle_header": "Trova Compagni che Corrispondono al Tuo Livello di Abilità e Stile di Gioco",
       "subtitle_seo": "I nostri algoritmi di matchmaking intelligenti analizzano il tuo profilo gaming, livello di abilità (ELO), stile di gioco preferito e disponibilità per trovare la tua squadra gaming perfetta in secondi. Basta navigare post infiniti LFG o aspettare in lobby vuote. Lascia che il nostro sistema faccia il lavoro e ti connetta con compagni compatibili automaticamente."
@@ -1443,7 +1443,7 @@
     "cta_button": "Contattaci!",
     "q1": {
       "question": "C'è un'app tipo Tinder per gamer per trovare compagni?",
-      "answer": "Sì, ed era anche ora. L'LFG tradizionale è rotto — stai spammando i canali LFG, postando in subreddit di 3 giorni fa, sperando che qualcuno che parla la tua lingua e gioca al tuo rank sia online quando lo sei tu. Quello non è un sistema: è giocare d'azzardo col tuo tempo.<br><br>Jynx ti lascia filtrare per ciò che conta davvero: orari compatibili, livelli simili e preferenze di gioco condivise. Scorri potenziali compagni che soddisfano i TUOI criteri, salti la messaggistica a freddo imbarazzante e ti connetti solo con giocatori davvero disponibili quando vuoi giocare.<br><br>La differenza? Non stai urlando nel vuoto sperando in una risposta. Vedi solo persone che già corrispondono alla tua disponibilità, parlano la tua lingua e giocano ai tuoi giochi. Meno tempo a spammare 'LFG' in chat, più tempo in partita con persone con cui vorrai davvero rifare squadra. E quando vi abbinate entrambi con uno swipe a destra, la stanza vocale è a un tap di distanza — dentro l'app."
+      "answer": "Sì, ed era anche ora. L'LFG tradizionale è rotto — stai spammando i canali LFG, postando in subreddit di 3 giorni fa, sperando che qualcuno che parla la tua lingua e gioca al tuo rank sia online quando lo sei tu. Quello non è un sistema: è giocare d'azzardo col tuo tempo.<br><br>Jynx ti lascia filtrare per ciò che conta davvero: livelli simili, ruoli, lingua e preferenze di gioco condivise. Scorri potenziali compagni che soddisfano i TUOI criteri e salti la messaggistica a freddo imbarazzante.<br><br>La differenza? Non stai urlando nel vuoto sperando in una risposta. Vedi solo persone che già corrispondono al tuo rank, parlano la tua lingua e giocano ai tuoi giochi. Meno tempo a spammare 'LFG' in chat, più tempo in partita con persone con cui vorrai davvero rifare squadra. E quando vi abbinate entrambi con uno swipe a destra, la stanza vocale è a un tap di distanza — dentro l'app."
     },
     "q2": {
       "question": "Come incontrare gamer online e costruire un gruppo di amici gaming?",
@@ -1451,11 +1451,11 @@
     },
     "q3": {
       "question": "Come trovare compagni per giochi ranked in League of Legends e Valorant?",
-      "answer": "Trovare buoni compagni ranked non è questione di quantità — è questione di compatibilità. Giocare con random che non comunicano, abbandonano dopo il first blood, o giocano ruoli con cui non sono a loro agio ti costa LP e sanità mentale.<br><br>Cosa cercare nei compagni ranked:<br><strong>• Rank reale</strong> — Assicurati che siano davvero al tuo ELO (niente smurf o boost)<br><strong>• Compatibilità di ruolo</strong> — Controlla il loro pool di campioni e i ruoli preferiti prima di entrare in coda<br><strong>• Disponibilità costante</strong> — Il grinding ranked richiede gioco regolare — trova persone con orari simili<br><strong>• Stile di comunicazione</strong> — Alcuni giocatori preferiscono lo shotcalling, altri vogliono chat minima. Chiariscilo in anticipo.<br><br>L'approccio migliore? Usa piattaforme con filtri reali per rank, ruolo e orario — il filtro viene prima della chat. Passerai meno tempo in selezione campione a schivare e più tempo a scalare. <a href=\"/blog/league-of-legends-teammate-guide.html\">Abbiamo scritto la guida per trovare compagni su League</a> — ed ecco <a href=\"/it/blog/guida-matchmaking-ia-gaming.html\">come funziona davvero il matchmaking IA sotto il cofano</a>."
+      "answer": "Trovare buoni compagni ranked non è questione di quantità — è questione di compatibilità. Giocare con random che non comunicano, abbandonano dopo il first blood, o giocano ruoli con cui non sono a loro agio ti costa LP e sanità mentale.<br><br>Cosa cercare nei compagni ranked:<br><strong>• Rank reale</strong> — Assicurati che siano davvero al tuo ELO (niente smurf o boost)<br><strong>• Compatibilità di ruolo</strong> — Controlla il loro pool di campioni e i ruoli preferiti prima di entrare in coda<br><strong>• Disponibilità costante</strong> — Il grinding ranked richiede gioco regolare — trova persone con orari simili<br><strong>• Stile di comunicazione</strong> — Alcuni giocatori preferiscono lo shotcalling, altri vogliono chat minima. Chiariscilo in anticipo.<br><br>L'approccio migliore? Usa piattaforme con filtri reali per rank e ruolo — il filtro viene prima della chat. Passerai meno tempo in selezione campione a schivare e più tempo a scalare. <a href=\"/blog/league-of-legends-teammate-guide.html\">Abbiamo scritto la guida per trovare compagni su League</a> — ed ecco <a href=\"/it/blog/guida-matchmaking-ia-gaming.html\">come funziona davvero il matchmaking IA sotto il cofano</a>."
     },
     "q4": {
       "question": "Quali sono le migliori alternative a Discord per trovare compagni gaming?",
-      "answer": "Discord è ottimo per chattare con i compagni che GIÀ hai. Per trovarne di nuovi? È lo strumento sbagliato.<br><br>La realtà: postare 'LFG' in un server da 10.000 membri significa che il tuo messaggio viene sepolto in pochi minuti. Non hai modo di filtrare per livello, disponibilità o stile di gioco prima di contattare. E soprattutto — tutto il lavoro lo fai tu. Spammare canali, scrivere in DM a sconosciuti, sperare che qualcuno risponda.<br><br><strong>Ciò di cui hai davvero bisogno è una piattaforma pensata per la scoperta:</strong><br><strong>• Profili dei giocatori</strong> — Vedi rank, orario e ruoli preferiti di qualcuno PRIMA di scrivergli<br><strong>• Filtri intelligenti</strong> — Cerca per criteri che contano (lingua, fuso orario, livello)<br><strong>• Abbinamento attivo</strong> — Ricevi proposte invece di urlare nel vuoto<br><br>Jynx chiude quel ciclo in una sola app: abbinati e apri insieme una stanza vocale — di gruppo, 1:1 o una Chill Room sempre attiva — senza mai lasciare la conversazione nata con uno swipe. <a href=\"/blog/where-to-find-gaming-teams.html\">Scopri dove trovare squadre di gaming</a>. Per il confronto completo, leggi il nostro <a href=\"/vs/jynx-vs-discord.html\">Jynx vs Discord LFG</a> firmato dai fondatori — 16 funzionalità, incluse quelle dove Discord vince."
+      "answer": "Discord è ottimo per chattare con i compagni che GIÀ hai. Per trovarne di nuovi? È lo strumento sbagliato.<br><br>La realtà: postare 'LFG' in un server da 10.000 membri significa che il tuo messaggio viene sepolto in pochi minuti. Non hai modo di filtrare per livello, ruolo o stile di gioco prima di contattare. E soprattutto — tutto il lavoro lo fai tu. Spammare canali, scrivere in DM a sconosciuti, sperare che qualcuno risponda.<br><br><strong>Ciò di cui hai davvero bisogno è una piattaforma pensata per la scoperta:</strong><br><strong>• Profili dei giocatori</strong> — Vedi rank, orario e ruoli preferiti di qualcuno PRIMA di scrivergli<br><strong>• Filtri intelligenti</strong> — Cerca per criteri che contano (lingua, regione, livello)<br><strong>• Abbinamento attivo</strong> — Ricevi proposte invece di urlare nel vuoto<br><br>Jynx chiude quel ciclo in una sola app: abbinati e apri insieme una stanza vocale — di gruppo, 1:1 o una Chill Room sempre attiva — senza mai lasciare la conversazione nata con uno swipe. <a href=\"/blog/where-to-find-gaming-teams.html\">Scopri dove trovare squadre di gaming</a>. Per il confronto completo, leggi il nostro <a href=\"/vs/jynx-vs-discord.html\">Jynx vs Discord LFG</a> firmato dai fondatori — 16 funzionalità, incluse quelle dove Discord vince."
     },
     "q5": {
       "question": "Ci sono app e piattaforme di matchmaking gaming gratuite?",
@@ -2065,14 +2065,14 @@
     "cta": {
       "label": "Ottieni Jynx",
       "heading": "Trova il tuo duo su Jynx",
-      "sub": "Gratis. Filtri per rank, ruolo e regione. Abbinamento voce + orari.",
-      "subNoRoles": "Gratis. Filtri per rank e regione. Abbinamento voce + orari.",
-      "subNoRanks": "Gratis. Filtri per ruolo e regione. Abbinamento voce + orari.",
-      "subNeither": "Gratis. Filtri per regione. Abbinamento voce + orari.",
-      "subNoRegion": "Gratis. Filtri per rank e ruolo. Abbinamento voce + orari.",
-      "subNoRolesNoRegion": "Gratis. Filtri per rank. Abbinamento voce + orari.",
-      "subNoRanksNoRegion": "Gratis. Filtri per ruolo. Abbinamento voce + orari.",
-      "subNeitherNoRegion": "Gratis. Abbinamento voce + orari."
+      "sub": "Gratis. Filtri per rank, ruolo e regione.",
+      "subNoRoles": "Gratis. Filtri per rank e regione.",
+      "subNoRanks": "Gratis. Filtri per ruolo e regione.",
+      "subNeither": "Gratis. Filtri per regione.",
+      "subNoRegion": "Gratis. Filtri per rank e ruolo.",
+      "subNoRolesNoRegion": "Gratis. Filtri per rank.",
+      "subNoRanksNoRegion": "Gratis. Filtri per ruolo.",
+      "subNeitherNoRegion": "Gratis."
     },
     "cta_final": {
       "label": "Ottieni Jynx",
@@ -2095,7 +2095,7 @@
     }
   },
   "entity": {
-    "description": "Jynx è l'app companion di nuova generazione per gamer. Filtri per rank, ruolo e regione per ogni gioco, intento vocale e sovrapposizione reale degli orari sostituiscono la roulette delle lobby — scorri, abbina e fai la coda con duo e squadre adatti ai giochi a cui già giochi, poi parla nelle stanze vocali native senza uscire dall'app. Gratis sul web, su Windows, su Mac, su Android e su iOS.",
+    "description": "Jynx è l'app companion di nuova generazione per gamer. Filtri per rank, ruolo e regione per ogni gioco sostituiscono la roulette delle lobby — scorri, abbina e fai la coda con duo e squadre adatti ai giochi a cui già giochi, poi parla nelle stanze vocali native senza uscire dall'app. Gratis sul web, su Windows, su Mac, su Android e su iOS.",
     "canonical_phrase": "app companion di nuova generazione per gamer"
   },
   "consent": {

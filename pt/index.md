@@ -1,9 +1,9 @@
 ---
 title: "App de Matchmaking Gaming | Encontre Companheiros LFG"
-description: "O Jynx é o app companheiro de nova geração para gamers: filtros de rank por jogo, match por função, voz e horário real substituem a roleta do matchmaking."
+description: "O Jynx é o app companheiro de nova geração para gamers: filtros de rank, função e região por jogo substituem a roleta do matchmaking. Grátis na web e no celular."
 canonical: "https://jynx.app/pt/"
 locale: "pt"
-dateModified: "2026-12-12"
+dateModified: "2026-12-15"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -17,13 +17,13 @@ Nota 4,4 no Google Play no Brasil (120 avaliações, 10K+ instalações) · Novo
 
 ## Jogue Melhor, Juntos
 
-Pare de gritar no vazio. Jynx transforma o gaming solo em uma experiência social conectando inteligentemente companheiros com base em preferências gaming, estilos de jogo e compatibilidade de horários
+Pare de gritar no vazio. Jynx transforma o gaming solo em uma experiência social conectando inteligentemente companheiros com base em preferências gaming, estilos de jogo e nível de habilidade
 
 Achar, dar match e conversar no mesmo lugar: o Jynx junta o matchmaking com salas de voz nativas — a squad se forma e joga no mesmo app.
 
 ## Matchmaking Inteligente
 
-Encontre seus companheiros gaming perfeitos em segundos. Combine por nível de habilidade, estilo de jogo e compatibilidade de horário. Chega de spam LFG.
+Encontre seus companheiros gaming perfeitos em segundos. Combine por nível de habilidade, estilo de jogo e funções preferidas. Chega de spam LFG.
 
 ## Construção de Comunidade
 
@@ -97,10 +97,13 @@ Quer a análise completa? Leia o comparativo escrito pelo fundador: [Jynx vs Dis
 Duo finders e guias LFG para os jogos que você joga — ache sua equipe mais rápido.
 
 - [Free FireRank da temporada, idioma e região em comum: é assim que squad de BR e quarteto de Clash Squad se fecham no Jynx, do Bronze ao Grão-Mestre.](/pt/games/free-fire/duo-finder.html)
-- [ValorantSem roleta de rank gap: o Jynx pareia duos de Valorant por rank na janela da fila, função de agente, região e idioma — do Ferro ao Radiante, ranqueada ou Premier.](/pt/games/valorant/duo-finder.html)
-- [League of LegendsSem desperdiçar LP: o Jynx pareia duos de Lol pelo rank dentro da janela da fila, rota primária e secundária, região do servidor e idioma — dupla de bot em primeiro lugar.](/pt/games/league-of-legends/duo-finder.html)
+- [ValorantSem roleta de rank gap: o Jynx filtra duos de Valorant pelo tier de rank declarado, função de agente, região e idioma — do Ferro ao Radiante.](/pt/games/valorant/duo-finder.html)
+- [League of LegendsSem desperdiçar LP: o Jynx pareia duos de Lol pela faixa de rank que você ajusta à janela da fila, rota, região do servidor e idioma — o ADC do seu Suporte, ou o contrário.](/pt/games/league-of-legends/duo-finder.html)
 - [Counter-Strike 2Sem chutar rank: o Jynx filtra parceiro de CS2 pela ladder competitiva da Valve, de Silver I a Global Elite, mais idioma, região e playstyle — com o nível da segunda ladder declarado junto do rank.](/pt/games/cs2/duo-finder.html)
-- [Rainbow Six SiegeChega de Discord: o Jynx monta squad de Siege por rank do Cobre ao Campeão dentro das janelas de squad, role de Hard Breach a Roamer, idioma e região — e o five audiciona no Unranked antes do RP valer.](/pt/games/rainbow-six-siege/duo-finder.html)
+- [Rainbow Six SiegeChega de Discord: o Jynx filtra squad de Siege por rank declarado do Cobre ao Campeão, role de Hard Breach a Roamer, idioma e região — e o five audiciona no Unranked antes do RP valer.](/pt/games/rainbow-six-siege/duo-finder.html)
+- [Brawl StarsTrio de ranqueada só dura quando o rank está na mesma faixa, as classes se completam e o horário bate. O Jynx junta jogadores de Brawl Stars do Bronze ao Pro.](/pt/games/brawl-stars/duo-finder.html)
+- [Mobile Legends: Bang BangNa ranqueada da Land of Dawn, premade de 1, 2, 3 ou 5 joga — de 4, não. No Jynx, duo de Mobile Legends se acha por rota, rank, idioma e região; o pico de busca no Brasil é às 22h.](/pt/games/mobile-legends-bang-bang/duo-finder.html)
+- [League of Legends: Wild RiftO Wild Rift só coloca na fila um duo cujos tiers dividem a mesma linha da tabela de grupo da Riot. O Jynx junta jogadores por rank, rota, região e idioma.](/pt/games/wild-rift/duo-finder.html)
 
 [Todos os jogos](/pt/procurar-duo.html)
 
@@ -125,7 +128,7 @@ Escreva para nós
 
 ### Existe um app tipo Tinder para gamers encontrarem companheiros?
 
-Sim, e já era hora. O LFG tradicional está quebrado — você fica fazendo spam em canais de LFG, postando em subreddits de 3 dias atrás, e torcendo pra que alguém que fale sua língua e jogue no seu rank esteja online quando você estiver. Isso não é um sistema, é apostar com seu tempo. Jynx permite que você filtre pelo que realmente importa: horários compatíveis, níveis de habilidade similares e preferências gaming compartilhadas. Você desliza por companheiros potenciais que atendem SEUS critérios, pula as mensagens frias estranhas e só conecta com jogadores genuinamente disponíveis quando você quer jogar. A diferença? Você não está gritando no vazio esperando que alguém responda. Você só vê pessoas que já correspondem à sua disponibilidade, falam seu idioma e jogam seus jogos. Menos tempo fazendo spam de 'LFG' no chat, mais tempo no jogo com gente com quem você realmente vai querer jogar de novo. E quando vocês dois dão swipe pra direita, a sala de voz fica a um toque — dentro do app.
+Sim, e já era hora. O LFG tradicional está quebrado — você fica fazendo spam em canais de LFG, postando em subreddits de 3 dias atrás, e torcendo pra que alguém que fale sua língua e jogue no seu rank esteja online quando você estiver. Isso não é um sistema, é apostar com seu tempo. Jynx permite que você filtre pelo que realmente importa: níveis de habilidade similares, funções, idioma e preferências gaming compartilhadas. Você desliza por companheiros potenciais que atendem SEUS critérios e pula as mensagens frias estranhas. A diferença? Você não está gritando no vazio esperando que alguém responda. Você só vê pessoas que já combinam com o seu rank, falam seu idioma e jogam seus jogos. Menos tempo fazendo spam de 'LFG' no chat, mais tempo no jogo com gente com quem você realmente vai querer jogar de novo. E quando vocês dois dão swipe pra direita, a sala de voz fica a um toque — dentro do app.
 
 ### Como conhecer gamers online e construir um grupo de amigos gaming?
 
@@ -133,11 +136,11 @@ Encontrar gamers é fácil. Encontrar os gamers CERTOS é onde todo mundo falha.
 
 ### Como encontrar companheiros para jogos ranqueados em League of Legends e Valorant?
 
-Encontrar bons companheiros ranqueados não é questão de quantidade — é questão de compatibilidade. Jogar com randoms que não se comunicam, rage quit após first blood, ou jogam funções que não dominam custa LP e sanidade. O que procurar em companheiros ranqueados: **• Rank real** — Certifique-se de que eles estão realmente no seu ELO (nada de smurf ou boost) **• Compatibilidade de função** — Confira o pool de campeões e funções preferidas antes de entrar na fila **• Disponibilidade consistente** — Grinding ranqueado requer jogo regular — encontre pessoas com horários similares **• Estilo de comunicação** — Alguns jogadores preferem shotcalling, outros querem chat mínimo. Alinhe isso desde o início. A melhor abordagem? Use plataformas com filtros reais de rank, função e horário — o filtro vem antes do chat. Você passará menos tempo na seleção de campeões esquivando e mais tempo subindo de rank. [A gente escreveu o guia para encontrar companheiros de League](/pt/blog/guia-procurar-duo-lol.html) — e aqui está [como o matchmaking com IA realmente funciona por baixo do capô](/pt/blog/guia-matchmaking-ia-jogos.html).
+Encontrar bons companheiros ranqueados não é questão de quantidade — é questão de compatibilidade. Jogar com randoms que não se comunicam, rage quit após first blood, ou jogam funções que não dominam custa LP e sanidade. O que procurar em companheiros ranqueados: **• Rank real** — Certifique-se de que eles estão realmente no seu ELO (nada de smurf ou boost) **• Compatibilidade de função** — Confira o pool de campeões e funções preferidas antes de entrar na fila **• Disponibilidade consistente** — Grinding ranqueado requer jogo regular — encontre pessoas com horários similares **• Estilo de comunicação** — Alguns jogadores preferem shotcalling, outros querem chat mínimo. Alinhe isso desde o início. A melhor abordagem? Use plataformas com filtros reais de rank e função — o filtro vem antes do chat. Você passará menos tempo na seleção de campeões esquivando e mais tempo subindo de rank. [A gente escreveu o guia para encontrar companheiros de League](/pt/blog/guia-procurar-duo-lol.html) — e aqui está [como o matchmaking com IA realmente funciona por baixo do capô](/pt/blog/guia-matchmaking-ia-jogos.html).
 
 ### Quais são as melhores alternativas ao Discord para encontrar companheiros de gaming?
 
-Discord é ótimo pra conversar com companheiros que você JÁ tem. Pra encontrar novos? É a ferramenta errada. A realidade é essa: postar 'LFG' em um servidor com 10.000 membros significa que sua mensagem é enterrada em minutos. Você não tem como filtrar por nível de habilidade, disponibilidade ou estilo de jogo antes de entrar em contato. E o mais importante — você está fazendo todo o trabalho. Fazendo spam em canais, mandando DMs pra estranhos, torcendo pra alguém responder. **O que você realmente precisa é de uma plataforma feita para descoberta:** **• Perfis de jogadores** — Veja rank, horário e funções preferidas de alguém ANTES de mandar mensagem **• Filtragem inteligente** — Busque por critérios que importam (idioma, fuso horário, nível de habilidade) **• Correspondência ativa** — Receba recomendações em vez de gritar no vazio O Jynx fecha esse ciclo em um app só: dê o match, abra uma sala de voz juntos — em grupo, 1:1, ou numa Chill Room sempre aberta — sem sair da conversa que começou com um swipe. [Discord, grupo de Zap ou app: a gente comparou onde achar time de verdade](/pt/blog/onde-achar-time-para-jogar.html). Para o comparativo completo, leia o nosso [Jynx vs Discord LFG, recurso a recurso](/pt/vs/jynx-vs-discord.html) — 16 recursos, incluindo onde o Discord ganha.
+Discord é ótimo pra conversar com companheiros que você JÁ tem. Pra encontrar novos? É a ferramenta errada. A realidade é essa: postar 'LFG' em um servidor com 10.000 membros significa que sua mensagem é enterrada em minutos. Você não tem como filtrar por nível de habilidade, função ou estilo de jogo antes de entrar em contato. E o mais importante — você está fazendo todo o trabalho. Fazendo spam em canais, mandando DMs pra estranhos, torcendo pra alguém responder. **O que você realmente precisa é de uma plataforma feita para descoberta:** **• Perfis de jogadores** — Veja rank, horário e funções preferidas de alguém ANTES de mandar mensagem **• Filtragem inteligente** — Busque por critérios que importam (idioma, região, nível de habilidade) **• Correspondência ativa** — Receba recomendações em vez de gritar no vazio O Jynx fecha esse ciclo em um app só: dê o match, abra uma sala de voz juntos — em grupo, 1:1, ou numa Chill Room sempre aberta — sem sair da conversa que começou com um swipe. [Discord, grupo de Zap ou app: a gente comparou onde achar time de verdade](/pt/blog/onde-achar-time-para-jogar.html). Para o comparativo completo, leia o nosso [Jynx vs Discord LFG, recurso a recurso](/pt/vs/jynx-vs-discord.html) — 16 recursos, incluindo onde o Discord ganha.
 
 ### Existem apps e plataformas de matchmaking gaming gratuitos?
 

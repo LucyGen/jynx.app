@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Aplikasi Matchmaking Gaming | Temukan Rekan LFG | Jynx",
-    "description": "Temukan rekan tim gaming sempurna dengan matchmaking cerdas Jynx. Cocokkan berdasarkan skill, gaya bermain & jadwal. Berhenti bermain sendirian.",
+    "description": "Temukan rekan tim gaming sempurna dengan matchmaking cerdas Jynx. Cocokkan berdasarkan skill, role & gaya bermain. Berhenti bermain sendirian.",
     "keywords": "aplikasi matchmaking gaming, smart matchmaking, temukan rekan tim gaming, platform sosial gaming, alternatif LFG, pencari squad gaming, gaming kompetitif, komunitas gaming, matchmaking esports, rekan tim League of Legends, matchmaking Valorant",
     "og_title": "Jynx - Aplikasi Matchmaking Gaming Cerdas | Tempat Gaming Menjadi Sosial",
     "og_description": "Temukan squad gaming sempurna dengan matchmaking cerdas. Berhenti bermain sendirian.",
@@ -1262,7 +1262,7 @@
   "features": {
     "title": "Bermain Lebih Baik, Bersama",
     "subtitle": "Alat komunitas gaming cerdas yang dirancang untuk pemain modern",
-    "description": "Berhenti berteriak ke kekosongan. Jynx mengubah gaming solo menjadi pengalaman sosial dengan secara cerdas menghubungkan rekan tim berdasarkan preferensi gaming, gaya bermain, dan kompatibilitas jadwal",
+    "description": "Berhenti berteriak ke kekosongan. Jynx mengubah gaming solo menjadi pengalaman sosial dengan secara cerdas menghubungkan rekan tim berdasarkan preferensi gaming, gaya bermain, dan level skill",
     "destination": "Temukan, match, dan ngobrol di satu tempat: Jynx memadukan matchmaking dengan ruang voice native, sehingga squad terbentuk dan bermain di aplikasi yang sama.",
     "cards": {
       "scheduling": {
@@ -1287,7 +1287,7 @@
   "gaming_sections": {
     "intelligent_matchmaking": {
       "title": "Matchmaking Cerdas",
-      "subtitle": "Temukan rekan tim gaming sempurna dalam hitungan detik. Cocokkan berdasarkan level skill, gaya bermain, dan kompatibilitas jadwal. Tidak ada lagi spam LFG.",
+      "subtitle": "Temukan rekan tim gaming sempurna dalam hitungan detik. Cocokkan berdasarkan level skill, gaya bermain, dan role favorit. Tidak ada lagi spam LFG.",
       "title_seo": "Matchmaking Gaming Cerdas",
       "subtitle_header": "Temukan Rekan Tim yang Sesuai dengan Level Skill & Gaya Bermain Anda",
       "subtitle_seo": "Algoritma matchmaking cerdas kami menganalisis profil gaming Anda, level skill (ELO), gaya bermain yang disukai, dan ketersediaan untuk menemukan squad gaming sempurna dalam hitungan detik. Tidak perlu lagi menjelajahi posting LFG tanpa akhir atau menunggu di lobi kosong. Biarkan sistem kami melakukan pekerjaan dan menghubungkan Anda dengan rekan tim yang kompatibel secara otomatis."
@@ -1443,7 +1443,7 @@
     "cta_button": "Hubungi Kami!",
     "q1": {
       "question": "Apakah ada aplikasi seperti Tinder untuk gamer mencari rekan tim?",
-      "answer": "Ya, dan sudah saatnya. LFG tradisional itu rusak — kamu spam channel LFG, posting di subreddit dari 3 hari lalu, dan berharap seseorang yang berbicara bahasamu dan bermain di rankmu benar-benar online saat kamu online. Itu bukan sistem, itu judi dengan waktumu.<br><br>Jynx memungkinkanmu memfilter yang benar-benar penting: jadwal yang kompatibel, level skill yang serupa, dan preferensi gaming yang sama. Kamu swipe calon rekan tim yang memenuhi kriteria KAMU, lewati cold messaging yang canggung, dan hanya terhubung dengan pemain yang benar-benar tersedia saat kamu ingin bermain.<br><br>Bedanya? Kamu tidak berteriak ke kekosongan berharap seseorang merespons. Kamu hanya melihat orang yang sudah sesuai dengan ketersediaanmu, berbicara bahasamu, dan bermain game-mu. Lebih sedikit waktu spam 'LFG' di chat, lebih banyak waktu in-game dengan orang yang benar-benar ingin kamu ajak bermain lagi. Dan saat kalian berdua swipe kanan, ruang voice hanya satu ketukan jauhnya — di dalam aplikasi."
+      "answer": "Ya, dan sudah saatnya. LFG tradisional itu rusak — kamu spam channel LFG, posting di subreddit dari 3 hari lalu, dan berharap seseorang yang berbicara bahasamu dan bermain di rankmu benar-benar online saat kamu online. Itu bukan sistem, itu judi dengan waktumu.<br><br>Jynx memungkinkanmu memfilter yang benar-benar penting: level skill yang serupa, role, bahasa, dan preferensi gaming yang sama. Kamu swipe calon rekan tim yang memenuhi kriteria KAMU dan lewati cold messaging yang canggung.<br><br>Bedanya? Kamu tidak berteriak ke kekosongan berharap seseorang merespons. Kamu hanya melihat orang yang sudah sesuai dengan rank-mu, berbicara bahasamu, dan bermain game-mu. Lebih sedikit waktu spam 'LFG' di chat, lebih banyak waktu in-game dengan orang yang benar-benar ingin kamu ajak bermain lagi. Dan saat kalian berdua swipe kanan, ruang voice hanya satu ketukan jauhnya — di dalam aplikasi."
     },
     "q2": {
       "question": "Bagaimana cara bertemu gamer online dan membangun grup teman gaming?",
@@ -1451,11 +1451,11 @@
     },
     "q3": {
       "question": "Bagaimana cara menemukan rekan tim untuk game ranked di League of Legends dan Valorant?",
-      "answer": "Menemukan rekan tim ranked yang baik bukan soal kuantitas — tapi kompatibilitas. Bermain dengan random yang tidak komunikasi, rage quit setelah first blood, atau main role yang tidak nyaman buat mereka itu merugikan LP dan kewarasanmu.<br><br>Yang harus dicari di rekan tim ranked:<br><strong>• Rank asli</strong> — Pastikan mereka benar-benar di ELO-mu (bukan smurf atau boosted)<br><strong>• Kompatibilitas role</strong> — Cek champion pool dan role yang disukai sebelum queue<br><strong>• Ketersediaan konsisten</strong> — Ranked grinding butuh main reguler — temukan orang dengan jadwal serupa<br><strong>• Gaya komunikasi</strong> — Beberapa pemain prefer shotcalling, lainnya mau chat minimal. Tentukan ini dari awal.<br><br>Pendekatan terbaik? Gunakan platform dengan filter rank asli, role, dan jadwal — filter datang sebelum chat. Kamu akan menghabiskan lebih sedikit waktu dodging di champ select dan lebih banyak waktu climbing. <a href=\"/blog/league-of-legends-teammate-guide.html\">Kami menulis panduan lengkap mencari rekan tim League</a> — dan ini <a href=\"/id/blog/panduan-matchmaking-ai-game.html\">cara kerja AI matchmaking sebenarnya di balik layar</a>."
+      "answer": "Menemukan rekan tim ranked yang baik bukan soal kuantitas — tapi kompatibilitas. Bermain dengan random yang tidak komunikasi, rage quit setelah first blood, atau main role yang tidak nyaman buat mereka itu merugikan LP dan kewarasanmu.<br><br>Yang harus dicari di rekan tim ranked:<br><strong>• Rank asli</strong> — Pastikan mereka benar-benar di ELO-mu (bukan smurf atau boosted)<br><strong>• Kompatibilitas role</strong> — Cek champion pool dan role yang disukai sebelum queue<br><strong>• Ketersediaan konsisten</strong> — Ranked grinding butuh main reguler — temukan orang dengan jadwal serupa<br><strong>• Gaya komunikasi</strong> — Beberapa pemain prefer shotcalling, lainnya mau chat minimal. Tentukan ini dari awal.<br><br>Pendekatan terbaik? Gunakan platform dengan filter rank asli dan role — filter datang sebelum chat. Kamu akan menghabiskan lebih sedikit waktu dodging di champ select dan lebih banyak waktu climbing. <a href=\"/blog/league-of-legends-teammate-guide.html\">Kami menulis panduan lengkap mencari rekan tim League</a> — dan ini <a href=\"/id/blog/panduan-matchmaking-ai-game.html\">cara kerja AI matchmaking sebenarnya di balik layar</a>."
     },
     "q4": {
       "question": "Apa alternatif terbaik untuk Discord untuk menemukan rekan tim gaming?",
-      "answer": "Discord bagus untuk chatting dengan rekan tim yang SUDAH kamu punya. Untuk menemukan yang baru? Itu alat yang salah.<br><br>Ini realitanya: Posting 'LFG' di server dengan 10.000 member berarti pesanmu tertimbun dalam hitungan menit. Kamu tidak punya cara untuk memfilter berdasarkan level skill, ketersediaan, atau gaya bermain sebelum menghubungi. Dan yang paling penting — kamu melakukan semua pekerjaan. Spam channel, DM orang asing, berharap seseorang merespons.<br><br><strong>Yang sebenarnya kamu butuhkan adalah platform yang dirancang untuk discovery:</strong><br><strong>• Profil pemain</strong> — Lihat rank seseorang, jadwal, dan role yang disukai SEBELUM mengirim pesan<br><strong>• Filtering cerdas</strong> — Cari berdasarkan kriteria yang penting (bahasa, zona waktu, level skill)<br><strong>• Active matching</strong> — Dapatkan rekomendasi alih-alih berteriak ke kekosongan<br><br>Jynx menutup lingkaran itu dalam satu aplikasi: match, buka ruang voice bersama — grup, 1:1, atau Chill Room yang selalu aktif — tanpa pernah meninggalkan percakapan yang dimulai dari satu swipe. <a href=\"/blog/where-to-find-gaming-teams.html\">Lihat panduan tempat menemukan tim gaming</a>. Untuk perbandingan berdampingan yang lengkap, baca <a href=\"/vs/jynx-vs-discord.html\">perbandingan Jynx vs Discord LFG</a> tulisan pendiri kami — 16 fitur, termasuk di mana Discord menang."
+      "answer": "Discord bagus untuk chatting dengan rekan tim yang SUDAH kamu punya. Untuk menemukan yang baru? Itu alat yang salah.<br><br>Ini realitanya: Posting 'LFG' di server dengan 10.000 member berarti pesanmu tertimbun dalam hitungan menit. Kamu tidak punya cara untuk memfilter berdasarkan level skill, role, atau gaya bermain sebelum menghubungi. Dan yang paling penting — kamu melakukan semua pekerjaan. Spam channel, DM orang asing, berharap seseorang merespons.<br><br><strong>Yang sebenarnya kamu butuhkan adalah platform yang dirancang untuk discovery:</strong><br><strong>• Profil pemain</strong> — Lihat rank seseorang, jadwal, dan role yang disukai SEBELUM mengirim pesan<br><strong>• Filtering cerdas</strong> — Cari berdasarkan kriteria yang penting (bahasa, wilayah, level skill)<br><strong>• Active matching</strong> — Dapatkan rekomendasi alih-alih berteriak ke kekosongan<br><br>Jynx menutup lingkaran itu dalam satu aplikasi: match, buka ruang voice bersama — grup, 1:1, atau Chill Room yang selalu aktif — tanpa pernah meninggalkan percakapan yang dimulai dari satu swipe. <a href=\"/blog/where-to-find-gaming-teams.html\">Lihat panduan tempat menemukan tim gaming</a>. Untuk perbandingan berdampingan yang lengkap, baca <a href=\"/vs/jynx-vs-discord.html\">perbandingan Jynx vs Discord LFG</a> tulisan pendiri kami — 16 fitur, termasuk di mana Discord menang."
     },
     "q5": {
       "question": "Apakah ada aplikasi dan platform matchmaking gaming gratis?",
@@ -2065,14 +2065,14 @@
     "cta": {
       "label": "Dapatkan Jynx",
       "heading": "Temukan duo Anda di Jynx",
-      "sub": "Gratis. Filter rank, role, dan region. Match voice + jadwal.",
-      "subNoRoles": "Gratis. Filter rank dan region. Match voice + jadwal.",
-      "subNoRanks": "Gratis. Filter role dan region. Match voice + jadwal.",
-      "subNeither": "Gratis. Filter region. Match voice + jadwal.",
-      "subNoRegion": "Gratis. Filter rank dan role. Match voice + jadwal.",
-      "subNoRolesNoRegion": "Gratis. Filter rank. Match voice + jadwal.",
-      "subNoRanksNoRegion": "Gratis. Filter role. Match voice + jadwal.",
-      "subNeitherNoRegion": "Gratis. Match voice + jadwal."
+      "sub": "Gratis. Filter rank, role, dan region.",
+      "subNoRoles": "Gratis. Filter rank dan region.",
+      "subNoRanks": "Gratis. Filter role dan region.",
+      "subNeither": "Gratis. Filter region.",
+      "subNoRegion": "Gratis. Filter rank dan role.",
+      "subNoRolesNoRegion": "Gratis. Filter rank.",
+      "subNoRanksNoRegion": "Gratis. Filter role.",
+      "subNeitherNoRegion": "Gratis."
     },
     "cta_final": {
       "label": "Dapatkan Jynx",
@@ -2095,7 +2095,7 @@
     }
   },
   "entity": {
-    "description": "Jynx adalah aplikasi pendamping gamer generasi baru. Filter rank, role, dan region per game, intent voice, dan tumpang tindih jadwal yang nyata menggantikan roulette lobi — swipe, match, dan queue dengan duo dan squad yang benar-benar cocok dengan game yang sudah Anda mainkan, lalu ngobrol di ruang voice native tanpa keluar dari aplikasi. Gratis di web, Windows, Mac, Android, dan iOS.",
+    "description": "Jynx adalah aplikasi pendamping gamer generasi baru. Filter rank, role, dan region per game menggantikan roulette lobi — swipe, match, dan queue dengan duo dan squad yang benar-benar cocok dengan game yang sudah Anda mainkan, lalu ngobrol di ruang voice native tanpa keluar dari aplikasi. Gratis di web, Windows, Mac, Android, dan iOS.",
     "canonical_phrase": "aplikasi pendamping gamer generasi baru"
   },
   "consent": {

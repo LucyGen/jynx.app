@@ -22,6 +22,7 @@
       <xhtml:link rel="alternate" hreflang="vi" href="https://jynx.app/vi/blog.html" />
       <xhtml:link rel="alternate" hreflang="hi" href="https://jynx.app/hi/blog.html" />
       <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/blog.html" />
+      <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/blog.html" />
       <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog.html" />
   </url>
   <url>
@@ -29,6 +30,7 @@
     <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/blog/halo-campaign-evolved-coop-guide-2026.html" />
       <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/blog/halo-campaign-evolved-coop-guide-2026.html" />
       <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/halo-campaign-evolved-koop-guide-2026.html" />
       <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/halo-campaign-evolved-coop-guide-2026.html" />
@@ -55,6 +57,7 @@
     <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+      <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/blog/dalil-mujama-al-alab-ai.html" />
       <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/blog/ai-gaming-matchmaking-guide.html" />
       <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ki-gaming-matchmaking-leitfaden.html" />
       <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/ai-gaming-matchmaking-guide.html" />

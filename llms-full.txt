@@ -15,6 +15,136 @@ This document is part of the [llmstxt.org](https://llmstxt.org/) standard. It is
 
 ---
 
+<!-- BEGIN GENERATED: glossary definitions — scripts/generate-llms-txt.js from src/content/glossary/terms.json, DO NOT EDIT -->
+
+# Gaming glossary — short definitions
+
+Short answers from the Jynx gaming glossary (https://jynx.app/glossary.html), one per term, copied from each term page. Every term page adds the full definition, an example and related terms.
+
+## 5-stack
+
+URL: https://jynx.app/glossary/5-stack.html
+
+A 5-stack, or five-stack, is a group of five players who queue together as a full premade team, so no strangers join their side.
+
+## Bo3
+
+URL: https://jynx.app/glossary/bo3.html
+
+Bo3 means best of three: a series of up to three games in which the first team or player to win two games wins the match.
+
+## Bo5
+
+URL: https://jynx.app/glossary/bo5.html
+
+Bo5 means best of five: a series of up to five games in which the first team or player to win three games wins the match.
+
+## CS:GO
+
+URL: https://jynx.app/glossary/csgo.html
+
+CS:GO stands for Counter-Strike: Global Offensive, the tactical team shooter that Valve released in 2012 and replaced with Counter-Strike 2 in 2023.
+
+## default
+
+URL: https://jynx.app/glossary/default.html
+
+In Valorant and Counter-Strike, a default is a round plan where attackers spread across the map to take control and gather information before they choose a site.
+
+## DPM
+
+URL: https://jynx.app/glossary/dpm.html
+
+In gaming, DPM stands for damage per minute: the total damage a player deals divided by the number of minutes they played.
+
+## duo queue
+
+URL: https://jynx.app/glossary/duo-queue.html
+
+Duo queue means two players join the matchmaking queue together as a pair, and the game fills the rest of their team with other players.
+
+## Elo
+
+URL: https://jynx.app/glossary/elo.html
+
+Elo is a rating system, created by Arpad Elo for chess, that adds or removes points after every match based on the result and the opponent's rating.
+
+## healer
+
+URL: https://jynx.app/glossary/healer.html
+
+In games, a healer is a character or role whose main job is to restore the health of teammates and keep them alive.
+
+## K/D
+
+URL: https://jynx.app/glossary/kd.html
+
+K/D, or KD, means kill/death ratio: the number of kills a player gets divided by the number of times they die.
+
+## LFG
+
+URL: https://jynx.app/glossary/lfg.html
+
+LFG means looking for group: a post or message from a player who wants other players to team up with for a game.
+
+## looking for trade
+
+URL: https://jynx.app/glossary/looking-for-trade.html
+
+Looking for trade means a player wants to exchange items, in-game currency or skins with another player.
+
+## MMR
+
+URL: https://jynx.app/glossary/mmr.html
+
+MMR stands for Matchmaking Rating, the skill number that games such as League of Legends, Valorant and Mobile Legends use to match players of similar ability.
+
+## off-role
+
+URL: https://jynx.app/glossary/off-role.html
+
+Off-role means playing a role or position that is not your usual main role, often because a teammate already took your role.
+
+## peel
+
+URL: https://jynx.app/glossary/peel.html
+
+In gaming, to peel means to protect a vulnerable teammate by stopping, slowing or pushing away the enemies who are attacking them.
+
+## ping
+
+URL: https://jynx.app/glossary/ping.html
+
+Ping is the time, in milliseconds (ms), that data takes to travel from your device to the game server and back; a lower ping means a faster response.
+
+## rank
+
+URL: https://jynx.app/glossary/rank.html
+
+In games, a rank is the visible tier, such as Silver, Gold or Diamond, that shows a player's skill level in ranked play.
+
+## smurf
+
+URL: https://jynx.app/glossary/smurf.html
+
+In gaming, a smurf is an experienced player who uses a new or low-ranked account so that they play against weaker opponents.
+
+## smurf account
+
+URL: https://jynx.app/glossary/smurf-account.html
+
+A smurf account is a secondary, low-ranked account owned by an experienced player, and its play is usually far stronger than its rank suggests.
+
+## TFT
+
+URL: https://jynx.app/glossary/tft.html
+
+TFT stands for Teamfight Tactics, an auto-battler from Riot Games in which eight players build teams of champions that fight automatically.
+
+<!-- END GENERATED: glossary definitions -->
+
+---
+
 # Discord vs Reddit vs Forums: Where to Find Gaming Teams
 
 _Source: https://jynx.app/blog/where-to-find-gaming-teams.html_

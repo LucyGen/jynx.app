@@ -1,9 +1,9 @@
 ---
 title: "Oyun Eşleştirme Uygulaması | LFG Takım Arkadaşları Bul"
-description: "Jynx'in akıllı eşleştirmesiyle mükemmel oyun takım arkadaşlarınızı bulun. Yetenek, oyun tarzı ve programa göre eşleşin. Artık yalnız oynamayı bırakın."
+description: "Jynx'in akıllı eşleştirmesiyle mükemmel oyun takım arkadaşlarınızı bulun. Yetenek, rol ve oyun tarzına göre eşleşin. Artık yalnız oynamayı bırakın."
 canonical: "https://jynx.app/tr/"
 locale: "tr"
-dateModified: "2026-12-12"
+dateModified: "2026-12-15"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -17,13 +17,13 @@ Brezilya pazarında Google Play'de 4,4 puan (120 değerlendirme, 10K+ yükleme) 
 
 ## Birlikte Daha İyi Oyun
 
-Boşluğa bağırmayı bırakın. Jynx, oyun tercihleri, oyun tarzları ve program uyumluluğuna göre takım arkadaşlarını akıllıca eşleştirerek solo oyunu sosyal bir deneyime dönüştürür
+Boşluğa bağırmayı bırakın. Jynx, oyun tercihleri, oyun tarzları ve yetenek seviyesine göre takım arkadaşlarını akıllıca eşleştirerek solo oyunu sosyal bir deneyime dönüştürür
 
 Bul, eşleş ve tek yerde konuş: Jynx, eşleştirmeyi yerleşik sesli odalarla birleştirir; kadro aynı uygulama içinde kurulur ve oynar.
 
 ## Akıllı Eşleştirme
 
-Saniyeler içinde mükemmel oyun takım arkadaşlarınızı bulun. Yetenek seviyesi, oyun tarzı ve program uyumluluğuna göre eşleşin. Artık LFG spamı yok.
+Saniyeler içinde mükemmel oyun takım arkadaşlarınızı bulun. Yetenek seviyesi, oyun tarzı ve tercih ettiğiniz rollere göre eşleşin. Artık LFG spamı yok.
 
 ## Topluluk Oluşturma
 
@@ -89,11 +89,14 @@ Tam dökümü mü istiyorsunuz? Kurucularımızın yazdığı karşı karşıya 
 
 Oynadığınız oyunlar için duo bulucular ve LFG rehberleri — kadronuza daha hızlı ulaşın.
 
-- [GTA OnlineGTA heists run on leader-fronted setups, prep chains, and payout cuts. Jynx brings crews together by language, region, platform, voice intent, and a standing weekly session before anyone fronts a setup cost.](/games/gta-online/duo-finder.html)
+- [GTA OnlineGTA heists run on leader-fronted setups, prep chains, and payout cuts. Jynx brings crews together by language and region, and platform, voice, and a weekly session get agreed in chat before anyone fronts a setup cost.](/games/gta-online/duo-finder.html)
 - [Counter-Strike 2Match on the ladder the client queues: Valve competitive rank from Silver I to Global Elite, language, region, and playstyle — Wingman duos through gold-band five-stacks.](/games/cs2/duo-finder.html)
-- [Marvel RivalsSeason 10.5's marquee mode fields fixed two-person squads. Jynx filters stacks on the ranked ladder from Bronze to One Above All, Vanguard/Duelist/Strategist role, language, and playstyle.](/games/marvel-rivals/duo-finder.html)
+- [Marvel RivalsSeason 11.5 added Dracula to the roster on December 11, 2026. Jynx filters stacks on the ranked ladder from Bronze to One Above All, Vanguard/Duelist/Strategist role, language, and playstyle.](/games/marvel-rivals/duo-finder.html)
 - [FortniteStop filling squads with randoms who drop solo. Match Fortnite duos, trios, and squads on the ranked ladder from Bronze to Unreal, plus language and playstyle.](/games/fortnite/duo-finder.html)
-- [Rainbow Six SiegeSkip the Discord shuffle. Jynx builds Siege stacks the queue will launch: rank from Copper to Champion inside Ubisoft's squad windows, roles from Hard Breach to Roamer, language, and region.](/games/rainbow-six-siege/duo-finder.html)
+- [Rainbow Six SiegeSkip the Discord shuffle. Jynx filters Siege stacks on declared rank from Copper to Champion, roles from Hard Breach to Roamer, language, and region.](/games/rainbow-six-siege/duo-finder.html)
+- [ValorantSkip the rank-gap roulette. Jynx pairs Valorant duos on declared rank tier, Duelist/Initiator/Controller/Sentinel role, region, and language — Iron through Radiant.](/games/valorant/duo-finder.html)
+- [League of LegendsSolo/Duo ranked only lets two climb when ranks and roles line up. Jynx pairs LoL duos by ladder rank, role, server region, and language — the ADC to your Support, or the reverse.](/games/league-of-legends/duo-finder.html)
+- [Free FireBR squads and Clash Squad fours form fast when everyone's ladder number, language, and region line up. Jynx pairs Free Fire squads on the ranked ladder from Bronze to Grandmaster.](/games/free-fire/duo-finder.html)
 
 [Tüm oyunlar](/games.html)
 
@@ -118,7 +121,7 @@ Bize yazın
 
 ### Oyuncuların takım arkadaşı bulması için Tinder benzeri bir uygulama var mı?
 
-Evet, artık zamanı geldi. Geleneksel LFG bozuk — Discord kanallarında spam yapıyorsunuz, 3 gün önceki subreddit'lerde paylaşım yapıyorsunuz ve dilinizi konuşan, sizin rankınızda oynayan birinin tam siz çevrimiçi olduğunuzda gerçekten aktif olmasını umuyorsunuz. Bu bir sistem değil, zamanınızla kumar oynamak. Jynx gerçekten önemli olana göre filtreleme yapmanızı sağlar: uyumlu programlar, benzer yetenek seviyeleri ve ortak oyun tercihleri. Kriterlerinize uyan potansiyel takım arkadaşlarını inceler, garip soğuk mesajlaşmayı atlarsınız ve yalnızca oynamak istediğinizde gerçekten müsait olan oyuncularla bağlantı kurarsınız. Fark ne mi? Birinin yanıt vermesini umarak boşluğa bağırmıyorsunuz. Yalnızca müsaitliğinize uyan, dilinizi konuşan ve oyunlarınızı oynayan kişileri görüyorsunuz. Sohbette 'LFG' spam yapmak için daha az zaman, gerçekten tekrar takım kurmak isteyeceğiniz insanlarla oyun içinde daha fazla zaman. Ve ikiniz de sağa kaydırdığınızda sesli oda bir dokunuş uzağınızda — uygulamanın içinde.
+Evet, artık zamanı geldi. Geleneksel LFG bozuk — Discord kanallarında spam yapıyorsunuz, 3 gün önceki subreddit'lerde paylaşım yapıyorsunuz ve dilinizi konuşan, sizin rankınızda oynayan birinin tam siz çevrimiçi olduğunuzda gerçekten aktif olmasını umuyorsunuz. Bu bir sistem değil, zamanınızla kumar oynamak. Jynx gerçekten önemli olana göre filtreleme yapmanızı sağlar: benzer yetenek seviyeleri, roller, dil ve ortak oyun tercihleri. Kriterlerinize uyan potansiyel takım arkadaşlarını inceler ve garip soğuk mesajlaşmayı atlarsınız. Fark ne mi? Birinin yanıt vermesini umarak boşluğa bağırmıyorsunuz. Yalnızca rütbenize uyan, dilinizi konuşan ve oyunlarınızı oynayan kişileri görüyorsunuz. Sohbette 'LFG' spam yapmak için daha az zaman, gerçekten tekrar takım kurmak isteyeceğiniz insanlarla oyun içinde daha fazla zaman. Ve ikiniz de sağa kaydırdığınızda sesli oda bir dokunuş uzağınızda — uygulamanın içinde.
 
 ### Çevrimiçi oyuncularla nasıl tanışılır ve oyun arkadaş grubu nasıl oluşturulur?
 
@@ -126,11 +129,11 @@ Oyuncu bulmak kolay. DOĞRU oyuncuları bulmak herkesin başarısız olduğu nok
 
 ### League of Legends ve Valorant'ta sıralı oyunlar için takım arkadaşları nasıl bulunur?
 
-İyi sıralı takım arkadaşları bulmak miktar değil, uyumlulukla ilgilidir. İletişim kurmayan, ilk kanından sonra öfkelenerek çıkan veya rahat olmadıkları rolleri oynayan rastgele oyuncularla oynamak LP'nize ve akıl sağlığınıza mal olur. Sıralı takım arkadaşlarında aranacaklar: **• Gerçek rütbe** — Gerçekten ELO'nuzda olduklarından emin olun (smurf veya boost değil) **• Rol uyumluluğu** — Kuyruğa girmeden önce şampiyon havuzlarını ve tercih ettikleri rolleri kontrol edin **• Tutarlı müsaitlik** — Sıralı tırmanma düzenli oyun gerektirir — benzer programlara sahip kişiler bulun **• İletişim tarzı** — Bazı oyuncular komuta vermeyi tercih eder, diğerleri minimum sohbet ister. Bunu önceden eşleştirin. En iyi yaklaşım? Gerçek rütbe, rol ve program filtreleri olan platformları kullanın — filtre, sohbetten önce gelir. Şampiyon seçiminde dodge yapmak için daha az, tırmanmak için daha fazla zaman harcarsınız. [League takım arkadaşı bulma rehberini biz yazdık](/blog/league-of-legends-teammate-guide.html) — ve işte [yapay zekâ eşleştirmenin perde arkasında nasıl çalıştığı](/tr/blog/yapay-zeka-oyun-eslestirme-rehberi.html).
+İyi sıralı takım arkadaşları bulmak miktar değil, uyumlulukla ilgilidir. İletişim kurmayan, ilk kanından sonra öfkelenerek çıkan veya rahat olmadıkları rolleri oynayan rastgele oyuncularla oynamak LP'nize ve akıl sağlığınıza mal olur. Sıralı takım arkadaşlarında aranacaklar: **• Gerçek rütbe** — Gerçekten ELO'nuzda olduklarından emin olun (smurf veya boost değil) **• Rol uyumluluğu** — Kuyruğa girmeden önce şampiyon havuzlarını ve tercih ettikleri rolleri kontrol edin **• Tutarlı müsaitlik** — Sıralı tırmanma düzenli oyun gerektirir — benzer programlara sahip kişiler bulun **• İletişim tarzı** — Bazı oyuncular komuta vermeyi tercih eder, diğerleri minimum sohbet ister. Bunu önceden eşleştirin. En iyi yaklaşım? Gerçek rütbe ve rol filtreleri olan platformları kullanın — filtre, sohbetten önce gelir. Şampiyon seçiminde dodge yapmak için daha az, tırmanmak için daha fazla zaman harcarsınız. [League takım arkadaşı bulma rehberini biz yazdık](/blog/league-of-legends-teammate-guide.html) — ve işte [yapay zekâ eşleştirmenin perde arkasında nasıl çalıştığı](/tr/blog/yapay-zeka-oyun-eslestirme-rehberi.html).
 
 ### Oyun takım arkadaşları bulmak için Discord'a en iyi alternatifler nelerdir?
 
-Discord ZATEN sahip olduğunuz takım arkadaşlarıyla sohbet etmek için harikadır. Yenilerini bulmak için mi? Yanlış araç. İşte gerçek: 10.000 üyeli bir sunucuda 'LFG' göndermek, mesajınızın dakikalar içinde gömülmesi anlamına gelir. Ulaşmadan önce yetenek seviyesine, müsaitliğe veya oyun tarzına göre filtreleme yapmanın hiçbir yolu yoktur. Ve en önemlisi — tüm işi siz yapıyorsunuz. Kanalları spam yapıyorsunuz, yabancılara DM atıyorsunuz, birinin yanıt vermesini umuyorsunuz. **Gerçekten ihtiyacınız olan keşif için tasarlanmış bir platformdur:** **• Oyuncu profilleri** — Mesajlaşmadan ÖNCE birinin sıralamasını, programını ve tercih ettiği rolleri görün **• Akıllı filtreleme** — Önemli kriterlere göre arama yapın (dil, saat dilimi, yetenek seviyesi) **• Aktif eşleştirme** — Boşluğa bağırmak yerine öneriler alın Jynx bu döngüyü tek uygulamada kapatır: eşleşin ve sesli bir odayı birlikte açın — grup, bire bir veya her zaman açık bir Chill Room — kaydırmayla başlayan sohbetten asla çıkmadan. [Oyun takımı nerede bulunur — rehberimize göz atın](/blog/where-to-find-gaming-teams.html). Tam karşılaştırma için kurucularımızın yazdığı [Jynx vs Discord LFG](/vs/jynx-vs-discord.html) analizini okuyun — Discord'un kazandığı yerler dâhil 16 özellik.
+Discord ZATEN sahip olduğunuz takım arkadaşlarıyla sohbet etmek için harikadır. Yenilerini bulmak için mi? Yanlış araç. İşte gerçek: 10.000 üyeli bir sunucuda 'LFG' göndermek, mesajınızın dakikalar içinde gömülmesi anlamına gelir. Ulaşmadan önce yetenek seviyesine, role veya oyun tarzına göre filtreleme yapmanın hiçbir yolu yoktur. Ve en önemlisi — tüm işi siz yapıyorsunuz. Kanalları spam yapıyorsunuz, yabancılara DM atıyorsunuz, birinin yanıt vermesini umuyorsunuz. **Gerçekten ihtiyacınız olan keşif için tasarlanmış bir platformdur:** **• Oyuncu profilleri** — Mesajlaşmadan ÖNCE birinin sıralamasını, programını ve tercih ettiği rolleri görün **• Akıllı filtreleme** — Önemli kriterlere göre arama yapın (dil, bölge, yetenek seviyesi) **• Aktif eşleştirme** — Boşluğa bağırmak yerine öneriler alın Jynx bu döngüyü tek uygulamada kapatır: eşleşin ve sesli bir odayı birlikte açın — grup, bire bir veya her zaman açık bir Chill Room — kaydırmayla başlayan sohbetten asla çıkmadan. [Oyun takımı nerede bulunur — rehberimize göz atın](/blog/where-to-find-gaming-teams.html). Tam karşılaştırma için kurucularımızın yazdığı [Jynx vs Discord LFG](/vs/jynx-vs-discord.html) analizini okuyun — Discord'un kazandığı yerler dâhil 16 özellik.
 
 ### Ücretsiz oyun eşleştirme uygulamaları ve platformları var mı?
 

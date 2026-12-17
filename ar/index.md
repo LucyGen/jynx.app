@@ -1,9 +1,9 @@
 ---
 title: "تطبيق مطابقة الألعاب | ابحث عن فريق LFG"
-description: "اعثر على زملاء الألعاب المثاليين مع المطابقة الذكية من Jynx. طابق حسب المهارة وأسلوب اللعب والجدول. توقف عن اللعب وحدك."
+description: "اعثر على زملاء الألعاب المثاليين مع المطابقة الذكية من Jynx. طابق حسب المهارة والدور وأسلوب اللعب. توقف عن اللعب وحدك."
 canonical: "https://jynx.app/ar/"
 locale: "ar"
-dateModified: "2026-12-12"
+dateModified: "2026-12-15"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -17,13 +17,13 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 ## العب بشكل أفضل، معًا
 
-توقف عن الصراخ في الفراغ. Jynx يحوّل الألعاب الفردية إلى تجربة اجتماعية من خلال ربط زملاء الفريق بذكاء بناءً على تفضيلات الألعاب وأساليب اللعب والتوافق في الجدول الزمني
+توقف عن الصراخ في الفراغ. Jynx يحوّل الألعاب الفردية إلى تجربة اجتماعية من خلال ربط زملاء الفريق بذكاء بناءً على تفضيلات الألعاب وأساليب اللعب ومستوى المهارة
 
 اعثر وطابق وتحدث في مكان واحد: يقرن Jynx المطابقة بغرف صوتية أصلية، فيتشكل فريقك ويلعب داخل التطبيق نفسه.
 
 ## مطابقة ذكية
 
-اعثر على زملاء الألعاب المثاليين في ثوانٍ. طابق حسب مستوى المهارة وأسلوب اللعب والتوافق في الجدول الزمني. لا مزيد من رسائل LFG المزعجة.
+اعثر على زملاء الألعاب المثاليين في ثوانٍ. طابق حسب مستوى المهارة وأسلوب اللعب والأدوار المفضلة. لا مزيد من رسائل LFG المزعجة.
 
 ## بناء المجتمع
 
@@ -89,11 +89,14 @@ Jynx موجود لأن LFG التقليدي معطّل — وقررنا إصلا
 
 باحثات الديو وأدلة LFG للألعاب التي تلعبها — اعثر على فريقك أسرع.
 
-- [GTA OnlineGTA heists run on leader-fronted setups, prep chains, and payout cuts. Jynx brings crews together by language, region, platform, voice intent, and a standing weekly session before anyone fronts a setup cost.](/games/gta-online/duo-finder.html)
+- [GTA OnlineGTA heists run on leader-fronted setups, prep chains, and payout cuts. Jynx brings crews together by language and region, and platform, voice, and a weekly session get agreed in chat before anyone fronts a setup cost.](/games/gta-online/duo-finder.html)
 - [Counter-Strike 2Match on the ladder the client queues: Valve competitive rank from Silver I to Global Elite, language, region, and playstyle — Wingman duos through gold-band five-stacks.](/games/cs2/duo-finder.html)
-- [Marvel RivalsSeason 10.5's marquee mode fields fixed two-person squads. Jynx filters stacks on the ranked ladder from Bronze to One Above All, Vanguard/Duelist/Strategist role, language, and playstyle.](/games/marvel-rivals/duo-finder.html)
+- [Marvel RivalsSeason 11.5 added Dracula to the roster on December 11, 2026. Jynx filters stacks on the ranked ladder from Bronze to One Above All, Vanguard/Duelist/Strategist role, language, and playstyle.](/games/marvel-rivals/duo-finder.html)
 - [FortniteStop filling squads with randoms who drop solo. Match Fortnite duos, trios, and squads on the ranked ladder from Bronze to Unreal, plus language and playstyle.](/games/fortnite/duo-finder.html)
-- [Rainbow Six SiegeSkip the Discord shuffle. Jynx builds Siege stacks the queue will launch: rank from Copper to Champion inside Ubisoft's squad windows, roles from Hard Breach to Roamer, language, and region.](/games/rainbow-six-siege/duo-finder.html)
+- [Rainbow Six SiegeSkip the Discord shuffle. Jynx filters Siege stacks on declared rank from Copper to Champion, roles from Hard Breach to Roamer, language, and region.](/games/rainbow-six-siege/duo-finder.html)
+- [ValorantSkip the rank-gap roulette. Jynx pairs Valorant duos on declared rank tier, Duelist/Initiator/Controller/Sentinel role, region, and language — Iron through Radiant.](/games/valorant/duo-finder.html)
+- [League of LegendsSolo/Duo ranked only lets two climb when ranks and roles line up. Jynx pairs LoL duos by ladder rank, role, server region, and language — the ADC to your Support, or the reverse.](/games/league-of-legends/duo-finder.html)
+- [Free FireBR squads and Clash Squad fours form fast when everyone's ladder number, language, and region line up. Jynx pairs Free Fire squads on the ranked ladder from Bronze to Grandmaster.](/games/free-fire/duo-finder.html)
 
 [جميع الألعاب](/games.html)
 
@@ -118,7 +121,7 @@ Jynx موجود لأن LFG التقليدي معطّل — وقررنا إصلا
 
 ### هل يوجد تطبيق مثل Tinder للاعبين للعثور على زملاء الفريق؟
 
-نعم، وقد حان الوقت. LFG التقليدي معطّل — أنت تُغرق قنوات Discord بالرسائل، وتنشر في منتديات عمرها 3 أيام، وتأمل أن يجد شخص يتحدث لغتك ويلعب في رتبتك ومتصل فعلاً وقت ما تلعب. هذا ليس نظامًا، هذا مقامرة بوقتك. Jynx يتيح لك التصفية حسب ما يهم فعلاً: جداول متوافقة، مستويات مهارة متشابهة، وتفضيلات ألعاب مشتركة. تتصفح زملاء فريق محتملين يستوفون معاييرك أنت، تتخطى الرسائل الباردة المحرجة، وتتصل فقط بلاعبين متاحين فعلاً عندما تريد اللعب. الفرق؟ أنت لا تصرخ في الفراغ آملاً أن يرد أحد. أنت ترى فقط أشخاصًا يتطابقون بالفعل مع توافرك، ويتحدثون لغتك، ويلعبون ألعابك. وقت أقل في إرسال 'LFG' في الدردشة، ووقت أكثر في اللعب مع أشخاص ستريد اللعب معهم مجددًا. وعندما يسحب كلاكما إلى اليمين، تكون غرفة الصوت على بُعد نقرة واحدة — داخل التطبيق.
+نعم، وقد حان الوقت. LFG التقليدي معطّل — أنت تُغرق قنوات Discord بالرسائل، وتنشر في منتديات عمرها 3 أيام، وتأمل أن يجد شخص يتحدث لغتك ويلعب في رتبتك ومتصل فعلاً وقت ما تلعب. هذا ليس نظامًا، هذا مقامرة بوقتك. Jynx يتيح لك التصفية حسب ما يهم فعلاً: مستويات مهارة متشابهة، والأدوار، واللغة، وتفضيلات ألعاب مشتركة. تتصفح زملاء فريق محتملين يستوفون معاييرك أنت، وتتخطى الرسائل الباردة المحرجة. الفرق؟ أنت لا تصرخ في الفراغ آملاً أن يرد أحد. أنت ترى فقط أشخاصًا يناسبون رتبتك بالفعل، ويتحدثون لغتك، ويلعبون ألعابك. وقت أقل في إرسال 'LFG' في الدردشة، ووقت أكثر في اللعب مع أشخاص ستريد اللعب معهم مجددًا. وعندما يسحب كلاكما إلى اليمين، تكون غرفة الصوت على بُعد نقرة واحدة — داخل التطبيق.
 
 ### كيف تلتقي باللاعبين عبر الإنترنت وتبني مجموعة أصدقاء للألعاب؟
 
@@ -126,11 +129,11 @@ Jynx موجود لأن LFG التقليدي معطّل — وقررنا إصلا
 
 ### كيف تجد زملاء فريق للمباريات التصنيفية في League of Legends و Valorant؟
 
-إيجاد زملاء فريق جيدين للمباريات التصنيفية ليس مسألة كمية — بل توافق. اللعب مع عشوائيين لا يتواصلون، يتركون اللعبة بعد أول قتلة، أو يلعبون أدوارًا لا يرتاحون لها يكلفك LP وراحة بالك. ما تبحث عنه في زملاء الفريق التصنيفيين: **• رتبة حقيقية** — تأكد أنهم فعلاً في ELO الخاص بك (ليسوا على حسابات ثانوية أو مرفوعين) **• توافق الأدوار** — تحقق من مجموعة الأبطال والأدوار المفضلة قبل الدخول في الطابور **• توافر مستمر** — طحن التصنيف يتطلب لعبًا منتظمًا — ابحث عن أشخاص بجداول مشابهة **• أسلوب التواصل** — بعض اللاعبين يفضلون القيادة، وآخرون يريدون دردشة بسيطة. اتفق على هذا مسبقًا. أفضل طريقة؟ استخدم منصات ذات فلاتر حقيقية للرتبة والدور والجدول — الفلتر يسبق الدردشة. ستقضي وقتًا أقل في التهرب من اختيار الأبطال ووقتًا أكثر في الصعود. [كتبنا الدليل الشامل لإيجاد زملاء League](/blog/league-of-legends-teammate-guide.html) — وإليك [كيف تعمل المطابقة بالذكاء الاصطناعي فعلاً من الداخل](/ar/blog/dalil-mujama-al-alab-ai.html).
+إيجاد زملاء فريق جيدين للمباريات التصنيفية ليس مسألة كمية — بل توافق. اللعب مع عشوائيين لا يتواصلون، يتركون اللعبة بعد أول قتلة، أو يلعبون أدوارًا لا يرتاحون لها يكلفك LP وراحة بالك. ما تبحث عنه في زملاء الفريق التصنيفيين: **• رتبة حقيقية** — تأكد أنهم فعلاً في ELO الخاص بك (ليسوا على حسابات ثانوية أو مرفوعين) **• توافق الأدوار** — تحقق من مجموعة الأبطال والأدوار المفضلة قبل الدخول في الطابور **• توافر مستمر** — طحن التصنيف يتطلب لعبًا منتظمًا — ابحث عن أشخاص بجداول مشابهة **• أسلوب التواصل** — بعض اللاعبين يفضلون القيادة، وآخرون يريدون دردشة بسيطة. اتفق على هذا مسبقًا. أفضل طريقة؟ استخدم منصات ذات فلاتر حقيقية للرتبة والدور — الفلتر يسبق الدردشة. ستقضي وقتًا أقل في التهرب من اختيار الأبطال ووقتًا أكثر في الصعود. [كتبنا الدليل الشامل لإيجاد زملاء League](/blog/league-of-legends-teammate-guide.html) — وإليك [كيف تعمل المطابقة بالذكاء الاصطناعي فعلاً من الداخل](/ar/blog/dalil-mujama-al-alab-ai.html).
 
 ### ما هي أفضل بدائل Discord للعثور على زملاء الألعاب؟
 
-Discord رائع للدردشة مع زملاء لديك بالفعل. لكن للعثور على جدد؟ إنه الأداة الخاطئة. إليك الواقع: نشر 'LFG' في خادم يضم 10,000 عضو يعني دفن رسالتك في دقائق. لا توجد طريقة للتصفية حسب مستوى المهارة أو التوافر أو أسلوب اللعب قبل التواصل. والأهم — أنت تقوم بكل العمل. إغراق القنوات بالرسائل، مراسلة الغرباء، وتأمل أن يرد أحد. **ما تحتاجه فعلاً هو منصة مصممة للاكتشاف:** **• ملفات تعريف اللاعبين** — شاهد رتبة شخص ما وجدوله وأدواره المفضلة قبل إرسال رسالة **• تصفية ذكية** — ابحث حسب المعايير المهمة (اللغة، المنطقة الزمنية، مستوى المهارة) **• مطابقة فعّالة** — احصل على توصيات بدلاً من الصراخ في الفراغ Jynx يكمل هذه الحلقة في تطبيق واحد: طابق، وافتح غرفة صوتية معًا — جماعية، ثنائية، أو غرفة استرخاء دائمة — دون مغادرة المحادثة التي بدأت بسحبة واحدة. [اطّلع على دليلنا لأماكن العثور على فرق الألعاب](/blog/where-to-find-gaming-teams.html). وللمقارنة الكاملة جنبًا إلى جنب، اقرأ [مقارنة Jynx مقابل Discord LFG](/vs/jynx-vs-discord.html) الموقعة من المؤسس — 16 ميزة، بما فيها المواضع التي يفوز فيها Discord.
+Discord رائع للدردشة مع زملاء لديك بالفعل. لكن للعثور على جدد؟ إنه الأداة الخاطئة. إليك الواقع: نشر 'LFG' في خادم يضم 10,000 عضو يعني دفن رسالتك في دقائق. لا توجد طريقة للتصفية حسب مستوى المهارة أو الدور أو أسلوب اللعب قبل التواصل. والأهم — أنت تقوم بكل العمل. إغراق القنوات بالرسائل، مراسلة الغرباء، وتأمل أن يرد أحد. **ما تحتاجه فعلاً هو منصة مصممة للاكتشاف:** **• ملفات تعريف اللاعبين** — شاهد رتبة شخص ما وجدوله وأدواره المفضلة قبل إرسال رسالة **• تصفية ذكية** — ابحث حسب المعايير المهمة (اللغة، المنطقة، مستوى المهارة) **• مطابقة فعّالة** — احصل على توصيات بدلاً من الصراخ في الفراغ Jynx يكمل هذه الحلقة في تطبيق واحد: طابق، وافتح غرفة صوتية معًا — جماعية، ثنائية، أو غرفة استرخاء دائمة — دون مغادرة المحادثة التي بدأت بسحبة واحدة. [اطّلع على دليلنا لأماكن العثور على فرق الألعاب](/blog/where-to-find-gaming-teams.html). وللمقارنة الكاملة جنبًا إلى جنب، اقرأ [مقارنة Jynx مقابل Discord LFG](/vs/jynx-vs-discord.html) الموقعة من المؤسس — 16 ميزة، بما فيها المواضع التي يفوز فيها Discord.
 
 ### هل يوجد تطبيقات ومنصات مجانية لمطابقة الألعاب؟
 
