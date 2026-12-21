@@ -9,9 +9,17 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 # Política de Privacidad
 
-Última actualización: 17 de noviembre de 2026
+Última actualización: 21 de diciembre de 2026
 
-Version: 1.13
+Version: 1.14
+
+### Cambios en la versión 1.14 (21 de diciembre de 2026)
+
+- Reescribe la entrada de la §9 sobre Google Cloud / Firebase: nombra a la entidad contratante y la base del art. 33 de la LGPD, y enumera las ubicaciones de los datos.
+- Añade la §4.12 (red de distribución de contenidos de Cloudflare).
+- Añade la §4.13 (proveedores de modelos de IA y alojamiento de desarrollo utilizados por nuestro equipo de ingeniería) y las entradas correspondientes de la §9.
+- Añade un párrafo a la §11 sobre cómo se anuncian los cambios de encargados.
+- Elimina una nota histórica de la §9 que ya no coincidía con la lista de encargados.
 
 ### Changes in Version 1.13 (November 17, 2026)
 
@@ -267,6 +275,21 @@ Los pagos se ejecutan a través de la institución de pago que opera la vía ele
 
 **Mensajes de compañía (Quimera).** Algunos mensajes de la app acompañante los compone o enriquece un sistema de IA generativa (Google Gemini, encargado). Cuando un mensaje está generado por IA, se etiqueta como tal; siempre se te informa cuando interactúas con un elemento generado por IA, conforme al art. 50(1) del Reglamento de IA de la UE.
 
+### 4.12. Red de distribución de contenidos y almacenamiento de medios (Cloudflare)
+
+Las fotos de perfil, las imágenes de la galería y otros medios mostrados en la aplicación se entregan a través de **cdn.jynx.app**, un servicio que se ejecuta sobre la red de Cloudflare (Cloudflare, Inc., Estados Unidos), que actúa como nuestro encargado (art. 28 RGPD; art. 39 LGPD — operador) en virtud de la Adenda de Tratamiento de Datos de Cloudflare. Cloudflare recibe cada solicitud de medios desde tu dispositivo, la reenvía a nuestro almacenamiento y conserva una copia temporal del archivo en sus ubicaciones periféricas durante un máximo de 30 días, para que la misma imagen pueda servirse más rápido a muchos usuarios. Por lo tanto, Cloudflare trata los propios archivos multimedia y los datos técnicos de la solicitud (como tu dirección IP y la dirección del archivo solicitado). Las imágenes compartidas en chats privados no se sirven a través de esta red.
+
+Cloudflare también proporciona la red de distribución de contenidos de nuestro sitio web (§1) y ejecuta el servicio de generación de avatares descrito en la §4.11.
+
+### 4.13. Herramientas de ingeniería y operaciones (proveedores de modelos de IA y alojamiento de desarrollo)
+
+Nuestros ingenieros y asistentes de ingeniería automatizados utilizan proveedores de modelos de IA y un servidor de desarrollo para construir, operar, depurar y proteger Jynx. En el curso de este trabajo, los datos personales alojados en nuestros sistemas de producción — registros de cuenta y de perfil, mensajes, registros de moderación y registros técnicos — pueden ser consultados o tratados a través de los siguientes proveedores de servicios, que utilizamos para operar, depurar, proteger y mejorar el Servicio:
+
+- **Anthropic** (modelos de IA Claude): Anthropic Ireland, Limited, Irlanda.
+- **Hetzner Online GmbH** (Alemania): aloja nuestro servidor de desarrollo, ubicado en Finlandia, desde el cual se ejecutan estas herramientas.
+
+Las garantías aplicables a las transferencias se describen en la §9.
+
 ## 5. Uso de Datos
 
 Usamos tus datos para:
@@ -462,12 +485,14 @@ Ningún sistema es 100% seguro. En caso de una violación de datos personales, n
 
 Tus datos pueden ser transferidos y almacenados en servidores ubicados fuera de tu jurisdicción, incluyendo:
 
-- **Google Cloud / Firebase:** Infraestructura global (incluyendo Google Analytics en el sitio web, ver §10), bajo cláusulas contractuales tipo del RGPD y salvaguardas equivalentes
+- **Google Cloud / Firebase:** Nuestros servicios de Google Cloud son prestados por Google Cloud France SARL en virtud de la Adenda de Tratamiento de Datos de Google Cloud (para Cloud Firestore, Cloud Storage for Firebase, Cloud Functions for Firebase y Firebase App Check), que incluye las cláusulas contractuales tipo aprobadas por la autoridad brasileña de protección de datos (ANPD) para las transferencias ulteriores de Google a sus propios subencargados. Actualmente nuestros datos se almacenan en centros de datos de Google en Estados Unidos (Cloud Firestore en us-central1, Cloud Storage en US-EAST1; Firebase Authentication funciona únicamente desde centros de datos de EE. UU.), y algunos servicios de Firebase (como la mensajería push, App Check, Remote Config y Hosting) se ejecutan en la infraestructura global de Google. Google también es destinatario de los datos de analítica del sitio web descritos en la §10. Las transferencias desde la UE/EEE se apoyan en las garantías generales siguientes.
 - **Amazon Web Services (moderación de imágenes):** El tratamiento de moderación de imágenes descrito en la §4.8 se ejecuta en la región de São Paulo de AWS (Brasil); las transferencias desde la UE/EEE se apoyan en el acuerdo de tratamiento de datos de AWS que incorpora las cláusulas contractuales tipo de la Comisión Europea, junto con las garantías generales siguientes. La imagen se retransmite a AWS a través de la infraestructura de Google Cloud de Jynx (el tramo de Google Cloud / Firebase anterior)
 - **Sentry:** Servidores ubicados en EE. UU.; las transferencias desde la UE/EEE se apoyan en el EU-US Data Privacy Framework (en vigor desde julio de 2023, en sustitución del Privacy Shield invalidado) para las entidades de Sentry auto certificadas bajo el DPF, o en cláusulas contractuales tipo cuando el DPF no aplica
 - **Proveedor de servicios de email (ESP):** Se usa para entregar las comunicaciones de marketing, reactivación y encuestas descritas en la §5.6. El ESP se identifica en la §4.4 y actúa como encargado bajo un Acuerdo de Tratamiento de Datos firmado
 - **LiveKit (voz en tiempo real, y compartir pantalla cuando esté disponible):** LiveKit Cloud es nuestro encargado para los medios de voz en tiempo real (y, cuando la función esté disponible, de compartir pantalla) bajo un Acuerdo de Tratamiento de Datos firmado (§4.5). LiveKit Cloud enruta los medios globalmente: las sesiones se sirven mediante la infraestructura global de LiveKit sin fijación a una región específica. El audio de las salas de voz (y el vídeo de pantalla compartida cuando esté disponible) se enruta en tiempo real y no es grabado, almacenado ni persistido por Jynx ni por LiveKit; LiveKit solo conserva los metadatos operativos de la sesión descritos en la §4.5. Las transferencias de datos personales a LiveKit se apoyan en la Adenda de Tratamiento de Datos de LiveKit, que incorpora términos del RGPD y las cláusulas contractuales tipo de la Comisión Europea para transferencias transfronterizas, junto con las garantías generales siguientes, que se aplican a LiveKit igual que a nuestros demás encargados.
 - **Meta (atribución publicitaria y medición de anuncios):** La compartición descrita en la §4.9 y §5.9 llega a Meta Platforms Ireland Ltd. o Meta Platforms, Inc., que la trata en Estados Unidos y otros países. Las transferencias internacionales de datos personales realizadas en relación con las herramientas de Meta están sujetas a las salvaguardas contractuales y mecanismos de transferencia internacional aplicables. Jynx está verificando su cumplimiento de los requisitos del art. 33 de la LGPD y de la normativa de la ANPD.
+- **Hetzner Online GmbH (alojamiento de desarrollo):** Alemania; nuestro servidor de desarrollo está ubicado en Finlandia (Unión Europea).
+- **Anthropic (proveedor de modelos de IA):** Anthropic Ireland, Limited está establecida en Irlanda (Unión Europea).
 
 **Garantías (RGPD, UE/EEE).** Todas las transferencias desde la UE/EEE están cubiertas por una decisión de adecuación, el EU-US Data Privacy Framework o cláusulas contractuales tipo, junto con medidas complementarias cuando se requieran.
 
@@ -476,11 +501,14 @@ Tus datos pueden ser transferidos y almacenados en servidores ubicados fuera de 
 - **A Jynx Group en Francia (responsable):** Lícita bajo el art. 33(I) de la LGPD en virtud de la Resolución CD/ANPD nº 32/2026 de la ANPD (en vigor desde el 26 de enero de 2026), que reconoce que la Unión Europea — incluida Francia — ofrece un nivel de protección adecuado. No se requiere ningún mecanismo de transferencia adicional para este tramo. (Esta decisión de adecuación está sujeta a reevaluación por la ANPD dentro de cuatro años; si se suspende, Jynx implementará un mecanismo alternativo del art. 33 como las cláusulas contractuales tipo de la ANPD.)
 - **A Brevo en Francia (ESP de email, encargado):** Lícita bajo el art. 33(I) de la LGPD en virtud de la misma Resolución CD/ANPD nº 32/2026 de la ANPD (en vigor desde el 26 de enero de 2026), que reconoce que la Unión Europea — incluida Francia — ofrece un nivel de protección adecuado. No se requiere ningún mecanismo de transferencia adicional para este tramo. (Sujeta a la misma reevaluación de la ANPD descrita arriba; si la decisión de adecuación se suspende, Jynx implementará un mecanismo alternativo del art. 33 como las cláusulas contractuales tipo de la ANPD con Brevo.)
 - **A proveedores de tecnología de protección infantil en la UE (comparación de hashes, encargados):** Cubierta por la misma decisión de adecuación UE de la Resolución CD/ANPD nº 32/2026 de la ANPD que los tramos anteriores — los proveedores solo reciben hashes irreversibles y realizan la comparación en la región de la UE (§4.7)
+- **A Google Cloud (infraestructura en la nube, encargado):** Nuestro contrato es con Google Cloud France SARL, establecida en la Unión Europea. Para este tramo nos apoyamos en el art. 33(I) de la LGPD en virtud de la Resolución CD/ANPD nº 32/2026 (publicada el 27 de enero de 2026), que reconoce que la Unión Europea — incluida Francia — ofrece un nivel de protección adecuado. Las transferencias ulteriores de Google a sus subencargados se rigen por las cláusulas contractuales tipo aprobadas por la ANPD, tal como se incorporan en la Adenda de Tratamiento de Datos de Google Cloud. (Sujeta a la misma reevaluación de la ANPD descrita arriba; si la decisión de adecuación se suspende, Jynx implementará un mecanismo alternativo del art. 33.)
 - **A AWS en Brasil (moderación de imágenes, encargado):** El salto de AWS Rekognition se queda en el país — se ejecuta en la región de São Paulo de AWS (§4.8). La imagen se retransmite primero a través de la infraestructura de Google Cloud de Jynx, que está cubierta por los términos generales de transferencia de Google Cloud / Firebase anteriores
+- **A Hetzner en Alemania (alojamiento de desarrollo):** Nos apoyamos en el art. 33(I) de la LGPD en virtud de la Resolución CD/ANPD nº 32/2026, que reconoce que la Unión Europea ofrece un nivel de protección adecuado (misma nota de reevaluación que arriba).
+- **A Anthropic (proveedor de modelos de IA):** Nos apoyamos en el art. 33(I) de la LGPD en virtud de la Resolución CD/ANPD nº 32/2026, en la medida en que el tratamiento lo realice la entidad irlandesa establecida en la Unión Europea (misma nota de reevaluación que arriba).
 
 **Transparencia (Resolución CD/ANPD nº 19/2024).** La información exigida por el artículo 17, §2 de la Resolución CD/ANPD nº 19/2024 de la ANPD está consolidada en esta Política: la forma, la duración y la finalidad específica de cada transferencia internacional y los países de destino (esta sección y las secciones que cita); la identificación y los datos de contacto del responsable (§1); el uso compartido de los datos y su finalidad (§4); las responsabilidades de los agentes de tratamiento y las medidas de seguridad adoptadas (§4 y §8); y tus derechos y los medios de ejercerlos, incluido un canal de fácil acceso y el derecho de petición ante la ANPD (§7 y §12). El texto completo de las cláusulas contractuales utilizadas para realizar estas transferencias internacionales está a tu disposición, previa solicitud, a través de nuestro delegado de protección de datos (dpo@jynx.app), dentro de 15 días.
 
-Nota histórica: el periodo de gracia de un año para adaptar los contratos existentes a las SCC de la ANPD terminó el 23 de agosto de 2025; las nuevas relaciones con encargados, como el ESP, firman las SCC al incorporarse.
+Nota histórica: el periodo de gracia de un año para adaptar los contratos existentes a las SCC de la ANPD terminó el 23 de agosto de 2025.
 
 ## 10. Cookies y Tecnologías Similares
 
@@ -503,6 +531,8 @@ Podemos actualizar esta política de privacidad. En caso de cambios importantes,
 
 - Vía una notificación en la aplicación
 - Por email a la dirección asociada con tu cuenta
+
+Los cambios en nuestra lista de encargados (§4), en las ubicaciones donde se tratan los datos o en las garantías de transferencia descritas en la §9 se publican en esta página, con la fecha de «Última actualización» y el número de versión indicados arriba y, a partir de la versión 1.14, un resumen en el cuadro de cambios en la parte superior de esta página. No consideramos estos cambios como cambios importantes que requieran una notificación individual.
 
 ## 12. Contáctanos
 

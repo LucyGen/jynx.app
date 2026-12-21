@@ -149,7 +149,15 @@
       "twitter_image_alt": "Chính Sách Bảo Mật"
     },
     "title": "Chính Sách Bảo Mật",
-    "last_updated": "Cập nhật lần cuối: 17 tháng 11 năm 2026",
+    "last_updated": "Cập nhật lần cuối: 21 tháng 12 năm 2026",
+    "changelog_v114": {
+      "title": "Thay đổi trong Phiên bản 1.14 (21 tháng 12 năm 2026)",
+      "i1": "Viết lại mục §9 về Google Cloud / Firebase: nêu tên pháp nhân ký hợp đồng và cơ sở theo Điều 33 LGPD, đồng thời liệt kê các địa điểm lưu trữ dữ liệu.",
+      "i2": "Bổ sung §4.12 (mạng phân phối nội dung Cloudflare).",
+      "i3": "Bổ sung §4.13 (các nhà cung cấp mô hình AI và dịch vụ lưu trữ phát triển do đội ngũ kỹ thuật của chúng tôi sử dụng) cùng các mục tương ứng tại §9.",
+      "i4": "Bổ sung một đoạn vào §11 về cách thông báo các thay đổi liên quan đến bên xử lý dữ liệu.",
+      "i5": "Xóa một ghi chú lịch sử tại §9 không còn phù hợp với danh sách các bên xử lý dữ liệu."
+    },
     "version": "Phiên bản: 1.1",
     "intro": {
       "title": "1. Giới Thiệu",
@@ -355,6 +363,18 @@
         "title": "4.11. Tính năng AI",
         "p1": "<strong>Tạo avatar.</strong> Bài trắc nghiệm avatar có thể tạo các phương án avatar cách điệu cho hồ sơ của bạn. Việc tạo hiện chạy trên Cloudflare Workers AI (Cloudflare, Inc., bên xử lý dữ liệu) theo đúng chỉ dẫn văn bản của Jynx; nếu công cụ nền thay đổi, mục này sẽ được cập nhật trước hoặc cùng lúc với thay đổi. Đầu vào là các câu trả lời trắc nghiệm và sở thích phong cách chơi của bạn — không bao giờ là ảnh của bạn — cùng định danh người dùng của bạn; các phương án được trả về ứng dụng dưới dạng ảnh PNG hoặc WebP và được giữ tối đa 30 ngày để bạn có thể tải lại, sau đó bị xóa. Ảnh được tạo là ảnh tổng hợp — không phải ảnh chụp của bạn — và chịu cùng quy trình kiểm duyệt như các ảnh khác (§4.8).",
         "p2": "<strong>Tin nhắn đồng hành (Quimera).</strong> Một số tin nhắn của ứng dụng đồng hành được soạn hoặc làm giàu bởi một hệ thống AI tạo sinh (Google Gemini, bên xử lý dữ liệu). Khi một tin nhắn do AI tạo, nó được gắn nhãn như vậy; bạn luôn được thông báo khi đang tương tác với một phần tử do AI tạo, theo Điều 50(1) của Đạo luật AI EU."
+      },
+      "cdn": {
+        "title": "4.12. Mạng Phân Phối Nội Dung và Lưu Trữ Phương Tiện (Cloudflare)",
+        "p1": "Ảnh hồ sơ, ảnh thư viện và các phương tiện khác hiển thị trong ứng dụng được phân phối qua <strong>cdn.jynx.app</strong>, một dịch vụ chạy trên mạng của Cloudflare (Cloudflare, Inc., Hoa Kỳ), đóng vai trò bên xử lý dữ liệu của chúng tôi (GDPR Art. 28; LGPD Art. 39 — operador) theo Thỏa thuận Xử lý Dữ liệu của Cloudflare. Cloudflare nhận từng yêu cầu phương tiện từ thiết bị của bạn, chuyển tiếp đến kho lưu trữ của chúng tôi và giữ một bản sao tạm thời của tệp tại các điểm biên của mình trong tối đa 30 ngày, để cùng một hình ảnh có thể được phân phối nhanh hơn cho nhiều người dùng. Do đó, Cloudflare xử lý chính các tệp phương tiện và dữ liệu kỹ thuật của yêu cầu (chẳng hạn địa chỉ IP của bạn và địa chỉ của tệp được yêu cầu). Hình ảnh được chia sẻ trong các cuộc trò chuyện riêng tư không được phân phối qua mạng này.",
+        "p2": "Cloudflare cũng cung cấp mạng phân phối nội dung cho trang web của chúng tôi (§1) và vận hành dịch vụ tạo avatar mô tả tại §4.11."
+      },
+      "engineering": {
+        "title": "4.13. Công Cụ Kỹ Thuật và Vận Hành (Nhà Cung Cấp Mô Hình AI và Dịch Vụ Lưu Trữ Phát Triển)",
+        "intro": "Các kỹ sư của chúng tôi và các trợ lý kỹ thuật tự động sử dụng các nhà cung cấp mô hình AI và một máy chủ phát triển để xây dựng, vận hành, gỡ lỗi và bảo mật Jynx. Trong quá trình này, dữ liệu cá nhân được lưu giữ trong các hệ thống sản xuất của chúng tôi — hồ sơ tài khoản và hồ sơ cá nhân, tin nhắn, hồ sơ kiểm duyệt và nhật ký kỹ thuật — có thể được truy cập hoặc xử lý thông qua các nhà cung cấp dịch vụ sau, mà chúng tôi sử dụng để vận hành, gỡ lỗi, bảo mật và cải thiện Dịch Vụ:",
+        "anthropic": "<strong>Anthropic</strong> (các mô hình AI Claude): Anthropic Ireland, Limited, Ireland.",
+        "hetzner": "<strong>Hetzner Online GmbH</strong> (Đức): lưu trữ máy chủ phát triển của chúng tôi, đặt tại Phần Lan, nơi các công cụ này chạy.",
+        "outro": "Các biện pháp bảo đảm chuyển dữ liệu được mô tả tại §9."
       }
     },
     "data_usage": {
@@ -555,7 +575,7 @@
       "title": "9. Chuyển Giao Dữ Liệu Quốc Tế",
       "p1": "Dữ liệu của bạn có thể được chuyển và lưu trữ trên máy chủ nằm ngoài khu vực tài phán của bạn, bao gồm:",
       "google_label": "Google Cloud / Firebase:",
-      "google": "Hạ tầng toàn cầu (bao gồm Google Analytics trên trang web, xem §10), theo các điều khoản hợp đồng chuẩn GDPR và các biện pháp bảo đảm tương đương",
+      "google": "Các dịch vụ Google Cloud của chúng tôi được cung cấp bởi Google Cloud France SARL theo Thỏa thuận Xử lý Dữ liệu của Google Cloud (đối với Cloud Firestore, Cloud Storage for Firebase, Cloud Functions for Firebase và Firebase App Check), bao gồm các điều khoản hợp đồng chuẩn do cơ quan bảo vệ dữ liệu Brazil (ANPD) phê duyệt cho các lần chuyển tiếp của Google đến các bên xử lý phụ của chính Google. Dữ liệu của chúng tôi hiện được lưu trữ tại các trung tâm dữ liệu của Google ở Hoa Kỳ (Cloud Firestore tại us-central1, Cloud Storage tại US-EAST1; Firebase Authentication chỉ chạy từ các trung tâm dữ liệu tại Hoa Kỳ), và một số dịch vụ Firebase (như nhắn tin đẩy, App Check, Remote Config và Hosting) chạy trên hạ tầng toàn cầu của Google. Google cũng là bên nhận dữ liệu phân tích trang web mô tả tại §10. Các lần chuyển từ EU/EEA dựa trên các bảo đảm chung bên dưới.",
       "sentry_label": "Sentry:",
       "sentry": "Máy chủ đặt tại Hoa Kỳ; các lần chuyển từ EU/EEA dựa trên EU-US Data Privacy Framework (có hiệu lực từ tháng 7/2023, thay thế Privacy Shield đã bị vô hiệu hóa) cho các thực thể Sentry tự chứng nhận theo DPF, hoặc các điều khoản hợp đồng chuẩn nơi DPF không áp dụng",
       "esp_label": "Nhà cung cấp Dịch vụ Email (ESP):",
@@ -568,17 +588,27 @@
       "br_france": "Hợp pháp theo Điều 33(I) LGPD nhờ Nghị quyết CD/ANPD nº 32/2026 của ANPD (có hiệu lực từ 26/01/2026), nghị quyết công nhận Liên minh châu Âu — bao gồm Pháp — cung cấp mức độ bảo vệ phù hợp. Không cần cơ chế chuyển dữ liệu bổ sung cho chặng này. (Quyết định adequacy này chịu đánh giá lại của ANPD trong vòng bốn năm; nếu bị đình chỉ, Jynx sẽ triển khai một cơ chế Điều 33 thay thế như các điều khoản hợp đồng chuẩn của ANPD.)",
       "br_esp_label": "Đến Brevo tại Pháp (email ESP, bên xử lý dữ liệu):",
       "br_esp": "Hợp pháp theo Điều 33(I) LGPD nhờ cùng Nghị quyết CD/ANPD nº 32/2026 của ANPD (có hiệu lực từ 26/01/2026), nghị quyết công nhận Liên minh châu Âu — bao gồm Pháp — cung cấp mức độ bảo vệ phù hợp. Không cần cơ chế chuyển dữ liệu bổ sung cho chặng này. (Chịu đánh giá lại của ANPD như mô tả trên; nếu quyết định adequacy bị đình chỉ, Jynx sẽ triển khai một cơ chế Điều 33 thay thế như các điều khoản hợp đồng chuẩn của ANPD với Brevo.)",
-      "historical": "Ghi chú lịch sử: thời hạn ân hạn một năm để điều chỉnh các hợp đồng hiện có theo các SCC của ANPD kết thúc ngày 23/08/2025; các mối quan hệ bên xử lý mới như ESP ký SCC khi onboarding.",
+      "historical": "Ghi chú lịch sử: thời hạn ân hạn một năm để điều chỉnh các hợp đồng hiện có theo các SCC của ANPD kết thúc ngày 23/08/2025.",
       "aws_label": "Amazon Web Services (kiểm duyệt hình ảnh):",
       "aws": "Việc xử lý kiểm duyệt hình ảnh mô tả tại §4.8 chạy tại vùng São Paulo của AWS (Brazil); các lần chuyển từ EU/EEA dựa trên thỏa thuận xử lý dữ liệu của AWS vốn kết hợp các điều khoản hợp đồng chuẩn của Ủy ban châu Âu, cùng các bảo đảm chung bên dưới. Hình ảnh được chuyển tiếp đến AWS qua hạ tầng Google Cloud của Jynx (chặng Google Cloud / Firebase bên trên)",
       "br_csam_label": "Đến các nhà cung cấp công nghệ bảo vệ trẻ em tại EU (so khớp mã băm, bên xử lý dữ liệu):",
       "br_csam": "Được bảo đảm bởi cùng quyết định adequacy EU của Nghị quyết CD/ANPD nº 32/2026 của ANPD như các chặng trên — các nhà cung cấp chỉ nhận mã băm không thể đảo ngược và thực hiện so khớp tại khu vực EU (§4.7)",
       "br_aws_label": "Đến AWS tại Brazil (kiểm duyệt hình ảnh, bên xử lý dữ liệu):",
       "br_aws": "Chặng AWS Rekognition ở lại trong nước — nó chạy tại vùng São Paulo của AWS (§4.8). Hình ảnh trước tiên được chuyển tiếp qua hạ tầng Google Cloud của Jynx, vốn được bảo đảm bởi các điều khoản chuyển dữ liệu Google Cloud / Firebase chung bên trên",
+      "br_google_label": "Đến Google Cloud (hạ tầng đám mây, bên xử lý dữ liệu):",
+      "br_google": "Hợp đồng của chúng tôi được ký với Google Cloud France SARL, thành lập tại Liên minh châu Âu. Đối với chặng này, chúng tôi dựa vào Điều 33(I) LGPD nhờ Nghị quyết CD/ANPD nº 32/2026 của ANPD (công bố ngày 27/01/2026), nghị quyết công nhận Liên minh châu Âu — bao gồm Pháp — cung cấp mức độ bảo vệ phù hợp. Các lần chuyển tiếp của Google đến các bên xử lý phụ của mình chịu sự điều chỉnh của các điều khoản hợp đồng chuẩn do ANPD phê duyệt, được kết hợp trong Thỏa thuận Xử lý Dữ liệu của Google Cloud. (Chịu cùng sự đánh giá lại của ANPD như mô tả trên; nếu quyết định adequacy bị đình chỉ, Jynx sẽ triển khai một cơ chế Điều 33 thay thế.)",
+      "br_hetzner_label": "Đến Hetzner tại Đức (dịch vụ lưu trữ phát triển):",
+      "br_hetzner": "Chúng tôi dựa vào Điều 33(I) LGPD nhờ Nghị quyết CD/ANPD nº 32/2026 của ANPD, nghị quyết công nhận Liên minh châu Âu cung cấp mức độ bảo vệ phù hợp (cùng ghi chú đánh giá lại như trên).",
+      "br_anthropic_label": "Đến Anthropic (nhà cung cấp mô hình AI):",
+      "br_anthropic": "Chúng tôi dựa vào Điều 33(I) LGPD nhờ Nghị quyết CD/ANPD nº 32/2026 của ANPD, trong phạm vi việc xử lý do pháp nhân Ireland tại Liên minh châu Âu thực hiện (cùng ghi chú đánh giá lại như trên).",
       "livekit_label": "LiveKit (thoại thời gian thực, và chia sẻ màn hình khi có sẵn):",
       "livekit": "LiveKit Cloud là bên xử lý dữ liệu của chúng tôi cho dữ liệu truyền tải thoại thời gian thực (và, khi tính năng có sẵn, chia sẻ màn hình) theo một Thỏa thuận Xử lý Dữ liệu đã ký (§4.5). LiveKit Cloud định tuyến dữ liệu truyền tải toàn cầu: các phiên được phục vụ bởi hạ tầng toàn cầu của LiveKit không cố định vào một vùng cụ thể. Âm thanh phòng thoại (và video chia sẻ màn hình khi có sẵn) được định tuyến thời gian thực và không được Jynx hay LiveKit ghi lại, lưu trữ hay duy trì; LiveKit chỉ giữ siêu dữ liệu phiên vận hành mô tả tại §4.5. Các lần chuyển dữ liệu cá nhân đến LiveKit dựa trên Phụ lục Xử lý Dữ liệu của LiveKit, vốn kết hợp các điều khoản GDPR và các điều khoản hợp đồng chuẩn của Ủy ban châu Âu cho chuyển dữ liệu xuyên biên giới, cùng các bảo đảm chung bên dưới, áp dụng cho LiveKit như cho các bên xử lý khác của chúng tôi.",
       "meta_label": "Meta (phân bổ quảng cáo và đo lường quảng cáo):",
       "meta": "Việc chia sẻ mô tả tại §4.9 và §5.9 đến Meta Platforms Ireland Ltd. hoặc Meta Platforms, Inc., vốn xử lý nó tại Hoa Kỳ và các quốc gia khác. Các lần chuyển dữ liệu cá nhân quốc tế thực hiện liên quan đến công cụ của Meta chịu các bảo đảm hợp đồng và cơ chế chuyển dữ liệu quốc tế áp dụng. Jynx đang xác minh sự tuân thủ của họ với yêu cầu của Điều 33 LGPD và các quy định của ANPD.",
+      "hetzner_label": "Hetzner Online GmbH (dịch vụ lưu trữ phát triển):",
+      "hetzner": "Đức; máy chủ phát triển của chúng tôi đặt tại Phần Lan (Liên minh châu Âu).",
+      "anthropic_label": "Anthropic (nhà cung cấp mô hình AI):",
+      "anthropic": "Anthropic Ireland, Limited được thành lập tại Ireland (Liên minh châu Âu).",
       "anpd_transparency_label": "Minh bạch (Nghị quyết CD/ANPD nº 19/2024 của ANPD).",
       "anpd_transparency": "Thông tin yêu cầu bởi Điều 17, §2 của Nghị quyết CD/ANPD nº 19/2024 của ANPD được hợp nhất trong Chính sách này: hình thức, thời hạn và mục đích cụ thể của từng lần chuyển dữ liệu quốc tế và các quốc gia đích (mục này và các mục nó trích dẫn); thông tin nhận diện và liên hệ của bên kiểm soát (§1); việc sử dụng chung dữ liệu và mục đích của nó (§4); trách nhiệm của các chủ thể xử lý và các biện pháp an ninh áp dụng (§4 và §8); và các quyền của bạn cùng cách thực hiện, bao gồm một kênh dễ tiếp cận và quyền kiến nghị ANPD (§7 và §12). Toàn văn các điều khoản hợp đồng dùng để thực hiện các lần chuyển dữ liệu quốc tế này được cung cấp cho bạn, theo yêu cầu, bởi cán bộ bảo vệ dữ liệu của chúng tôi (dpo@jynx.app), trong vòng 15 ngày."
     },
@@ -598,7 +628,8 @@
       "title": "11. Thay Đổi Chính Sách Này",
       "p1": "Chúng tôi có thể cập nhật chính sách bảo mật này. Trong trường hợp thay đổi lớn, chúng tôi sẽ thông báo cho bạn:",
       "notification": "Qua thông báo trong ứng dụng",
-      "email": "Qua email đến địa chỉ liên kết với tài khoản của bạn"
+      "email": "Qua email đến địa chỉ liên kết với tài khoản của bạn",
+      "processors": "Các thay đổi đối với danh sách các bên xử lý dữ liệu của chúng tôi (§4), các địa điểm xử lý dữ liệu, hoặc các biện pháp bảo đảm chuyển dữ liệu mô tả tại §9 được công bố trên trang này, kèm ngày \"Cập nhật lần cuối\" và số phiên bản nêu trên, và từ phiên bản 1.14, kèm bản tóm tắt trong hộp thay đổi ở đầu trang này. Chúng tôi không coi các thay đổi này là thay đổi lớn cần thông báo riêng cho từng cá nhân."
     },
     "contact": {
       "title": "12. Liên Hệ Với Chúng Tôi",

@@ -13,7 +13,7 @@ EMPAREJA. HABLA. JUEGA. — salas de voz nativas donde se forma el escuadrón.
 
 [![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/es/app/id6755744762?ct=hero&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero) [![](/assets/images/mac-app-store-badge-en-us-BXhUo-w5.svg)](https://apps.apple.com/es/app/id6755744762?ct=hero-mac&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero-mac&platform=mac) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dhero) [![Insignia de descarga de la Microsoft Store](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=hero)
 
-Valorada 4,4 en Google Play en Brasil (120 valoraciones, 10K+ instalaciones) · Nueva en el App Store · a fecha de diciembre de 2026.
+Valorada 4,4 en Google Play en Brasil (123 valoraciones, 10K+ instalaciones) · Nueva en el App Store · a fecha de diciembre de 2026.
 
 ## Juega Mejor, Juntos
 
@@ -56,7 +56,7 @@ LOS TIPOS DE JUGADOR LOS PERFILES QUE EMPAREJAMOS
 
 4,4 sobre 5 estrellas
 
-4,4 120 valoraciones en Google Play en Brasil a fecha de diciembre de 2026
+4,4 123 valoraciones en Google Play en Brasil a fecha de diciembre de 2026
 
 [Leer todas las reseñas en Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 

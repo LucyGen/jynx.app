@@ -13,7 +13,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 [![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/in/app/id6755744762?ct=hero&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero) [![](/assets/images/mac-app-store-badge-en-us-BXhUo-w5.svg)](https://apps.apple.com/in/app/id6755744762?ct=hero-mac&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero-mac&platform=mac) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dhero) [![Microsoft Store डाउनलोड बैज](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=hero)
 
-ब्राज़ील में Google Play पर 4.4 रेटिंग (120 रेटिंग्स, 10K+ इंस्टॉल) · App Store पर नया · दिसंबर 2026 तक।
+ब्राज़ील में Google Play पर 4.4 रेटिंग (123 रेटिंग्स, 10K+ इंस्टॉल) · App Store पर नया · दिसंबर 2026 तक।
 
 ## बेहतर खेलें, साथ में
 
@@ -56,7 +56,7 @@ Jynx इसलिए है क्योंकि पारंपरिक LFG �
 
 5 में से 4.4 स्टार
 
-4.4 ब्राज़ील में Google Play पर 120 रेटिंग्स दिसंबर 2026 तक
+4.4 ब्राज़ील में Google Play पर 123 रेटिंग्स दिसंबर 2026 तक
 
 [Google Play पर सभी रिव्यूज़ पढ़ें](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 

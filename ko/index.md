@@ -13,7 +13,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 [![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/kr/app/id6755744762?ct=hero&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero) [![](/assets/images/mac-app-store-badge-en-us-BXhUo-w5.svg)](https://apps.apple.com/kr/app/id6755744762?ct=hero-mac&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero-mac&platform=mac) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dhero) [![Microsoft Store 다운로드 배지](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=hero)
 
-브라질의 Google Play 평점 4.4 (120개 평가, 10K+회 설치) · App Store 신규 등록 · 2026년 12월 기준.
+브라질의 Google Play 평점 4.4 (123개 평가, 10K+회 설치) · App Store 신규 등록 · 2026년 12월 기준.
 
 ## 함께, 더 나은 게임
 
@@ -56,7 +56,7 @@ Jynx는 기존 LFG가 망가졌기 때문에 존재합니다 — 그래서 우�
 
 5점 만점에 4.4점
 
-4.4 브라질의 Google Play 평가 120개 2026년 12월 기준
+4.4 브라질의 Google Play 평가 123개 2026년 12월 기준
 
 [Google Play에서 모든 리뷰 보기](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 

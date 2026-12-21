@@ -13,7 +13,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 [![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/sa/app/id6755744762?ct=hero&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero) [![](/assets/images/mac-app-store-badge-en-us-BXhUo-w5.svg)](https://apps.apple.com/sa/app/id6755744762?ct=hero-mac&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero-mac&platform=mac) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dhero) [![شارة التنزيل من متجر Microsoft](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=hero)
 
-مقيّم ٤٫٤ على Google Play في البرازيل (١٢٠ تقييمًا، 10K+ تثبيتًا) · جديد على App Store · حتى ديسمبر ٢٠٢٦.
+مقيّم ٤٫٤ على Google Play في البرازيل (١٢٣ تقييمًا، 10K+ تثبيتًا) · جديد على App Store · حتى ديسمبر ٢٠٢٦.
 
 ## العب بشكل أفضل، معًا
 
@@ -56,7 +56,7 @@ Jynx موجود لأن LFG التقليدي معطّل — وقررنا إصلا
 
 ٤٫٤ من 5 نجوم
 
-٤٫٤ ١٢٠ تقييمًا على Google Play في البرازيل حتى ديسمبر ٢٠٢٦
+٤٫٤ ١٢٣ تقييمًا على Google Play في البرازيل حتى ديسمبر ٢٠٢٦
 
 [اقرأ جميع التقييمات على Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 

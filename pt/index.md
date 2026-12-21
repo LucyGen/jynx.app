@@ -13,7 +13,7 @@ MATCH. TALK. PLAY. — salas de voz nativas onde a squad se formou.
 
 [![](/assets/images/app-store-badge-pt-br-B2f2RYb9.svg)](https://apps.apple.com/br/app/id6755744762?ct=hero&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero) [![](/assets/images/mac-app-store-badge-pt-br-5ATSUvEW.svg)](https://apps.apple.com/br/app/id6755744762?ct=hero-mac&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero-mac&platform=mac) [![](/assets/images/google-play-badge-pt-br-BDzMyajG.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dhero) [![Selo de download da Microsoft Store](/assets/images/ms-store-badge-pt-br-BGsDPbYI.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=hero)
 
-Nota 4,4 no Google Play no Brasil (120 avaliações, 10K+ instalações) · Novo na App Store · atualizado em dezembro de 2026.
+Nota 4,4 no Google Play no Brasil (123 avaliações, 10K+ instalações) · Novo na App Store · atualizado em dezembro de 2026.
 
 ## Jogue Melhor, Juntos
 
@@ -56,7 +56,7 @@ OS TIPOS DE JOGADOR QUE FAZEMOS MATCH
 
 4,4 de 5 estrelas
 
-4,4 120 avaliações no Google Play no Brasil atualizado em dezembro de 2026
+4,4 123 avaliações no Google Play no Brasil atualizado em dezembro de 2026
 
 [Ver todas as avaliações no Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 

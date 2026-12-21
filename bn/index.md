@@ -13,7 +13,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 [![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/bd/app/id6755744762?ct=hero&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero) [![](/assets/images/mac-app-store-badge-en-us-BXhUo-w5.svg)](https://apps.apple.com/bd/app/id6755744762?ct=hero-mac&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero-mac&platform=mac) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dhero) [![Microsoft Store ডাউনলোড ব্যাজ](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=hero)
 
-ব্রাজিল-এ Google Play-তে রেটিং ৪.৪ (১২০ রেটিং, 10K+ ইনস্টল) · App Store-এ নতুন · ডিসেম্বর ২০২৬ অনুযায়ী।
+ব্রাজিল-এ Google Play-তে রেটিং ৪.৪ (১২৩ রেটিং, 10K+ ইনস্টল) · App Store-এ নতুন · ডিসেম্বর ২০২৬ অনুযায়ী।
 
 ## একসাথে, আরও ভালো গেম
 
@@ -56,7 +56,7 @@ Jynx আছে কারণ প্রচলিত LFG ভাঙা — এবং
 
 ৫-এর মধ্যে ৪.৪
 
-৪.৪ ব্রাজিল-এ Google Play-তে ১২০ রেটিং ডিসেম্বর ২০২৬ অনুযায়ী
+৪.৪ ব্রাজিল-এ Google Play-তে ১২৩ রেটিং ডিসেম্বর ২০২৬ অনুযায়ী
 
 [Google Play-তে সব রিভিউ পড়ুন](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 

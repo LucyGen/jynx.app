@@ -13,7 +13,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 [![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/kz/app/id6755744762?ct=hero&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero) [![](/assets/images/mac-app-store-badge-en-us-BXhUo-w5.svg)](https://apps.apple.com/kz/app/id6755744762?ct=hero-mac&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero-mac&platform=mac) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dhero) [![Бейдж скачивания в Microsoft Store](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=hero)
 
-Оценка 4,4 в Google Play в Бразилия (120 оценок, 10K+ установок) · Новинка в App Store · по состоянию на декабрь 2026 г..
+Оценка 4,4 в Google Play в Бразилия (123 оценок, 10K+ установок) · Новинка в App Store · по состоянию на декабрь 2026 г..
 
 ## Играй лучше, играй вместе
 
@@ -56,7 +56,7 @@ Jynx существует, потому что традиционный LFG сл
 
 4,4 из 5 звезд
 
-4,4 120 оценок в Google Play в Бразилия по состоянию на декабрь 2026 г.
+4,4 123 оценок в Google Play в Бразилия по состоянию на декабрь 2026 г.
 
 [Читать все отзывы в Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 

@@ -19,7 +19,7 @@ Empareja con compañeros y dúos compatibles para tus juegos — gratis en iOS, 
 
 Jynx es la app de compañía de nueva generación para gamers — una app LFG gratuita que te empareja con compañeros compatibles por juego, rango y estilo de juego, en lugar del scroll infinito por canales de LFG.
 
-Valorada 4,4 en Google Play en Brasil (120 valoraciones, 10K+ instalaciones) · Nueva en el App Store · a fecha de diciembre de 2026.
+Valorada 4,4 en Google Play en Brasil (123 valoraciones, 10K+ instalaciones) · Nueva en el App Store · a fecha de diciembre de 2026.
 
 ## Consigue Jynx en iOS, Android, Windows, Mac o la web
 

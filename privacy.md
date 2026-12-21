@@ -9,9 +9,17 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 # Privacy Policy
 
-Last updated: November 17, 2026
+Last updated: December 21, 2026
 
-Version: 1.13
+Version: 1.14
+
+### Changes in Version 1.14 (December 21, 2026)
+
+- Rewrites the §9 entry for Google Cloud / Firebase: names the contracting entity and the LGPD Art. 33 basis, and lists data locations.
+- Adds §4.12 (Cloudflare content-delivery network).
+- Adds §4.13 (AI model providers and development hosting used by our engineering team) and the matching §9 entries.
+- Adds a paragraph to §11 on how processor changes are announced.
+- Removes a historical note in §9 that no longer matched the list of processors.
 
 ### Changes in Version 1.13 (November 17, 2026)
 
@@ -267,6 +275,21 @@ Payouts are executed through the payment institution operating the rail you chos
 
 **Companion messages (Quimera).** Some companion-app messages are composed or enriched by a generative AI system (Google Gemini, processor). Where a message is AI-generated, it is labeled as such; you are always informed when you are interacting with an AI-generated element, in accordance with EU AI Act Art. 50(1).
 
+### 4.12. Content Delivery Network and Media Storage (Cloudflare)
+
+Profile pictures, gallery images and other media displayed in the app are delivered through **cdn.jynx.app**, a service that runs on the Cloudflare network (Cloudflare, Inc., United States), which acts as our processor (GDPR Art. 28; LGPD Art. 39 — operador) under the Cloudflare Data Processing Addendum. Cloudflare receives each media request from your device, forwards it to our storage, and keeps a temporary copy of the file at its edge locations for up to 30 days, so that the same image can be served faster to many users. Cloudflare therefore processes the media files themselves and the technical data of the request (such as your IP address and the address of the requested file). Images shared in private chats are not served through this network.
+
+Cloudflare also provides the content-delivery network for our website (§1) and runs the avatar-generation service described in §4.11.
+
+### 4.13. Engineering and Operations Tooling (AI Model Providers and Development Hosting)
+
+Our engineers and automated engineering assistants use AI model providers and a development server to build, operate, debug and secure Jynx. In the course of this work, personal data held in our production systems — account and profile records, messages, moderation records and technical logs — may be accessed or processed through the following service providers, which we use for operating, debugging, securing and improving the Service:
+
+- **Anthropic** (Claude AI models): Anthropic Ireland, Limited, Ireland.
+- **Hetzner Online GmbH** (Germany): hosts our development server, located in Finland, from which these tools run.
+
+The transfer safeguards are described in §9.
+
 ## 5. Data Usage
 
 We use your data to:
@@ -462,12 +485,14 @@ No system is 100% secure. In case of a personal data breach, we will notify the 
 
 Your data may be transferred to and stored on servers located outside your jurisdiction, including:
 
-- **Google Cloud / Firebase:** Global infrastructure (including Google Analytics on the website, see §10), under GDPR standard contractual clauses and equivalent safeguards
+- **Google Cloud / Firebase:** Our Google Cloud services are provided by Google Cloud France SARL under the Google Cloud Data Processing Addendum (for Cloud Firestore, Cloud Storage for Firebase, Cloud Functions for Firebase and Firebase App Check), which includes the standard contractual clauses approved by the Brazilian data protection authority (ANPD) for Google's onward transfers to its own sub-processors. Our data is currently stored in Google data centres in the United States (Cloud Firestore in us-central1, Cloud Storage in US-EAST1; Firebase Authentication runs only from US data centres), and some Firebase services (such as push messaging, App Check, Remote Config and Hosting) run on Google's global infrastructure. Google also acts as a recipient of the website analytics data described in §10. Transfers from the EU/EEA rely on the general guarantees below.
 - **Amazon Web Services (image moderation):** The image-moderation processing described in §4.8 runs in AWS's São Paulo region (Brazil); transfers from the EU/EEA rely on AWS's data-processing agreement incorporating the European Commission's standard contractual clauses, together with the general guarantees below. The image is relayed to AWS through Jynx's Google Cloud infrastructure (the Google Cloud / Firebase leg above)
 - **Sentry:** U.S.-based servers; transfers from the EU/EEA rely on the EU-US Data Privacy Framework (in force July 2023, replacing the invalidated Privacy Shield) for Sentry entities self-certified under the DPF, or on standard contractual clauses where the DPF does not apply
 - **Email Service Provider (ESP):** Used to deliver the marketing, re-engagement, and survey communications described in §5.6. The ESP is named in §4.4 and acts as a processor under a signed Data Processing Agreement
 - **LiveKit (real-time voice, and screen share when available):** LiveKit Cloud is our processor for real-time voice (and, when the feature is available, screen-share) media under a signed Data Processing Agreement (§4.5). LiveKit Cloud routes media globally: sessions are served by LiveKit's global infrastructure without pinning to a specific region. Voice-room audio (and screen-share video when available) is routed in real time and is not recorded, stored, or persisted by Jynx or by LiveKit; LiveKit retains only the operational session metadata described in §4.5. Transfers of personal data to LiveKit rely on LiveKit's Data Processing Addendum, which incorporates GDPR terms and the European Commission's standard contractual clauses for cross-border transfers, together with the general guarantees below, which apply to LiveKit as they do to our other processors.
 - **Meta (advertising attribution and ad measurement):** The sharing described in §4.9 and §5.9 reaches Meta Platforms Ireland Ltd. or Meta Platforms, Inc., which processes it in the United States and other countries. International transfers of personal data made in connection with Meta's tools are subject to the applicable contractual safeguards and international transfer mechanisms. Jynx is verifying their compliance with the requirements of Article 33 of the LGPD and with ANPD regulations.
+- **Hetzner Online GmbH (development hosting):** Germany; our development server is located in Finland (European Union).
+- **Anthropic (AI model provider):** Anthropic Ireland, Limited is established in Ireland (European Union).
 
 **Guarantees (GDPR, EU/EEA).** All transfers from the EU/EEA are covered by an adequacy decision, the EU-US Data Privacy Framework, or standard contractual clauses, together with supplementary measures where required.
 
@@ -476,11 +501,14 @@ Your data may be transferred to and stored on servers located outside your juris
 - **To Jynx Group in France (controller):** Lawful under LGPD Art. 33(I) by virtue of ANPD Resolution CD/ANPD nº 32/2026 (in force 26 January 2026), which recognizes the European Union — including France — as providing an adequate level of protection. No additional transfer mechanism is required for this leg. (This adequacy decision is subject to reassessment by the ANPD within four years; if suspended, Jynx will implement an alternative Art. 33 mechanism such as the ANPD standard contractual clauses.)
 - **To Brevo in France (email ESP, processor):** Lawful under LGPD Art. 33(I) by virtue of the same ANPD Resolution CD/ANPD nº 32/2026 (in force 26 January 2026), which recognizes the European Union — including France — as providing an adequate level of protection. No additional transfer mechanism is required for this leg. (Subject to the same ANPD reassessment described above; if the adequacy decision is suspended, Jynx will implement an alternative Art. 33 mechanism such as the ANPD standard contractual clauses with Brevo.)
 - **To child-safety technology providers in the EU (hash matching, processors):** Covered by the same ANPD Resolution CD/ANPD nº 32/2026 EU adequacy decision as the legs above — the providers receive only irreversible hashes and perform the matching in the EU region (§4.7)
+- **To Google Cloud (cloud infrastructure, processor):** Our contract is with Google Cloud France SARL, established in the European Union. For this leg we rely on LGPD Art. 33(I) by virtue of ANPD Resolution CD/ANPD nº 32/2026 (published 27 January 2026), which recognizes the European Union — including France — as providing an adequate level of protection. Google's onward transfers to its sub-processors are governed by the standard contractual clauses approved by the ANPD, as incorporated in the Google Cloud Data Processing Addendum. (Subject to the same ANPD reassessment described above; if the adequacy decision is suspended, Jynx will implement an alternative Art. 33 mechanism.)
 - **To AWS in Brazil (image moderation, processor):** The AWS Rekognition hop stays in-country — it runs in AWS's São Paulo region (§4.8). The image is first relayed through Jynx's Google Cloud infrastructure, which is covered by the general Google Cloud / Firebase transfer terms above
+- **To Hetzner in Germany (development hosting):** We rely on LGPD Art. 33(I) by virtue of ANPD Resolution CD/ANPD nº 32/2026, which recognizes the European Union as providing an adequate level of protection (same reassessment note as above).
+- **To Anthropic (AI model provider):** We rely on LGPD Art. 33(I) by virtue of ANPD Resolution CD/ANPD nº 32/2026, to the extent the processing is performed by the Irish entity in the European Union (same reassessment note as above).
 
 **Transparency (ANPD Resolution CD/ANPD nº 19/2024).** The information required by Article 17, §2 of ANPD Resolution CD/ANPD nº 19/2024 is consolidated in this Policy: the form, duration, and specific purpose of each international transfer and the destination countries (this section and the sections it cites); the identification and contact details of the controller (§1); the shared use of the data and its purpose (§4); the responsibilities of the processing agents and the security measures adopted (§4 and §8); and your rights and the means of exercising them, including an easily accessible channel and the right to petition the ANPD (§7 and §12). The full text of the contractual clauses used to carry out these international transfers is made available to you, upon request, by our data protection officer (dpo@jynx.app), within 15 days.
 
-Historical note: the one-year grace period for adapting existing contracts to the ANPD SCCs ended on 23 August 2025; new processor relationships such as the ESP execute the SCCs at onboarding.
+Historical note: the one-year grace period for adapting existing contracts to the ANPD SCCs ended on 23 August 2025.
 
 ## 10. Cookies and Similar Technologies
 
@@ -503,6 +531,8 @@ We may update this privacy policy. In case of major changes, we will notify you:
 
 - Via an in-app notification
 - By email to the address associated with your account
+
+Changes to our list of processors (§4), to the locations where data is processed, or to the transfer safeguards described in §9 are published on this page, with the "Last updated" date and version number above and, from version 1.14, a summary in the changes box at the top of this page. We do not treat these changes as major changes requiring an individual notice.
 
 ## 12. Contact Us
 

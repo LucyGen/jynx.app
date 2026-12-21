@@ -9,9 +9,17 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 # Gizlilik Politikası
 
-Son güncelleme: 17 Kasım 2026
+Son güncelleme: 21 Aralık 2026
 
-Version: 1.13
+Version: 1.14
+
+### Sürüm 1.14'teki Değişiklikler (21 Aralık 2026)
+
+- Google Cloud / Firebase'e ilişkin §9 maddesini yeniden yazar: sözleşme tarafı olan tüzel kişiyi ve LGPD Mad. 33 dayanağını belirtir, veri konumlarını listeler.
+- §4.12'yi (Cloudflare içerik dağıtım ağı) ekler.
+- §4.13'ü (mühendislik ekibimizin kullandığı yapay zekâ model sağlayıcıları ve geliştirme barındırması) ve buna karşılık gelen §9 maddelerini ekler.
+- §11'e, veri işleyici değişikliklerinin nasıl duyurulduğuna ilişkin bir paragraf ekler.
+- §9'daki, veri işleyici listesiyle artık örtüşmeyen tarihsel bir notu kaldırır.
 
 ### Changes in Version 1.13 (November 17, 2026)
 
@@ -267,6 +275,21 @@ Jynx İçerik Üretici (ortak) programına katılırsanız, programın gerektird
 
 **Yardımcı mesajlar (Quimera).** Bazı yardımcı uygulama mesajları, üretken bir yapay zekâ sistemi (Google Gemini, veri işleyici) tarafından oluşturulur veya zenginleştirilir. Bir mesaj yapay zekâ tarafından üretilmişse bu şekilde etiketlenir; yapay zekâ tarafından üretilmiş bir ögeyle etkileşimde olduğunuzda daima bilgilendirilirsiniz — AB Yapay Zekâ Yasası Mad. 50(1)'e uygun olarak.
 
+### 4.12. İçerik Dağıtım Ağı ve Medya Depolama (Cloudflare)
+
+Uygulamada görüntülenen profil resimleri, galeri görselleri ve diğer medya, Cloudflare ağı üzerinde çalışan bir hizmet olan **cdn.jynx.app** üzerinden iletilir; Cloudflare (Cloudflare, Inc., Amerika Birleşik Devletleri), Cloudflare Veri İşleme Eki kapsamında veri işleyicimiz olarak hareket eder (GDPR Mad. 28; LGPD Mad. 39 — operador). Cloudflare, cihazınızdan gelen her medya isteğini alır, bunu depolama alanımıza iletir ve aynı görselin birçok kullanıcıya daha hızlı sunulabilmesi için dosyanın geçici bir kopyasını uç konumlarında 30 güne kadar tutar. Bu nedenle Cloudflare, medya dosyalarının kendisini ve isteğin teknik verilerini (IP adresiniz ve istenen dosyanın adresi gibi) işler. Özel sohbetlerde paylaşılan görseller bu ağ üzerinden sunulmaz.
+
+Cloudflare ayrıca web sitemiz (§1) için içerik dağıtım ağını sağlar ve §4.11'de açıklanan avatar üretim hizmetini çalıştırır.
+
+### 4.13. Mühendislik ve Operasyon Araçları (Yapay Zekâ Model Sağlayıcıları ve Geliştirme Barındırması)
+
+Mühendislerimiz ve otomatik mühendislik asistanlarımız, Jynx'i geliştirmek, işletmek, hatalarını ayıklamak ve güvenliğini sağlamak için yapay zekâ model sağlayıcılarını ve bir geliştirme sunucusunu kullanır. Bu çalışma sırasında, üretim sistemlerimizde tutulan kişisel veriler — hesap ve profil kayıtları, mesajlar, moderasyon kayıtları ve teknik günlükler — Hizmeti işletmek, hatalarını ayıklamak, güvenliğini sağlamak ve geliştirmek için kullandığımız aşağıdaki hizmet sağlayıcılar aracılığıyla erişilebilir veya işlenebilir:
+
+- **Anthropic** (Claude yapay zekâ modelleri): Anthropic Ireland, Limited, İrlanda.
+- **Hetzner Online GmbH** (Almanya): bu araçların çalıştığı, Finlandiya'da bulunan geliştirme sunucumuzu barındırır.
+
+Aktarım güvenceleri §9'da açıklanmıştır.
+
 ## 5. Veri Kullanımı
 
 Verilerinizi şu amaçlarla kullanırız:
@@ -462,12 +485,14 @@ Hiçbir sistem %100 güvenli değildir. Kişisel veri ihlali durumunda, yetkili 
 
 Verileriniz, bulunduğunuz yargı bölgesi dışında konumlanan sunuculara aktarılabilir ve orada saklanabilir; bunlar şunları içerir:
 
-- **Google Cloud / Firebase:** Küresel altyapı (web sitesinde Google Analytics dâhil, bkz. §10); GDPR standart sözleşme maddeleri ve eşdeğer güvenceler kapsamında
+- **Google Cloud / Firebase:** Google Cloud hizmetlerimiz, Google Cloud France SARL tarafından, Google Cloud Veri İşleme Eki kapsamında (Cloud Firestore, Cloud Storage for Firebase, Cloud Functions for Firebase ve Firebase App Check için) sağlanır; bu ek, Google'ın kendi alt işleyicilerine yaptığı sonraki aktarımlar için Brezilya veri koruma otoritesi (ANPD) tarafından onaylanan standart sözleşme maddelerini içerir. Verilerimiz şu anda Amerika Birleşik Devletleri'ndeki Google veri merkezlerinde saklanmaktadır (Cloud Firestore us-central1'de, Cloud Storage US-EAST1'de; Firebase Authentication yalnızca ABD veri merkezlerinden çalışır) ve bazı Firebase hizmetleri (anlık bildirim, App Check, Remote Config ve Hosting gibi) Google'ın küresel altyapısı üzerinde çalışır. Google ayrıca §10'da açıklanan web sitesi analiz verilerinin alıcısı olarak hareket eder. AB/AEA'dan yapılan aktarımlar aşağıdaki genel güvencelere dayanır.
 - **Amazon Web Services (görsel moderasyonu):** §4.8'de açıklanan görsel moderasyon işlemesi, AWS'nin São Paulo bölgesinde (Brezilya) çalışır; AB/AEA'dan yapılan aktarımlar, Avrupa Komisyonu'nun standart sözleşme maddelerini içeren AWS veri işleme sözleşmesine ve aşağıdaki genel güvencelere dayanır. Görsel, Jynx'in Google Cloud altyapısı üzerinden AWS'ye aktarılır (yukarıdaki Google Cloud / Firebase bacağı)
 - **Sentry:** ABD merkezli sunucular; AB/AEA'dan yapılan aktarımlar, DPF kapsamında self-sertifikasyon yapan Sentry varlıkları için AB-ABD Veri Gizliliği Çerçevesine (Temmuz 2023'te yürürlükte, geçersiz kılınan Privacy Shield'in yerini almıştır) veya DPF'nin uygulanmadığı durumlarda standart sözleşme maddelerine dayanır
 - **E-posta Servis Sağlayıcısı (ESP):** §5.6'da açıklanan pazarlama, yeniden etkileşim ve anket iletişimlerini iletmek için kullanılır. ESP, §4.4'te adlandırılır ve imzalı bir Veri İşleme Sözleşmesi kapsamında veri işleyici olarak hareket eder
 - **LiveKit (gerçek zamanlı ses ve, mevcut olduğunda, ekran paylaşımı):** LiveKit Cloud, imzalı bir Veri İşleme Sözleşmesi kapsamında (§4.5) gerçek zamanlı ses (ve özellik mevcut olduğunda ekran paylaşımı) medyası için veri işleyicimizdir. LiveKit Cloud medyayı küresel olarak yönlendirir: oturumlar, belirli bir bölgeye sabitlenmeksizin LiveKit'in küresel altyapısı tarafından sunulur. Sesli oda sesi (ve mevcut olduğunda ekran paylaşımı görüntüsü) gerçek zamanlı olarak yönlendirilir ve Jynx veya LiveKit tarafından kaydedilmez, saklanmaz veya kalıcı tutulmaz; LiveKit yalnızca §4.5'te açıklanan operasyonel oturum meta verilerini tutar. LiveKit'a yapılan kişisel veri aktarımları, GDPR koşullarını ve Avrupa Komisyonu'nun sınır ötesi aktarımlara ilişkin standart sözleşme maddelerini içeren LiveKit Veri İşleme Ek Sözleşmesi'ne ve diğer işleyicilerimiz için geçerli olduğu gibi LiveKit için de geçerli olan aşağıdaki genel güvencelere dayanır.
 - **Meta (reklam atfı ve reklam ölçümü):** §4.9 ve §5.9'da açıklanan paylaşım, Meta Platforms Ireland Ltd.'ye veya Meta Platforms, Inc.'e ulaşır; bunlar veriyi Amerika Birleşik Devletleri'nde ve diğer ülkelerde işler. Meta'nın araçlarıyla yapılan kişisel veri uluslararası aktarımları, geçerli sözleşmesel güvencelere ve uluslararası aktarım mekanizmalarına tabidir. Jynx, bunların LGPD Mad. 33 gereksinimlerine ve ANPD düzenlemelerine uygunluğunu doğrulamaktadır.
+- **Hetzner Online GmbH (geliştirme barındırması):** Almanya; geliştirme sunucumuz Finlandiya'da (Avrupa Birliği) bulunmaktadır.
+- **Anthropic (yapay zekâ model sağlayıcısı):** Anthropic Ireland, Limited, İrlanda'da (Avrupa Birliği) kurulmuştur.
 
 **Güvenceler (GDPR, AB/AEA).** AB/AEA'dan yapılan tüm aktarımlar; bir yeterlilik karı, AB-ABD Veri Gizliliği Çerçevesi veya standart sözleşme maddeleriyle ve gerektiğinde ek önlemlerle güvence altına alınır.
 
@@ -476,11 +501,14 @@ Verileriniz, bulunduğunuz yargı bölgesi dışında konumlanan sunuculara akta
 - **Fransa'daki Jynx Group'a (veri sorumlusu):** Avrupa Birliği'ni — Fransa dâhil — yeterli koruma düzeyi sağlayan bir bölge olarak tanıyan ve 26 Ocak 2026'da yürürlüğe giren ANPD Resolution CD/ANPD nº 32/2026 sayılı karara dayanarak LGPD Mad. 33(I) uyarınca hukuka uygundur. Bu bacak için ek bir aktarım mekanizması gerekmez. (Bu yeterlilik karı, ANPD tarafından dört yıl içinde yeniden değerlendirmeye tabidir; askıya alınırsa Jynx, ANPD standart sözleşme maddeleri gibi alternatif bir Mad. 33 mekanizması uygulayacaktır.)
 - **Fransa'daki Brevo'ya (e-posta ESP'si, veri işleyici):** Yukarıdaki bacak için geçerli olan ve Avrupa Birliği'ni — Fransa dâhil — yeterli koruma düzeyi sağlayan bir bölge olarak tanıyan aynı ANPD Resolution CD/ANPD nº 32/2026 sayılı karara (26 Ocak 2026'da yürürlükte) dayanarak LGPD Mad. 33(I) uyarınca hukuka uygundur. Bu bacak için ek bir aktarım mekanizması gerekmez. (Yukarıda açıklanan aynı ANPD yeniden değerlendirmesine tabidir; yeterlilik kararı askıya alınırsa Jynx, ANPD standart sözleşme maddeleri gibi alternatif bir Mad. 33 mekanizmasını Brevo ile uygulayacaktır.)
 - **AB'deki çocuk güvenliği teknolojisi sağlayıcılarına (hash eşleştirme, veri işleyiciler):** Yukarıdaki bacaklarla aynı ANPD Resolution CD/ANPD nº 32/2026 sayılı AB yeterlilik karı kapsamındadır — sağlayıcılar yalnızca geri döndürülemez hash'leri alır ve eşleştirmeyi AB bölgesinde yapar (§4.7)
+- **Google Cloud'a (bulut altyapısı, veri işleyici):** Sözleşmemiz, Avrupa Birliği'nde kurulu Google Cloud France SARL ile yapılmıştır. Bu bacak için, Avrupa Birliği'ni — Fransa dâhil — yeterli koruma düzeyi sağlayan bir bölge olarak tanıyan ANPD Resolution CD/ANPD nº 32/2026 sayılı karar (27 Ocak 2026'da yayımlanmıştır) uyarınca LGPD Mad. 33(I)'e dayanırız. Google'ın alt işleyicilerine yaptığı sonraki aktarımlar, Google Cloud Veri İşleme Eki'ne dâhil edilen, ANPD tarafından onaylanmış standart sözleşme maddelerine tabidir. (Yukarıda açıklanan aynı ANPD yeniden değerlendirmesine tabidir; yeterlilik kararı askıya alınırsa Jynx, alternatif bir Mad. 33 mekanizması uygulayacaktır.)
 - **Brezilya'daki AWS'ye (görsel moderasyonu, veri işleyici):** AWS Rekognition adımı ülke içinde kalır — AWS'nin São Paulo bölgesinde çalışır (§4.8). Görsel önce, yukarıdaki genel Google Cloud / Firebase aktarım koşullarıyla güvence altına alınan Jynx'in Google Cloud altyapısı üzerinden aktarılır
+- **Almanya'daki Hetzner'e (geliştirme barındırması):** Avrupa Birliği'ni yeterli koruma düzeyi sağlayan bir bölge olarak tanıyan ANPD Resolution CD/ANPD nº 32/2026 sayılı karar uyarınca LGPD Mad. 33(I)'e dayanırız (yukarıdaki ile aynı yeniden değerlendirme notu).
+- **Anthropic'e (yapay zekâ model sağlayıcısı):** İşlemenin Avrupa Birliği'ndeki İrlanda tüzel kişiliği tarafından gerçekleştirildiği ölçüde, ANPD Resolution CD/ANPD nº 32/2026 sayılı karar uyarınca LGPD Mad. 33(I)'e dayanırız (yukarıdaki ile aynı yeniden değerlendirme notu).
 
 **Şeffaflık (ANPD Resolution CD/ANPD nº 19/2024).** ANPD Resolution CD/ANPD nº 19/2024'ün Madde 17, §2'sinde öngörülen bilgiler bu Politikada birleştirilmiştir: her uluslararası aktarımın biçimi, süresi ve belirli amacı ile varış ülkeleri (bu bölüm ve atıf yaptığı bölümler); veri sorumlusunun kimlik ve iletişim bilgileri (§1); verilerin ortak kullanımı ve amacı (§4); işleme aktörlerinin sorumlulukları ve alınan güvenlik önlemleri (§4 ve §8); ve kolay erişilebilir bir kanal ile ANPD'ye başvurma hakkı dâhil haklarınız ve bunları kullanma yolları (§7 ve §12). Bu uluslararası aktarımları gerçekleştirmek için kullanılan sözleşme maddelerinin tam metni, talep üzerine, veri koruma görevlimiz (dpo@jynx.app) tarafından 15 gün içinde size sağlanır.
 
-Tarihsel not: mevcut sözleşmelerin ANPD SCC'lerine uyarlanması için tanınan bir yıllık geçiş süresi 23 Ağustos 2025'te sona erdi; ESP gibi yeni veri işleyici ilişkileri, sözleşmeye dahil olurken SCC'leri imzalar.
+Tarihsel not: mevcut sözleşmelerin ANPD standart sözleşme maddelerine uyarlanması için tanınan bir yıllık geçiş süresi 23 Ağustos 2025'te sona erdi.
 
 ## 10. Çerezler ve Benzer Teknolojiler
 
@@ -503,6 +531,8 @@ Bu gizlilik politikasını güncelleyebiliriz. Önemli değişiklikler durumunda
 
 - Uygulama içi bildirim aracılığıyla
 - Hesabınızla ilişkili e-posta adresine
+
+Veri işleyici listemizde (§4), verilerin işlendiği konumlarda veya §9'da açıklanan aktarım güvencelerinde yapılan değişiklikler, yukarıdaki "Son güncelleme" tarihi ve sürüm numarasıyla birlikte bu sayfada yayımlanır ve sürüm 1.14'ten itibaren bu sayfanın en üstündeki değişiklikler kutusunda bir özet yer alır. Bu değişiklikleri, bireysel bildirim gerektiren önemli değişiklikler olarak ele almayız.
 
 ## 12. Bizimle İletişime Geçin
 
