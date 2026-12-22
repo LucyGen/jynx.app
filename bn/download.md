@@ -1,5 +1,5 @@
 ---
-title: "Jynx ডাউনলোড করুন - গেমিং সোশ্যাল প্ল্যাটফর্ম"
+title: "Jynx ডাউনলোড করুন - গেমিং সোশ্যাল প্ল্যাটফর্ম এবং LFG অ্যাপ"
 description: "Jynx ডাউনলোড করুন iPhone, Android, Windows, Mac বা ব্রাউজারে। গেমারদের সাথে সংযোগ করুন, সতীর্থ খুঁজুন, কমিউনিটিতে যোগ দিন এবং আপনার স্কোয়াডের সাথে ম্যাচ করুন।"
 canonical: "https://jynx.app/bn/download.html"
 locale: "bn"
@@ -11,7 +11,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 আপনার গেমের জন্য মানানসই সতীর্থ ও ডুওদের সাথে ম্যাচ করুন — iOS, Android, Windows, Mac ও ওয়েবে ফ্রি।
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/bd/app/id6755744762?ct=download-hero&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero) [![](/assets/images/mac-app-store-badge-en-us-BXhUo-w5.svg)](https://apps.apple.com/bd/app/id6755744762?ct=download-hero-mac&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero-mac&platform=mac) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-hero) [![Microsoft Store ডাউনলোড ব্যাজ](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download)
+[Download Jynx on the App Store](https://apps.apple.com/bd/app/id6755744762?ct=download-hero&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero) [Mac App Store-এ Jynx ডাউনলোড করুন](https://apps.apple.com/bd/app/id6755744762?ct=download-hero-mac&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero-mac&platform=mac) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-hero) [Microsoft Store-এ Jynx ডাউনলোড করুন](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download)
 
 [অথবা ওয়েবেই তাৎক্ষণিক খেলুন](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-hero)
 
@@ -25,10 +25,10 @@ Jynx হলো গেমারদের জন্য নেক্সট-জে�
 
 Jynx সব প্রধান অ্যাপ স্টোরেই এবং আপনার ব্রাউজারে উপলব্ধ — প্ল্যাটফর্ম বেছে নিন এবং মিনিটেই ম্যাচিং শুরু করুন।
 
-- iOS-এ সতীর্থ খুঁজুন App Store থেকে অ্যাপ ডাউনলোড করে গেমিং সতীর্থ খুঁজুন এবং আপনার দক্ষতার কাছাকাছি খেলোয়াড়দের সাথে ম্যাচ করুন। iOS 15.5 বা তার পরের প্রয়োজন। [![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/bd/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
-- Android-এ আপনার ডুও খুঁজুন Google Play থেকে ডুও ফাইন্ডার অ্যাপ নিন এবং মিনিটেই গেমিং বন্ধুর সাথে পরিচিত হোন। Android 8.0 বা তার পরের প্রয়োজন। [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
-- Windows-এ সতীর্থ খুঁজুন Microsoft Store থেকে ডুও ফাইন্ডার অ্যাপ নিন এবং মিনিটেই গেমিং বন্ধুর সাথে পরিচিত হোন। [![Microsoft Store ডাউনলোড ব্যাজ](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
-- Mac-এ সতীর্থ খুঁজুন Mac App Store থেকে Mac অ্যাপ নিন এবং ডেস্কটপ থেকেই গেমিং বন্ধুদের সাথে পরিচিত হোন। macOS 12.0 বা তার পরের প্রয়োজন। [![](/assets/images/mac-app-store-badge-en-us-BXhUo-w5.svg)](https://apps.apple.com/bd/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
+- iOS-এ সতীর্থ খুঁজুন App Store থেকে অ্যাপ ডাউনলোড করে গেমিং সতীর্থ খুঁজুন এবং আপনার দক্ষতার কাছাকাছি খেলোয়াড়দের সাথে ম্যাচ করুন। iOS 15.5 বা তার পরের প্রয়োজন। [Download Jynx on the App Store](https://apps.apple.com/bd/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
+- Android-এ আপনার ডুও খুঁজুন Google Play থেকে ডুও ফাইন্ডার অ্যাপ নিন এবং মিনিটেই গেমিং বন্ধুর সাথে পরিচিত হোন। Android 8.0 বা তার পরের প্রয়োজন। [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
+- Windows-এ সতীর্থ খুঁজুন Microsoft Store থেকে ডুও ফাইন্ডার অ্যাপ নিন এবং মিনিটেই গেমিং বন্ধুর সাথে পরিচিত হোন। [Microsoft Store-এ Jynx ডাউনলোড করুন](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
+- Mac-এ সতীর্থ খুঁজুন Mac App Store থেকে Mac অ্যাপ নিন এবং ডেস্কটপ থেকেই গেমিং বন্ধুদের সাথে পরিচিত হোন। macOS 12.0 বা তার পরের প্রয়োজন। [Mac App Store-এ Jynx ডাউনলোড করুন](https://apps.apple.com/bd/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
 - ওয়েবে খেলুন ব্রাউজারে Jynx ওয়েব অ্যাপ খুলে এখনই ম্যাচিং শুরু করুন — কোনো ডাউনলোড, কোনো ইনস্টল নেই। ডেস্কটপ ও মোবাইলে চলে। [ওয়েবে খেলুন](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
 ## একটি ফ্রি LFG অ্যাপ — ব্যবহারে ফ্রি, Jynx+ ঐচ্ছিক
@@ -71,7 +71,7 @@ Jynx-এর জন্য iPhone-এ iOS 15.5 বা তার পরের, Mac-
 
 কমিউনিটি-চালিত
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/bd/app/id6755744762?ct=download-feedback&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-feedback) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-feedback) [![Microsoft Store ডাউনলোড ব্যাজ](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-feedback)
+[Download Jynx on the App Store](https://apps.apple.com/bd/app/id6755744762?ct=download-feedback&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-feedback) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-feedback) [Microsoft Store-এ Jynx ডাউনলোড করুন](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-feedback)
 
 ### আপনার পরামর্শ, আমাদের অগ্রাধিকার
 

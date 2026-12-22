@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "gitSha": "d5782784dd1042dd1a1c61904d34ab84d1fb58ab",
+  "gitSha": "f4ee461049cc6afdbdab10a09886135e6b6f5f3a",
   "generatedFrom": [
     {
       "source": "games",
-      "date": "2026-12-15"
+      "date": "2026-12-22"
     },
     {
       "source": "blog",
-      "date": "2026-11-26"
+      "date": "2026-12-22"
     },
     {
       "source": "glossary",
@@ -58,7 +58,7 @@
         "uk": 13,
         "vi": 13
       },
-      "total": 1851
+      "total": 1870
     },
     "sitemaps": {
       "ar/blog-sitemap.xml": 3,
@@ -90,7 +90,7 @@
       "ru/blog-sitemap.xml": 3,
       "ru/sitemap.xml": 75,
       "sitemap-index.xml": 36,
-      "sitemap.xml": 51,
+      "sitemap.xml": 70,
       "stats-sitemap.xml": 2,
       "tr/blog-sitemap.xml": 3,
       "tr/sitemap.xml": 9,
@@ -102,8 +102,8 @@
   },
   "assets": {
     "images": 9237,
-    "js": 25,
+    "js": 26,
     "css": 27
   },
-  "distBytes": 161123636
+  "distBytes": 162300417
 }

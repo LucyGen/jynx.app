@@ -1,6 +1,6 @@
 ---
-title: "Điều Khoản Dịch Vụ"
-description: "Đọc các điều khoản và điều kiện sử dụng nền tảng xã hội game Jynx."
+title: "Điều Khoản Dịch Vụ Jynx | Quyền và Trách Nhiệm Của Bạn"
+description: "Đọc Điều Khoản Dịch Vụ của Jynx. Các điều khoản này nêu rõ quyền và trách nhiệm của bạn khi sử dụng nền tảng cộng đồng game và dịch vụ của chúng tôi."
 canonical: "https://jynx.app/vi/terms.html"
 locale: "vi"
 dateModified: "2026-12-11"

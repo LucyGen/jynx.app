@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "App de Matchmaking Gaming | Encontre Companheiros LFG | Jynx",
-    "description": "O Jynx é o app companheiro de nova geração para gamers: filtros de rank, função e região por jogo substituem a roleta do matchmaking. Grátis na web e no celular.",
+    "title": "Jynx: App de Matchmaking Gaming | Encontre Companheiros LFG",
+    "description": "O Jynx é o app companheiro de nova geração para gamers: filtros de rank, função e região por jogo substituem a roleta do matchmaking. Grátis na web, PC e celular.",
     "keywords": "app de matchmaking gaming, matchmaking inteligente, encontrar companheiros gaming, plataforma social gaming, alternativa LFG, localizador de esquadrão gaming, gaming competitivo, comunidade gaming, matchmaking esports, companheiros League of Legends, matchmaking Valorant",
     "og_title": "Jynx - App de Matchmaking Gaming Inteligente | Onde Gaming Fica Social",
     "og_description": "Encontre seu esquadrão gaming perfeito com matchmaking inteligente. Pare de jogar sozinho.",
@@ -12,13 +12,13 @@
   },
   "about": {
     "meta": {
-      "title": "Jynx | Sobre Nós",
-      "description": "Saiba mais sobre Jynx, a plataforma de comunidade gaming que transforma gaming solo em uma experiência social.",
+      "title": "Sobre o Jynx | A Plataforma Social Gaming Criada por Gamers",
+      "description": "Saiba mais sobre o Jynx, a plataforma de comunidade gaming fundada por gamers que transforma gaming solo em uma experiência social e ajuda a encontrar teammates.",
       "og_title": "Sobre Jynx - Conheça a Equipe Por Trás do Matchmaking Gaming Inteligente",
-      "og_description": "Fundado por gamers para gamers. Conheça a missão da Jynx de transformar gaming solo em experiências sociais.",
+      "og_description": "Fundado por gamers para gamers. Conheça a missão do Jynx de transformar gaming solo em experiências sociais.",
       "og_image_alt": "Equipe Jynx e Visão Geral da Plataforma",
       "twitter_title": "Sobre Jynx - Conheça a Equipe Por Trás do Matchmaking Gaming Inteligente",
-      "twitter_description": "Fundado por gamers para gamers. Conheça a missão da Jynx.",
+      "twitter_description": "Fundado por gamers para gamers. Conheça a missão do Jynx.",
       "twitter_image_alt": "Sobre a Plataforma Jynx"
     },
     "title": "Sobre Jynx",
@@ -70,7 +70,7 @@
     "for_everyone": {
       "title": "Para Todo Gamer",
       "p1": "Seja você um jogador casual procurando companheiros divertidos ou um gamer competitivo buscando companheiros sérios para jogo de torneio, Jynx dá as boas-vindas a todos. Nossa plataforma suporta comunidades em todos os tipos de jogos, gêneros e plataformas.",
-      "p2": "Não vê uma comunidade para seu jogo favorito? Crie uma e torne-se seu líder fundador! Na Jynx, acreditamos em empoderar gamers para construir e nutrir seus próprios espaços."
+      "p2": "Não vê uma comunidade para seu jogo favorito? Crie uma e torne-se seu líder fundador! No Jynx, acreditamos em empoderar gamers para construir e nutrir seus próprios espaços."
     },
     "mission": {
       "title": "Nossa Missão",
@@ -139,8 +139,8 @@
   },
   "privacy": {
     "meta": {
-      "title": "Jynx | Política de Privacidade",
-      "description": "Saiba como Jynx protege sua privacidade e lida com seus dados. Nossa política de privacidade transparente descreve nossas práticas e seus direitos.",
+      "title": "Política de Privacidade do Jynx | Como Protegemos Seus Dados",
+      "description": "Saiba como o Jynx protege sua privacidade e lida com seus dados. Nossa política de privacidade transparente descreve nossas práticas, seus direitos e suas escolhas.",
       "og_title": "Política de Privacidade Jynx - Sua Proteção de Dados",
       "og_description": "Política de privacidade transparente descrevendo como Jynx lida com seus dados de gaming.",
       "og_image_alt": "Política de Privacidade Jynx",
@@ -158,7 +158,7 @@
       "i4": "Adiciona um parágrafo ao §11 sobre como as mudanças de operadores são comunicadas.",
       "i5": "Remove uma nota histórica do §9 que deixou de corresponder à lista de operadores."
     },
-    "version": "Versão: 1.0",
+    "version": "Versão: 1.14",
     "intro": {
       "title": "1. Introdução",
       "p1": "Jynx (\"nós\", \"nosso\", \"o aplicativo\") é uma plataforma de gaming social que permite aos jogadores se conectarem, formarem equipes e jogarem juntos.",
@@ -662,8 +662,8 @@
   },
   "terms": {
     "meta": {
-      "title": "Jynx | Termos de Serviço",
-      "description": "Leia os Termos de Serviço da Jynx. Estes termos descrevem seus direitos e responsabilidades ao usar nossa plataforma de comunidade gaming.",
+      "title": "Termos de Serviço do Jynx | Seus Direitos e Responsabilidades",
+      "description": "Leia os Termos de Serviço do Jynx. Estes termos descrevem seus direitos e responsabilidades ao usar nossa plataforma de comunidade gaming e nosso serviço.",
       "og_title": "Termos de Serviço Jynx",
       "og_description": "Termos descrevendo seus direitos e responsabilidades na plataforma Jynx.",
       "og_image_alt": "Termos de Serviço Jynx",
@@ -1348,7 +1348,7 @@
     "description": "Encontrar companheiros compatíveis em gaming competitivo é frequentemente frustrante e demorado. Matchmaking aleatório raramente conecta você com jogadores que correspondem ao seu estilo de comunicação, nível de habilidade e horário."
   },
   "solution": {
-    "title": "Conheça Jynx",
+    "title": "Conheça o Jynx",
     "description": "Nossa plataforma inteligente conecta você com os teammates perfeitos com base nas suas preferências reais de jogo, garantindo que cada match leve a uma experiência de jogo melhor.",
     "benefits": {
       "scheduling": "Agende sessões de gaming que funcionem com a disponibilidade de todos",
@@ -1486,7 +1486,7 @@
     },
     "q4": {
       "question": "Quais são as melhores alternativas ao Discord para encontrar companheiros de gaming?",
-      "answer": "Discord é ótimo pra conversar com companheiros que você JÁ tem. Pra encontrar novos? É a ferramenta errada.<br><br>A realidade é essa: postar 'LFG' em um servidor com 10.000 membros significa que sua mensagem é enterrada em minutos. Você não tem como filtrar por nível de habilidade, função ou estilo de jogo antes de entrar em contato. E o mais importante — você está fazendo todo o trabalho. Fazendo spam em canais, mandando DMs pra estranhos, torcendo pra alguém responder.<br><br><strong>O que você realmente precisa é de uma plataforma feita para descoberta:</strong><br><strong>• Perfis de jogadores</strong> — Veja rank, horário e funções preferidas de alguém ANTES de mandar mensagem<br><strong>• Filtragem inteligente</strong> — Busque por critérios que importam (idioma, região, nível de habilidade)<br><strong>• Correspondência ativa</strong> — Receba recomendações em vez de gritar no vazio<br><br>O Jynx fecha esse ciclo em um app só: dê o match, abra uma sala de voz juntos — em grupo, 1:1, ou numa Chill Room sempre aberta — sem sair da conversa que começou com um swipe. <a href=\"/pt/blog/onde-achar-time-para-jogar.html\">Discord, grupo de Zap ou app: a gente comparou onde achar time de verdade</a>. Para o comparativo completo, leia o nosso <a href=\"/pt/vs/jynx-vs-discord.html\">Jynx vs Discord LFG, recurso a recurso</a> — 16 recursos, incluindo onde o Discord ganha."
+      "answer": "Discord é ótimo pra conversar com companheiros que você JÁ tem. Pra encontrar novos? É a ferramenta errada.<br><br>A realidade é essa: postar 'LFG' em um servidor com 10.000 membros significa que sua mensagem é enterrada em minutos. Você não tem como filtrar por nível de habilidade, função ou estilo de jogo antes de entrar em contato. E o mais importante — você está fazendo todo o trabalho. Fazendo spam em canais, mandando DMs pra estranhos, torcendo pra alguém responder.<br><br><strong>O que você realmente precisa é de uma plataforma feita para descoberta:</strong><br><strong>• Perfis de jogadores</strong> — Veja rank, horário e funções preferidas de alguém ANTES de mandar mensagem<br><strong>• Filtragem inteligente</strong> — Busque por critérios que importam (idioma, região, nível de habilidade)<br><strong>• Correspondência ativa</strong> — Receba recomendações em vez de gritar no vazio<br><br>O Jynx fecha esse ciclo em um app só: dê o match, abra uma sala de voz juntos — em grupo, 1:1, ou numa Chill Room sempre aberta — sem sair da conversa que começou com um swipe. <a href=\"/pt/blog/onde-achar-time-para-jogar.html\">Discord, grupo de Zap ou app: a gente comparou onde achar time de verdade</a>. Para o comparativo completo, leia o nosso <a href=\"/pt/vs/jynx-vs-discord.html\">Jynx vs Discord LFG, recurso a recurso</a>, escrito pelo fundador — 16 recursos, incluindo onde o Discord ganha."
     },
     "q5": {
       "question": "Existem apps e plataformas de matchmaking gaming gratuitos?",
@@ -1535,7 +1535,7 @@
   },
   "download": {
     "meta": {
-      "title": "Baixar Jynx - Plataforma Social Gaming",
+      "title": "Baixar Jynx - Plataforma Social Gaming e App de LFG",
       "description": "Baixe o Jynx no iPhone, Android, Windows, Mac ou no navegador. Conecte-se com gamers, encontre teammates, junte-se a comunidades e dê match com sua squad.",
       "og_title": "Baixar App Jynx - Encontre Seu Esquadrão Gaming",
       "og_description": "Obtenha o app Jynx no iOS, Android, Windows, Mac ou na web. Comece a encontrar companheiros compatíveis com matchmaking de IA.",
@@ -1584,7 +1584,7 @@
     },
     "features": {
       "title": "O Que Vem para Celular",
-      "subtitle": "Todo o poder da Jynx, otimizado para seu telefone",
+      "subtitle": "Todo o poder do Jynx, otimizado para seu telefone",
       "cards": {
         "instant_connect": {
           "title": "Conexão Instantânea",
@@ -1782,7 +1782,7 @@
     "footnote": "Comparação em novembro de 2026. Discord e LFG tradicional refletem seus recursos disponíveis publicamente; a coluna Jynx reflete as capacidades do app Jynx.",
     "cta": {
       "title": "Pronto para Experimentar a Diferença?",
-      "description": "Junte-se a gamers no mundo todo encontrando seus esquadrões perfeitos com matchmaking IA da Jynx",
+      "description": "Junte-se a gamers no mundo todo encontrando seus esquadrões perfeitos com matchmaking IA do Jynx",
       "button": "Comece a Corresponder com IA - Grátis Para Sempre"
     },
     "vs_link": "Quer a análise completa? Leia o comparativo escrito pelo fundador: <a href=\"/pt/vs/jynx-vs-discord.html\">Jynx vs Discord LFG</a> — 16 recursos, incluindo onde o Jynx perde."
@@ -2126,7 +2126,7 @@
     }
   },
   "entity": {
-    "description": "O Jynx é o app companheiro de nova geração para gamers: filtros de rank, função e região por jogo substituem a roleta do matchmaking. Encontre duos e squads que encaixam no seu jogo. Grátis na web, no Windows, no Mac, no Android e no iOS.",
+    "description": "O Jynx é o app companheiro de nova geração para gamers: filtros de rank, função e região por jogo substituem a roleta do matchmaking. Dê swipe, dê match e entre na fila com duos e squads que combinam com os jogos que você já joga, e converse em salas de voz nativas sem sair do app. Grátis na web, no Windows, no Mac, no Android e no iOS.",
     "canonical_phrase": "app companheiro de nova geração para gamers"
   },
   "consent": {

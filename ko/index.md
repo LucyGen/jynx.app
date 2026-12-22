@@ -1,9 +1,9 @@
 ---
-title: "게임 매칭 앱 | LFG 팀원 찾기"
-description: "Jynx의 스마트 매칭으로 완벽한 게임 팀원을 찾으세요. 실력, 역할, 플레이 스타일별로 매칭. 혼자 플레이하지 마세요."
+title: "Jynx: 게임 매칭 앱 | LFG 팀원 찾기"
+description: "Jynx의 스마트 매칭으로 완벽한 게임 팀원을 찾으세요. 실력, 역할, 플레이 스타일별로 매칭하고 커뮤니티에 참여하세요. 혼자 플레이하지 마세요."
 canonical: "https://jynx.app/ko/"
 locale: "ko"
-dateModified: "2026-12-15"
+dateModified: "2026-12-21"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -11,7 +11,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 매치하고, 대화하고, 플레이하세요 — 스쿼드가 만들어진 그곳에서 열리는 네이티브 음성 채팅방.
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/kr/app/id6755744762?ct=hero&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero) [![](/assets/images/mac-app-store-badge-en-us-BXhUo-w5.svg)](https://apps.apple.com/kr/app/id6755744762?ct=hero-mac&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero-mac&platform=mac) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dhero) [![Microsoft Store 다운로드 배지](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=hero)
+[Download Jynx on the App Store](https://apps.apple.com/kr/app/id6755744762?ct=hero&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero) [Mac App Store에서 Jynx 다운로드](https://apps.apple.com/kr/app/id6755744762?ct=hero-mac&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero-mac&platform=mac) [Get it on Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dhero) [Microsoft Store에서 Jynx 다운로드](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=hero)
 
 브라질의 Google Play 평점 4.4 (123개 평가, 10K+회 설치) · App Store 신규 등록 · 2026년 12월 기준.
 
@@ -60,7 +60,7 @@ Jynx는 기존 LFG가 망가졌기 때문에 존재합니다 — 그래서 우�
 
 [Google Play에서 모든 리뷰 보기](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/kr/app/id6755744762?ct=reviews&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=reviews) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews) [![Microsoft Store 다운로드 배지](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=reviews)
+[Download Jynx on the App Store](https://apps.apple.com/kr/app/id6755744762?ct=reviews&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=reviews) [Get it on Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews) [Microsoft Store에서 Jynx 다운로드](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=reviews)
 
 ## 전체 루프를 하나의 앱에서.
 
@@ -91,7 +91,7 @@ Jynx는 기존 LFG가 망가졌기 때문에 존재합니다 — 그래서 우�
 
 - [GTA OnlineGTA heists run on leader-fronted setups, prep chains, and payout cuts. Jynx brings crews together by language and region, and platform, voice, and a weekly session get agreed in chat before anyone fronts a setup cost.](/games/gta-online/duo-finder.html)
 - [Counter-Strike 2Match on the ladder the client queues: Valve competitive rank from Silver I to Global Elite, language, region, and playstyle — Wingman duos through gold-band five-stacks.](/games/cs2/duo-finder.html)
-- [Marvel RivalsSeason 11.5 added Dracula to the roster on December 11, 2026. Jynx filters stacks on the ranked ladder from Bronze to One Above All, Vanguard/Duelist/Strategist role, language, and playstyle.](/games/marvel-rivals/duo-finder.html)
+- [Marvel RivalsDracula joined the roster on December 11, 2026. Rank and role are the easy part; the Team-Up counterpart is what a Rivals duo must compare.](/games/marvel-rivals/duo-finder.html)
 - [FortniteStop filling squads with randoms who drop solo. Match Fortnite duos, trios, and squads on the ranked ladder from Bronze to Unreal, plus language and playstyle.](/games/fortnite/duo-finder.html)
 - [Rainbow Six SiegeSkip the Discord shuffle. Jynx filters Siege stacks on declared rank from Copper to Champion, roles from Hard Breach to Roamer, language, and region.](/games/rainbow-six-siege/duo-finder.html)
 - [ValorantSkip the rank-gap roulette. Jynx pairs Valorant duos on declared rank tier, Duelist/Initiator/Controller/Sentinel role, region, and language — Iron through Radiant.](/games/valorant/duo-finder.html)
@@ -121,7 +121,7 @@ Jynx는 기존 LFG가 망가졌기 때문에 존재합니다 — 그래서 우�
 
 ### 게이머가 팀원을 찾을 수 있는 틴더 같은 앱이 있나요?
 
-네, 이제는 나올 때가 됐죠. 기존 LFG는 망가져 있습니다 — Discord 채널에 스팸을 보내고, 3일 전 서브레딧에 글을 올리고, 당신의 언어를 사용하고 당신 랭크에서 플레이하는 누군가가 당신이 온라인일 때 실제로 접속해 있기를 바라는 거잖아요. 그건 시스템이 아닙니다. 시간을 가지고 도박하는 겁니다. Jynx는 진짜 중요한 것을 필터링할 수 있게 해줍니다: 비슷한 실력 수준, 역할, 언어, 공유된 게임 선호도. 당신의 기준에 맞는 잠재적 팀원을 탐색하고, 어색한 콜드 메시지를 건너뜁니다. 차이점은? 허공에 소리치며 누군가 응답하길 바라지 않습니다. 이미 당신의 랭크와 맞고, 당신의 언어를 말하며, 당신의 게임을 플레이하는 사람들만 보입니다. 채팅에 'LFG' 스팸하는 시간은 줄이고, 실제로 다시 팀 하고 싶은 사람들과 게임하는 시간은 늘립니다.
+네, 이제는 나올 때가 됐죠. 기존 LFG는 망가져 있습니다 — LFG 채널에 스팸을 보내고, 3일 지난 서브레딧 스레드에 글을 남기고, 당신의 언어를 사용하고 당신 랭크에서 플레이하는 누군가가 당신이 온라인일 때 실제로 접속해 있기를 바라는 거잖아요. 그건 시스템이 아닙니다. 시간을 걸고 도박하는 겁니다. Jynx는 진짜 중요한 것을 필터링할 수 있게 해줍니다: 비슷한 실력 수준, 역할, 언어, 공통된 게임 선호도. 당신의 기준에 맞는 잠재적 팀원을 스와이프하며 살펴보고, 어색한 콜드 메시지를 건너뜁니다. 차이점은? 허공에 소리치며 누군가 응답하길 바라지 않습니다. 이미 당신의 랭크와 맞고, 당신의 언어를 말하며, 당신의 게임을 플레이하는 사람들만 보입니다. 채팅에 'LFG' 스팸하는 시간은 줄이고, 실제로 다시 팀을 이루고 싶은 사람들과 게임하는 시간은 늘립니다. 그리고 서로 오른쪽으로 스와이프하면 음성 채팅방이 탭 한 번으로 열립니다 — 앱 안에서요.
 
 ### 온라인에서 게이머를 만나고 게임 친구 그룹을 만드는 방법은?
 
@@ -145,7 +145,7 @@ Discord는 이미 있는 팀원과 소통하기에 좋습니다. 새 팀원을 �
 
 커뮤니티 중심
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/kr/app/id6755744762?ct=feedback&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=feedback) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dfeedback) [![Microsoft Store 다운로드 배지](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=feedback)
+[Download Jynx on the App Store](https://apps.apple.com/kr/app/id6755744762?ct=feedback&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=feedback) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dfeedback) [Microsoft Store에서 Jynx 다운로드](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=feedback)
 
 ### 귀하의 제안, 우리의 우선순위
 

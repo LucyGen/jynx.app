@@ -1,6 +1,6 @@
 ---
-title: "Terms of Service"
-description: "Read the Terms of Service for Jynx. These terms outline your rights and responsibilities when using our gaming community platform."
+title: "Jynx Terms of Service | Your Rights and Responsibilities"
+description: "Read the Terms of Service for Jynx. These terms outline your rights and responsibilities when using our gaming community platform and service."
 canonical: "https://jynx.app/terms.html"
 locale: "en"
 dateModified: "2026-12-11"

@@ -1,9 +1,9 @@
 ---
-title: "Privacy Policy"
-description: "Learn how Jynx protects your privacy and handles your data. Our transparent privacy policy outlines our practices and your rights."
+title: "Jynx Privacy Policy | How We Protect Your Data"
+description: "Learn how Jynx protects your privacy and handles your data. Our transparent privacy policy outlines our practices, your rights, and your choices."
 canonical: "https://jynx.app/privacy.html"
 locale: "en"
-dateModified: "2026-11-17"
+dateModified: "2026-12-21"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

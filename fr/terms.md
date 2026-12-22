@@ -1,6 +1,6 @@
 ---
-title: "Conditions d'Utilisation"
-description: "Consultez les Conditions d'Utilisation de Jynx. Ces conditions définissent vos droits et responsabilités lors de l'utilisation de notre plateforme communautaire gaming."
+title: "Conditions d'Utilisation Jynx | Vos Droits et Responsabilités"
+description: "Consultez les Conditions d'Utilisation de Jynx. Elles définissent vos droits et responsabilités sur notre plateforme communautaire gaming et notre service."
 canonical: "https://jynx.app/fr/terms.html"
 locale: "fr"
 dateModified: "2026-12-11"

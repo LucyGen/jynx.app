@@ -1,6 +1,6 @@
 ---
-title: "Términos de Servicio"
-description: "Lee los Términos de Servicio de Jynx. Estos términos describen tus derechos y responsabilidades al usar nuestra plataforma de comunidad gaming."
+title: "Términos de Servicio de Jynx | Tus Derechos y Responsabilidades"
+description: "Lee los Términos de Servicio de Jynx. Estos términos describen tus derechos y responsabilidades al usar nuestra plataforma de comunidad gaming y nuestro servicio."
 canonical: "https://jynx.app/es/terms.html"
 locale: "es"
 dateModified: "2026-12-11"

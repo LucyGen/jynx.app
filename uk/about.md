@@ -1,6 +1,6 @@
 ---
-title: "Про Нас"
-description: "Дізнайтеся більше про Jynx, платформу ігрової спільноти, яка перетворює одиночні ігри на соціальний досвід."
+title: "Про Jynx | Ігрова Соціальна Платформа, Створена Геймерами"
+description: "Дізнайтеся більше про Jynx, платформу ігрової спільноти, створену геймерами, яка перетворює гру наодинці на соціальний досвід і допомагає знаходити тіммейтів."
 canonical: "https://jynx.app/uk/about.html"
 locale: "uk"
 dateModified: "2026-12-12"
@@ -55,4 +55,4 @@ Jynx — це більше, ніж просто платформа — це зр
 
 Знайди свою ідеальну ігрову команду — Jynx доступний на iOS, Android, Windows, Mac та вебі.
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/ua/app/id6755744762?ct=about&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=about) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dabout) [![Банер завантаження Microsoft Store](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=about)
+[Download Jynx on the App Store](https://apps.apple.com/ua/app/id6755744762?ct=about&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=about) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dabout) [Завантажте Jynx у Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=about)

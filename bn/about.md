@@ -1,6 +1,6 @@
 ---
-title: "আমাদের সম্পর্কে"
-description: "জানুন কীভাবে Jynx সামাজিক সংযোগের মাধ্যমে গেমিংকে রূপান্তরিত করছে। আমাদের মিশন, দল এবং গেমারদের জন্য একটি প্রাণবন্ত কমিউনিটি তৈরির যাত্রা আবিষ্কার করুন।"
+title: "Jynx সম্পর্কে | গেমারদের তৈরি গেমিং সোশ্যাল প্ল্যাটফর্ম"
+description: "Jynx সম্পর্কে আরও জানুন: গেমারদের প্রতিষ্ঠিত গেমিং কমিউনিটি প্ল্যাটফর্ম, যা একক গেমিংকে সামাজিক অভিজ্ঞতায় রূপান্তরিত করে এবং আপনাকে সতীর্থ খুঁজে পেতে সাহায্য করে।"
 canonical: "https://jynx.app/bn/about.html"
 locale: "bn"
 dateModified: "2026-12-12"
@@ -55,4 +55,4 @@ Jynx শুধু একটি প্ল্যাটফর্ম নয়—এ
 
 আপনার পারফেক্ট গেমিং স্কোয়াড খুঁজুন — Jynx iOS, Android, Windows, Mac এবং ওয়েবে উপলব্ধ।
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/bd/app/id6755744762?ct=about&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=about) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dabout) [![Microsoft Store ডাউনলোড ব্যাজ](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=about)
+[Download Jynx on the App Store](https://apps.apple.com/bd/app/id6755744762?ct=about&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=about) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dabout) [Microsoft Store-এ Jynx ডাউনলোড করুন](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=about)

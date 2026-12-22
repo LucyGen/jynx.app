@@ -1,9 +1,9 @@
 ---
-title: "Kebijakan Privasi"
-description: "Pelajari bagaimana Jynx melindungi privasi Anda dan menangani data Anda. Kebijakan privasi transparan kami menguraikan praktik kami dan hak Anda."
+title: "Kebijakan Privasi Jynx | Cara Kami Melindungi Data Anda"
+description: "Pelajari bagaimana Jynx melindungi privasi Anda dan menangani data Anda. Kebijakan privasi kami yang transparan menguraikan praktik kami, hak Anda, dan pilihan Anda."
 canonical: "https://jynx.app/id/privacy.html"
 locale: "id"
-dateModified: "2026-11-17"
+dateModified: "2026-12-21"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -11,7 +11,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Terakhir diperbarui: 21 Desember 2026
 
-Version: 1.14
+Versi: 1.14
 
 ### Perubahan pada Versi 1.14 (21 Desember 2026)
 
@@ -277,16 +277,16 @@ Pembayaran dieksekusi melalui lembaga pembayaran yang mengoperasikan jalur pilih
 
 ### 4.12. Jaringan Pengiriman Konten dan Penyimpanan Media (Cloudflare)
 
-Foto profil, gambar galeri, dan media lain yang ditampilkan di aplikasi dikirimkan melalui **cdn.jynx.app**, layanan yang berjalan di jaringan Cloudflare (Cloudflare, Inc., Amerika Serikat), yang bertindak sebagai pemroses kami (GDPR Art. 28; LGPD Art. 39 — operador) berdasarkan Addendum Pemrosesan Data Cloudflare. Cloudflare menerima setiap permintaan media dari perangkat Anda, meneruskannya ke penyimpanan kami, dan menyimpan salinan sementara berkas tersebut di lokasi tepinya (edge) hingga 30 hari, agar gambar yang sama dapat disajikan lebih cepat kepada banyak pengguna. Oleh karena itu, Cloudflare memproses berkas media itu sendiri dan data teknis permintaan (seperti alamat IP Anda dan alamat berkas yang diminta). Gambar yang dibagikan dalam obrolan pribadi tidak disajikan melalui jaringan ini.
+Foto profil, gambar galeri, dan media lain yang ditampilkan di aplikasi dikirimkan melalui **cdn.jynx.app**, layanan yang berjalan di jaringan Cloudflare; Cloudflare, Inc. (Amerika Serikat) bertindak sebagai pemroses kami (GDPR Pasal 28; LGPD Pasal 39 — operador) berdasarkan Addendum Pemrosesan Data Cloudflare. Cloudflare menerima setiap permintaan media dari perangkat Anda, meneruskannya ke penyimpanan kami, dan menyimpan salinan sementara berkas tersebut di lokasi tepinya (edge) hingga 30 hari, agar gambar yang sama dapat disajikan lebih cepat kepada banyak pengguna. Oleh karena itu, Cloudflare memproses berkas media itu sendiri dan data teknis permintaan (seperti alamat IP Anda dan alamat berkas yang diminta). Gambar yang dibagikan dalam obrolan pribadi tidak disajikan melalui jaringan ini.
 
 Cloudflare juga menyediakan jaringan pengiriman konten untuk situs web kami (§1) dan menjalankan layanan pembuatan avatar yang dijelaskan di §4.11.
 
-### 4.13. Perangkat Rekayasa dan Operasional (Penyedia Model AI dan Hosting Pengembangan)
+### 4.13. Alat Rekayasa dan Operasional (Penyedia Model AI dan Hosting Pengembangan)
 
 Para insinyur kami dan asisten rekayasa otomatis kami menggunakan penyedia model AI dan sebuah server pengembangan untuk membangun, mengoperasikan, men-debug, dan mengamankan Jynx. Dalam pekerjaan ini, data pribadi yang tersimpan di sistem produksi kami — catatan akun dan profil, pesan, catatan moderasi, dan log teknis — dapat diakses atau diproses melalui penyedia layanan berikut, yang kami gunakan untuk mengoperasikan, men-debug, mengamankan, dan meningkatkan Layanan:
 
 - **Anthropic** (model AI Claude): Anthropic Ireland, Limited, Irlandia.
-- **Hetzner Online GmbH** (Jerman): menyediakan hosting server pengembangan kami, yang berlokasi di Finlandia, tempat perangkat-perangkat ini dijalankan.
+- **Hetzner Online GmbH** (Jerman): menyediakan hosting server pengembangan kami, yang berlokasi di Finlandia; alat-alat ini dijalankan dari server tersebut.
 
 Perlindungan transfer dijelaskan di §9.
 
@@ -485,16 +485,16 @@ Tidak ada sistem yang 100% aman. Bila terjadi kebocoran data pribadi, kami akan 
 
 Data Anda mungkin ditransfer dan disimpan di server yang berlokasi di luar yurisdiksi Anda, termasuk:
 
-- **Google Cloud / Firebase:** Layanan Google Cloud kami disediakan oleh Google Cloud France SARL berdasarkan Addendum Pemrosesan Data Google Cloud (untuk Cloud Firestore, Cloud Storage for Firebase, Cloud Functions for Firebase, dan Firebase App Check), yang mencakup klausul kontraktual standar yang disetujui oleh otoritas perlindungan data Brasil (ANPD) untuk transfer lanjutan Google kepada sub-pemrosesnya sendiri. Data kami saat ini disimpan di pusat data Google di Amerika Serikat (Cloud Firestore di us-central1, Cloud Storage di US-EAST1; Firebase Authentication hanya berjalan dari pusat data AS), dan beberapa layanan Firebase (seperti pesan push, App Check, Remote Config, dan Hosting) berjalan di infrastruktur global Google. Google juga bertindak sebagai penerima data analitik situs web yang dijelaskan di §10. Transfer dari UE/EEA bersandar pada jaminan umum di bawah.
-- **Amazon Web Services (moderasi gambar):** Pemrosesan moderasi gambar yang dijelaskan di §4.8 berjalan di kawasan São Paulo milik AWS (Brasil); transfer dari UE/EEA bersandar pada perjanjian pemrosesan data AWS yang memasukkan klausul kontraktual standar Komisi Eropa, berserta jaminan umum di bawah. Gambar diteruskan ke AWS melalui infrastruktur Google Cloud milik Jynx (jalur Google Cloud / Firebase di atas)
+- **Google Cloud / Firebase:** Layanan Google Cloud kami disediakan oleh Google Cloud France SARL berdasarkan Addendum Pemrosesan Data Google Cloud (untuk Cloud Firestore, Cloud Storage for Firebase, Cloud Functions for Firebase, dan Firebase App Check), yang mencakup klausul kontraktual standar yang disetujui oleh otoritas perlindungan data Brasil (ANPD) untuk transfer lanjutan Google kepada sub-pemrosesnya sendiri. Data kami saat ini disimpan di pusat data Google di Amerika Serikat (Cloud Firestore di us-central1, Cloud Storage di US-EAST1; Firebase Authentication hanya berjalan dari pusat data AS), dan beberapa layanan Firebase (seperti notifikasi push, App Check, Remote Config, dan Hosting) berjalan di infrastruktur global Google. Google juga bertindak sebagai penerima data analitik situs web yang dijelaskan di §10. Transfer dari UE/EEA bersandar pada jaminan umum di bawah.
+- **Amazon Web Services (moderasi gambar):** Pemrosesan moderasi gambar yang dijelaskan di §4.8 berjalan di kawasan São Paulo milik AWS (Brasil); transfer dari UE/EEA bersandar pada perjanjian pemrosesan data AWS yang memasukkan klausul kontraktual standar Komisi Eropa, beserta jaminan umum di bawah. Gambar diteruskan ke AWS melalui infrastruktur Google Cloud milik Jynx (jalur Google Cloud / Firebase di atas)
 - **Sentry:** Server berbasis di AS; transfer dari UE/EEA bersandar pada EU-US Data Privacy Framework (berlaku sejak Juli 2023, menggantikan Privacy Shield yang dibatalkan) untuk entitas Sentry yang sertifikasi mandiri di bawah DPF, atau pada klausul kontraktual standar bila DPF tidak berlaku
 - **Penyedia Layanan Email (ESP):** Digunakan untuk mengirimkan komunikasi pemasaran, re-engagement, dan survei yang dijelaskan di §5.6. ESP disebutkan di §4.4 dan bertindak sebagai pemroses di bawah Perjanjian Pemrosesan Data yang telah ditandatangani
-- **LiveKit (suara waktu nyata, dan screen share bila tersedia):** LiveKit Cloud adalah pemroses kami untuk media suara waktu nyata (dan, bila fitur tersedia, screen-share) di bawah Perjanjian Pemrosesan Data yang telah ditandatangani (§4.5). LiveKit Cloud merutekan media secara global: sesi dilayani oleh infrastruktur global LiveKit tanpa dikunci ke kawasan tertentu. Audio ruang suara (dan video screen-share bila tersedia) dirutekan secara waktu nyata dan tidak direkam, disimpan, atau dipertahankan oleh Jynx maupun LiveKit; LiveKit hanya menyimpan metadata sesi operasional yang dijelaskan di §4.5. Transfer data pribadi ke LiveKit bersandar pada Data Processing Addendum LiveKit, yang memasukkan ketentuan GDPR dan klausul kontraktual standar Komisi Eropa untuk transfer lintas batas, berserta jaminan umum di bawah, yang berlaku bagi LiveKit sebagaimana berlaku bagi pemroses kami yang lain.
+- **LiveKit (suara waktu nyata, dan screen share bila tersedia):** LiveKit Cloud adalah pemroses kami untuk media suara waktu nyata (dan, bila fitur tersedia, screen-share) di bawah Perjanjian Pemrosesan Data yang telah ditandatangani (§4.5). LiveKit Cloud merutekan media secara global: sesi dilayani oleh infrastruktur global LiveKit tanpa dikunci ke kawasan tertentu. Audio ruang suara (dan video screen-share bila tersedia) dirutekan secara waktu nyata dan tidak direkam, disimpan, atau dipertahankan oleh Jynx maupun LiveKit; LiveKit hanya menyimpan metadata sesi operasional yang dijelaskan di §4.5. Transfer data pribadi ke LiveKit bersandar pada Data Processing Addendum LiveKit, yang memasukkan ketentuan GDPR dan klausul kontraktual standar Komisi Eropa untuk transfer lintas batas, beserta jaminan umum di bawah, yang berlaku bagi LiveKit sebagaimana berlaku bagi pemroses kami yang lain.
 - **Meta (atribusi iklan dan pengukuran iklan):** Pembagian yang dijelaskan di §4.9 dan §5.9 sampai ke Meta Platforms Ireland Ltd. atau Meta Platforms, Inc., yang memprosesnya di Amerika Serikat dan negara lain. Transfer internasional data pribadi yang dilakukan sehubungan dengan alat-alat Meta tunduk pada perlindungan kontraktual yang berlaku dan mekanisme transfer internasional. Jynx sedang memverifikasi kepatuhan mereka terhadap persyaratan Pasal 33 LGPD dan regulasi ANPD.
 - **Hetzner Online GmbH (hosting pengembangan):** Jerman; server pengembangan kami berlokasi di Finlandia (Uni Eropa).
 - **Anthropic (penyedia model AI):** Anthropic Ireland, Limited berkedudukan di Irlandia (Uni Eropa).
 
-**Jaminan (GDPR, UE/EEA).** Semua transfer dari UE/EEA dicakup oleh keputusan kecukupan, EU-US Data Privacy Framework, atau klausul kontraktual standar, berserta langkah pelengkap bila diwajibkan.
+**Jaminan (GDPR, UE/EEA).** Semua transfer dari UE/EEA dicakup oleh keputusan kecukupan, EU-US Data Privacy Framework, atau klausul kontraktual standar, beserta langkah pelengkap bila diwajibkan.
 
 **Jaminan (LGPD, Brasil).** Transfer data pribadi pengguna Brasil diatur oleh LGPD Pasal 33:
 
@@ -508,7 +508,7 @@ Data Anda mungkin ditransfer dan disimpan di server yang berlokasi di luar yuris
 
 **Transparansi (Resolusi ANPD CD/ANPD nº 19/2024).** Informasi yang diwajibkan oleh Pasal 17, §2 Resolusi ANPD CD/ANPD nº 19/2024 dikonsolidasikan dalam Kebijakan ini: bentuk, durasi, dan tujuan spesifik setiap transfer internasional serta negara tujuan (bagian ini dan bagian yang dikutipnya); identifikasi dan detail kontak pengendali (§1); penggunaan bersama data dan tujuannya (§4); tanggung jawab para pelaku pemrosesan dan langkah keamanan yang diambil (§4 dan §8); serta hak Anda dan cara menggunakannya, termasuk kanal yang mudah diakses dan hak mengajukan petisi ke ANPD (§7 dan §12). Teks lengkap klausul kontraktual yang digunakan untuk melaksanakan transfer internasional ini disediakan kepada Anda, atas permintaan, oleh petugas perlindungan data kami (dpo@jynx.app), dalam 15 hari.
 
-Catatan historis: masa tenggang satu tahun untuk mengadaptasi kontrak yang sudah ada ke SCC ANPD berakhir pada 23 Agustus 2025.
+Catatan historis: masa tenggang satu tahun untuk menyesuaikan kontrak yang sudah ada dengan SCC ANPD berakhir pada 23 Agustus 2025.
 
 ## 10. Cookie dan Teknologi Serupa
 

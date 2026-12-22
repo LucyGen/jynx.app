@@ -18,7 +18,7 @@
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/ai-gaming-matchmaking-guide/hero.webp",
       "featured_image_alt": "플레이어 호환성 점수를 보여주는 AI 기반 게임 매칭 인터페이스",
-      "reading_time": 11,
+      "reading_time": 12,
       "locale": "ko",
       "author": "jynx-team",
       "keywords": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "halo-campaign-evolved-coop-guide-2026",
-      "title": "헤일로 캠페인 이볼브드 협동: 완벽한 스쿼드 찾기 2026",
+      "title": "헤일로 캠페인 이볼브드 협동 가이드: 완벽한 스쿼드 찾기와 레전더리 4인 플레이 2026",
       "excerpt": "헤일로가 처음으로 플레이스테이션에 상륙하며 4인 협동 플레이를 제공합니다. 레전더리 난이도 클리어를 위한 완벽한 스쿼드 구성에 대해 알아야 할 모든 것을 소개합니다.",
       "tags": [
         "halo",
@@ -59,5 +59,5 @@
       ]
     }
   ],
-  "generated_at": "content-1bc38ab16dd7"
+  "generated_at": "content-795308e40a39"
 }

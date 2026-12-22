@@ -1,5 +1,5 @@
 ---
-title: "Tải Xuống Jynx | Game Trở Nên Xã Hội Trên Thiết Bị Của Bạn"
+title: "Tải Xuống Jynx | Nền Tảng Game Xã Hội và Ứng Dụng LFG"
 description: "Tải Jynx trên iPhone, Android, Windows, Mac hay trình duyệt. Kết nối với game thủ, tìm đồng đội, tham gia cộng đồng và ghép đôi với team của bạn."
 canonical: "https://jynx.app/vi/download.html"
 locale: "vi"
@@ -11,7 +11,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Ghép đôi với đồng đội và duo tương thích cho các game của bạn — miễn phí trên iOS, Android, Windows, Mac và web.
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/vn/app/id6755744762?ct=download-hero&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero) [![](/assets/images/mac-app-store-badge-en-us-BXhUo-w5.svg)](https://apps.apple.com/vn/app/id6755744762?ct=download-hero-mac&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero-mac&platform=mac) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-hero) [![Huy hiệu tải Microsoft Store](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download)
+[Download Jynx on the App Store](https://apps.apple.com/vn/app/id6755744762?ct=download-hero&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero) [Tải Jynx trên Mac App Store](https://apps.apple.com/vn/app/id6755744762?ct=download-hero-mac&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero-mac&platform=mac) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-hero) [Tải Jynx trên Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download)
 
 [Hoặc chơi ngay trên web](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-hero)
 
@@ -25,10 +25,10 @@ Jynx là ứng dụng bạn đồng hành thế hệ mới cho game thủ — m�
 
 Jynx có trên mọi cửa hàng ứng dụng lớn và trong trình duyệt của bạn — chọn nền tảng và bắt đầu ghép đôi trong vài phút.
 
-- Tìm đồng đội trên iOS Tải ứng dụng để tìm đồng đội gaming từ App Store và ghép đôi với người chơi gần trình độ của bạn. Yêu cầu iOS 15.5 trở lên. [![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/vn/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
-- Tìm duo của bạn trên Android Tải ứng dụng tìm duo trên Google Play và kết bạn gaming trong vài phút. Yêu cầu Android 8.0 trở lên. [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
-- Tìm đồng đội trên Windows Tải ứng dụng tìm duo từ Microsoft Store và kết bạn gaming trong vài phút. [![Huy hiệu tải Microsoft Store](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
-- Tìm đồng đội trên Mac Tải ứng dụng Mac trên Mac App Store và kết bạn gaming ngay từ máy tính của bạn. Yêu cầu macOS 12.0 trở lên. [![](/assets/images/mac-app-store-badge-en-us-BXhUo-w5.svg)](https://apps.apple.com/vn/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
+- Tìm đồng đội trên iOS Tải ứng dụng để tìm đồng đội gaming từ App Store và ghép đôi với người chơi gần trình độ của bạn. Yêu cầu iOS 15.5 trở lên. [Download Jynx on the App Store](https://apps.apple.com/vn/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
+- Tìm duo của bạn trên Android Tải ứng dụng tìm duo trên Google Play và kết bạn gaming trong vài phút. Yêu cầu Android 8.0 trở lên. [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
+- Tìm đồng đội trên Windows Tải ứng dụng tìm duo từ Microsoft Store và kết bạn gaming trong vài phút. [Tải Jynx trên Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
+- Tìm đồng đội trên Mac Tải ứng dụng Mac trên Mac App Store và kết bạn gaming ngay từ máy tính của bạn. Yêu cầu macOS 12.0 trở lên. [Tải Jynx trên Mac App Store](https://apps.apple.com/vn/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
 - Chơi trên web Mở ứng dụng web Jynx trong trình duyệt và bắt đầu ghép đôi ngay — không tải xuống, không cài đặt. Hoạt động trên desktop và di động. [Chơi trên web](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
 ## Ứng dụng LFG miễn phí — miễn phí để sử dụng, Jynx+ tùy chọn
@@ -71,7 +71,7 @@ Không độc hại
 
 Thúc đẩy bởi cộng đồng
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/vn/app/id6755744762?ct=download-feedback&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-feedback) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-feedback) [![Huy hiệu tải Microsoft Store](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-feedback)
+[Download Jynx on the App Store](https://apps.apple.com/vn/app/id6755744762?ct=download-feedback&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-feedback) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-feedback) [Tải Jynx trên Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-feedback)
 
 ### Đề xuất của bạn, ưu tiên của chúng tôi
 

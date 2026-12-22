@@ -1,6 +1,6 @@
 ---
-title: "Acknowledgements"
-description: "Jynx credits the people who have contributed to the platform — security researchers, testers, translators, and other contributors."
+title: "Jynx Acknowledgements | Security Researchers and Contributors"
+description: "Jynx credits the people who have contributed to the platform — security researchers, testers, translators, and other contributors. See how to be credited."
 canonical: "https://jynx.app/acknowledgements.html"
 locale: "en"
 dateModified: "2026-12-12"

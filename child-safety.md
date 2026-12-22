@@ -1,6 +1,6 @@
 ---
-title: "Child Safety Policy"
-description: "Learn about Jynx's commitment to child safety. Our policies and measures to protect minors on our gaming social platform."
+title: "Child Safety Policy | Protecting Minors"
+description: "Learn about Jynx's commitment to child safety. Our policies and measures to protect minors on our gaming social platform, from moderation to reporting."
 canonical: "https://jynx.app/child-safety.html"
 locale: "en"
 dateModified: "2026-12-12"

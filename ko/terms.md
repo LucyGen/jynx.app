@@ -1,6 +1,6 @@
 ---
-title: "이용약관"
-description: "Jynx의 이용약관을 읽어보세요. 우리 서비스 사용에 적용되는 규칙과 규정을 이해하세요."
+title: "Jynx 이용약관 | 귀하의 권리와 책임"
+description: "Jynx의 이용약관을 읽어보세요. 이 약관은 당사의 게임 커뮤니티 플랫폼과 서비스를 이용할 때 귀하에게 적용되는 권리와 책임을 설명합니다."
 canonical: "https://jynx.app/ko/terms.html"
 locale: "ko"
 dateModified: "2026-12-11"

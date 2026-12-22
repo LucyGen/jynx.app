@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "App di Matchmaking Gaming | Trova Compagni LFG | Jynx",
-    "description": "Trova i tuoi compagni di gaming perfetti con il matchmaking intelligente di Jynx. Abbina per abilità, ruolo e stile di gioco. Smetti di giocare da solo.",
+    "title": "Jynx: App di Matchmaking Gaming | Trova Compagni LFG",
+    "description": "Trova i tuoi compagni di gaming perfetti con il matchmaking intelligente di Jynx. Abbina per abilità, ruolo e stile di gioco, unisciti alle community e smetti di giocare da solo.",
     "keywords": "app di matchmaking gaming, matchmaking intelligente, trovare compagni gaming, piattaforma social gaming, alternativa LFG, finder squadra gaming, gaming competitivo, community gaming, matchmaking esports, compagni League of Legends, matchmaking Valorant",
     "og_title": "Jynx - App di Matchmaking Gaming Intelligente | Dove il Gaming Diventa Sociale",
     "og_description": "Trova la tua squadra gaming perfetta con matchmaking intelligente. Smetti di giocare da solo.",
@@ -12,8 +12,8 @@
   },
   "about": {
     "meta": {
-      "title": "Jynx | Chi Siamo",
-      "description": "Scopri di più su Jynx, la piattaforma di community gaming che trasforma il gaming in solitaria in un'esperienza sociale.",
+      "title": "Chi è Jynx | La Piattaforma Social Gaming Creata dai Gamer",
+      "description": "Scopri di più su Jynx, la piattaforma di community gaming fondata da gamer che trasforma il gaming in solitaria in un'esperienza sociale e ti aiuta a trovare compagni.",
       "og_title": "Chi Siamo - Jynx - Conosci il Team Dietro il Matchmaking Gaming Intelligente",
       "og_description": "Fondato da gamer per gamer. Scopri la missione di Jynx di trasformare il gaming in solitaria in esperienze sociali.",
       "og_image_alt": "Team Jynx e Panoramica della Piattaforma",
@@ -139,8 +139,8 @@
   },
   "privacy": {
     "meta": {
-      "title": "Jynx | Informativa sulla Privacy",
-      "description": "Scopri come Jynx protegge la tua privacy e gestisce i tuoi dati. La nostra informativa sulla privacy trasparente delinea le nostre pratiche e i tuoi diritti.",
+      "title": "Informativa sulla Privacy Jynx | Come Proteggiamo i Tuoi Dati",
+      "description": "Scopri come Jynx protegge la tua privacy e gestisce i tuoi dati. La nostra informativa sulla privacy trasparente delinea le nostre pratiche, i tuoi diritti e le tue scelte.",
       "og_title": "Informativa sulla Privacy Jynx - La Tua Protezione dei Dati",
       "og_description": "Informativa sulla privacy trasparente che descrive come Jynx gestisce i tuoi dati di gaming.",
       "og_image_alt": "Informativa sulla Privacy Jynx",
@@ -158,7 +158,7 @@
       "i4": "Aggiunge alla §11 un paragrafo sulle modalità con cui vengono comunicate le modifiche ai responsabili del trattamento.",
       "i5": "Rimuove dalla §9 una nota storica che non corrispondeva più all'elenco dei responsabili del trattamento."
     },
-    "version": "Versione: 1.1",
+    "version": "Versione: 1.14",
     "intro": {
       "title": "1. Introduzione",
       "p1": "Jynx (\"noi\", \"nostro\", \"l'applicazione\") è una piattaforma di gaming sociale che permette ai giocatori di connettersi, formare squadre e giocare insieme.",
@@ -662,8 +662,8 @@
   },
   "terms": {
     "meta": {
-      "title": "Jynx | Termini di Servizio",
-      "description": "Leggi i Termini di Servizio di Jynx. Questi termini descrivono i tuoi diritti e responsabilità nell'utilizzo della nostra piattaforma di community gaming.",
+      "title": "Termini di Servizio Jynx | I Tuoi Diritti e Responsabilità",
+      "description": "Leggi i Termini di Servizio di Jynx. Questi termini descrivono i tuoi diritti e responsabilità nell'utilizzo della nostra piattaforma di community gaming e del nostro servizio.",
       "og_title": "Termini di Servizio Jynx",
       "og_description": "Termini che descrivono i tuoi diritti e responsabilità sulla piattaforma Jynx.",
       "og_image_alt": "Termini di Servizio Jynx",
@@ -1535,7 +1535,7 @@
   },
   "download": {
     "meta": {
-      "title": "Scarica Jynx - Piattaforma Social Gaming",
+      "title": "Scarica Jynx - Piattaforma Social Gaming e App LFG",
       "description": "Scarica Jynx su iPhone, Android, Windows, Mac o nel tuo browser. Connettiti con gamer, trova compagni, unisciti a community e abbina con la tua squadra.",
       "og_title": "Scarica App Jynx - Trova la Tua Squadra Gaming",
       "og_description": "Ottieni l'app Jynx su iOS, Android, Windows, Mac o sul web. Inizia a trovare compagni compatibili con matchmaking IA.",

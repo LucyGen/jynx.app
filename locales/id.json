@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Aplikasi Matchmaking Gaming | Temukan Rekan LFG | Jynx",
-    "description": "Temukan rekan tim gaming sempurna dengan matchmaking cerdas Jynx. Cocokkan berdasarkan skill, role & gaya bermain. Berhenti bermain sendirian.",
+    "title": "Jynx: Aplikasi Matchmaking Gaming | Temukan Rekan LFG",
+    "description": "Temukan rekan tim gaming sempurna dengan matchmaking cerdas Jynx. Cocokkan berdasarkan skill, role, dan gaya bermain, bergabung dengan komunitas, dan berhenti bermain sendirian.",
     "keywords": "aplikasi matchmaking gaming, smart matchmaking, temukan rekan tim gaming, platform sosial gaming, alternatif LFG, pencari squad gaming, gaming kompetitif, komunitas gaming, matchmaking esports, rekan tim League of Legends, matchmaking Valorant",
     "og_title": "Jynx - Aplikasi Matchmaking Gaming Cerdas | Tempat Gaming Menjadi Sosial",
     "og_description": "Temukan squad gaming sempurna dengan matchmaking cerdas. Berhenti bermain sendirian.",
@@ -12,8 +12,8 @@
   },
   "about": {
     "meta": {
-      "title": "Jynx | Tentang Kami",
-      "description": "Pelajari lebih lanjut tentang Jynx, platform komunitas gaming yang mengubah gaming solo menjadi pengalaman sosial.",
+      "title": "Tentang Jynx | Platform Sosial Gaming yang Dibangun oleh Gamer",
+      "description": "Pelajari lebih lanjut tentang Jynx, platform komunitas gaming yang didirikan oleh gamer, mengubah gaming solo menjadi pengalaman sosial, dan membantu Anda menemukan rekan tim.",
       "og_title": "Tentang Jynx - Kenali Tim di Balik Smart Gaming Matchmaking",
       "og_description": "Didirikan oleh gamer untuk gamer. Pelajari misi Jynx untuk mengubah gaming solo menjadi pengalaman sosial.",
       "og_image_alt": "Tim Jynx dan Tinjauan Platform",
@@ -139,8 +139,8 @@
   },
   "privacy": {
     "meta": {
-      "title": "Jynx | Kebijakan Privasi",
-      "description": "Pelajari bagaimana Jynx melindungi privasi Anda dan menangani data Anda. Kebijakan privasi transparan kami menguraikan praktik kami dan hak Anda.",
+      "title": "Kebijakan Privasi Jynx | Cara Kami Melindungi Data Anda",
+      "description": "Pelajari bagaimana Jynx melindungi privasi Anda dan menangani data Anda. Kebijakan privasi kami yang transparan menguraikan praktik kami, hak Anda, dan pilihan Anda.",
       "og_title": "Kebijakan Privasi Jynx - Perlindungan Data Anda",
       "og_description": "Kebijakan privasi transparan menguraikan bagaimana Jynx menangani data gaming Anda.",
       "og_image_alt": "Kebijakan Privasi Jynx",
@@ -158,7 +158,7 @@
       "i4": "Menambahkan satu paragraf pada §11 tentang cara perubahan pemroses diumumkan.",
       "i5": "Menghapus catatan historis di §9 yang tidak lagi sesuai dengan daftar pemroses."
     },
-    "version": "Versi: 1.1",
+    "version": "Versi: 1.14",
     "intro": {
       "title": "1. Pendahuluan",
       "p1": "Jynx (\"kami\", \"kami\", \"aplikasi\") adalah platform gaming sosial yang memungkinkan pemain untuk terhubung, membentuk tim, dan bermain bersama.",
@@ -366,14 +366,14 @@
       },
       "cdn": {
         "title": "4.12. Jaringan Pengiriman Konten dan Penyimpanan Media (Cloudflare)",
-        "p1": "Foto profil, gambar galeri, dan media lain yang ditampilkan di aplikasi dikirimkan melalui <strong>cdn.jynx.app</strong>, layanan yang berjalan di jaringan Cloudflare (Cloudflare, Inc., Amerika Serikat), yang bertindak sebagai pemroses kami (GDPR Art. 28; LGPD Art. 39 — operador) berdasarkan Addendum Pemrosesan Data Cloudflare. Cloudflare menerima setiap permintaan media dari perangkat Anda, meneruskannya ke penyimpanan kami, dan menyimpan salinan sementara berkas tersebut di lokasi tepinya (edge) hingga 30 hari, agar gambar yang sama dapat disajikan lebih cepat kepada banyak pengguna. Oleh karena itu, Cloudflare memproses berkas media itu sendiri dan data teknis permintaan (seperti alamat IP Anda dan alamat berkas yang diminta). Gambar yang dibagikan dalam obrolan pribadi tidak disajikan melalui jaringan ini.",
+        "p1": "Foto profil, gambar galeri, dan media lain yang ditampilkan di aplikasi dikirimkan melalui <strong>cdn.jynx.app</strong>, layanan yang berjalan di jaringan Cloudflare; Cloudflare, Inc. (Amerika Serikat) bertindak sebagai pemroses kami (GDPR Pasal 28; LGPD Pasal 39 — operador) berdasarkan Addendum Pemrosesan Data Cloudflare. Cloudflare menerima setiap permintaan media dari perangkat Anda, meneruskannya ke penyimpanan kami, dan menyimpan salinan sementara berkas tersebut di lokasi tepinya (edge) hingga 30 hari, agar gambar yang sama dapat disajikan lebih cepat kepada banyak pengguna. Oleh karena itu, Cloudflare memproses berkas media itu sendiri dan data teknis permintaan (seperti alamat IP Anda dan alamat berkas yang diminta). Gambar yang dibagikan dalam obrolan pribadi tidak disajikan melalui jaringan ini.",
         "p2": "Cloudflare juga menyediakan jaringan pengiriman konten untuk situs web kami (§1) dan menjalankan layanan pembuatan avatar yang dijelaskan di §4.11."
       },
       "engineering": {
-        "title": "4.13. Perangkat Rekayasa dan Operasional (Penyedia Model AI dan Hosting Pengembangan)",
+        "title": "4.13. Alat Rekayasa dan Operasional (Penyedia Model AI dan Hosting Pengembangan)",
         "intro": "Para insinyur kami dan asisten rekayasa otomatis kami menggunakan penyedia model AI dan sebuah server pengembangan untuk membangun, mengoperasikan, men-debug, dan mengamankan Jynx. Dalam pekerjaan ini, data pribadi yang tersimpan di sistem produksi kami — catatan akun dan profil, pesan, catatan moderasi, dan log teknis — dapat diakses atau diproses melalui penyedia layanan berikut, yang kami gunakan untuk mengoperasikan, men-debug, mengamankan, dan meningkatkan Layanan:",
         "anthropic": "<strong>Anthropic</strong> (model AI Claude): Anthropic Ireland, Limited, Irlandia.",
-        "hetzner": "<strong>Hetzner Online GmbH</strong> (Jerman): menyediakan hosting server pengembangan kami, yang berlokasi di Finlandia, tempat perangkat-perangkat ini dijalankan.",
+        "hetzner": "<strong>Hetzner Online GmbH</strong> (Jerman): menyediakan hosting server pengembangan kami, yang berlokasi di Finlandia; alat-alat ini dijalankan dari server tersebut.",
         "outro": "Perlindungan transfer dijelaskan di §9."
       }
     },
@@ -575,22 +575,22 @@
       "title": "9. Transfer Data Internasional",
       "p1": "Data Anda mungkin ditransfer dan disimpan di server yang berlokasi di luar yurisdiksi Anda, termasuk:",
       "google_label": "Google Cloud / Firebase:",
-      "google": "Layanan Google Cloud kami disediakan oleh Google Cloud France SARL berdasarkan Addendum Pemrosesan Data Google Cloud (untuk Cloud Firestore, Cloud Storage for Firebase, Cloud Functions for Firebase, dan Firebase App Check), yang mencakup klausul kontraktual standar yang disetujui oleh otoritas perlindungan data Brasil (ANPD) untuk transfer lanjutan Google kepada sub-pemrosesnya sendiri. Data kami saat ini disimpan di pusat data Google di Amerika Serikat (Cloud Firestore di us-central1, Cloud Storage di US-EAST1; Firebase Authentication hanya berjalan dari pusat data AS), dan beberapa layanan Firebase (seperti pesan push, App Check, Remote Config, dan Hosting) berjalan di infrastruktur global Google. Google juga bertindak sebagai penerima data analitik situs web yang dijelaskan di §10. Transfer dari UE/EEA bersandar pada jaminan umum di bawah.",
+      "google": "Layanan Google Cloud kami disediakan oleh Google Cloud France SARL berdasarkan Addendum Pemrosesan Data Google Cloud (untuk Cloud Firestore, Cloud Storage for Firebase, Cloud Functions for Firebase, dan Firebase App Check), yang mencakup klausul kontraktual standar yang disetujui oleh otoritas perlindungan data Brasil (ANPD) untuk transfer lanjutan Google kepada sub-pemrosesnya sendiri. Data kami saat ini disimpan di pusat data Google di Amerika Serikat (Cloud Firestore di us-central1, Cloud Storage di US-EAST1; Firebase Authentication hanya berjalan dari pusat data AS), dan beberapa layanan Firebase (seperti notifikasi push, App Check, Remote Config, dan Hosting) berjalan di infrastruktur global Google. Google juga bertindak sebagai penerima data analitik situs web yang dijelaskan di §10. Transfer dari UE/EEA bersandar pada jaminan umum di bawah.",
       "sentry_label": "Sentry:",
       "sentry": "Server berbasis di AS; transfer dari UE/EEA bersandar pada EU-US Data Privacy Framework (berlaku sejak Juli 2023, menggantikan Privacy Shield yang dibatalkan) untuk entitas Sentry yang sertifikasi mandiri di bawah DPF, atau pada klausul kontraktual standar bila DPF tidak berlaku",
       "esp_label": "Penyedia Layanan Email (ESP):",
       "esp": "Digunakan untuk mengirimkan komunikasi pemasaran, re-engagement, dan survei yang dijelaskan di §5.6. ESP disebutkan di §4.4 dan bertindak sebagai pemroses di bawah Perjanjian Pemrosesan Data yang telah ditandatangani",
       "guarantees_eu_label": "Jaminan (GDPR, UE/EEA).",
-      "guarantees_eu": "Semua transfer dari UE/EEA dicakup oleh keputusan kecukupan, EU-US Data Privacy Framework, atau klausul kontraktual standar, berserta langkah pelengkap bila diwajibkan.",
+      "guarantees_eu": "Semua transfer dari UE/EEA dicakup oleh keputusan kecukupan, EU-US Data Privacy Framework, atau klausul kontraktual standar, beserta langkah pelengkap bila diwajibkan.",
       "guarantees_br_label": "Jaminan (LGPD, Brasil).",
       "guarantees_br": "Transfer data pribadi pengguna Brasil diatur oleh LGPD Pasal 33:",
       "br_france_label": "Ke Jynx Group di Prancis (pengendali):",
       "br_france": "Sah berdasarkan LGPD Pasal 33(I) berkat Resolusi ANPD CD/ANPD nº 32/2026 (berlaku 26 Januari 2026), yang mengakui Uni Eropa — termasuk Prancis — sebagai pemberi tingkat perlindungan yang memadai. Tidak diperlukan mekanisme transfer tambahan untuk jalur ini. (Keputusan kecukupan ini tunduk pada penilaian ulang ANPD dalam empat tahun; bila ditangguhkan, Jynx akan menerapkan mekanisme Pasal 33 alternatif seperti klausul kontraktual standar ANPD.)",
       "br_esp_label": "Ke Brevo di Prancis (ESP email, pemroses):",
       "br_esp": "Sah berdasarkan LGPD Pasal 33(I) berkat Resolusi ANPD CD/ANPD nº 32/2026 yang sama (berlaku 26 Januari 2026), yang mengakui Uni Eropa — termasuk Prancis — sebagai pemberi tingkat perlindungan yang memadai. Tidak diperlukan mekanisme transfer tambahan untuk jalur ini. (Tunduk pada penilaian ulang ANPD yang sama seperti dijelaskan di atas; bila keputusan kecukupan ditangguhkan, Jynx akan menerapkan mekanisme Pasal 33 alternatif seperti klausul kontraktual standar ANPD dengan Brevo.)",
-      "historical": "Catatan historis: masa tenggang satu tahun untuk mengadaptasi kontrak yang sudah ada ke SCC ANPD berakhir pada 23 Agustus 2025.",
+      "historical": "Catatan historis: masa tenggang satu tahun untuk menyesuaikan kontrak yang sudah ada dengan SCC ANPD berakhir pada 23 Agustus 2025.",
       "aws_label": "Amazon Web Services (moderasi gambar):",
-      "aws": "Pemrosesan moderasi gambar yang dijelaskan di §4.8 berjalan di kawasan São Paulo milik AWS (Brasil); transfer dari UE/EEA bersandar pada perjanjian pemrosesan data AWS yang memasukkan klausul kontraktual standar Komisi Eropa, berserta jaminan umum di bawah. Gambar diteruskan ke AWS melalui infrastruktur Google Cloud milik Jynx (jalur Google Cloud / Firebase di atas)",
+      "aws": "Pemrosesan moderasi gambar yang dijelaskan di §4.8 berjalan di kawasan São Paulo milik AWS (Brasil); transfer dari UE/EEA bersandar pada perjanjian pemrosesan data AWS yang memasukkan klausul kontraktual standar Komisi Eropa, beserta jaminan umum di bawah. Gambar diteruskan ke AWS melalui infrastruktur Google Cloud milik Jynx (jalur Google Cloud / Firebase di atas)",
       "br_csam_label": "Ke penyedia teknologi keselamatan anak di UE (pencocokan hash, pemroses):",
       "br_csam": "Dicakup oleh keputusan kecukupan UE Resolusi ANPD CD/ANPD nº 32/2026 yang sama seperti jalur-jalur di atas — penyedia hanya menerima hash tak terbalikkan dan melakukan pencocokan di kawasan UE (§4.7)",
       "br_aws_label": "Ke AWS di Brasil (moderasi gambar, pemroses):",
@@ -602,7 +602,7 @@
       "br_anthropic_label": "Ke Anthropic (penyedia model AI):",
       "br_anthropic": "Kami bersandar pada LGPD Pasal 33(I) berdasarkan Resolusi ANPD CD/ANPD nº 32/2026, sepanjang pemrosesan dilakukan oleh entitas Irlandia di Uni Eropa (catatan penilaian ulang yang sama seperti di atas).",
       "livekit_label": "LiveKit (suara waktu nyata, dan screen share bila tersedia):",
-      "livekit": "LiveKit Cloud adalah pemroses kami untuk media suara waktu nyata (dan, bila fitur tersedia, screen-share) di bawah Perjanjian Pemrosesan Data yang telah ditandatangani (§4.5). LiveKit Cloud merutekan media secara global: sesi dilayani oleh infrastruktur global LiveKit tanpa dikunci ke kawasan tertentu. Audio ruang suara (dan video screen-share bila tersedia) dirutekan secara waktu nyata dan tidak direkam, disimpan, atau dipertahankan oleh Jynx maupun LiveKit; LiveKit hanya menyimpan metadata sesi operasional yang dijelaskan di §4.5. Transfer data pribadi ke LiveKit bersandar pada Data Processing Addendum LiveKit, yang memasukkan ketentuan GDPR dan klausul kontraktual standar Komisi Eropa untuk transfer lintas batas, berserta jaminan umum di bawah, yang berlaku bagi LiveKit sebagaimana berlaku bagi pemroses kami yang lain.",
+      "livekit": "LiveKit Cloud adalah pemroses kami untuk media suara waktu nyata (dan, bila fitur tersedia, screen-share) di bawah Perjanjian Pemrosesan Data yang telah ditandatangani (§4.5). LiveKit Cloud merutekan media secara global: sesi dilayani oleh infrastruktur global LiveKit tanpa dikunci ke kawasan tertentu. Audio ruang suara (dan video screen-share bila tersedia) dirutekan secara waktu nyata dan tidak direkam, disimpan, atau dipertahankan oleh Jynx maupun LiveKit; LiveKit hanya menyimpan metadata sesi operasional yang dijelaskan di §4.5. Transfer data pribadi ke LiveKit bersandar pada Data Processing Addendum LiveKit, yang memasukkan ketentuan GDPR dan klausul kontraktual standar Komisi Eropa untuk transfer lintas batas, beserta jaminan umum di bawah, yang berlaku bagi LiveKit sebagaimana berlaku bagi pemroses kami yang lain.",
       "meta_label": "Meta (atribusi iklan dan pengukuran iklan):",
       "meta": "Pembagian yang dijelaskan di §4.9 dan §5.9 sampai ke Meta Platforms Ireland Ltd. atau Meta Platforms, Inc., yang memprosesnya di Amerika Serikat dan negara lain. Transfer internasional data pribadi yang dilakukan sehubungan dengan alat-alat Meta tunduk pada perlindungan kontraktual yang berlaku dan mekanisme transfer internasional. Jynx sedang memverifikasi kepatuhan mereka terhadap persyaratan Pasal 33 LGPD dan regulasi ANPD.",
       "hetzner_label": "Hetzner Online GmbH (hosting pengembangan):",
@@ -662,8 +662,8 @@
   },
   "terms": {
     "meta": {
-      "title": "Jynx | Ketentuan Layanan",
-      "description": "Baca Ketentuan Layanan untuk Jynx. Ketentuan ini menguraikan hak dan tanggung jawab Anda saat menggunakan platform komunitas gaming kami.",
+      "title": "Ketentuan Layanan Jynx | Hak dan Tanggung Jawab Anda",
+      "description": "Baca Ketentuan Layanan Jynx. Ketentuan ini menguraikan hak dan tanggung jawab Anda saat menggunakan platform komunitas gaming dan layanan kami.",
       "og_title": "Ketentuan Layanan Jynx",
       "og_description": "Ketentuan yang menguraikan hak dan tanggung jawab Anda di platform Jynx.",
       "og_image_alt": "Ketentuan Layanan Jynx",
@@ -1535,7 +1535,7 @@
   },
   "download": {
     "meta": {
-      "title": "Unduh Jynx - Platform Sosial Gaming",
+      "title": "Unduh Jynx - Platform Sosial Gaming dan Aplikasi LFG",
       "description": "Unduh Jynx di iPhone, Android, Windows, Mac, atau di peramban Anda. Terhubung dengan gamer, temukan rekan tim, gabung komunitas, dan match dengan squad Anda.",
       "og_title": "Unduh Aplikasi Jynx - Temukan Squad Gaming Anda",
       "og_description": "Dapatkan aplikasi Jynx di iOS, Android, Windows, Mac, atau web. Mulai temukan rekan tim yang kompatibel dengan matchmaking AI.",
@@ -1792,7 +1792,7 @@
   },
   "blog": {
     "meta": {
-      "title": "Blog Jynx | Tips & Panduan Matchmaking Gaming",
+      "title": "Blog Jynx | Tips dan Panduan Matchmaking Gaming",
       "description": "Temukan tips ahli tentang matchmaking gaming, membangun komunitas, dan menemukan rekan tim yang sempurna. Panduan, strategi, dan wawasan.",
       "index_title": "Blog Jynx | Tips & Panduan Matchmaking Gaming",
       "index_description": "Temukan tips ahli tentang matchmaking gaming, membangun komunitas, dan menemukan rekan tim yang sempurna. Panduan, strategi, dan wawasan.",

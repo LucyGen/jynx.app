@@ -1,6 +1,6 @@
 ---
-title: "Ketentuan Layanan"
-description: "Baca Ketentuan Layanan untuk Jynx. Ketentuan ini menguraikan hak dan tanggung jawab Anda saat menggunakan platform komunitas gaming kami."
+title: "Ketentuan Layanan Jynx | Hak dan Tanggung Jawab Anda"
+description: "Baca Ketentuan Layanan Jynx. Ketentuan ini menguraikan hak dan tanggung jawab Anda saat menggunakan platform komunitas gaming dan layanan kami."
 canonical: "https://jynx.app/id/terms.html"
 locale: "id"
 dateModified: "2026-12-11"

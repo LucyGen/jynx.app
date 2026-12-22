@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Application Matchmaking Gaming | Trouver des Coéquipiers LFG | Jynx",
-    "description": "Trouvez vos coéquipiers gaming parfaits avec le matchmaking intelligent de Jynx. Matchez par compétence, rôle et style de jeu. Arrêtez de jouer seul.",
+    "title": "Jynx : Application Matchmaking Gaming | Trouver des Coéquipiers LFG",
+    "description": "Trouvez vos coéquipiers parfaits avec le matchmaking intelligent de Jynx. Matchez par niveau, rôle et style de jeu, rejoignez des communautés et ne jouez plus seul.",
     "keywords": "application matchmaking gaming, matchmaking intelligent, trouver coéquipiers gaming, plateforme sociale gaming, alternative LFG, trouveur d'équipe gaming, gaming compétitif, communauté gaming, matchmaking esports, coéquipiers League of Legends, matchmaking Valorant",
     "og_title": "Jynx - Application Matchmaking Gaming Intelligent | Quand le Gaming Devient Social",
     "og_description": "Trouvez votre équipe gaming parfaite avec le matchmaking intelligent. Arrêtez de jouer seul.",
@@ -12,8 +12,8 @@
   },
   "about": {
     "meta": {
-      "title": "Jynx | À Propos",
-      "description": "Découvrez Jynx, la plateforme communautaire gaming qui transforme le jeu solo en expérience sociale.",
+      "title": "À Propos de Jynx | La Plateforme Sociale Gaming Créée par des Gamers",
+      "description": "Découvrez Jynx, la plateforme communautaire gaming fondée par des gamers qui transforme le jeu solo en expérience sociale et vous aide à trouver des coéquipiers.",
       "og_title": "À Propos de Jynx - Rencontrez l'Équipe Derrière le Matchmaking Gaming Intelligent",
       "og_description": "Fondée par des gamers pour des gamers. Découvrez la mission de Jynx : transformer le jeu solo en expériences sociales.",
       "og_image_alt": "Équipe Jynx et Aperçu de la Plateforme",
@@ -139,8 +139,8 @@
   },
   "privacy": {
     "meta": {
-      "title": "Jynx | Politique de Confidentialité",
-      "description": "Découvrez comment Jynx protège votre vie privée et gère vos données. Notre politique de confidentialité transparente décrit nos pratiques et vos droits.",
+      "title": "Politique de Confidentialité Jynx | Comment Jynx Protège Vos Données",
+      "description": "Découvrez comment Jynx protège votre vie privée et gère vos données. Notre politique de confidentialité transparente décrit nos pratiques, vos droits et vos choix.",
       "og_title": "Politique de Confidentialité Jynx - Protection de Vos Données",
       "og_description": "Politique de confidentialité transparente décrivant comment Jynx gère vos données gaming.",
       "og_image_alt": "Politique de Confidentialité Jynx",
@@ -152,13 +152,13 @@
     "last_updated": "Dernière mise à jour : 21 décembre 2026",
     "changelog_v114": {
       "title": "Modifications de la version 1.14 (21 décembre 2026)",
-      "i1": "Réécrit la mention du §9 relative à Google Cloud / Firebase : indique l'entité contractante et le fondement de l'art. 33 de la LGPD, et énumère les lieux de stockage des données.",
+      "i1": "Réécrit la mention du §9 relative à Google Cloud / Firebase : indique l'entité contractante et le fondement au titre de l'art. 33 de la LGPD, et énumère les lieux de stockage des données.",
       "i2": "Ajoute le §4.12 (réseau de diffusion de contenu Cloudflare).",
       "i3": "Ajoute le §4.13 (fournisseurs de modèles d'IA et hébergement de développement utilisés par notre équipe d'ingénierie) ainsi que les mentions correspondantes du §9.",
       "i4": "Ajoute un paragraphe au §11 sur la manière dont les changements de sous-traitants sont annoncés.",
       "i5": "Supprime une note historique du §9 qui ne correspondait plus à la liste des sous-traitants."
     },
-    "version": "Version : 1.0",
+    "version": "Version : 1.14",
     "intro": {
       "title": "1. Introduction",
       "p1": "Jynx (\"nous\", \"notre\", \"l'application\") est une plateforme sociale de gaming qui permet aux joueurs de se connecter, de former des équipes et de jouer ensemble.",
@@ -366,12 +366,12 @@
       },
       "cdn": {
         "title": "4.12. Réseau de diffusion de contenu et stockage des médias (Cloudflare)",
-        "p1": "Les photos de profil, les images de galerie et les autres médias affichés dans l'application sont diffusés via <strong>cdn.jynx.app</strong>, un service qui s'exécute sur le réseau Cloudflare (Cloudflare, Inc., États-Unis), lequel agit en qualité de sous-traitant (RGPD art. 28 ; LGPD art. 39 — operador) dans le cadre de l'addendum de traitement des données de Cloudflare. Cloudflare reçoit chaque requête de média provenant de votre appareil, la transmet à notre stockage et conserve une copie temporaire du fichier sur ses sites périphériques pendant une durée pouvant aller jusqu'à 30 jours, afin que la même image puisse être servie plus rapidement à de nombreux utilisateurs. Cloudflare traite donc les fichiers multimédias eux-mêmes ainsi que les données techniques de la requête (telles que votre adresse IP et l'adresse du fichier demandé). Les images partagées dans les conversations privées ne sont pas servies via ce réseau.",
+        "p1": "Les photos de profil, les images de galerie et les autres médias affichés dans l'application sont diffusés via <strong>cdn.jynx.app</strong>, un service qui s'exécute sur le réseau de Cloudflare ; Cloudflare, Inc. (États-Unis) agit en qualité de sous-traitant de Jynx (RGPD art. 28 ; LGPD art. 39 — operador) dans le cadre de l'addendum de traitement des données de Cloudflare. Cloudflare reçoit chaque requête de média provenant de votre appareil, la transmet à notre stockage et conserve une copie temporaire du fichier sur ses sites périphériques pendant une durée pouvant aller jusqu'à 30 jours, afin que la même image puisse être servie plus rapidement à de nombreux utilisateurs. Cloudflare traite donc les fichiers multimédias eux-mêmes ainsi que les données techniques de la requête (telles que votre adresse IP et l'adresse du fichier demandé). Les images partagées dans les conversations privées ne sont pas servies via ce réseau.",
         "p2": "Cloudflare fournit également le réseau de diffusion de contenu de notre site web (§1) et exploite le service de génération d'avatars décrit au §4.11."
       },
       "engineering": {
         "title": "4.13. Outils d'ingénierie et d'exploitation (fournisseurs de modèles d'IA et hébergement de développement)",
-        "intro": "Nos ingénieurs et nos assistants d'ingénierie automatisés utilisent des fournisseurs de modèles d'IA et un serveur de développement pour concevoir, exploiter, déboguer et sécuriser Jynx. Dans le cadre de ce travail, les données personnelles conservées dans nos systèmes de production — dossiers de compte et de profil, messages, dossiers de modération et journaux techniques — peuvent être consultées ou traitées par l'intermédiaire des prestataires de services suivants, que nous utilisons pour exploiter, déboguer, sécuriser et améliorer le Service :",
+        "intro": "Nos ingénieurs et nos assistants d'ingénierie automatisés utilisent des fournisseurs de modèles d'IA et un serveur de développement pour concevoir, exploiter, déboguer et sécuriser Jynx. Dans le cadre de ce travail, des données personnelles conservées dans nos systèmes de production — informations de compte et de profil, messages, données de modération et journaux techniques — peuvent être consultées ou traitées par l'intermédiaire des prestataires de services suivants, auxquels nous faisons appel pour exploiter, déboguer, sécuriser et améliorer le Service :",
         "anthropic": "<strong>Anthropic</strong> (modèles d'IA Claude) : Anthropic Ireland, Limited, Irlande.",
         "hetzner": "<strong>Hetzner Online GmbH</strong> (Allemagne) : héberge notre serveur de développement, situé en Finlande, à partir duquel ces outils s'exécutent.",
         "outro": "Les garanties applicables aux transferts sont décrites au §9."
@@ -575,7 +575,7 @@
       "title": "9. Transferts Internationaux de Données",
       "p1": "Vos données peuvent être transférées et stockées sur des serveurs situés hors de l'Union Européenne, notamment :",
       "google_label": "Google Cloud / Firebase :",
-      "google": "Nos services Google Cloud sont fournis par Google Cloud France SARL dans le cadre de l'addendum de traitement des données de Google Cloud (pour Cloud Firestore, Cloud Storage for Firebase, Cloud Functions for Firebase et Firebase App Check), qui comprend les clauses contractuelles types approuvées par l'autorité brésilienne de protection des données (ANPD) pour les transferts ultérieurs de Google vers ses propres sous-traitants ultérieurs. Nos données sont actuellement stockées dans des centres de données de Google situés aux États-Unis (Cloud Firestore dans us-central1, Cloud Storage dans US-EAST1 ; Firebase Authentication fonctionne uniquement à partir de centres de données situés aux États-Unis), et certains services Firebase (tels que la messagerie push, App Check, Remote Config et Hosting) s'exécutent sur l'infrastructure mondiale de Google. Google est également destinataire des données d'analyse du site web décrites au §10. Les transferts depuis l'UE/EEE reposent sur les garanties générales ci-dessous.",
+      "google": "Nos services Google Cloud sont fournis par Google Cloud France SARL dans le cadre de l'addendum de traitement des données de Google Cloud (pour Cloud Firestore, Cloud Storage for Firebase, Cloud Functions for Firebase et Firebase App Check), qui comprend les clauses contractuelles types approuvées par l'autorité brésilienne de protection des données (ANPD) pour les transferts ultérieurs de Google vers ses propres sous-traitants ultérieurs. Nos données sont actuellement stockées dans des centres de données de Google situés aux États-Unis (Cloud Firestore dans us-central1, Cloud Storage dans US-EAST1 ; Firebase Authentication fonctionne uniquement à partir de centres de données situés aux États-Unis), et certains services Firebase (tels que les notifications push, App Check, Remote Config et Hosting) s'exécutent sur l'infrastructure mondiale de Google. Google est également destinataire des données d'analyse du site web décrites au §10. Les transferts depuis l'UE/EEE reposent sur les garanties générales ci-dessous.",
       "sentry_label": "Sentry :",
       "sentry": "Serveurs basés aux États-Unis avec conformité Privacy Shield",
       "esp_label": "Fournisseur de services d'email (ESP) :",
@@ -596,11 +596,11 @@
       "br_aws_label": "Vers AWS au Brésil (modération d'images, sous-traitant) :",
       "br_aws": "Le segment AWS Rekognition reste dans le pays — il s'exécute dans la région AWS de São Paulo (§4.8). L'image est d'abord relayée via l'infrastructure Google Cloud de Jynx, couverte par les conditions générales de transfert Google Cloud / Firebase ci-dessus",
       "br_google_label": "Vers Google Cloud (infrastructure cloud, sous-traitant) :",
-      "br_google": "Notre contrat est conclu avec Google Cloud France SARL, établie dans l'Union européenne. Pour ce volet, nous nous appuyons sur la LGPD art. 33(I) en vertu de la résolution CD/ANPD nº 32/2026 (publiée le 27 janvier 2026), qui reconnaît que l'Union européenne — y compris la France — assure un niveau de protection adéquat. Les transferts ultérieurs de Google vers ses sous-traitants ultérieurs sont régis par les clauses contractuelles types approuvées par l'ANPD, telles qu'incorporées dans l'addendum de traitement des données de Google Cloud. (Sous réserve du même réexamen par l'ANPD que celui décrit ci-dessus ; en cas de suspension de la décision d'adéquation, Jynx mettra en œuvre un mécanisme alternatif de l'art. 33.)",
+      "br_google": "Notre contrat est conclu avec Google Cloud France SARL, établie dans l'Union européenne. Pour ce volet, nous nous appuyons sur la LGPD art. 33(I) en vertu de la résolution CD/ANPD nº 32/2026 (publiée le 27 janvier 2026), qui reconnaît que l'Union européenne — y compris la France — assure un niveau de protection adéquat. Les transferts ultérieurs de Google vers ses sous-traitants ultérieurs sont régis par les clauses contractuelles types approuvées par l'ANPD, telles qu'incorporées dans l'addendum de traitement des données de Google Cloud. (La décision d'adéquation est soumise au même réexamen par l'ANPD que celui décrit ci-dessus ; en cas de suspension, Jynx mettra en œuvre un mécanisme alternatif de l'art. 33.)",
       "br_hetzner_label": "Vers Hetzner en Allemagne (hébergement de développement) :",
-      "br_hetzner": "Nous nous appuyons sur la LGPD art. 33(I) en vertu de la résolution CD/ANPD nº 32/2026, qui reconnaît que l'Union européenne assure un niveau de protection adéquat (même mention de réexamen que ci-dessus).",
+      "br_hetzner": "Nous nous appuyons sur la LGPD art. 33(I) en vertu de la résolution CD/ANPD nº 32/2026, qui reconnaît que l'Union européenne assure un niveau de protection adéquat (même remarque que ci-dessus concernant le réexamen).",
       "br_anthropic_label": "Vers Anthropic (fournisseur de modèles d'IA) :",
-      "br_anthropic": "Nous nous appuyons sur la LGPD art. 33(I) en vertu de la résolution CD/ANPD nº 32/2026, dans la mesure où le traitement est effectué par l'entité irlandaise située dans l'Union européenne (même mention de réexamen que ci-dessus).",
+      "br_anthropic": "Nous nous appuyons sur la LGPD art. 33(I) en vertu de la résolution CD/ANPD nº 32/2026, dans la mesure où le traitement est effectué par l'entité irlandaise située dans l'Union européenne (même remarque que ci-dessus concernant le réexamen).",
       "livekit_label": "LiveKit (voix en temps réel et partage d'écran lorsque disponible) :",
       "livekit": "LiveKit Cloud est notre sous-traitant pour les médias en temps réel (et, lorsque la fonctionnalité est disponible, le partage d'écran) dans le cadre d'un accord de traitement des données signé (§4.5). LiveKit Cloud achemine les médias à l'échelle mondiale : les sessions sont servies par l'infrastructure mondiale de LiveKit, sans rattachement à une région précise. L'audio des salons vocaux (et la vidéo de partage d'écran lorsque disponible) est acheminé en temps réel et n'est ni enregistré, ni stocké, ni conservé par Jynx ou LiveKit ; LiveKit ne conserve que les métadonnées opérationnelles de session décrites au §4.5. Les transferts de données personnelles vers LiveKit reposent sur l'addendum de traitement des données de LiveKit, qui incorpore les termes du RGPD et les clauses contractuelles types de la Commission européenne pour les transferts hors UE, conjointement avec les garanties générales ci-dessous, qui s'appliquent à LiveKit comme à nos autres sous-traitants.",
       "meta_label": "Meta (attribution publicitaire et mesure publicitaire) :",
@@ -629,7 +629,7 @@
       "p1": "Nous pouvons mettre à jour cette politique de confidentialité. En cas de changements majeurs, nous vous notifierons :",
       "notification": "Via une notification in-app",
       "email": "Par email à l'adresse associée à votre compte",
-      "processors": "Les modifications de notre liste de sous-traitants (§4), des lieux où les données sont traitées ou des garanties de transfert décrites au §9 sont publiées sur cette page, avec la date de « Dernière mise à jour » et le numéro de version indiqués ci-dessus et, à compter de la version 1.14, un résumé dans l'encadré des modifications en haut de cette page. Nous ne considérons pas ces modifications comme des modifications majeures nécessitant une notification individuelle."
+      "processors": "Les modifications de notre liste de sous-traitants (§4), des lieux où les données sont traitées ou des garanties de transfert décrites au §9 sont publiées sur cette page, avec la date de « Dernière mise à jour » et le numéro de version indiqués ci-dessus et, à compter de la version 1.14, un résumé dans l'encadré des modifications en haut de cette page. Nous ne considérons pas ces modifications comme des changements majeurs nécessitant une notification individuelle."
     },
     "contact": {
       "title": "12. Nous Contacter",
@@ -662,8 +662,8 @@
   },
   "terms": {
     "meta": {
-      "title": "Jynx | Conditions d'Utilisation",
-      "description": "Consultez les Conditions d'Utilisation de Jynx. Ces conditions définissent vos droits et responsabilités lors de l'utilisation de notre plateforme communautaire gaming.",
+      "title": "Conditions d'Utilisation Jynx | Vos Droits et Responsabilités",
+      "description": "Consultez les Conditions d'Utilisation de Jynx. Elles définissent vos droits et responsabilités sur notre plateforme communautaire gaming et notre service.",
       "og_title": "Conditions d'Utilisation Jynx",
       "og_description": "Conditions définissant vos droits et responsabilités sur la plateforme Jynx.",
       "og_image_alt": "Conditions d'Utilisation Jynx",
@@ -1318,7 +1318,7 @@
   "gaming_sections": {
     "intelligent_matchmaking": {
       "title": "Matchmaking Intelligent",
-      "subtitle": "Trouvez vos coéquipiers gaming parfaits en quelques secondes. Matchez selon le niveau de compétence, le style de jeu et les rôles joués. Fini le spam LFG.",
+      "subtitle": "Trouvez vos coéquipiers gaming parfaits en quelques secondes. Matchez selon le niveau de compétence, le style de jeu et vos rôles préférés. Fini le spam LFG.",
       "title_seo": "Matchmaking Gaming Intelligent",
       "subtitle_header": "Trouvez des Coéquipiers Qui Correspondent à Votre Niveau et Style",
       "subtitle_seo": "Nos algorithmes de matchmaking intelligents analysent votre profil gaming, niveau de compétence (ELO), style de jeu préféré et disponibilités pour trouver votre équipe gaming parfaite en quelques secondes. Fini de parcourir d'interminables publications LFG ou d'attendre dans des lobbies vides. Laissez notre système faire le travail et vous connecter automatiquement avec des coéquipiers compatibles."
@@ -1486,7 +1486,7 @@
     },
     "q4": {
       "question": "Quelles sont les meilleures alternatives à Discord pour trouver des coéquipiers gaming ?",
-      "answer": "Discord est génial pour chatter avec des coéquipiers que vous avez DÉJÀ. Pour en trouver de nouveaux ? C'est le mauvais outil.<br><br>Voici la réalité : poster 'LFG' dans un serveur avec 10 000 membres signifie que votre message est enterré en quelques minutes. Vous n'avez aucun moyen de filtrer par niveau de compétence, rôle ou style de jeu avant de contacter. Et plus important — vous faites tout le travail. Spammer les channels, DM des inconnus, espérer qu'on vous réponde.<br><br><strong>Ce dont vous avez réellement besoin, c'est une plateforme conçue pour la découverte :</strong><br><strong>• Profils de joueurs</strong> — Voyez le rang, horaire et rôles préférés de quelqu'un AVANT de le contacter<br><strong>• Filtrage intelligent</strong> — Recherchez par critères qui comptent (langue, région, niveau de compétence)<br><strong>• Matching actif</strong> — Recevez des recommandations au lieu de crier dans le vide<br><br>Jynx ferme cette boucle dans une seule app : match, ouvrez un salon vocal ensemble — de groupe, en 1:1, ou une Chill Room toujours active — sans jamais quitter la conversation née d'un swipe. <a href=\"/fr/comparatif/alternatives-discord/\">Discord, Reddit ou autres outils : on a comparé les alternatives pour trouver des joueurs</a>. Pour le comparatif complet, lisez notre article <a href=\"/fr/comparatif/discord-lfg/\">Jynx ou Discord LFG</a> — tous les critères, y compris les points où Discord gagne."
+      "answer": "Discord est génial pour chatter avec des coéquipiers que vous avez DÉJÀ. Pour en trouver de nouveaux ? C'est le mauvais outil.<br><br>Voici la réalité : poster 'LFG' dans un serveur avec 10 000 membres signifie que votre message est enterré en quelques minutes. Vous n'avez aucun moyen de filtrer par niveau de compétence, rôle ou style de jeu avant de contacter quelqu'un. Et surtout — vous faites tout le travail. Spammer les canaux, envoyer des DM à des inconnus, espérer qu'on vous réponde.<br><br><strong>Ce dont vous avez réellement besoin, c'est une plateforme conçue pour la découverte :</strong><br><strong>• Profils de joueurs</strong> — Voyez le rang, les horaires et les rôles préférés d'un joueur AVANT de le contacter<br><strong>• Filtrage intelligent</strong> — Recherchez selon les critères qui comptent (langue, région, niveau de compétence)<br><strong>• Matching actif</strong> — Recevez des recommandations au lieu de crier dans le vide<br><br>Jynx ferme cette boucle dans une seule app : matchez, ouvrez un salon vocal ensemble — de groupe, en 1:1, ou une Chill Room toujours active — sans jamais quitter la conversation née d'un swipe. <a href=\"/fr/comparatif/alternatives-discord/\">Discord, Reddit ou autres outils : on a comparé les alternatives pour trouver des joueurs</a>. Pour le comparatif complet, lisez notre article <a href=\"/fr/comparatif/discord-lfg/\">Jynx ou Discord LFG</a> — tous les critères, y compris les points où Discord gagne."
     },
     "q5": {
       "question": "Existe-t-il des applications et plateformes de matchmaking gaming gratuites ?",
@@ -1535,7 +1535,7 @@
   },
   "download": {
     "meta": {
-      "title": "Télécharger Jynx - Plateforme Sociale Gaming",
+      "title": "Télécharger Jynx - Plateforme Sociale Gaming et Appli LFG",
       "description": "Téléchargez Jynx sur iPhone, Android, Windows, Mac ou le web. Trouvez des coéquipiers, rejoignez des communautés et matchez avec votre squad.",
       "og_title": "Télécharger l'App Jynx - Trouvez Votre Équipe Gaming",
       "og_description": "Obtenez l'app Jynx sur iOS, Android, Windows, Mac ou le web. Commencez à trouver des coéquipiers compatibles avec le matchmaking IA.",
@@ -1785,7 +1785,7 @@
       "description": "Rejoignez des gamers du monde entier qui trouvent leurs équipes parfaites avec le matchmaking IA Jynx",
       "button": "Commencer le Matching avec l'IA - Gratuit pour Toujours"
     },
-    "vs_link": "Envie du comparatif complet ? Lisez la confrontation rédigée par le fondateur : <a href=\"/fr/comparatif/discord-lfg/\">Jynx ou Discord LFG</a> — tous les critères, y compris là où Discord gagne."
+    "vs_link": "Envie du comparatif complet ? Lisez notre face-à-face : <a href=\"/fr/comparatif/discord-lfg/\">Jynx ou Discord LFG</a> — tous les critères, y compris là où Discord gagne."
   },
   "blog": {
     "meta": {
@@ -2126,7 +2126,7 @@
     }
   },
   "entity": {
-    "description": "Jynx est l'application compagnon nouvelle génération pour gamers : filtres de rang, de rôle et de région par jeu remplacent la loterie du matchmaking — swipez, matchez et jouez avec des duos et squads qui vous correspondent. Gratuit sur le web, Windows, Mac, Android et iOS.",
+    "description": "Jynx est l'application compagnon nouvelle génération pour gamers : des filtres de rang, de rôle et de région par jeu remplacent la loterie du matchmaking — swipez, matchez et jouez avec des duos et des squads qui correspondent aux jeux auxquels vous jouez déjà, puis parlez dans des salons vocaux intégrés sans quitter l'application. Gratuit sur le web, Windows, Mac, Android et iOS.",
     "canonical_phrase": "application compagnon nouvelle génération pour gamers"
   },
   "consent": {

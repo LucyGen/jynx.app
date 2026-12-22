@@ -1,9 +1,9 @@
 ---
-title: "Política de Privacidad"
-description: "Aprende cómo Jynx protege tu privacidad y maneja tus datos. Nuestra política de privacidad transparente describe nuestras prácticas y tus derechos."
+title: "Política de Privacidad de Jynx | Cómo Protegemos Tus Datos"
+description: "Aprende cómo Jynx protege tu privacidad y maneja tus datos. Nuestra política de privacidad transparente describe nuestras prácticas, tus derechos y tus opciones."
 canonical: "https://jynx.app/es/privacy.html"
 locale: "es"
-dateModified: "2026-11-17"
+dateModified: "2026-12-21"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -11,7 +11,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Última actualización: 21 de diciembre de 2026
 
-Version: 1.14
+Versión: 1.14
 
 ### Cambios en la versión 1.14 (21 de diciembre de 2026)
 

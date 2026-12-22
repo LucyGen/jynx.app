@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Aplikacja Matchmaking Gaming | Znajdź Kolegów LFG | Jynx",
-    "description": "Znajdź idealnych współgraczy dzięki inteligentnemu matchmakingowi Jynx. Dopasowanie po umiejętnościach, roli i stylu gry. Przestań grać solo.",
+    "title": "Jynx: Aplikacja Matchmaking Gaming | Znajdź Kolegów LFG",
+    "description": "Znajdź idealnych współgraczy dzięki inteligentnemu matchmakingowi Jynx. Dobieraj ich według umiejętności, roli i stylu gry, dołączaj do społeczności i nie graj solo.",
     "keywords": "aplikacja matchmaking gaming, inteligentne dopasowywanie, znaleźć kolegów gaming, społecznościowa platforma gaming, alternatywa LFG, wyszukiwarka drużyny gaming, gaming kompetytywny, społeczność gaming, matchmaking esports, koledzy League of Legends, matchmaking Valorant",
     "og_title": "Jynx - Inteligentna Aplikacja Matchmaking Gaming | Gdzie Gaming Staje Się Społeczny",
     "og_description": "Znajdź idealną drużynę gaming dzięki inteligentnemu matchmakingowi. Przestań grać solo.",
@@ -12,8 +12,8 @@
   },
   "about": {
     "meta": {
-      "title": "Jynx | O Nas",
-      "description": "Dowiedz się więcej o Jynx, platformie społeczności gaming, która przekształca samotne granie w doświadczenie społeczne.",
+      "title": "O Jynx | Społecznościowa Platforma Gamingowa Stworzona przez Graczy",
+      "description": "Poznaj Jynx, platformę społeczności gamingowej stworzoną przez graczy, która zmienia samotne granie w doświadczenie społeczne i pomaga ci znaleźć współgraczy.",
       "og_title": "O Jynx - Poznaj Zespół Za Inteligentnym Matchmakingiem Gaming",
       "og_description": "Założone przez graczy dla graczy. Poznaj misję Jynx przekształcania samotnego grania w doświadczenia społeczne.",
       "og_image_alt": "Zespół Jynx i Przegląd Platformy",
@@ -139,8 +139,8 @@
   },
   "privacy": {
     "meta": {
-      "title": "Jynx | Polityka Prywatności",
-      "description": "Dowiedz się, jak Jynx chroni twoją prywatność i zarządza twoimi danymi. Nasza przejrzysta polityka prywatności przedstawia nasze praktyki i twoje prawa.",
+      "title": "Polityka Prywatności Jynx | Jak Chronimy Twoje Dane",
+      "description": "Dowiedz się, jak Jynx chroni twoją prywatność i przetwarza twoje dane. Przejrzysta polityka prywatności opisuje nasze praktyki, twoje prawa i możliwości wyboru.",
       "og_title": "Polityka Prywatności Jynx - Twoja Ochrona Danych",
       "og_description": "Przejrzysta polityka prywatności opisująca, jak Jynx obsługuje twoje dane gaming.",
       "og_image_alt": "Polityka Prywatności Jynx",
@@ -152,13 +152,13 @@
     "last_updated": "Ostatnia aktualizacja: 21 grudnia 2026",
     "changelog_v114": {
       "title": "Zmiany w wersji 1.14 (21 grudnia 2026)",
-      "i1": "Przepisuje wpis w §9 dotyczący Google Cloud / Firebase: wskazuje podmiot zawierający umowę i podstawę z art. 33 LGPD oraz wymienia lokalizacje danych.",
+      "i1": "Nadaje nowe brzmienie wpisowi w §9 dotyczącemu Google Cloud / Firebase: wskazuje podmiot, z którym zawarto umowę, i podstawę z art. 33 LGPD oraz wymienia lokalizacje danych.",
       "i2": "Dodaje §4.12 (sieć dostarczania treści Cloudflare).",
-      "i3": "Dodaje §4.13 (dostawcy modeli AI i hosting deweloperski używane przez nasz zespół inżynierów) oraz odpowiadające wpisy w §9.",
+      "i3": "Dodaje §4.13 (dostawcy modeli AI i hosting deweloperski, z których korzysta nasz zespół inżynierów) oraz odpowiednie wpisy w §9.",
       "i4": "Dodaje do §11 akapit o sposobie ogłaszania zmian dotyczących podmiotów przetwarzających.",
-      "i5": "Usuwa notatkę historyczną w §9, która nie odpowiadała już liście podmiotów przetwarzających."
+      "i5": "Usuwa z §9 notatkę historyczną, która nie odpowiadała już liście podmiotów przetwarzających."
     },
-    "version": "Wersja: 1.1",
+    "version": "Wersja: 1.14",
     "intro": {
       "title": "1. Wprowadzenie",
       "p1": "Jynx (\"my\", \"nasze\", \"aplikacja\") to społecznościowa platforma gaming, która pozwala graczom łączyć się, tworzyć zespoły i grać razem.",
@@ -366,12 +366,12 @@
       },
       "cdn": {
         "title": "4.12. Sieć dostarczania treści i przechowywanie mediów (Cloudflare)",
-        "p1": "Zdjęcia profilowe, obrazy z galerii i inne media wyświetlane w aplikacji są dostarczane przez <strong>cdn.jynx.app</strong>, usługę działającą w sieci Cloudflare (Cloudflare, Inc., Stany Zjednoczone), która działa jako nasz podmiot przetwarzający (RODO art. 28; LGPD art. 39 — operador) na podstawie Aneksu o przetwarzaniu danych Cloudflare. Cloudflare odbiera każde żądanie multimediów z twojego urządzenia, przekazuje je do naszego magazynu i przechowuje tymczasową kopię pliku w swoich lokalizacjach brzegowych (edge) przez okres do 30 dni, aby ten sam obraz mógł być szybciej udostępniany wielu użytkownikom. Cloudflare przetwarza zatem same pliki multimedialne oraz dane techniczne żądania (takie jak twój adres IP i adres żądanego pliku). Obrazy udostępniane w czatach prywatnych nie są dostarczane przez tę sieć.",
+        "p1": "Zdjęcia profilowe, obrazy z galerii i inne media wyświetlane w aplikacji są dostarczane przez <strong>cdn.jynx.app</strong>, usługę działającą w sieci Cloudflare. Spółka Cloudflare, Inc. (Stany Zjednoczone) działa jako nasz podmiot przetwarzający (RODO art. 28; LGPD art. 39 — operador) na podstawie Aneksu o przetwarzaniu danych Cloudflare. Cloudflare odbiera z twojego urządzenia każde żądanie multimediów, przekazuje je do naszego magazynu i przechowuje tymczasową kopię pliku w swoich lokalizacjach brzegowych (edge) przez okres do 30 dni, aby ten sam obraz mógł być szybciej udostępniany wielu użytkownikom. Cloudflare przetwarza zatem same pliki multimedialne oraz dane techniczne żądania (takie jak twój adres IP i adres żądanego pliku). Obrazy udostępniane w czatach prywatnych nie są dostarczane przez tę sieć.",
         "p2": "Cloudflare zapewnia również sieć dostarczania treści dla naszej strony internetowej (§1) i obsługuje usługę generowania awatarów opisaną w §4.11."
       },
       "engineering": {
         "title": "4.13. Narzędzia inżynieryjne i operacyjne (dostawcy modeli AI i hosting deweloperski)",
-        "intro": "Nasi inżynierowie i zautomatyzowani asystenci inżynieryjni korzystają z dostawców modeli AI i serwera deweloperskiego do budowania, obsługi, debugowania i zabezpieczania Jynx. W ramach tej pracy dane osobowe przechowywane w naszych systemach produkcyjnych — rekordy kont i profili, wiadomości, rekordy moderacji i logi techniczne — mogą być udostępniane lub przetwarzane za pośrednictwem następujących dostawców usług, z których korzystamy w celu obsługi, debugowania, zabezpieczania i ulepszania Usługi:",
+        "intro": "Nasi inżynierowie i zautomatyzowani asystenci inżynieryjni korzystają z usług dostawców modeli AI i serwera deweloperskiego do budowania, obsługi, debugowania i zabezpieczania Jynx. W ramach tej pracy dostęp do danych osobowych przechowywanych w naszych systemach produkcyjnych — danych kont i profili, wiadomości, rekordów moderacji i logów technicznych — lub ich przetwarzanie może odbywać się za pośrednictwem następujących dostawców usług, z których korzystamy w celu obsługi, debugowania, zabezpieczania i ulepszania Usługi:",
         "anthropic": "<strong>Anthropic</strong> (modele AI Claude): Anthropic Ireland, Limited, Irlandia.",
         "hetzner": "<strong>Hetzner Online GmbH</strong> (Niemcy): hostuje nasz serwer deweloperski, zlokalizowany w Finlandii, z którego działają te narzędzia.",
         "outro": "Zabezpieczenia transferu opisuje §9."
@@ -575,7 +575,7 @@
       "title": "9. Międzynarodowe Przekazywanie Danych",
       "p1": "Twoje dane mogą być przekazywane i przechowywane na serwerach znajdujących się poza twoją jurysdykcją, w tym:",
       "google_label": "Google Cloud / Firebase:",
-      "google": "Nasze usługi Google Cloud są świadczone przez Google Cloud France SARL na podstawie Aneksu o przetwarzaniu danych Google Cloud (dla Cloud Firestore, Cloud Storage for Firebase, Cloud Functions for Firebase i Firebase App Check), który zawiera standardowe klauzule umowne zatwierdzone przez brazylijski organ ochrony danych (ANPD) dla dalszych transferów Google do jego własnych dalszych podmiotów przetwarzających. Nasze dane są obecnie przechowywane w centrach danych Google w Stanach Zjednoczonych (Cloud Firestore w us-central1, Cloud Storage w US-EAST1; Firebase Authentication działa wyłącznie z centrów danych w USA), a niektóre usługi Firebase (takie jak wiadomości push, App Check, Remote Config i Hosting) działają w globalnej infrastrukturze Google. Google jest również odbiorcą danych analitycznych strony internetowej opisanych w §10. Transfery z UE/EOG opierają się na ogólnych zabezpieczeniach poniżej.",
+      "google": "Nasze usługi Google Cloud są świadczone przez Google Cloud France SARL na podstawie Aneksu o przetwarzaniu danych Google Cloud (dla Cloud Firestore, Cloud Storage for Firebase, Cloud Functions for Firebase i Firebase App Check), który zawiera standardowe klauzule umowne zatwierdzone przez brazylijski organ ochrony danych (ANPD) na potrzeby dalszych transferów danych przez Google do własnych podprocesorów. Nasze dane są obecnie przechowywane w centrach danych Google w Stanach Zjednoczonych (Cloud Firestore w us-central1, Cloud Storage w US-EAST1; Firebase Authentication działa wyłącznie z centrów danych w USA), a niektóre usługi Firebase (takie jak powiadomienia push, App Check, Remote Config i Hosting) działają w globalnej infrastrukturze Google. Google jest również odbiorcą danych analitycznych strony internetowej opisanych w §10. Transfery z UE/EOG opierają się na ogólnych zabezpieczeniach poniżej.",
       "sentry_label": "Sentry:",
       "sentry": "Serwery w USA; transfery z UE/EOG opierają się na EU-US Data Privacy Framework (obowiązującym od lipca 2023, zastępującym unieważniony Privacy Shield) dla podmiotów Sentry samocertyfikowanych w ramach DPF lub na standardowych klauzulach umownych tam, gdzie DPF nie ma zastosowania",
       "esp_label": "Dostawca usług e-mail (ESP):",
@@ -596,7 +596,7 @@
       "br_aws_label": "Do AWS w Brazylii (moderacja obrazów, podmiot przetwarzający):",
       "br_aws": "Przeskok AWS Rekognition pozostaje w kraju — działa w regionie AWS São Paulo (§4.8). Obraz jest najpierw przekazywany przez infrastrukturę Google Cloud Jynx, objętą ogólnymi warunkami transferu Google Cloud / Firebase powyżej",
       "br_google_label": "Do Google Cloud (infrastruktura chmurowa, podmiot przetwarzający):",
-      "br_google": "Nasza umowa jest zawarta z Google Cloud France SARL, mającą siedzibę w Unii Europejskiej. Dla tego odcinka opieramy się na art. 33(I) LGPD w związku z uchwałą ANPD CD/ANPD nº 32/2026 (opublikowaną 27 stycznia 2026), uznającą Unię Europejską — w tym Francję — za zapewniającą odpowiedni poziom ochrony. Dalsze transfery Google do jego dalszych podmiotów przetwarzających są regulowane standardowymi klauzulami umownymi zatwierdzonymi przez ANPD, włączonymi do Aneksu o przetwarzaniu danych Google Cloud. (Podlega tej samej ponownej ocenie ANPD opisanej wyżej; w razie zawieszenia decyzji o adekwatności Jynx wdroży alternatywny mechanizm z art. 33.)",
+      "br_google": "Nasza umowa jest zawarta z Google Cloud France SARL, mającą siedzibę w Unii Europejskiej. Dla tego odcinka opieramy się na art. 33(I) LGPD w związku z uchwałą ANPD CD/ANPD nº 32/2026 (opublikowaną 27 stycznia 2026), uznającą Unię Europejską — w tym Francję — za zapewniającą odpowiedni poziom ochrony. Dalsze transfery danych przez Google do jego podprocesorów podlegają standardowym klauzulom umownym zatwierdzonym przez ANPD i włączonym do Aneksu o przetwarzaniu danych Google Cloud. (Podlega tej samej ponownej ocenie ANPD opisanej wyżej; w razie zawieszenia decyzji o adekwatności Jynx wdroży alternatywny mechanizm z art. 33.)",
       "br_hetzner_label": "Do Hetzner w Niemczech (hosting deweloperski):",
       "br_hetzner": "Opieramy się na art. 33(I) LGPD w związku z uchwałą ANPD CD/ANPD nº 32/2026, uznającą Unię Europejską za zapewniającą odpowiedni poziom ochrony (ta sama uwaga o ponownej ocenie co wyżej).",
       "br_anthropic_label": "Do Anthropic (dostawca modeli AI):",
@@ -662,8 +662,8 @@
   },
   "terms": {
     "meta": {
-      "title": "Jynx | Warunki Usługi",
-      "description": "Przeczytaj Warunki Usługi Jynx. Te warunki określają twoje prawa i obowiązki podczas korzystania z naszej platformy społeczności gaming.",
+      "title": "Warunki Usługi Jynx | Twoje Prawa i Obowiązki",
+      "description": "Przeczytaj Warunki Usługi Jynx. Te warunki określają twoje prawa i obowiązki podczas korzystania z naszej usługi i platformy społeczności gamingowej.",
       "og_title": "Warunki Usługi Jynx",
       "og_description": "Warunki opisujące twoje prawa i obowiązki na platformie Jynx.",
       "og_image_alt": "Warunki Usługi Jynx",
@@ -1535,7 +1535,7 @@
   },
   "download": {
     "meta": {
-      "title": "Pobierz Jynx - Społecznościowa Platforma Gaming",
+      "title": "Pobierz Jynx - Społecznościowa Platforma Gamingowa i Aplikacja LFG",
       "description": "Pobierz Jynx na iPhone'a, Androida, Windows, Maca albo w przeglądarce. Łącz się z graczami, znajdź kolegów, dołączaj do społeczności i dopasuj się do swojej squady.",
       "og_title": "Pobierz Aplikację Jynx - Znajdź Swoją Drużynę Gaming",
       "og_description": "Pobierz aplikację Jynx na iOS, Android, Windows, Maca albo w przeglądarce. Zacznij znajdować kompatybilnych kolegów z matchmakingiem AI.",

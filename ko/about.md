@@ -1,6 +1,6 @@
 ---
-title: "소개"
-description: "혼자 하는 게임을 소셜 경험으로 바꾸는 게임 커뮤니티 플랫폼, Jynx를 더 알아보세요."
+title: "Jynx 소개 | 게이머가 만든 게임 소셜 플랫폼"
+description: "게이머들이 창립한 게임 커뮤니티 플랫폼 Jynx에 대해 더 알아보세요. 혼자 하는 게임을 소셜 경험으로 바꾸고 팀원을 찾을 수 있도록 도와줍니다."
 canonical: "https://jynx.app/ko/about.html"
 locale: "ko"
 dateModified: "2026-12-12"
@@ -55,4 +55,4 @@ Jynx는 단순한 플랫폼 이상입니다—게임이 함께할 때 더 좋다
 
 완벽한 게임 스쿼드를 찾아보세요 — Jynx는 iOS, Android, Windows, Mac, 웹에서 이용할 수 있습니다.
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/kr/app/id6755744762?ct=about&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=about) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dabout) [![Microsoft Store 다운로드 배지](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=about)
+[Download Jynx on the App Store](https://apps.apple.com/kr/app/id6755744762?ct=about&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=about) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dabout) [Microsoft Store에서 Jynx 다운로드](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=about)

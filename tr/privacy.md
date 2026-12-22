@@ -1,9 +1,9 @@
 ---
-title: "Gizlilik Politikası"
-description: "Jynx'in gizlilik politikasını okuyun. Bilgilerinizi nasıl topladığımızı, kullandığımızı ve koruduğumuzu öğrenin."
+title: "Jynx Gizlilik Politikası | Verilerinizi Nasıl Koruyoruz"
+description: "Jynx'in gizlilik politikasını okuyun. Bilgilerinizi nasıl topladığımızı, kullandığımızı ve koruduğumuzu öğrenin. Şeffaf gizlilik politikamız uygulamalarımızı, haklarınızı ve seçeneklerinizi özetler."
 canonical: "https://jynx.app/tr/privacy.html"
 locale: "tr"
-dateModified: "2026-11-17"
+dateModified: "2026-12-21"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -11,7 +11,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Son güncelleme: 21 Aralık 2026
 
-Version: 1.14
+Versiyon: 1.14
 
 ### Sürüm 1.14'teki Değişiklikler (21 Aralık 2026)
 

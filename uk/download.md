@@ -1,5 +1,5 @@
 ---
-title: "Завантажити Jynx - Соціальну Ігрову Платформу"
+title: "Завантажити Jynx - Соціальну Ігрову Платформу та LFG-Додаток"
 description: "Завантажте Jynx на iPhone, Android, Windows, Mac або у браузері. З'єднуйтесь з геймерами, знаходьте тіммейтів, приєднуйтесь до спільнот і матчіться з командою."
 canonical: "https://jynx.app/uk/download.html"
 locale: "uk"
@@ -11,7 +11,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Матчте з сумісними тіммейтами та дуо для ваших ігор — безкоштовно на iOS, Android, Windows, Mac та вебі.
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/ua/app/id6755744762?ct=download-hero&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero) [![](/assets/images/mac-app-store-badge-en-us-BXhUo-w5.svg)](https://apps.apple.com/ua/app/id6755744762?ct=download-hero-mac&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero-mac&platform=mac) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-hero) [![Банер завантаження Microsoft Store](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download)
+[Download Jynx on the App Store](https://apps.apple.com/ua/app/id6755744762?ct=download-hero&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero) [Завантажте Jynx у Mac App Store](https://apps.apple.com/ua/app/id6755744762?ct=download-hero-mac&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero-mac&platform=mac) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-hero) [Завантажте Jynx у Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download)
 
 [Або грайте миттєво у вебі](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-hero)
 
@@ -25,10 +25,10 @@ Jynx — компаньйон-додаток нового покоління д�
 
 Jynx доступний в усіх основних магазинах додатків і у вашому браузері — оберіть платформу і почніть підбір за лічені хвилини.
 
-- Знаходьте тіммейтів на iOS Завантажте додаток, щоб знайти ігрових тіммейтів в App Store, і матчіться з гравцями, близькими до вашого рівня. Потрібен iOS 15.5 або новіший. [![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/ua/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
-- Знайдіть своє дуо на Android Отримайте додаток пошуку дуо в Google Play і знайдіть ігрових друзів за лічені хвилини. Потрібен Android 8.0 або новіший. [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
-- Знаходьте тіммейтів на Windows Отримайте додаток пошуку дуо з Microsoft Store і знайдіть ігрових друзів за лічені хвилини. [![Банер завантаження Microsoft Store](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
-- Знаходьте тіммейтів на Mac Отримайте додаток для Mac у Mac App Store і знайдіть ігрових друзів на своєму десктопі. Потрібен macOS 12.0 або новіший. [![](/assets/images/mac-app-store-badge-en-us-BXhUo-w5.svg)](https://apps.apple.com/ua/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
+- Знаходьте тіммейтів на iOS Завантажте додаток, щоб знайти ігрових тіммейтів в App Store, і матчіться з гравцями, близькими до вашого рівня. Потрібен iOS 15.5 або новіший. [Download Jynx on the App Store](https://apps.apple.com/ua/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
+- Знайдіть своє дуо на Android Отримайте додаток пошуку дуо в Google Play і знайдіть ігрових друзів за лічені хвилини. Потрібен Android 8.0 або новіший. [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
+- Знаходьте тіммейтів на Windows Отримайте додаток пошуку дуо з Microsoft Store і знайдіть ігрових друзів за лічені хвилини. [Завантажте Jynx у Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
+- Знаходьте тіммейтів на Mac Отримайте додаток для Mac у Mac App Store і знайдіть ігрових друзів на своєму десктопі. Потрібен macOS 12.0 або новіший. [Завантажте Jynx у Mac App Store](https://apps.apple.com/ua/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
 - Грайте у вебі Відкрийте вебдодаток Jynx у браузері і почніть підбір одразу — без завантаження, без встановлення. Працює на десктопі та мобільних. [Грайте у вебі](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
 ## Безкоштовний LFG-додаток — користуйтеся безкоштовно, Jynx+ за бажанням
@@ -71,7 +71,7 @@ Jynx вимагає iOS 15.5 або новіший для iPhone, macOS 12.0 а�
 
 Створено спільнотою
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/ua/app/id6755744762?ct=download-feedback&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-feedback) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-feedback) [![Банер завантаження Microsoft Store](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-feedback)
+[Download Jynx on the App Store](https://apps.apple.com/ua/app/id6755744762?ct=download-feedback&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-feedback) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-feedback) [Завантажте Jynx у Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-feedback)
 
 ### Ваші пропозиції — наш пріоритет
 

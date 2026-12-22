@@ -1,6 +1,6 @@
 ---
-title: "सर्विस की शर्तें"
-description: "Jynx के Terms of Service पढ़ें। ये terms हमारे gaming community platform का उपयोग करते समय आपके अधिकारों और जिम्मेदारियों को outline करते हैं।"
+title: "Jynx सर्विस की शर्तें | आपके अधिकार और जिम्मेदारियाँ"
+description: "Jynx सर्विस की शर्तें पढ़ें। ये शर्तें हमारे गेमिंग कम्युनिटी प्लेटफॉर्म और सर्विस का उपयोग करते समय आपके अधिकारों और जिम्मेदारियों को स्पष्ट करती हैं।"
 canonical: "https://jynx.app/hi/terms.html"
 locale: "hi"
 dateModified: "2026-12-11"

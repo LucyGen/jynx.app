@@ -1,5 +1,5 @@
 ---
-title: "Unduh Jynx - Platform Sosial Gaming"
+title: "Unduh Jynx - Platform Sosial Gaming dan Aplikasi LFG"
 description: "Unduh Jynx di iPhone, Android, Windows, Mac, atau di peramban Anda. Terhubung dengan gamer, temukan rekan tim, gabung komunitas, dan match dengan squad Anda."
 canonical: "https://jynx.app/id/download.html"
 locale: "id"
@@ -11,7 +11,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Match dengan rekan tim dan duo yang kompatibel untuk game Anda — gratis di iOS, Android, Windows, Mac, dan web.
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/id/app/id6755744762?ct=download-hero&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero) [![](/assets/images/mac-app-store-badge-en-us-BXhUo-w5.svg)](https://apps.apple.com/id/app/id6755744762?ct=download-hero-mac&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero-mac&platform=mac) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-hero) [![Lencana unduh Microsoft Store](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download)
+[Download Jynx on the App Store](https://apps.apple.com/id/app/id6755744762?ct=download-hero&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero) [Unduh Jynx di Mac App Store](https://apps.apple.com/id/app/id6755744762?ct=download-hero-mac&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero-mac&platform=mac) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-hero) [Unduh Jynx di Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download)
 
 [Atau main langsung di web](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-hero)
 
@@ -25,10 +25,10 @@ Dinilai 4,4 di Google Play di Brasil (123 rating, 10K+ instalasi) · Baru di App
 
 Jynx tersedia di semua app store utama dan di peramban Anda — pilih platform Anda dan mulai match dalam hitungan menit.
 
-- Temukan rekan tim di iOS Unduh aplikasi untuk menemukan rekan tim gaming dari App Store dan match dengan pemain di sekitar level skill Anda. Memerlukan iOS 15.5 atau lebih baru. [![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/id/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
-- Temukan duo Anda di Android Dapatkan aplikasi duo finder di Google Play dan bertemu teman gaming dalam hitungan menit. Memerlukan Android 8.0 atau lebih baru. [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
-- Temukan rekan tim di Windows Dapatkan aplikasi duo finder dari Microsoft Store dan bertemu teman gaming dalam hitungan menit. [![Lencana unduh Microsoft Store](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
-- Temukan rekan tim di Mac Dapatkan aplikasi Mac di Mac App Store dan bertemu teman gaming dari desktop Anda. Memerlukan macOS 12.0 atau lebih baru. [![](/assets/images/mac-app-store-badge-en-us-BXhUo-w5.svg)](https://apps.apple.com/id/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
+- Temukan rekan tim di iOS Unduh aplikasi untuk menemukan rekan tim gaming dari App Store dan match dengan pemain di sekitar level skill Anda. Memerlukan iOS 15.5 atau lebih baru. [Download Jynx on the App Store](https://apps.apple.com/id/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
+- Temukan duo Anda di Android Dapatkan aplikasi duo finder di Google Play dan bertemu teman gaming dalam hitungan menit. Memerlukan Android 8.0 atau lebih baru. [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
+- Temukan rekan tim di Windows Dapatkan aplikasi duo finder dari Microsoft Store dan bertemu teman gaming dalam hitungan menit. [Unduh Jynx di Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
+- Temukan rekan tim di Mac Dapatkan aplikasi Mac di Mac App Store dan bertemu teman gaming dari desktop Anda. Memerlukan macOS 12.0 atau lebih baru. [Unduh Jynx di Mac App Store](https://apps.apple.com/id/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
 - Main di web Buka aplikasi web Jynx di peramban Anda dan langsung mulai match — tanpa unduh, tanpa instal. Berfungsi di desktop dan mobile. [Main di web](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
 ## Aplikasi LFG gratis — gratis dipakai, Jynx+ opsional
@@ -71,7 +71,7 @@ Tanpa toksisitas
 
 Didorong oleh komunitas
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/id/app/id6755744762?ct=download-feedback&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-feedback) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-feedback) [![Lencana unduh Microsoft Store](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-feedback)
+[Download Jynx on the App Store](https://apps.apple.com/id/app/id6755744762?ct=download-feedback&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-feedback) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-feedback) [Unduh Jynx di Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-feedback)
 
 ### Saran Anda, prioritas kami
 

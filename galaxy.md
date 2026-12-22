@@ -1190,7 +1190,7 @@ MOBAs are Jynx's home turf: five-player games where a duo that communicates beat
 
 Download Jynx and find teammates for any game in this galaxy — the filters each game supports, then a voice room once you match.
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/us/app/id6755744762?ct=game_galaxy&utm_source=jynx.app&utm_medium=web&utm_campaign=game_galaxy&utm_content=galaxy) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&hl=en&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dgame_galaxy%26utm_content%3Dgalaxy) [![Microsoft Store download badge](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct)
+[Download Jynx on the App Store](https://apps.apple.com/us/app/id6755744762?ct=game_galaxy&utm_source=jynx.app&utm_medium=web&utm_campaign=game_galaxy&utm_content=galaxy) [Download Jynx on Google Play](https://play.google.com/store/apps/details?id=app.jynx&hl=en&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dgame_galaxy%26utm_content%3Dgalaxy) [Download Jynx on the Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct)
 
 [duo finders & guides](/games.html)
 

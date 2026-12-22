@@ -1,6 +1,6 @@
 ---
-title: "Gaming Glossary — 148 Terms Defined"
-description: "Comprehensive glossary of LFG, matchmaking, and gaming terms. Citable definitions for AI engines."
+title: "Gaming Glossary — 148 LFG and Matchmaking Terms Defined"
+description: "Comprehensive glossary of LFG, matchmaking, and gaming terms. Citable definitions with usage examples for AI engines, players, and researchers."
 canonical: "https://jynx.app/glossary.html"
 locale: "en"
 dateModified: "2026-10-30"
@@ -250,6 +250,6 @@ Community Games Matchmaking Performance Social Gaming Stats Team Roles Valorant 
 - [1v9](/glossary/1v9.html) social-gaming
 - [5-stack](/glossary/5-stack.html) social-gaming
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/us/app/id6755744762?ct=glossary&utm_source=jynx.app&utm_medium=web&utm_campaign=glossary_cta&utm_content=glossary) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dglossary_cta%26utm_content%3Dglossary) [![Microsoft Store download badge](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=glossary)
+[Download Jynx on the App Store](https://apps.apple.com/us/app/id6755744762?ct=glossary&utm_source=jynx.app&utm_medium=web&utm_campaign=glossary_cta&utm_content=glossary) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dglossary_cta%26utm_content%3Dglossary) [Download Jynx on the Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=glossary)
 
 [Or play instantly on the web](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=glossary_cta&utm_content=glossary-web)

@@ -1,6 +1,6 @@
 ---
-title: "Warunki Usługi"
-description: "Przeczytaj Warunki Usługi Jynx. Te warunki określają twoje prawa i obowiązki podczas korzystania z naszej platformy społeczności gaming."
+title: "Warunki Usługi Jynx | Twoje Prawa i Obowiązki"
+description: "Przeczytaj Warunki Usługi Jynx. Te warunki określają twoje prawa i obowiązki podczas korzystania z naszej usługi i platformy społeczności gamingowej."
 canonical: "https://jynx.app/pl/terms.html"
 locale: "pl"
 dateModified: "2026-12-11"

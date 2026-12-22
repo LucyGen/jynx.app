@@ -1,5 +1,5 @@
 ---
-title: "Jynx 다운로드 - 게임 소셜 플랫폼"
+title: "Jynx 다운로드 - 게임 소셜 플랫폼 및 LFG 앱"
 description: "Jynx를 iPhone, Android, Windows, Mac 또는 브라우저에서 무료로 다운로드하세요. 게이머들과 연결하고, 함께할 팀원을 찾고, 커뮤니티에 참여하고, 나와 잘 맞는 스쿼드와 바로 매치하세요. 웹 버전은 설치 없이 브라우저에서 바로 이용할 수 있습니다."
 canonical: "https://jynx.app/ko/download.html"
 locale: "ko"
@@ -11,7 +11,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 하는 게임에 맞는 팀원과 듀오를 매치하세요 — iOS, Android, Windows, Mac, 웹에서 무료.
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/kr/app/id6755744762?ct=download-hero&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero) [![](/assets/images/mac-app-store-badge-en-us-BXhUo-w5.svg)](https://apps.apple.com/kr/app/id6755744762?ct=download-hero-mac&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero-mac&platform=mac) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-hero) [![Microsoft Store 다운로드 배지](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download)
+[Download Jynx on the App Store](https://apps.apple.com/kr/app/id6755744762?ct=download-hero&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero) [Mac App Store에서 Jynx 다운로드](https://apps.apple.com/kr/app/id6755744762?ct=download-hero-mac&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero-mac&platform=mac) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-hero) [Microsoft Store에서 Jynx 다운로드](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download)
 
 [또는 웹에서 바로 플레이](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-hero)
 
@@ -25,10 +25,10 @@ Jynx는 게이머를 위한 차세대 컴패니언 앱입니다 — 게임, 랭�
 
 Jynx는 모든 주요 앱스토어와 브라우저에서 이용할 수 있습니다 — 플랫폼을 고르고 몇 분 만에 매칭을 시작하세요.
 
-- iOS에서 팀원 찾기 App Store에서 앱을 다운로드해 게임 팀원을 찾고, 실력이 비슷한 플레이어와 매치하세요. iOS 15.5 이상 필요. [![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/kr/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
-- Android에서 듀오 찾기 Google Play에서 듀오 파인더 앱을 받고 몇 분 만에 게임 친구를 만나세요. Android 8.0 이상 필요. [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
-- Windows에서 팀원 찾기 Microsoft Store에서 듀오 파인더 앱을 받고 몇 분 만에 게임 친구를 만나세요. [![Microsoft Store 다운로드 배지](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
-- Mac에서 팀원 찾기 Mac App Store에서 Mac 앱을 받고 데스크톱에서 게임 친구를 만나보세요. macOS 12.0 이상 필요. [![](/assets/images/mac-app-store-badge-en-us-BXhUo-w5.svg)](https://apps.apple.com/kr/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
+- iOS에서 팀원 찾기 App Store에서 앱을 다운로드해 게임 팀원을 찾고, 실력이 비슷한 플레이어와 매치하세요. iOS 15.5 이상 필요. [Download Jynx on the App Store](https://apps.apple.com/kr/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
+- Android에서 듀오 찾기 Google Play에서 듀오 파인더 앱을 받고 몇 분 만에 게임 친구를 만나세요. Android 8.0 이상 필요. [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
+- Windows에서 팀원 찾기 Microsoft Store에서 듀오 파인더 앱을 받고 몇 분 만에 게임 친구를 만나세요. [Microsoft Store에서 Jynx 다운로드](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
+- Mac에서 팀원 찾기 Mac App Store에서 Mac 앱을 받고 데스크톱에서 게임 친구를 만나보세요. macOS 12.0 이상 필요. [Mac App Store에서 Jynx 다운로드](https://apps.apple.com/kr/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
 - 웹에서 플레이 브라우저에서 Jynx 웹 앱을 열고 바로 매칭을 시작하세요 — 다운로드도 설치도 없습니다. 데스크톱과 모바일에서 작동합니다. [웹에서 플레이](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
 ## 무료 LFG 앱 — 무료로 이용하고, Jynx+는 선택
@@ -71,7 +71,7 @@ Jynx는 iPhone에서는 iOS 15.5 이상, Mac에서는 macOS 12.0 이상, Android
 
 커뮤니티 중심
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/kr/app/id6755744762?ct=download-feedback&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-feedback) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-feedback) [![Microsoft Store 다운로드 배지](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-feedback)
+[Download Jynx on the App Store](https://apps.apple.com/kr/app/id6755744762?ct=download-feedback&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-feedback) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-feedback) [Microsoft Store에서 Jynx 다운로드](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-feedback)
 
 ### 귀하의 제안, 우리의 우선순위
 

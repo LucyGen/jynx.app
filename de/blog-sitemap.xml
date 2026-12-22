@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://jynx.app/de/blog.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog.html" />
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://jynx.app/de/blog/halo-campaign-evolved-koop-guide-2026.html</loc>
-    <lastmod>2025-10-28</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/blog/halo-campaign-evolved-coop-guide-2026.html" />
@@ -49,12 +49,12 @@
     <image:image>
       <image:loc>https://jynx.app/assets/images/blog/featured/halo-campaign-evolved-coop-guide-2026/hero.webp</image:loc>
       <image:caption>Master Chief und Squad im Halo Campaign Evolved Koop-Gameplay</image:caption>
-      <image:title>Halo: Campaign Evolved Koop: Finde dein perfektes Squad für 2026</image:title>
+      <image:title>Halo: Campaign Evolved Koop: Finde dein perfektes Squad 2026</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://jynx.app/de/blog/ki-gaming-matchmaking-leitfaden.html</loc>
-    <lastmod>2025-10-28</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
       <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/blog/dalil-mujama-al-alab-ai.html" />

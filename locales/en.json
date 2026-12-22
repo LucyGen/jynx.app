@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Gaming Matchmaking App | Find LFG Teammates | Jynx",
-    "description": "Find your perfect gaming teammates with Jynx's smart matchmaking. Match by skill, role & playstyle. Stop playing alone.",
+    "title": "Jynx: Gaming Matchmaking App | Find LFG Teammates",
+    "description": "Find your perfect gaming teammates with Jynx's smart matchmaking. Match by skill, role and playstyle, join communities, and stop playing alone.",
     "keywords": "gaming matchmaking app, smart matchmaking, find gaming teammates, gaming social platform, LFG alternative, gaming squad finder, competitive gaming, gaming community, esports matchmaking, League of Legends teammates, Valorant matchmaking",
     "og_title": "Jynx - Smart Gaming Matchmaking App | Where Gaming Gets Social",
     "og_description": "Find your perfect gaming squad with intelligent matchmaking. Stop playing alone.",
@@ -12,8 +12,8 @@
   },
   "about": {
     "meta": {
-      "title": "Jynx | About Us",
-      "description": "Learn more about Jynx, the gaming community platform that transforms solo gaming into a social experience.",
+      "title": "About Jynx | The Gaming Social Platform Built by Gamers",
+      "description": "Learn more about Jynx, the gaming community platform founded by gamers that transforms solo gaming into a social experience and helps you find teammates.",
       "og_title": "About Jynx - Meet the Team Behind Smart Gaming Matchmaking",
       "og_description": "Founded by gamers for gamers. Learn about Jynx's mission to transform solo gaming into social experiences.",
       "og_image_alt": "Jynx Team and Platform Overview",
@@ -139,8 +139,8 @@
   },
   "privacy": {
     "meta": {
-      "title": "Jynx | Privacy Policy",
-      "description": "Learn how Jynx protects your privacy and handles your data. Our transparent privacy policy outlines our practices and your rights.",
+      "title": "Jynx Privacy Policy | How We Protect Your Data",
+      "description": "Learn how Jynx protects your privacy and handles your data. Our transparent privacy policy outlines our practices, your rights, and your choices.",
       "og_title": "Jynx Privacy Policy - Your Data Protection",
       "og_description": "Transparent privacy policy outlining how Jynx handles your gaming data.",
       "og_image_alt": "Jynx Privacy Policy",
@@ -158,7 +158,7 @@
       "i4": "Adds a paragraph to §11 on how processor changes are announced.",
       "i5": "Removes a historical note in §9 that no longer matched the list of processors."
     },
-    "version": "Version: 1.1",
+    "version": "Version: 1.14",
     "intro": {
       "title": "1. Introduction",
       "p1": "Jynx (\"we\", \"our\", \"the application\") is a social gaming platform that allows players to connect, form teams and play together.",
@@ -662,8 +662,8 @@
   },
   "terms": {
     "meta": {
-      "title": "Jynx | Terms of Service",
-      "description": "Read the Terms of Service for Jynx. These terms outline your rights and responsibilities when using our gaming community platform.",
+      "title": "Jynx Terms of Service | Your Rights and Responsibilities",
+      "description": "Read the Terms of Service for Jynx. These terms outline your rights and responsibilities when using our gaming community platform and service.",
       "og_title": "Jynx Terms of Service",
       "og_description": "Terms outlining your rights and responsibilities on Jynx platform.",
       "og_image_alt": "Jynx Terms of Service",
@@ -1535,7 +1535,7 @@
   },
   "download": {
     "meta": {
-      "title": "Download Jynx - Gaming Social Platform",
+      "title": "Download Jynx - Gaming Social Platform and LFG App",
       "description": "Download Jynx on iPhone, Android, Windows, Mac, or in your browser. Connect with gamers, find teammates, join communities, and match with your squad.",
       "og_title": "Download Jynx App - Find Your Gaming Squad",
       "og_description": "Get the Jynx app on iOS, Android, Windows, Mac, or the web. Start finding compatible teammates with AI matchmaking.",
@@ -1836,7 +1836,7 @@
   },
   "blog": {
     "meta": {
-      "title": "Jynx Blog | Gaming Matchmaking Tips & Guides",
+      "title": "Jynx Blog | Gaming Matchmaking Tips and Guides",
       "description": "Discover expert tips on gaming matchmaking, building communities, and finding perfect teammates. Guides, strategies, and insights for gamers.",
       "index_title": "Jynx Blog | Gaming Matchmaking Tips & Guides",
       "index_description": "Discover expert tips on gaming matchmaking, building communities, and finding perfect teammates. Guides, strategies, and insights for gamers.",

@@ -1,9 +1,9 @@
 ---
-title: "Gaming Matchmaking App | LFG-Teamkollegen finden"
-description: "Finde deine perfekten Gaming-Teamkollegen mit Jynx' intelligentem Matchmaking. Matche nach Skill, Rolle & Spielstil. Hör auf, allein zu spielen."
+title: "Jynx: Gaming Matchmaking App | LFG-Teamkollegen finden"
+description: "Finde deine perfekten Gaming-Teamkollegen mit Jynx' smartem Matchmaking. Matche nach Skill, Rolle und Spielstil, tritt Communities bei und spiel nie mehr allein."
 canonical: "https://jynx.app/de/"
 locale: "de"
-dateModified: "2026-12-15"
+dateModified: "2026-12-21"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -11,7 +11,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 MATCH. TALK. PLAY. — native Sprachräume, dort, wo das Squad entsteht.
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/de/app/id6755744762?ct=hero&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero) [![](/assets/images/mac-app-store-badge-en-us-BXhUo-w5.svg)](https://apps.apple.com/de/app/id6755744762?ct=hero-mac&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero-mac&platform=mac) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dhero) [![Microsoft-Store-Download-Badge](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=hero)
+[Download Jynx on the App Store](https://apps.apple.com/de/app/id6755744762?ct=hero&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero) [Jynx im Mac App Store herunterladen](https://apps.apple.com/de/app/id6755744762?ct=hero-mac&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero-mac&platform=mac) [Get it on Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dhero) [Jynx im Microsoft Store herunterladen](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=hero)
 
 Mit 4,4 bewertet auf Google Play in Brasilien (123 Bewertungen, 10K+ Installationen) · Neu im App Store · Stand Dezember 2026.
 
@@ -60,7 +60,7 @@ DER SPIELER TYPEN, DIE WIR MATCHEN
 
 [Alle Bewertungen auf Google Play lesen](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/de/app/id6755744762?ct=reviews&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=reviews) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews) [![Microsoft-Store-Download-Badge](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=reviews)
+[Download Jynx on the App Store](https://apps.apple.com/de/app/id6755744762?ct=reviews&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=reviews) [Get it on Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews) [Jynx im Microsoft Store herunterladen](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=reviews)
 
 ## Die ganze Schleife, in einer App.
 
@@ -91,7 +91,7 @@ Duo-Finder und LFG-Guides für die Games, die du spielst — finde dein Squad sc
 
 - [GTA OnlineGTA heists run on leader-fronted setups, prep chains, and payout cuts. Jynx brings crews together by language and region, and platform, voice, and a weekly session get agreed in chat before anyone fronts a setup cost.](/games/gta-online/duo-finder.html)
 - [Counter-Strike 2Match on the ladder the client queues: Valve competitive rank from Silver I to Global Elite, language, region, and playstyle — Wingman duos through gold-band five-stacks.](/games/cs2/duo-finder.html)
-- [Marvel RivalsSeason 11.5 added Dracula to the roster on December 11, 2026. Jynx filters stacks on the ranked ladder from Bronze to One Above All, Vanguard/Duelist/Strategist role, language, and playstyle.](/games/marvel-rivals/duo-finder.html)
+- [Marvel RivalsDracula joined the roster on December 11, 2026. Rank and role are the easy part; the Team-Up counterpart is what a Rivals duo must compare.](/games/marvel-rivals/duo-finder.html)
 - [FortniteStop filling squads with randoms who drop solo. Match Fortnite duos, trios, and squads on the ranked ladder from Bronze to Unreal, plus language and playstyle.](/games/fortnite/duo-finder.html)
 - [Rainbow Six SiegeSkip the Discord shuffle. Jynx filters Siege stacks on declared rank from Copper to Champion, roles from Hard Breach to Roamer, language, and region.](/games/rainbow-six-siege/duo-finder.html)
 - [ValorantSkip the rank-gap roulette. Jynx pairs Valorant duos on declared rank tier, Duelist/Initiator/Controller/Sentinel role, region, and language — Iron through Radiant.](/games/valorant/duo-finder.html)
@@ -121,7 +121,7 @@ Schreib uns
 
 ### Gibt es eine Tinder-ähnliche App für Gamer, um Teamkollegen zu finden?
 
-Ja, und es wurde auch höchste Zeit. Traditionelles LFG ist kaputt — du spammst Discord-Kanäle, postest in Subreddits von vor 3 Tagen und hoffst, dass jemand, der deine Sprache spricht und in deinem Rang spielt, auch tatsächlich online ist, wenn du es bist. Das ist kein System, das ist Glücksspiel mit deiner Zeit. Jynx lässt dich nach dem filtern, was wirklich zählt: ähnliche Skill-Levels, Rollen, Sprache und gemeinsame Gaming-Präferenzen. Du swipst durch potenzielle Teamkollegen, die DEINEN Kriterien entsprechen, und überspringst peinliches Cold-Messaging. Der Unterschied? Du schreist nicht ins Leere in der Hoffnung, dass jemand antwortet. Du siehst nur Leute, die bereits zu deinem Rang passen, deine Sprache sprechen und deine Spiele spielen. Weniger Zeit damit, 'LFG' im Chat zu spammen, mehr Zeit im Spiel mit Leuten, mit denen du wirklich wieder zusammenspielen willst.
+Ja, und es wurde auch höchste Zeit. Traditionelles LFG ist kaputt — du spammst LFG-Kanäle, postest in drei Tage alten Subreddit-Threads und hoffst, dass jemand, der deine Sprache spricht und in deinem Rang spielt, auch tatsächlich online ist, wenn du es bist. Das ist kein System, das ist Glücksspiel mit deiner Zeit. Jynx lässt dich nach dem filtern, was wirklich zählt: ähnliche Skill-Levels, Rollen, Sprache und gemeinsame Gaming-Präferenzen. Du swipst durch potenzielle Teamkollegen, die DEINEN Kriterien entsprechen, und sparst dir das unangenehme Anschreiben von Fremden. Der Unterschied? Du schreist nicht ins Leere in der Hoffnung, dass jemand antwortet. Du siehst nur Leute, die bereits zu deinem Rang passen, deine Sprache sprechen und deine Spiele spielen. Weniger Zeit damit, 'LFG' im Chat zu spammen, mehr Zeit im Spiel mit Leuten, mit denen du wirklich wieder zusammenspielen willst. Und wenn ihr beide nach rechts swipt, ist der Sprachraum nur einen Fingertipp entfernt — direkt in der App.
 
 ### Wie trifft man Gamer online und baut eine Gaming-Freundesgruppe auf?
 
@@ -145,7 +145,7 @@ Keine Toxizität
 
 Community-getrieben
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/de/app/id6755744762?ct=feedback&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=feedback) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dfeedback) [![Microsoft-Store-Download-Badge](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=feedback)
+[Download Jynx on the App Store](https://apps.apple.com/de/app/id6755744762?ct=feedback&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=feedback) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dfeedback) [Jynx im Microsoft Store herunterladen](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=feedback)
 
 ### Deine Vorschläge, unsere Priorität
 

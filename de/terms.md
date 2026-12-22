@@ -1,6 +1,6 @@
 ---
-title: "Nutzungsbedingungen"
-description: "Lies die Nutzungsbedingungen für Jynx. Diese Bedingungen beschreiben deine Rechte und Pflichten bei der Nutzung unserer Gaming-Community-Plattform."
+title: "Jynx Nutzungsbedingungen | Deine Rechte und Pflichten"
+description: "Lies die Nutzungsbedingungen von Jynx. Sie beschreiben deine Rechte und Pflichten bei der Nutzung unserer Gaming-Community-Plattform und unseres Dienstes."
 canonical: "https://jynx.app/de/terms.html"
 locale: "de"
 dateModified: "2026-12-11"

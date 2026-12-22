@@ -1,5 +1,5 @@
 ---
-title: "تنزيل Jynx - منصة الألعاب الاجتماعية"
+title: "تنزيل Jynx - منصة الألعاب الاجتماعية وتطبيق LFG"
 description: "نزّل Jynx على iPhone أو Android أو Windows أو Mac أو في متصفحك. تواصل مع اللاعبين، ابحث عن زملاء الفريق، انضم إلى المجتمعات، وطابق مع فريق الألعاب الخاص بك."
 canonical: "https://jynx.app/ar/download.html"
 locale: "ar"
@@ -11,7 +11,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 طابق مع رفاق لعب وأفراد ديو متوافقين لألعابك — مجانًا على iOS وAndroid وWindows وMac والويب.
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/sa/app/id6755744762?ct=download-hero&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero) [![](/assets/images/mac-app-store-badge-en-us-BXhUo-w5.svg)](https://apps.apple.com/sa/app/id6755744762?ct=download-hero-mac&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero-mac&platform=mac) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-hero) [![شارة التنزيل من متجر Microsoft](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download)
+[Download Jynx on the App Store](https://apps.apple.com/sa/app/id6755744762?ct=download-hero&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero) [نزّل Jynx من Mac App Store](https://apps.apple.com/sa/app/id6755744762?ct=download-hero-mac&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero-mac&platform=mac) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-hero) [نزّل Jynx من متجر Microsoft](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download)
 
 [أو العب فورًا على الويب](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-hero)
 
@@ -25,10 +25,10 @@ Jynx هو تطبيق الرفيق الجيل التالي للاعبين — ت�
 
 Jynx متاح على كل متاجر التطبيقات الرئيسية وفي متصفحك — اختر منصتك وابدأ المطابقة في دقائق.
 
-- اعثر على رفاق لعب على iOS نزّل التطبيق لإيجاد رفاق ألعاب من App Store وطابق مع لاعبين قرب مستوى مهارتك. يتطلب iOS 15.5 أو أحدث. [![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/sa/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
-- اعثر على ديوك على Android احصل على تطبيق بحث الديو من Google Play وتعرّف على أصدقاء الألعاب في دقائق. يتطلب Android 8.0 أو أحدث. [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
-- اعثر على رفاق لعب على Windows احصل على تطبيق بحث الديو من متجر Microsoft وتعرّف على أصدقاء الألعاب في دقائق. [![شارة التنزيل من متجر Microsoft](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
-- اعثر على رفاق لعب على Mac احصل على تطبيق Mac من Mac App Store وتعرّف على أصدقاء الألعاب من سطح مكتبك. يتطلب macOS 12.0 أو أحدث. [![](/assets/images/mac-app-store-badge-en-us-BXhUo-w5.svg)](https://apps.apple.com/sa/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
+- اعثر على رفاق لعب على iOS نزّل التطبيق لإيجاد رفاق ألعاب من App Store وطابق مع لاعبين قرب مستوى مهارتك. يتطلب iOS 15.5 أو أحدث. [Download Jynx on the App Store](https://apps.apple.com/sa/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
+- اعثر على ديوك على Android احصل على تطبيق بحث الديو من Google Play وتعرّف على أصدقاء الألعاب في دقائق. يتطلب Android 8.0 أو أحدث. [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
+- اعثر على رفاق لعب على Windows احصل على تطبيق بحث الديو من متجر Microsoft وتعرّف على أصدقاء الألعاب في دقائق. [نزّل Jynx من متجر Microsoft](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
+- اعثر على رفاق لعب على Mac احصل على تطبيق Mac من Mac App Store وتعرّف على أصدقاء الألعاب من سطح مكتبك. يتطلب macOS 12.0 أو أحدث. [نزّل Jynx من Mac App Store](https://apps.apple.com/sa/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
 - العب على الويب افتح تطبيق Jynx على الويب في متصفحك وابدأ المطابقة فورًا — بدون تنزيل أو تثبيت. يعمل على الحاسوب والهاتف. [العب على الويب](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
 ## تطبيق LFG مجاني — مجاني للاستخدام، مع Jynx+ الاختياري
@@ -71,7 +71,7 @@ Jynx متاح على iOS وAndroid وWindows وMac والويب — نفس ال�
 
 مدفوع بالمجتمع
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/sa/app/id6755744762?ct=download-feedback&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-feedback) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-feedback) [![شارة التنزيل من متجر Microsoft](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-feedback)
+[Download Jynx on the App Store](https://apps.apple.com/sa/app/id6755744762?ct=download-feedback&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-feedback) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-feedback) [نزّل Jynx من متجر Microsoft](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-feedback)
 
 ### اقتراحاتك، أولويتنا
 

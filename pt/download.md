@@ -1,5 +1,5 @@
 ---
-title: "Baixar Jynx - Plataforma Social Gaming"
+title: "Baixar Jynx - Plataforma Social Gaming e App de LFG"
 description: "Baixe o Jynx no iPhone, Android, Windows, Mac ou no navegador. Conecte-se com gamers, encontre teammates, junte-se a comunidades e dê match com sua squad."
 canonical: "https://jynx.app/pt/download.html"
 locale: "pt"
@@ -11,7 +11,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Encontre teammates e duos compatíveis para os seus jogos — grátis no iOS, Android, Windows, Mac e na web.
 
-[![](/assets/images/app-store-badge-pt-br-B2f2RYb9.svg)](https://apps.apple.com/br/app/id6755744762?ct=download-hero&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero) [![](/assets/images/mac-app-store-badge-pt-br-5ATSUvEW.svg)](https://apps.apple.com/br/app/id6755744762?ct=download-hero-mac&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero-mac&platform=mac) [![](/assets/images/google-play-badge-pt-br-BDzMyajG.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-hero) [![Selo de download da Microsoft Store](/assets/images/ms-store-badge-pt-br-BGsDPbYI.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download)
+[Download Jynx on the App Store](https://apps.apple.com/br/app/id6755744762?ct=download-hero&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero) [Baixe o Jynx na Mac App Store](https://apps.apple.com/br/app/id6755744762?ct=download-hero-mac&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero-mac&platform=mac) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-hero) [Baixe o Jynx na Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download)
 
 [Ou jogue direto na web](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-hero)
 
@@ -25,10 +25,10 @@ Nota 4,4 no Google Play no Brasil (123 avaliações, 10K+ instalações) · Novo
 
 O Jynx está disponível em todas as principais lojas de apps e no seu navegador — escolha sua plataforma e comece a dar match em minutos.
 
-- Ache teammates no iOS Baixe o app para achar teammates de jogos na App Store e jogue com pessoas perto do seu nível. Requer iOS 15.5 ou posterior. [![](/assets/images/app-store-badge-pt-br-B2f2RYb9.svg)](https://apps.apple.com/br/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
-- Ache o seu duo no Android Baixe o app para achar duo no Google Play e faça amigos gamers em minutos. Requer Android 8.0 ou posterior. [![](/assets/images/google-play-badge-pt-br-BDzMyajG.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
-- Ache o seu duo no Windows Baixe o app para achar duo na Microsoft Store e faça amigos gamers em minutos. [![Selo de download da Microsoft Store](/assets/images/ms-store-badge-pt-br-BGsDPbYI.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
-- Ache teammates no Mac Baixe o app para Mac na Mac App Store e faça amigos gamers direto do seu computador. Requer macOS 12.0 ou posterior. [![](/assets/images/mac-app-store-badge-pt-br-5ATSUvEW.svg)](https://apps.apple.com/br/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
+- Ache teammates no iOS Baixe o app para achar teammates de jogos na App Store e jogue com pessoas perto do seu nível. Requer iOS 15.5 ou posterior. [Download Jynx on the App Store](https://apps.apple.com/br/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
+- Ache o seu duo no Android Baixe o app para achar duo no Google Play e faça amigos gamers em minutos. Requer Android 8.0 ou posterior. [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
+- Ache o seu duo no Windows Baixe o app para achar duo na Microsoft Store e faça amigos gamers em minutos. [Baixe o Jynx na Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
+- Ache teammates no Mac Baixe o app para Mac na Mac App Store e faça amigos gamers direto do seu computador. Requer macOS 12.0 ou posterior. [Baixe o Jynx na Mac App Store](https://apps.apple.com/br/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
 - Jogue na web Abra o app web do Jynx no seu navegador e comece a dar match na hora — sem download, sem instalação. Funciona no computador e no celular. [Jogar na web](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
 ## Um app de LFG grátis para usar — Jynx+ opcional
@@ -71,7 +71,7 @@ Sem toxicidade
 
 Movido pela comunidade
 
-[![](/assets/images/app-store-badge-pt-br-B2f2RYb9.svg)](https://apps.apple.com/br/app/id6755744762?ct=download-feedback&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-feedback) [![](/assets/images/google-play-badge-pt-br-BDzMyajG.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-feedback) [![Selo de download da Microsoft Store](/assets/images/ms-store-badge-pt-br-BGsDPbYI.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-feedback)
+[Download Jynx on the App Store](https://apps.apple.com/br/app/id6755744762?ct=download-feedback&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-feedback) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-feedback) [Baixe o Jynx na Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-feedback)
 
 ### Suas sugestões, nossa prioridade
 

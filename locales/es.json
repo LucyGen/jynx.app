@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "App de Matchmaking Gaming | Encuentra Compañeros LFG | Jynx",
-    "description": "Encuentra a tus compañeros gaming perfectos con el matchmaking inteligente de Jynx. Empareja por habilidad, rol y estilo de juego. Deja de jugar solo.",
+    "title": "Jynx: App de Matchmaking Gaming | Encuentra Compañeros LFG",
+    "description": "Encuentra a tus compañeros gaming perfectos con el matchmaking inteligente de Jynx. Empareja por habilidad, rol y estilo de juego, únete a comunidades y deja de jugar solo.",
     "keywords": "app de matchmaking gaming, matchmaking inteligente, encontrar compañeros gaming, plataforma social gaming, alternativa LFG, buscador escuadrón gaming, gaming competitivo, comunidad gaming, matchmaking esports, compañeros League of Legends, matchmaking Valorant",
     "og_title": "Jynx - App de Matchmaking Gaming Inteligente | Donde el Gaming se Vuelve Social",
     "og_description": "Encuentra tu escuadrón gaming perfecto con matchmaking inteligente. Deja de jugar solo.",
@@ -12,8 +12,8 @@
   },
   "about": {
     "meta": {
-      "title": "Jynx | Acerca de Nosotros",
-      "description": "Conoce más sobre Jynx, la plataforma de comunidad gaming que transforma el gaming solitario en una experiencia social.",
+      "title": "Acerca de Jynx | La Plataforma Social Gaming Creada por Gamers",
+      "description": "Conoce más sobre Jynx, la plataforma de comunidad gaming fundada por gamers que transforma el gaming solitario en una experiencia social y te ayuda a encontrar compañeros.",
       "og_title": "Acerca de Jynx - Conoce al Equipo Detrás del Matchmaking Gaming Inteligente",
       "og_description": "Fundado por gamers para gamers. Conoce la misión de Jynx de transformar el gaming solitario en experiencias sociales.",
       "og_image_alt": "Equipo Jynx y Resumen de la Plataforma",
@@ -139,8 +139,8 @@
   },
   "privacy": {
     "meta": {
-      "title": "Jynx | Política de Privacidad",
-      "description": "Aprende cómo Jynx protege tu privacidad y maneja tus datos. Nuestra política de privacidad transparente describe nuestras prácticas y tus derechos.",
+      "title": "Política de Privacidad de Jynx | Cómo Protegemos Tus Datos",
+      "description": "Aprende cómo Jynx protege tu privacidad y maneja tus datos. Nuestra política de privacidad transparente describe nuestras prácticas, tus derechos y tus opciones.",
       "og_title": "Política de Privacidad de Jynx - Tu Protección de Datos",
       "og_description": "Política de privacidad transparente que describe cómo Jynx maneja tus datos de gaming.",
       "og_image_alt": "Política de Privacidad de Jynx",
@@ -158,7 +158,7 @@
       "i4": "Añade un párrafo a la §11 sobre cómo se anuncian los cambios de encargados.",
       "i5": "Elimina una nota histórica de la §9 que ya no coincidía con la lista de encargados."
     },
-    "version": "Versión: 1.1",
+    "version": "Versión: 1.14",
     "intro": {
       "title": "1. Introducción",
       "p1": "Jynx (\"nosotros\", \"nuestro\", \"la aplicación\") es una plataforma de gaming social que permite a los jugadores conectarse, formar equipos y jugar juntos.",
@@ -662,8 +662,8 @@
   },
   "terms": {
     "meta": {
-      "title": "Jynx | Términos de Servicio",
-      "description": "Lee los Términos de Servicio de Jynx. Estos términos describen tus derechos y responsabilidades al usar nuestra plataforma de comunidad gaming.",
+      "title": "Términos de Servicio de Jynx | Tus Derechos y Responsabilidades",
+      "description": "Lee los Términos de Servicio de Jynx. Estos términos describen tus derechos y responsabilidades al usar nuestra plataforma de comunidad gaming y nuestro servicio.",
       "og_title": "Términos de Servicio de Jynx",
       "og_description": "Términos que describen tus derechos y responsabilidades en la plataforma Jynx.",
       "og_image_alt": "Términos de Servicio de Jynx",
@@ -1474,7 +1474,7 @@
     "cta_button": "¡Contáctanos!",
     "q1": {
       "question": "¿Hay una app tipo Tinder para gamers para encontrar compañeros?",
-      "answer": "Sí, y ya era hora. El LFG tradicional está roto — estás haciendo spam en canales de LFG, posteando en subreddits de hace 3 días, y rezando para que alguien que hable tu idioma y juegue en tu rango esté conectado cuando tú lo estés. Eso no es un sistema, es apostar con tu tiempo.<br><br>Jynx te permite filtrar por lo que realmente importa: niveles de habilidad similares, roles, idioma y preferencias gaming compartidas. Deslizas por compañeros potenciales que cumplen TUS criterios y evitas los mensajes fríos incómodos.<br><br>¿La diferencia? No estás gritando al vacío esperando que alguien responda. Solo ves personas que ya encajan con tu rango, hablan tu idioma y juegan tus juegos. Menos tiempo haciendo spam con 'LFG' en el chat, más tiempo en partida con gente con la que realmente querrás jugar de nuevo."
+      "answer": "Sí, y ya era hora. El LFG tradicional está roto — estás haciendo spam en canales de LFG, posteando en subreddits de hace 3 días, y rezando para que alguien que hable tu idioma y juegue en tu rango esté conectado cuando tú lo estés. Eso no es un sistema, es apostar con tu tiempo.<br><br>Jynx te permite filtrar por lo que realmente importa: niveles de habilidad similares, roles, idioma y preferencias gaming compartidas. Deslizas por compañeros potenciales que cumplen TUS criterios y evitas los mensajes fríos incómodos.<br><br>¿La diferencia? No estás gritando al vacío esperando que alguien responda. Solo ves personas que ya encajan con tu rango, hablan tu idioma y juegan tus juegos. Menos tiempo haciendo spam con 'LFG' en el chat, más tiempo en partida con gente con la que realmente querrás jugar de nuevo. Y cuando los dos deslizan a la derecha, la sala de voz está a un toque — dentro de la app."
     },
     "q2": {
       "question": "¿Cómo conocer gamers en línea y construir un grupo de amigos gaming?",
@@ -1535,7 +1535,7 @@
   },
   "download": {
     "meta": {
-      "title": "Descargar Jynx - Plataforma Social Gaming",
+      "title": "Descargar Jynx - Plataforma Social Gaming y App LFG",
       "description": "Descarga Jynx en iPhone, Android, Windows, Mac o en tu navegador. Conéctate con gamers, encuentra compañeros, únete a comunidades y empareja con tu escuadrón.",
       "og_title": "Descargar App Jynx - Encuentra Tu Escuadrón Gaming",
       "og_description": "Obtén la app Jynx en iOS, Android, Windows, Mac o la web. Comienza a encontrar compañeros compatibles con matchmaking IA.",

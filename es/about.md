@@ -1,6 +1,6 @@
 ---
-title: "Acerca de Nosotros"
-description: "Conoce más sobre Jynx, la plataforma de comunidad gaming que transforma el gaming solitario en una experiencia social."
+title: "Acerca de Jynx | La Plataforma Social Gaming Creada por Gamers"
+description: "Conoce más sobre Jynx, la plataforma de comunidad gaming fundada por gamers que transforma el gaming solitario en una experiencia social y te ayuda a encontrar compañeros."
 canonical: "https://jynx.app/es/about.html"
 locale: "es"
 dateModified: "2026-12-12"
@@ -55,4 +55,4 @@ Jynx es más que solo una plataforma—es una comunidad creciente de gamers que 
 
 Encuentra tu escuadrón gaming perfecto — Jynx está disponible en iOS, Android, Windows, Mac y la web.
 
-[![](/assets/images/app-store-badge-en-us-CVyK0T4N.svg)](https://apps.apple.com/es/app/id6755744762?ct=about&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=about) [![](/assets/images/google-play-badge-en-us-DSKn-J0G.svg)](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dabout) [![Insignia de descarga de la Microsoft Store](/assets/images/ms-store-badge-en-us-CKhxGByk.svg)](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=about)
+[Download Jynx on the App Store](https://apps.apple.com/es/app/id6755744762?ct=about&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=about) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dabout) [Descarga Jynx en la Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=about)

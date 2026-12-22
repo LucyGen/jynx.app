@@ -1,6 +1,6 @@
 ---
-title: "Hizmet Şartları"
-description: "Jynx hizmet şartlarını okuyun. Hizmetimizi kullanırken geçerli kuralları ve düzenlemeleri anlayın."
+title: "Jynx Hizmet Şartları | Haklarınız ve Sorumluluklarınız"
+description: "Jynx hizmet şartlarını okuyun. Oyun topluluk platformumuzu ve hizmetimizi kullanırken haklarınızı ve sorumluluklarınızı özetleyen geçerli kuralları ve düzenlemeleri anlayın."
 canonical: "https://jynx.app/tr/terms.html"
 locale: "tr"
 dateModified: "2026-12-11"

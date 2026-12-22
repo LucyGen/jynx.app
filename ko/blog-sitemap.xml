@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://jynx.app/ko/blog.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog.html" />
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://jynx.app/ko/blog/ai-gaming-matchmaking-guide.html</loc>
-    <lastmod>2025-10-28</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
       <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/blog/dalil-mujama-al-alab-ai.html" />
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://jynx.app/ko/blog/halo-campaign-evolved-coop-guide-2026.html</loc>
-    <lastmod>2025-10-28</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
       <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/blog/halo-campaign-evolved-coop-guide-2026.html" />
@@ -76,7 +76,7 @@
     <image:image>
       <image:loc>https://jynx.app/assets/images/blog/featured/halo-campaign-evolved-coop-guide-2026/hero.webp</image:loc>
       <image:caption>헤일로 캠페인 이볼브드 협동 플레이 중인 마스터 치프와 스쿼드</image:caption>
-      <image:title>헤일로 캠페인 이볼브드 협동: 완벽한 스쿼드 찾기 2026</image:title>
+      <image:title>헤일로 캠페인 이볼브드 협동 가이드: 완벽한 스쿼드 찾기와 레전더리 4인 플레이 2026</image:title>
     </image:image>
   </url>
 </urlset>

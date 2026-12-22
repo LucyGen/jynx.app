@@ -1,9 +1,9 @@
 ---
-title: "Chính Sách Bảo Mật"
-description: "Tìm hiểu cách Jynx thu thập, sử dụng và bảo vệ thông tin cá nhân của bạn. Đọc chính sách bảo mật của chúng tôi."
+title: "Chính Sách Bảo Mật Jynx | Cách Chúng Tôi Bảo Vệ Dữ Liệu Của Bạn"
+description: "Tìm hiểu cách Jynx bảo vệ quyền riêng tư và xử lý dữ liệu của bạn. Chính sách bảo mật minh bạch của chúng tôi nêu rõ các biện pháp của chúng tôi, cùng quyền và lựa chọn của bạn."
 canonical: "https://jynx.app/vi/privacy.html"
 locale: "vi"
-dateModified: "2026-11-17"
+dateModified: "2026-12-21"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -11,13 +11,13 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Cập nhật lần cuối: 21 tháng 12 năm 2026
 
-Version: 1.14
+Phiên bản: 1.14
 
 ### Thay đổi trong Phiên bản 1.14 (21 tháng 12 năm 2026)
 
 - Viết lại mục §9 về Google Cloud / Firebase: nêu tên pháp nhân ký hợp đồng và cơ sở theo Điều 33 LGPD, đồng thời liệt kê các địa điểm lưu trữ dữ liệu.
 - Bổ sung §4.12 (mạng phân phối nội dung Cloudflare).
-- Bổ sung §4.13 (các nhà cung cấp mô hình AI và dịch vụ lưu trữ phát triển do đội ngũ kỹ thuật của chúng tôi sử dụng) cùng các mục tương ứng tại §9.
+- Bổ sung §4.13 (các nhà cung cấp mô hình AI và dịch vụ lưu trữ máy chủ phát triển do đội ngũ kỹ thuật của chúng tôi sử dụng) cùng các mục tương ứng tại §9.
 - Bổ sung một đoạn vào §11 về cách thông báo các thay đổi liên quan đến bên xử lý dữ liệu.
 - Xóa một ghi chú lịch sử tại §9 không còn phù hợp với danh sách các bên xử lý dữ liệu.
 
@@ -277,16 +277,16 @@ Các khoản chi trả được thực hiện qua tổ chức thanh toán vận 
 
 ### 4.12. Mạng Phân Phối Nội Dung và Lưu Trữ Phương Tiện (Cloudflare)
 
-Ảnh hồ sơ, ảnh thư viện và các phương tiện khác hiển thị trong ứng dụng được phân phối qua **cdn.jynx.app**, một dịch vụ chạy trên mạng của Cloudflare (Cloudflare, Inc., Hoa Kỳ), đóng vai trò bên xử lý dữ liệu của chúng tôi (GDPR Art. 28; LGPD Art. 39 — operador) theo Thỏa thuận Xử lý Dữ liệu của Cloudflare. Cloudflare nhận từng yêu cầu phương tiện từ thiết bị của bạn, chuyển tiếp đến kho lưu trữ của chúng tôi và giữ một bản sao tạm thời của tệp tại các điểm biên của mình trong tối đa 30 ngày, để cùng một hình ảnh có thể được phân phối nhanh hơn cho nhiều người dùng. Do đó, Cloudflare xử lý chính các tệp phương tiện và dữ liệu kỹ thuật của yêu cầu (chẳng hạn địa chỉ IP của bạn và địa chỉ của tệp được yêu cầu). Hình ảnh được chia sẻ trong các cuộc trò chuyện riêng tư không được phân phối qua mạng này.
+Ảnh hồ sơ, ảnh thư viện và các tệp phương tiện khác hiển thị trong ứng dụng được phân phối qua **cdn.jynx.app**, một dịch vụ chạy trên mạng của Cloudflare; Cloudflare, Inc. (Hoa Kỳ) đóng vai trò bên xử lý dữ liệu của chúng tôi (Điều 28 GDPR; Điều 39 LGPD — operador) theo Phụ lục Xử lý Dữ liệu của Cloudflare. Cloudflare nhận từng yêu cầu tệp phương tiện từ thiết bị của bạn, chuyển tiếp đến kho lưu trữ của chúng tôi và giữ một bản sao tạm thời của tệp tại các điểm biên của mình trong tối đa 30 ngày, để cùng một hình ảnh có thể được phân phối nhanh hơn cho nhiều người dùng. Do đó, Cloudflare xử lý bản thân các tệp phương tiện và dữ liệu kỹ thuật của yêu cầu (chẳng hạn địa chỉ IP của bạn và địa chỉ của tệp được yêu cầu). Hình ảnh được chia sẻ trong các cuộc trò chuyện riêng tư không được phân phối qua mạng này.
 
 Cloudflare cũng cung cấp mạng phân phối nội dung cho trang web của chúng tôi (§1) và vận hành dịch vụ tạo avatar mô tả tại §4.11.
 
-### 4.13. Công Cụ Kỹ Thuật và Vận Hành (Nhà Cung Cấp Mô Hình AI và Dịch Vụ Lưu Trữ Phát Triển)
+### 4.13. Công Cụ Kỹ Thuật và Vận Hành (Nhà Cung Cấp Mô Hình AI và Dịch Vụ Lưu Trữ Máy Chủ Phát Triển)
 
-Các kỹ sư của chúng tôi và các trợ lý kỹ thuật tự động sử dụng các nhà cung cấp mô hình AI và một máy chủ phát triển để xây dựng, vận hành, gỡ lỗi và bảo mật Jynx. Trong quá trình này, dữ liệu cá nhân được lưu giữ trong các hệ thống sản xuất của chúng tôi — hồ sơ tài khoản và hồ sơ cá nhân, tin nhắn, hồ sơ kiểm duyệt và nhật ký kỹ thuật — có thể được truy cập hoặc xử lý thông qua các nhà cung cấp dịch vụ sau, mà chúng tôi sử dụng để vận hành, gỡ lỗi, bảo mật và cải thiện Dịch Vụ:
+Các kỹ sư của chúng tôi và các trợ lý kỹ thuật tự động sử dụng các nhà cung cấp mô hình AI và một máy chủ phát triển để xây dựng, vận hành, gỡ lỗi và bảo mật Jynx. Trong quá trình này, dữ liệu cá nhân được lưu giữ trong các hệ thống vận hành thực tế của chúng tôi — hồ sơ tài khoản và hồ sơ cá nhân, tin nhắn, hồ sơ kiểm duyệt và nhật ký kỹ thuật — có thể được truy cập hoặc xử lý thông qua các nhà cung cấp dịch vụ sau, mà chúng tôi sử dụng để vận hành, gỡ lỗi, bảo mật và cải thiện Dịch Vụ:
 
 - **Anthropic** (các mô hình AI Claude): Anthropic Ireland, Limited, Ireland.
-- **Hetzner Online GmbH** (Đức): lưu trữ máy chủ phát triển của chúng tôi, đặt tại Phần Lan, nơi các công cụ này chạy.
+- **Hetzner Online GmbH** (Đức): lưu trữ máy chủ phát triển của chúng tôi, đặt tại Phần Lan; các công cụ này chạy từ máy chủ đó.
 
 Các biện pháp bảo đảm chuyển dữ liệu được mô tả tại §9.
 
@@ -485,13 +485,13 @@ Không có hệ thống nào an toàn 100%. Trong trường hợp vi phạm dữ
 
 Dữ liệu của bạn có thể được chuyển và lưu trữ trên máy chủ nằm ngoài khu vực tài phán của bạn, bao gồm:
 
-- **Google Cloud / Firebase:** Các dịch vụ Google Cloud của chúng tôi được cung cấp bởi Google Cloud France SARL theo Thỏa thuận Xử lý Dữ liệu của Google Cloud (đối với Cloud Firestore, Cloud Storage for Firebase, Cloud Functions for Firebase và Firebase App Check), bao gồm các điều khoản hợp đồng chuẩn do cơ quan bảo vệ dữ liệu Brazil (ANPD) phê duyệt cho các lần chuyển tiếp của Google đến các bên xử lý phụ của chính Google. Dữ liệu của chúng tôi hiện được lưu trữ tại các trung tâm dữ liệu của Google ở Hoa Kỳ (Cloud Firestore tại us-central1, Cloud Storage tại US-EAST1; Firebase Authentication chỉ chạy từ các trung tâm dữ liệu tại Hoa Kỳ), và một số dịch vụ Firebase (như nhắn tin đẩy, App Check, Remote Config và Hosting) chạy trên hạ tầng toàn cầu của Google. Google cũng là bên nhận dữ liệu phân tích trang web mô tả tại §10. Các lần chuyển từ EU/EEA dựa trên các bảo đảm chung bên dưới.
+- **Google Cloud / Firebase:** Các dịch vụ Google Cloud của chúng tôi được cung cấp bởi Google Cloud France SARL theo Phụ lục Xử lý Dữ liệu của Google Cloud (đối với Cloud Firestore, Cloud Storage for Firebase, Cloud Functions for Firebase và Firebase App Check), vốn bao gồm các điều khoản hợp đồng chuẩn do cơ quan bảo vệ dữ liệu Brazil (ANPD) phê duyệt cho các lần chuyển tiếp của Google đến các bên xử lý phụ của chính Google. Dữ liệu của chúng tôi hiện được lưu trữ tại các trung tâm dữ liệu của Google ở Hoa Kỳ (Cloud Firestore tại us-central1, Cloud Storage tại US-EAST1; Firebase Authentication chỉ chạy từ các trung tâm dữ liệu tại Hoa Kỳ), và một số dịch vụ Firebase (như thông báo đẩy, App Check, Remote Config và Hosting) chạy trên hạ tầng toàn cầu của Google. Google cũng là bên nhận dữ liệu phân tích trang web mô tả tại §10. Các lần chuyển từ EU/EEA dựa trên các bảo đảm chung bên dưới.
 - **Amazon Web Services (kiểm duyệt hình ảnh):** Việc xử lý kiểm duyệt hình ảnh mô tả tại §4.8 chạy tại vùng São Paulo của AWS (Brazil); các lần chuyển từ EU/EEA dựa trên thỏa thuận xử lý dữ liệu của AWS vốn kết hợp các điều khoản hợp đồng chuẩn của Ủy ban châu Âu, cùng các bảo đảm chung bên dưới. Hình ảnh được chuyển tiếp đến AWS qua hạ tầng Google Cloud của Jynx (chặng Google Cloud / Firebase bên trên)
 - **Sentry:** Máy chủ đặt tại Hoa Kỳ; các lần chuyển từ EU/EEA dựa trên EU-US Data Privacy Framework (có hiệu lực từ tháng 7/2023, thay thế Privacy Shield đã bị vô hiệu hóa) cho các thực thể Sentry tự chứng nhận theo DPF, hoặc các điều khoản hợp đồng chuẩn nơi DPF không áp dụng
 - **Nhà cung cấp Dịch vụ Email (ESP):** Dùng để gửi các thông cáo tiếp thị, tái gắn kết và khảo sát mô tả tại §5.6. ESP được nêu tên tại §4.4 và đóng vai trò bên xử lý dữ liệu theo một Thỏa thuận Xử lý Dữ liệu đã ký
 - **LiveKit (thoại thời gian thực, và chia sẻ màn hình khi có sẵn):** LiveKit Cloud là bên xử lý dữ liệu của chúng tôi cho dữ liệu truyền tải thoại thời gian thực (và, khi tính năng có sẵn, chia sẻ màn hình) theo một Thỏa thuận Xử lý Dữ liệu đã ký (§4.5). LiveKit Cloud định tuyến dữ liệu truyền tải toàn cầu: các phiên được phục vụ bởi hạ tầng toàn cầu của LiveKit không cố định vào một vùng cụ thể. Âm thanh phòng thoại (và video chia sẻ màn hình khi có sẵn) được định tuyến thời gian thực và không được Jynx hay LiveKit ghi lại, lưu trữ hay duy trì; LiveKit chỉ giữ siêu dữ liệu phiên vận hành mô tả tại §4.5. Các lần chuyển dữ liệu cá nhân đến LiveKit dựa trên Phụ lục Xử lý Dữ liệu của LiveKit, vốn kết hợp các điều khoản GDPR và các điều khoản hợp đồng chuẩn của Ủy ban châu Âu cho chuyển dữ liệu xuyên biên giới, cùng các bảo đảm chung bên dưới, áp dụng cho LiveKit như cho các bên xử lý khác của chúng tôi.
 - **Meta (phân bổ quảng cáo và đo lường quảng cáo):** Việc chia sẻ mô tả tại §4.9 và §5.9 đến Meta Platforms Ireland Ltd. hoặc Meta Platforms, Inc., vốn xử lý nó tại Hoa Kỳ và các quốc gia khác. Các lần chuyển dữ liệu cá nhân quốc tế thực hiện liên quan đến công cụ của Meta chịu các bảo đảm hợp đồng và cơ chế chuyển dữ liệu quốc tế áp dụng. Jynx đang xác minh sự tuân thủ của họ với yêu cầu của Điều 33 LGPD và các quy định của ANPD.
-- **Hetzner Online GmbH (dịch vụ lưu trữ phát triển):** Đức; máy chủ phát triển của chúng tôi đặt tại Phần Lan (Liên minh châu Âu).
+- **Hetzner Online GmbH (dịch vụ lưu trữ máy chủ phát triển):** Đức; máy chủ phát triển của chúng tôi đặt tại Phần Lan (Liên minh châu Âu).
 - **Anthropic (nhà cung cấp mô hình AI):** Anthropic Ireland, Limited được thành lập tại Ireland (Liên minh châu Âu).
 
 **Bảo đảm (GDPR, EU/EEA).** Mọi lần chuyển từ EU/EEA đều được một quyết định adequacy, EU-US Data Privacy Framework, hoặc các điều khoản hợp đồng chuẩn bảo đảm, kèm các biện pháp bổ sung khi yêu cầu.
@@ -501,14 +501,14 @@ Dữ liệu của bạn có thể được chuyển và lưu trữ trên máy ch
 - **Đến Jynx Group tại Pháp (bên kiểm soát):** Hợp pháp theo Điều 33(I) LGPD nhờ Nghị quyết CD/ANPD nº 32/2026 của ANPD (có hiệu lực từ 26/01/2026), nghị quyết công nhận Liên minh châu Âu — bao gồm Pháp — cung cấp mức độ bảo vệ phù hợp. Không cần cơ chế chuyển dữ liệu bổ sung cho chặng này. (Quyết định adequacy này chịu đánh giá lại của ANPD trong vòng bốn năm; nếu bị đình chỉ, Jynx sẽ triển khai một cơ chế Điều 33 thay thế như các điều khoản hợp đồng chuẩn của ANPD.)
 - **Đến Brevo tại Pháp (email ESP, bên xử lý dữ liệu):** Hợp pháp theo Điều 33(I) LGPD nhờ cùng Nghị quyết CD/ANPD nº 32/2026 của ANPD (có hiệu lực từ 26/01/2026), nghị quyết công nhận Liên minh châu Âu — bao gồm Pháp — cung cấp mức độ bảo vệ phù hợp. Không cần cơ chế chuyển dữ liệu bổ sung cho chặng này. (Chịu đánh giá lại của ANPD như mô tả trên; nếu quyết định adequacy bị đình chỉ, Jynx sẽ triển khai một cơ chế Điều 33 thay thế như các điều khoản hợp đồng chuẩn của ANPD với Brevo.)
 - **Đến các nhà cung cấp công nghệ bảo vệ trẻ em tại EU (so khớp mã băm, bên xử lý dữ liệu):** Được bảo đảm bởi cùng quyết định adequacy EU của Nghị quyết CD/ANPD nº 32/2026 của ANPD như các chặng trên — các nhà cung cấp chỉ nhận mã băm không thể đảo ngược và thực hiện so khớp tại khu vực EU (§4.7)
-- **Đến Google Cloud (hạ tầng đám mây, bên xử lý dữ liệu):** Hợp đồng của chúng tôi được ký với Google Cloud France SARL, thành lập tại Liên minh châu Âu. Đối với chặng này, chúng tôi dựa vào Điều 33(I) LGPD nhờ Nghị quyết CD/ANPD nº 32/2026 của ANPD (công bố ngày 27/01/2026), nghị quyết công nhận Liên minh châu Âu — bao gồm Pháp — cung cấp mức độ bảo vệ phù hợp. Các lần chuyển tiếp của Google đến các bên xử lý phụ của mình chịu sự điều chỉnh của các điều khoản hợp đồng chuẩn do ANPD phê duyệt, được kết hợp trong Thỏa thuận Xử lý Dữ liệu của Google Cloud. (Chịu cùng sự đánh giá lại của ANPD như mô tả trên; nếu quyết định adequacy bị đình chỉ, Jynx sẽ triển khai một cơ chế Điều 33 thay thế.)
+- **Đến Google Cloud (hạ tầng đám mây, bên xử lý dữ liệu):** Hợp đồng của chúng tôi được ký với Google Cloud France SARL, thành lập tại Liên minh châu Âu. Đối với chặng này, chúng tôi dựa vào Điều 33(I) LGPD nhờ Nghị quyết CD/ANPD nº 32/2026 của ANPD (công bố ngày 27/01/2026), nghị quyết công nhận Liên minh châu Âu — bao gồm Pháp — cung cấp mức độ bảo vệ phù hợp. Các lần chuyển tiếp của Google đến các bên xử lý phụ của mình chịu sự điều chỉnh của các điều khoản hợp đồng chuẩn do ANPD phê duyệt, được kết hợp trong Phụ lục Xử lý Dữ liệu của Google Cloud. (Cũng chịu sự đánh giá lại của ANPD như mô tả trên; nếu quyết định adequacy bị đình chỉ, Jynx sẽ triển khai một cơ chế Điều 33 thay thế.)
 - **Đến AWS tại Brazil (kiểm duyệt hình ảnh, bên xử lý dữ liệu):** Chặng AWS Rekognition ở lại trong nước — nó chạy tại vùng São Paulo của AWS (§4.8). Hình ảnh trước tiên được chuyển tiếp qua hạ tầng Google Cloud của Jynx, vốn được bảo đảm bởi các điều khoản chuyển dữ liệu Google Cloud / Firebase chung bên trên
-- **Đến Hetzner tại Đức (dịch vụ lưu trữ phát triển):** Chúng tôi dựa vào Điều 33(I) LGPD nhờ Nghị quyết CD/ANPD nº 32/2026 của ANPD, nghị quyết công nhận Liên minh châu Âu cung cấp mức độ bảo vệ phù hợp (cùng ghi chú đánh giá lại như trên).
+- **Đến Hetzner tại Đức (dịch vụ lưu trữ máy chủ phát triển):** Chúng tôi dựa vào Điều 33(I) LGPD nhờ Nghị quyết CD/ANPD nº 32/2026 của ANPD, nghị quyết công nhận Liên minh châu Âu cung cấp mức độ bảo vệ phù hợp (cùng ghi chú đánh giá lại như trên).
 - **Đến Anthropic (nhà cung cấp mô hình AI):** Chúng tôi dựa vào Điều 33(I) LGPD nhờ Nghị quyết CD/ANPD nº 32/2026 của ANPD, trong phạm vi việc xử lý do pháp nhân Ireland tại Liên minh châu Âu thực hiện (cùng ghi chú đánh giá lại như trên).
 
 **Minh bạch (Nghị quyết CD/ANPD nº 19/2024 của ANPD).** Thông tin yêu cầu bởi Điều 17, §2 của Nghị quyết CD/ANPD nº 19/2024 của ANPD được hợp nhất trong Chính sách này: hình thức, thời hạn và mục đích cụ thể của từng lần chuyển dữ liệu quốc tế và các quốc gia đích (mục này và các mục nó trích dẫn); thông tin nhận diện và liên hệ của bên kiểm soát (§1); việc sử dụng chung dữ liệu và mục đích của nó (§4); trách nhiệm của các chủ thể xử lý và các biện pháp an ninh áp dụng (§4 và §8); và các quyền của bạn cùng cách thực hiện, bao gồm một kênh dễ tiếp cận và quyền kiến nghị ANPD (§7 và §12). Toàn văn các điều khoản hợp đồng dùng để thực hiện các lần chuyển dữ liệu quốc tế này được cung cấp cho bạn, theo yêu cầu, bởi cán bộ bảo vệ dữ liệu của chúng tôi (dpo@jynx.app), trong vòng 15 ngày.
 
-Ghi chú lịch sử: thời hạn ân hạn một năm để điều chỉnh các hợp đồng hiện có theo các SCC của ANPD kết thúc ngày 23/08/2025.
+Ghi chú lịch sử: thời gian ân hạn một năm để điều chỉnh các hợp đồng hiện có theo các SCC của ANPD đã kết thúc ngày 23/08/2025.
 
 ## 10. Cookie và Công Nghệ Tương Tự
 
@@ -532,7 +532,7 @@ Chúng tôi có thể cập nhật chính sách bảo mật này. Trong trườn
 - Qua thông báo trong ứng dụng
 - Qua email đến địa chỉ liên kết với tài khoản của bạn
 
-Các thay đổi đối với danh sách các bên xử lý dữ liệu của chúng tôi (§4), các địa điểm xử lý dữ liệu, hoặc các biện pháp bảo đảm chuyển dữ liệu mô tả tại §9 được công bố trên trang này, kèm ngày "Cập nhật lần cuối" và số phiên bản nêu trên, và từ phiên bản 1.14, kèm bản tóm tắt trong hộp thay đổi ở đầu trang này. Chúng tôi không coi các thay đổi này là thay đổi lớn cần thông báo riêng cho từng cá nhân.
+Các thay đổi đối với danh sách các bên xử lý dữ liệu của chúng tôi (§4), các địa điểm xử lý dữ liệu, hoặc các biện pháp bảo đảm chuyển dữ liệu mô tả tại §9 được công bố trên trang này, kèm theo ngày "Cập nhật lần cuối" và số phiên bản nêu trên; từ phiên bản 1.14, còn có bản tóm tắt trong hộp thay đổi ở đầu trang này. Chúng tôi không coi các thay đổi này là thay đổi lớn cần thông báo riêng cho từng cá nhân.
 
 ## 12. Liên Hệ Với Chúng Tôi
 

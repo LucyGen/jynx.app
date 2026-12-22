@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Oyun Eşleştirme Uygulaması | LFG Takım Arkadaşları Bul | Jynx",
-    "description": "Jynx'in akıllı eşleştirmesiyle mükemmel oyun takım arkadaşlarınızı bulun. Yetenek, rol ve oyun tarzına göre eşleşin. Artık yalnız oynamayı bırakın.",
+    "title": "Jynx: Oyun Eşleştirme Uygulaması | LFG Takım Arkadaşları Bul",
+    "description": "Jynx'in akıllı eşleştirmesiyle mükemmel oyun takım arkadaşlarınızı bulun. Yetenek, rol ve oyun tarzına göre eşleşin, topluluklara katılın ve artık yalnız oynamayı bırakın.",
     "keywords": "oyun eşleştirme uygulaması, akıllı eşleştirme, oyun takım arkadaşları bul, oyun sosyal platformu, LFG alternatifi, oyun takımı bulucu, rekabetçi oyun, oyun topluluğu, espor eşleştirme, League of Legends takım arkadaşları, Valorant eşleştirme",
     "og_title": "Jynx - Akıllı Oyun Eşleştirme Uygulaması | Oyun Sosyalleşiyor",
     "og_description": "Akıllı eşleştirmeyle mükemmel oyun takımınızı bulun. Artık yalnız oynamayı bırakın.",
@@ -12,8 +12,8 @@
   },
   "about": {
     "meta": {
-      "title": "Jynx Hakkında | Misyonumuz ve Vizyonumuz",
-      "description": "Jynx'in anlamlı bağlantılar yoluyla oyun topluluğunu nasıl dönüştürdüğünü öğrenin. Ekibimizle tanışın, hikayemizi ve oyunu herkes için daha sosyal hale getirme taahhüdümüzü keşfedin.",
+      "title": "Jynx Hakkında | Oyuncular Tarafından Geliştirilen Oyun Sosyal Platformu",
+      "description": "Jynx hakkında daha fazla bilgi edinin. Oyuncular tarafından kurulan oyun topluluk platformu, solo oyunu sosyal bir deneyime dönüştürür ve takım arkadaşları bulmanıza yardımcı olur.",
       "og_title": "Jynx Hakkında - Oyunu Sosyalleştiren Ekip",
       "og_description": "Oyun topluluğunu yeniden tanımlama tutkusuyla birleşmiş ekiple tanışın. Misyonumuzu, vizyonumuzu ve oyunu herkes için daha bağlantılı ve keyifli hale getirme yolculuğumuzu keşfedin.",
       "og_image_alt": "Jynx Ekibi ve Platform Genel Bakış",
@@ -139,8 +139,8 @@
   },
   "privacy": {
     "meta": {
-      "title": "Gizlilik Politikası | Jynx",
-      "description": "Jynx'in gizlilik politikasını okuyun. Bilgilerinizi nasıl topladığımızı, kullandığımızı ve koruduğumuzu öğrenin.",
+      "title": "Jynx Gizlilik Politikası | Verilerinizi Nasıl Koruyoruz",
+      "description": "Jynx'in gizlilik politikasını okuyun. Bilgilerinizi nasıl topladığımızı, kullandığımızı ve koruduğumuzu öğrenin. Şeffaf gizlilik politikamız uygulamalarımızı, haklarınızı ve seçeneklerinizi özetler.",
       "og_title": "Jynx Gizlilik Politikası",
       "og_description": "Verilerinizi nasıl işlediğimizi ve gizliliğinizi nasıl koruduğumuzu öğrenin.",
       "og_image_alt": "Jynx Gizlilik Politikası",
@@ -158,7 +158,7 @@
       "i4": "§11'e, veri işleyici değişikliklerinin nasıl duyurulduğuna ilişkin bir paragraf ekler.",
       "i5": "§9'daki, veri işleyici listesiyle artık örtüşmeyen tarihsel bir notu kaldırır."
     },
-    "version": "Versiyon: 1.1",
+    "version": "Versiyon: 1.14",
     "intro": {
       "title": "1. Giriş",
       "p1": "Jynx (\"biz\", \"bizim\", \"uygulama\"), oyuncuların bağlanmasına, takım kurmasına ve birlikte oynamasına olanak tanıyan sosyal bir oyun platformudur.",
@@ -662,8 +662,8 @@
   },
   "terms": {
     "meta": {
-      "title": "Hizmet Şartları | Jynx",
-      "description": "Jynx hizmet şartlarını okuyun. Hizmetimizi kullanırken geçerli kuralları ve düzenlemeleri anlayın.",
+      "title": "Jynx Hizmet Şartları | Haklarınız ve Sorumluluklarınız",
+      "description": "Jynx hizmet şartlarını okuyun. Oyun topluluk platformumuzu ve hizmetimizi kullanırken haklarınızı ve sorumluluklarınızı özetleyen geçerli kuralları ve düzenlemeleri anlayın.",
       "og_title": "Jynx Hizmet Şartları",
       "og_description": "Platformumuzun kullanımını yöneten şartları öğrenin.",
       "og_image_alt": "Jynx Hizmet Şartları",
@@ -1475,7 +1475,7 @@
   },
   "download": {
     "meta": {
-      "title": "Jynx'i İndirin - Oyun Sosyal Platformu",
+      "title": "Jynx'i İndirin - Oyun Sosyal Platformu ve LFG Uygulaması",
       "description": "Jynx'i iPhone, Android, Windows, Mac veya tarayıcınızda indirin. Oyuncularla bağlantı kurun, takım arkadaşları bulun, topluluklara katılın ve kadronuzla eşleşin.",
       "og_title": "Jynx Uygulamasını İndirin - Oyun Kadronuzu Bulun",
       "og_description": "Jynx uygulamasını iOS, Android, Windows, Mac veya web'de edinin. Yapay zekâ eşleştirmesiyle uyumlu takım arkadaşları bulmaya başlayın.",
@@ -1735,7 +1735,7 @@
     "cta_button": "Bizimle iletişime geçin!",
     "q1": {
       "question": "Oyuncuların takım arkadaşı bulması için Tinder benzeri bir uygulama var mı?",
-      "answer": "Evet, artık zamanı geldi. Geleneksel LFG bozuk — Discord kanallarında spam yapıyorsunuz, 3 gün önceki subreddit'lerde paylaşım yapıyorsunuz ve dilinizi konuşan, sizin rankınızda oynayan birinin tam siz çevrimiçi olduğunuzda gerçekten aktif olmasını umuyorsunuz. Bu bir sistem değil, zamanınızla kumar oynamak.<br><br>Jynx gerçekten önemli olana göre filtreleme yapmanızı sağlar: benzer yetenek seviyeleri, roller, dil ve ortak oyun tercihleri. Kriterlerinize uyan potansiyel takım arkadaşlarını inceler ve garip soğuk mesajlaşmayı atlarsınız.<br><br>Fark ne mi? Birinin yanıt vermesini umarak boşluğa bağırmıyorsunuz. Yalnızca rütbenize uyan, dilinizi konuşan ve oyunlarınızı oynayan kişileri görüyorsunuz. Sohbette 'LFG' spam yapmak için daha az zaman, gerçekten tekrar takım kurmak isteyeceğiniz insanlarla oyun içinde daha fazla zaman. Ve ikiniz de sağa kaydırdığınızda sesli oda bir dokunuş uzağınızda — uygulamanın içinde."
+      "answer": "Evet, artık zamanı geldi. Geleneksel LFG bozuk — LFG kanallarında spam yapıyorsunuz, 3 gün önceki subreddit'lerde paylaşım yapıyorsunuz ve dilinizi konuşan, sizin rütbenizde oynayan birinin tam siz çevrimiçi olduğunuzda gerçekten aktif olmasını umuyorsunuz. Bu bir sistem değil, zamanınızla kumar oynamak.<br><br>Jynx gerçekten önemli olana göre filtreleme yapmanızı sağlar: benzer yetenek seviyeleri, roller, dil ve ortak oyun tercihleri. Kriterlerinize uyan potansiyel takım arkadaşlarını inceler ve garip soğuk mesajlaşmayı atlarsınız.<br><br>Fark ne mi? Birinin yanıt vermesini umarak boşluğa bağırmıyorsunuz. Yalnızca rütbenize uyan, dilinizi konuşan ve oyunlarınızı oynayan kişileri görüyorsunuz. Sohbette 'LFG' spam yapmak için daha az zaman, gerçekten tekrar takım kurmak isteyeceğiniz insanlarla oyun içinde daha fazla zaman. Ve ikiniz de sağa kaydırdığınızda sesli oda bir dokunuş uzağınızda — uygulamanın içinde."
     },
     "q2": {
       "question": "Çevrimiçi oyuncularla nasıl tanışılır ve oyun arkadaş grubu nasıl oluşturulur?",

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Gaming Matchmaking App | LFG-Teamkollegen finden | Jynx",
-    "description": "Finde deine perfekten Gaming-Teamkollegen mit Jynx' intelligentem Matchmaking. Matche nach Skill, Rolle & Spielstil. Hör auf, allein zu spielen.",
+    "title": "Jynx: Gaming Matchmaking App | LFG-Teamkollegen finden",
+    "description": "Finde deine perfekten Gaming-Teamkollegen mit Jynx' smartem Matchmaking. Matche nach Skill, Rolle und Spielstil, tritt Communities bei und spiel nie mehr allein.",
     "keywords": "Gaming Matchmaking App, intelligentes Matchmaking, Gaming-Teamkollegen finden, Gaming Social Plattform, LFG Alternative, Gaming Squad Finder, Competitive Gaming, Gaming Community, Esports Matchmaking, League of Legends Teamkollegen, Valorant Matchmaking",
     "og_title": "Jynx - Smart Gaming Matchmaking App | Wo Gaming sozial wird",
     "og_description": "Finde dein perfektes Gaming-Squad mit intelligentem Matchmaking. Hör auf, allein zu spielen.",
@@ -12,8 +12,8 @@
   },
   "about": {
     "meta": {
-      "title": "Jynx | Über uns",
-      "description": "Erfahre mehr über Jynx, die Gaming-Community-Plattform, die Solo-Gaming in ein soziales Erlebnis verwandelt.",
+      "title": "Über Jynx | Die von Gamern entwickelte Gaming-Social-Plattform",
+      "description": "Erfahre mehr über Jynx, die von Gamern gegründete Gaming-Community-Plattform, die Solo-Gaming zum sozialen Erlebnis macht und dir hilft, Teamkollegen zu finden.",
       "og_title": "Über Jynx - Lerne das Team hinter Smart Gaming Matchmaking kennen",
       "og_description": "Von Gamern für Gamer gegründet. Erfahre mehr über Jynx' Mission, Solo-Gaming in soziale Erlebnisse zu verwandeln.",
       "og_image_alt": "Jynx Team und Plattformübersicht",
@@ -139,8 +139,8 @@
   },
   "privacy": {
     "meta": {
-      "title": "Jynx | Datenschutzerklärung",
-      "description": "Erfahre, wie Jynx deine Privatsphäre schützt und deine Daten handhabt. Unsere transparente Datenschutzerklärung beschreibt unsere Praktiken und deine Rechte.",
+      "title": "Jynx Datenschutzerklärung | Wie wir deine Daten schützen",
+      "description": "Erfahre, wie Jynx deine Privatsphäre schützt und mit deinen Daten umgeht. Unsere Datenschutzerklärung zeigt transparent unsere Praktiken, deine Rechte und Optionen.",
       "og_title": "Jynx Datenschutzerklärung - Dein Datenschutz",
       "og_description": "Transparente Datenschutzerklärung, die beschreibt, wie Jynx deine Gaming-Daten handhabt.",
       "og_image_alt": "Jynx Datenschutzerklärung",
@@ -158,7 +158,7 @@
       "i4": "Ergänzt §11 um einen Absatz dazu, wie Änderungen bei Auftragsverarbeitern bekannt gegeben werden.",
       "i5": "Entfernt in §9 eine historische Anmerkung, die nicht mehr zur Liste der Auftragsverarbeiter passte."
     },
-    "version": "Version: 1.1",
+    "version": "Version: 1.14",
     "intro": {
       "title": "1. Einleitung",
       "p1": "Jynx (\"wir\", \"unser\", \"die Anwendung\") ist eine Social-Gaming-Plattform, die es Spielern ermöglicht, sich zu verbinden, Teams zu bilden und zusammen zu spielen.",
@@ -366,14 +366,14 @@
       },
       "cdn": {
         "title": "4.12. Content Delivery Network und Medienspeicherung (Cloudflare)",
-        "p1": "Profilbilder, Galeriebilder und andere in der App angezeigte Medien werden über <strong>cdn.jynx.app</strong> ausgeliefert, einen Dienst, der im Netzwerk von Cloudflare betrieben wird (Cloudflare, Inc., Vereinigte Staaten) und als unser Auftragsverarbeiter (DSGVO Art. 28; LGPD Art. 39 — operador) auf Grundlage des Data Processing Addendum von Cloudflare tätig ist. Cloudflare empfängt jede Medienanfrage von deinem Gerät, leitet sie an unseren Speicher weiter und hält an seinen Edge-Standorten bis zu 30 Tage lang eine temporäre Kopie der Datei vor, damit dasselbe Bild vielen Nutzern schneller bereitgestellt werden kann. Cloudflare verarbeitet daher die Mediendateien selbst sowie die technischen Daten der Anfrage (wie deine IP-Adresse und die Adresse der angeforderten Datei). Bilder, die in privaten Chats geteilt werden, werden nicht über dieses Netzwerk ausgeliefert.",
+        "p1": "Profilbilder, Galeriebilder und andere in der App angezeigte Medien werden über <strong>cdn.jynx.app</strong> ausgeliefert, einen Dienst, der im Netzwerk von Cloudflare betrieben wird; Cloudflare, Inc. (Vereinigte Staaten) ist dabei als unser Auftragsverarbeiter (DSGVO Art. 28; LGPD Art. 39 — operador) auf Grundlage der Datenverarbeitungs-Zusatzvereinbarung von Cloudflare tätig. Cloudflare empfängt jede Medienanfrage von deinem Gerät, leitet sie an unseren Speicher weiter und hält an seinen Edge-Standorten bis zu 30 Tage lang eine temporäre Kopie der Datei vor, damit dasselbe Bild vielen Nutzern schneller bereitgestellt werden kann. Cloudflare verarbeitet daher die Mediendateien selbst sowie die technischen Daten der Anfrage (wie deine IP-Adresse und die Adresse der angeforderten Datei). Bilder, die in privaten Chats geteilt werden, werden nicht über dieses Netzwerk ausgeliefert.",
         "p2": "Cloudflare stellt außerdem das Content Delivery Network für unsere Website (§1) bereit und betreibt den in §4.11 beschriebenen Avatar-Generierungsdienst."
       },
       "engineering": {
         "title": "4.13. Engineering- und Betriebswerkzeuge (KI-Modellanbieter und Entwicklungs-Hosting)",
-        "intro": "Unsere Ingenieure und automatisierten Engineering-Assistenten nutzen KI-Modellanbieter und einen Entwicklungsserver, um Jynx zu entwickeln, zu betreiben, zu debuggen und abzusichern. Im Zuge dieser Arbeit kann auf personenbezogene Daten, die in unseren Produktivsystemen gespeichert sind — Konto- und Profildaten, Nachrichten, Moderationsdaten und technische Protokolle —, über die folgenden Dienstleister zugegriffen werden oder sie können durch diese verarbeitet werden; wir nutzen sie für den Betrieb, das Debugging, die Absicherung und die Verbesserung des Dienstes:",
-        "anthropic": "<strong>Anthropic</strong> (KI-Modelle Claude): Anthropic Ireland, Limited, Irland.",
-        "hetzner": "<strong>Hetzner Online GmbH</strong> (Deutschland): hostet unseren Entwicklungsserver in Finnland, von dem aus diese Werkzeuge betrieben werden.",
+        "intro": "Unsere Ingenieure und automatisierten Engineering-Assistenten nutzen KI-Modellanbieter und einen Entwicklungsserver, um Jynx zu entwickeln, zu betreiben, zu debuggen und abzusichern. Im Zuge dieser Arbeit können personenbezogene Daten, die in unseren Produktivsystemen gespeichert sind — Konto- und Profildaten, Nachrichten, Moderationsdaten und technische Protokolle —, über die folgenden Dienstleister abgerufen oder verarbeitet werden; wir nutzen diese Dienstleister für den Betrieb, das Debugging, die Absicherung und die Verbesserung des Dienstes:",
+        "anthropic": "<strong>Anthropic</strong> (Claude-KI-Modelle): Anthropic Ireland, Limited, Irland.",
+        "hetzner": "<strong>Hetzner Online GmbH</strong> (Deutschland): hostet unseren in Finnland stehenden Entwicklungsserver, von dem aus diese Werkzeuge betrieben werden.",
         "outro": "Die Garantien für die Übermittlung sind in §9 beschrieben."
       }
     },
@@ -575,7 +575,7 @@
       "title": "9. Internationale Datenübertragungen",
       "p1": "Deine Daten können auf Server außerhalb deines Hoheitsgebiets übertragen und gespeichert werden, einschließlich:",
       "google_label": "Google Cloud / Firebase:",
-      "google": "Unsere Google-Cloud-Dienste werden von Google Cloud France SARL auf Grundlage des Google Cloud Data Processing Addendum bereitgestellt (für Cloud Firestore, Cloud Storage for Firebase, Cloud Functions for Firebase und Firebase App Check), das die von der brasilianischen Datenschutzbehörde (ANPD) genehmigten Standardvertragsklauseln für die Weiterübermittlungen von Google an seine eigenen Subauftragsverarbeiter enthält. Unsere Daten werden derzeit in Google-Rechenzentren in den Vereinigten Staaten gespeichert (Cloud Firestore in us-central1, Cloud Storage in US-EAST1; Firebase Authentication läuft ausschließlich aus US-Rechenzentren), und einige Firebase-Dienste (wie Push-Nachrichten, App Check, Remote Config und Hosting) laufen auf der globalen Infrastruktur von Google. Google fungiert zudem als Empfänger der in §10 beschriebenen Website-Analysedaten. Übermittlungen aus der EU/dem EWR stützen sich auf die nachstehenden allgemeinen Garantien.",
+      "google": "Unsere Google-Cloud-Dienste werden von Google Cloud France SARL auf Grundlage der Datenverarbeitungs-Zusatzvereinbarung von Google Cloud bereitgestellt (für Cloud Firestore, Cloud Storage for Firebase, Cloud Functions for Firebase und Firebase App Check), welche die von der brasilianischen Datenschutzbehörde (ANPD) genehmigten Standardvertragsklauseln für die Weiterübermittlungen von Google an seine eigenen Subauftragsverarbeiter enthält. Unsere Daten werden derzeit in Google-Rechenzentren in den Vereinigten Staaten gespeichert (Cloud Firestore in us-central1, Cloud Storage in US-EAST1; Firebase Authentication läuft ausschließlich in US-Rechenzentren), und einige Firebase-Dienste (wie Push-Benachrichtigungen, App Check, Remote Config und Hosting) laufen auf der globalen Infrastruktur von Google. Google fungiert zudem als Empfänger der in §10 beschriebenen Website-Analysedaten. Übermittlungen aus der EU/dem EWR stützen sich auf die nachstehenden allgemeinen Garantien.",
       "sentry_label": "Sentry:",
       "sentry": "Server in den USA; Übermittlungen aus der EU/dem EWR stützen sich auf das EU-US Data Privacy Framework (in Kraft seit Juli 2023, ersetzt den für ungültig erklärten Privacy Shield) für Sentry-Entitäten, die sich unter dem DPF zertifiziert haben, oder auf Standardvertragsklauseln, wo das DPF nicht anwendbar ist",
       "esp_label": "E-Mail-Serviceanbieter (ESP):",
@@ -596,7 +596,7 @@
       "br_aws_label": "An AWS in Brasilien (Bildmoderation, Auftragsverarbeiter):",
       "br_aws": "Der AWS-Rekognition-Schritt bleibt im Land — er läuft in der Region São Paulo von AWS (§4.8). Das Bild wird zuvor durch die Google-Cloud-Infrastruktur von Jynx geleitet, die von den allgemeinen Google-Cloud-/Firebase-Übermittlungsbedingungen oben abgedeckt ist",
       "br_google_label": "An Google Cloud (Cloud-Infrastruktur, Auftragsverarbeiter):",
-      "br_google": "Unser Vertrag besteht mit Google Cloud France SARL mit Sitz in der Europäischen Union. Für diesen Übermittlungsweg stützen wir uns auf LGPD Art. 33(I) kraft der ANPD-Resolution CD/ANPD nº 32/2026 (veröffentlicht am 27. Januar 2026), die die Europäische Union — einschließlich Frankreichs — als mit angemessenem Schutzniveau anerkennt. Die Weiterübermittlungen von Google an seine Subauftragsverarbeiter unterliegen den von der ANPD genehmigten Standardvertragsklauseln, wie sie im Google Cloud Data Processing Addendum enthalten sind. (Vorbehaltlich derselben oben beschriebenen Neubewertung durch die ANPD; wird der Angemessenheitsbeschluss ausgesetzt, implementiert Jynx einen alternativen Art.-33-Mechanismus.)",
+      "br_google": "Unser Vertragspartner ist Google Cloud France SARL mit Sitz in der Europäischen Union. Für diesen Übermittlungsweg stützen wir uns auf LGPD Art. 33(I) kraft der ANPD-Resolution CD/ANPD nº 32/2026 (veröffentlicht am 27. Januar 2026), die die Europäische Union — einschließlich Frankreichs — als mit angemessenem Schutzniveau anerkennt. Die Weiterübermittlungen von Google an seine Subauftragsverarbeiter unterliegen den von der ANPD genehmigten Standardvertragsklauseln, wie sie in der Datenverarbeitungs-Zusatzvereinbarung von Google Cloud enthalten sind. (Der Angemessenheitsbeschluss unterliegt derselben oben beschriebenen Neubewertung durch die ANPD; wird er ausgesetzt, implementiert Jynx einen alternativen Art.-33-Mechanismus.)",
       "br_hetzner_label": "An Hetzner in Deutschland (Entwicklungs-Hosting):",
       "br_hetzner": "Wir stützen uns auf LGPD Art. 33(I) kraft der ANPD-Resolution CD/ANPD nº 32/2026, die die Europäische Union als mit angemessenem Schutzniveau anerkennt (derselbe Hinweis zur Neubewertung wie oben).",
       "br_anthropic_label": "An Anthropic (KI-Modellanbieter):",
@@ -629,7 +629,7 @@
       "p1": "Wir können diese Datenschutzerklärung aktualisieren. Bei wesentlichen Änderungen werden wir dich benachrichtigen:",
       "notification": "Über eine In-App-Benachrichtigung",
       "email": "Per E-Mail an die mit deinem Konto verknüpfte Adresse",
-      "processors": "Änderungen an unserer Liste der Auftragsverarbeiter (§4), an den Orten, an denen Daten verarbeitet werden, oder an den in §9 beschriebenen Übermittlungsgarantien werden auf dieser Seite veröffentlicht, mit dem oben angegebenen Datum „Zuletzt aktualisiert“ und der Versionsnummer sowie, ab Version 1.14, einer Zusammenfassung im Änderungsfeld am Anfang dieser Seite. Wir behandeln diese Änderungen nicht als wesentliche Änderungen, die eine individuelle Benachrichtigung erfordern."
+      "processors": "Änderungen an unserer Liste der Auftragsverarbeiter (§4), an den Orten, an denen Daten verarbeitet werden, oder an den in §9 beschriebenen Übermittlungsgarantien werden auf dieser Seite veröffentlicht, mit dem oben angegebenen Datum „Zuletzt aktualisiert“ und der Versionsnummer sowie, ab Version 1.14, einer Zusammenfassung im Kasten mit den Änderungen am Anfang dieser Seite. Wir behandeln diese Änderungen nicht als wesentliche Änderungen, die eine individuelle Benachrichtigung erfordern."
     },
     "contact": {
       "title": "12. Kontaktiere uns",
@@ -662,8 +662,8 @@
   },
   "terms": {
     "meta": {
-      "title": "Jynx | Nutzungsbedingungen",
-      "description": "Lies die Nutzungsbedingungen für Jynx. Diese Bedingungen beschreiben deine Rechte und Pflichten bei der Nutzung unserer Gaming-Community-Plattform.",
+      "title": "Jynx Nutzungsbedingungen | Deine Rechte und Pflichten",
+      "description": "Lies die Nutzungsbedingungen von Jynx. Sie beschreiben deine Rechte und Pflichten bei der Nutzung unserer Gaming-Community-Plattform und unseres Dienstes.",
       "og_title": "Jynx Nutzungsbedingungen",
       "og_description": "Bedingungen, die deine Rechte und Pflichten auf der Jynx-Plattform beschreiben.",
       "og_image_alt": "Jynx Nutzungsbedingungen",
@@ -1453,7 +1453,7 @@
     "language_selector": "Sprache auswählen",
     "close_modal": "Modal schließen",
     "ms_store_badge_aria": "Jynx im Microsoft Store herunterladen",
-    "ms_store_badge_alt": "Microsoft-Store-Download-Badge",
+    "ms_store_badge_alt": "Download-Badge für den Microsoft Store",
     "mac_store_badge_aria": "Jynx im Mac App Store herunterladen"
   },
   "breadcrumb": {
@@ -1474,7 +1474,7 @@
     "cta_button": "Kontaktiere uns!",
     "q1": {
       "question": "Gibt es eine Tinder-ähnliche App für Gamer, um Teamkollegen zu finden?",
-      "answer": "Ja, und es wurde auch höchste Zeit. Traditionelles LFG ist kaputt — du spammst Discord-Kanäle, postest in Subreddits von vor 3 Tagen und hoffst, dass jemand, der deine Sprache spricht und in deinem Rang spielt, auch tatsächlich online ist, wenn du es bist. Das ist kein System, das ist Glücksspiel mit deiner Zeit.<br><br>Jynx lässt dich nach dem filtern, was wirklich zählt: ähnliche Skill-Levels, Rollen, Sprache und gemeinsame Gaming-Präferenzen. Du swipst durch potenzielle Teamkollegen, die DEINEN Kriterien entsprechen, und überspringst peinliches Cold-Messaging.<br><br>Der Unterschied? Du schreist nicht ins Leere in der Hoffnung, dass jemand antwortet. Du siehst nur Leute, die bereits zu deinem Rang passen, deine Sprache sprechen und deine Spiele spielen. Weniger Zeit damit, 'LFG' im Chat zu spammen, mehr Zeit im Spiel mit Leuten, mit denen du wirklich wieder zusammenspielen willst."
+      "answer": "Ja, und es wurde auch höchste Zeit. Traditionelles LFG ist kaputt — du spammst LFG-Kanäle, postest in drei Tage alten Subreddit-Threads und hoffst, dass jemand, der deine Sprache spricht und in deinem Rang spielt, auch tatsächlich online ist, wenn du es bist. Das ist kein System, das ist Glücksspiel mit deiner Zeit.<br><br>Jynx lässt dich nach dem filtern, was wirklich zählt: ähnliche Skill-Levels, Rollen, Sprache und gemeinsame Gaming-Präferenzen. Du swipst durch potenzielle Teamkollegen, die DEINEN Kriterien entsprechen, und sparst dir das unangenehme Anschreiben von Fremden.<br><br>Der Unterschied? Du schreist nicht ins Leere in der Hoffnung, dass jemand antwortet. Du siehst nur Leute, die bereits zu deinem Rang passen, deine Sprache sprechen und deine Spiele spielen. Weniger Zeit damit, 'LFG' im Chat zu spammen, mehr Zeit im Spiel mit Leuten, mit denen du wirklich wieder zusammenspielen willst. Und wenn ihr beide nach rechts swipt, ist der Sprachraum nur einen Fingertipp entfernt — direkt in der App."
     },
     "q2": {
       "question": "Wie trifft man Gamer online und baut eine Gaming-Freundesgruppe auf?",
@@ -1535,7 +1535,7 @@
   },
   "download": {
     "meta": {
-      "title": "Jynx herunterladen - Gaming Social Plattform",
+      "title": "Jynx herunterladen - Gaming-Social-Plattform und LFG-App",
       "description": "Hol dir Jynx auf iPhone, Android, Windows, Mac oder im Browser. Verbinde dich mit Gamern, finde Teamkollegen, tritt Communities bei und matche mit deinem Squad.",
       "og_title": "Jynx App herunterladen - Finde dein Gaming-Squad",
       "og_description": "Hol dir die Jynx-App auf iOS, Android, Windows, Mac oder im Web. Fang an, kompatible Teamkollegen mit KI-Matchmaking zu finden.",
@@ -1792,7 +1792,7 @@
   },
   "blog": {
     "meta": {
-      "title": "Jynx Blog | Gaming-Matchmaking Tipps & Anleitungen",
+      "title": "Jynx Blog | Gaming-Matchmaking-Tipps und Anleitungen",
       "description": "Entdecken Sie Expertentipps zu Gaming-Matchmaking, Community-Aufbau und der Suche nach perfekten Teamkollegen. Anleitungen, Strategien und Einblicke.",
       "index_title": "Jynx Blog | Gaming-Matchmaking Tipps & Anleitungen",
       "index_description": "Entdecken Sie Expertentipps zu Gaming-Matchmaking, Community-Aufbau und der Suche nach perfekten Teamkollegen. Anleitungen, Strategien und Einblicke.",
@@ -2126,7 +2126,7 @@
     }
   },
   "entity": {
-    "description": "Jynx ist die Companion-App der nächsten Generation für Gamer. Pro Spiel abgestimmte Filter für Rang, Rolle und Region ersetzen das Lobby-Roulette — swipe, matche und queu mit Duos und Squads, die zu den Games passen, die du bereits spielst. Kostenlos im Web, auf Windows, Mac, Android und iOS.",
+    "description": "Jynx ist die Companion-App der nächsten Generation für Gamer. Pro Spiel abgestimmte Filter für Rang, Rolle und Region ersetzen das Lobby-Roulette — swipe, matche und queue mit Duos und Squads, die zu den Games passen, die du bereits spielst, und sprich dann in nativen Sprachräumen, ohne die App zu verlassen. Kostenlos im Web, auf Windows, Mac, Android und iOS.",
     "canonical_phrase": "Companion-App der nächsten Generation für Gamer"
   },
   "consent": {
