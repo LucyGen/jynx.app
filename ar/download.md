@@ -3,7 +3,7 @@ title: "تنزيل Jynx - منصة الألعاب الاجتماعية وتطب�
 description: "نزّل Jynx على iPhone أو Android أو Windows أو Mac أو في متصفحك. تواصل مع اللاعبين، ابحث عن زملاء الفريق، انضم إلى المجتمعات، وطابق مع فريق الألعاب الخاص بك."
 canonical: "https://jynx.app/ar/download.html"
 locale: "ar"
-dateModified: "2026-12-12"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -19,7 +19,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Jynx هو تطبيق الرفيق الجيل التالي للاعبين — تطبيق LFG مجاني يطابقك مع رفاق لعب متوافقين حسب اللعبة والرتبة وأسلوب اللعب، بدل التمرير اللانهائي في قنوات LFG.
 
-مقيّم ٤٫٤ على Google Play في البرازيل (١٢٣ تقييمًا، 10K+ تثبيتًا) · جديد على App Store · حتى ديسمبر ٢٠٢٦.
+مقيّم ٤٫٣ على Google Play في البرازيل (١٢٤ تقييمًا، 10K+ تثبيتًا) · جديد على App Store · حتى ديسمبر ٢٠٢٦.
 
 ## احصل على Jynx على iOS أو Android أو Windows أو Mac أو الويب
 

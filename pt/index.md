@@ -3,7 +3,7 @@ title: "Jynx: App de Matchmaking Gaming | Encontre Companheiros LFG"
 description: "O Jynx é o app companheiro de nova geração para gamers: filtros de rank, função e região por jogo substituem a roleta do matchmaking. Grátis na web, PC e celular."
 canonical: "https://jynx.app/pt/"
 locale: "pt"
-dateModified: "2026-12-21"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -13,7 +13,7 @@ MATCH. TALK. PLAY. — salas de voz nativas onde a squad se formou.
 
 [Download Jynx on the App Store](https://apps.apple.com/br/app/id6755744762?ct=hero&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero) [Baixe o Jynx na Mac App Store](https://apps.apple.com/br/app/id6755744762?ct=hero-mac&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero-mac&platform=mac) [Get it on Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dhero) [Baixe o Jynx na Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=hero)
 
-Nota 4,4 no Google Play no Brasil (123 avaliações, 10K+ instalações) · Novo na App Store · atualizado em dezembro de 2026.
+Nota 4,3 no Google Play no Brasil (124 avaliações, 10K+ instalações) · Novo na App Store · atualizado em dezembro de 2026.
 
 ## Jogue Melhor, Juntos
 
@@ -54,9 +54,9 @@ OS TIPOS DE JOGADOR QUE FAZEMOS MATCH
 
 ## Avaliações reais no Google Play
 
-4,4 de 5 estrelas
+4,3 de 5 estrelas
 
-4,4 123 avaliações no Google Play no Brasil atualizado em dezembro de 2026
+4,3 124 avaliações no Google Play no Brasil atualizado em dezembro de 2026
 
 [Ver todas as avaliações no Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 
@@ -99,8 +99,8 @@ Duo finders e guias LFG para os jogos que você joga — ache sua equipe mais r�
 - [Free FireRank da temporada, idioma e região em comum: é assim que squad de BR e quarteto de Contra Squad (Clash Squad) se fecham no Jynx, do Bronze ao Desafiante (Grandmaster).](/pt/games/free-fire/duo-finder.html)
 - [ValorantSem roleta de rank gap: o Jynx filtra duos de Valorant pelo tier de rank declarado, função de agente, região e idioma — do Ferro ao Radiante.](/pt/games/valorant/duo-finder.html)
 - [League of LegendsSem desperdiçar LP: o Jynx pareia duos de Lol pela faixa de rank que você ajusta à janela da fila, rota, região do servidor e idioma — o ADC do seu Suporte, ou o contrário.](/pt/games/league-of-legends/duo-finder.html)
-- [Counter-Strike 2Sem chutar rank: o Jynx filtra parceiro de CS2 pela ladder competitiva da Valve, de Silver I a Global Elite, mais idioma, região e playstyle — com o nível da segunda ladder declarado junto do rank.](/pt/games/cs2/duo-finder.html)
-- [Rainbow Six SiegeChega de Discord: o Jynx filtra squad de Siege por rank declarado do Cobre ao Campeão, role de Hard Breach a Roamer, idioma e região — e o five audiciona no Unranked antes do RP valer.](/pt/games/rainbow-six-siege/duo-finder.html)
+- [Counter-Strike 2Sem chutar rank: o Jynx filtra parceiro de CS2 pela ladder competitiva da Valve, de Prata I (Silver I) a Global Elite, mais idioma e região — com o nível da segunda ladder declarado junto do rank.](/pt/games/cs2/duo-finder.html)
+- [Rainbow Six SiegeAche duo pra ranqueada Solo/Duo ou feche o five da Flex: o Jynx filtra jogadores de Siege por rank declarado do Cobre ao Campeão, role de Hard Breach a Roamer, idioma e região.](/pt/games/rainbow-six-siege/duo-finder.html)
 - [Brawl StarsTrio de ranqueada só dura quando o rank está na mesma faixa, as classes se completam e o horário bate. O Jynx junta jogadores de Brawl Stars do Bronze ao Pro.](/pt/games/brawl-stars/duo-finder.html)
 - [Mobile Legends: Bang BangNa ranqueada da Land of Dawn, premade de 1, 2, 3 ou 5 joga — de 4, não. No Jynx, duo de Mobile Legends se acha por rota, rank, idioma e região; o pico de busca no Brasil é às 22h.](/pt/games/mobile-legends-bang-bang/duo-finder.html)
 - [League of Legends: Wild RiftO Wild Rift só coloca na fila um duo cujos tiers dividem a mesma linha da tabela de grupo da Riot. O Jynx junta jogadores por rank, rota, região e idioma.](/pt/games/wild-rift/duo-finder.html)

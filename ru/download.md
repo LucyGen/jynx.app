@@ -3,7 +3,7 @@ title: "Скачать Jynx - Игровая социальная платфор
 description: "Скачайте Jynx на iPhone, Android, Windows, Mac или в браузере. Общайтесь с геймерами, находите тиммейтов, вступайте в сообщества и матчтесь со своей командой."
 canonical: "https://jynx.app/ru/download.html"
 locale: "ru"
-dateModified: "2026-12-12"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -19,7 +19,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Jynx — компаньон-приложение нового поколения для геймеров: бесплатное LFG-приложение, которое матчтит вас с совместимыми тиммейтами по игре, рангу и стилю игры — вместо бесконечной прокрутки LFG-каналов.
 
-Оценка 4,4 в Google Play в Бразилия (123 оценок, 10K+ установок) · Новинка в App Store · по состоянию на декабрь 2026 г..
+Оценка 4,3 в Google Play в Бразилия (124 оценок, 10K+ установок) · Новинка в App Store · по состоянию на декабрь 2026 г..
 
 ## Установите Jynx на iOS, Android, Windows, Mac или в вебе
 

@@ -3,7 +3,7 @@ title: "Jynx Acknowledgements | Security Researchers and Contributors"
 description: "Jynx credits the people who have contributed to the platform — security researchers, testers, translators, and other contributors. See how to be credited."
 canonical: "https://jynx.app/acknowledgements.html"
 locale: "en"
-dateModified: "2026-12-12"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

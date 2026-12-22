@@ -3,7 +3,7 @@ title: "Jynx'i İndirin - Oyun Sosyal Platformu ve LFG Uygulaması"
 description: "Jynx'i iPhone, Android, Windows, Mac veya tarayıcınızda indirin. Oyuncularla bağlantı kurun, takım arkadaşları bulun, topluluklara katılın ve kadronuzla eşleşin."
 canonical: "https://jynx.app/tr/download.html"
 locale: "tr"
-dateModified: "2026-12-12"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -19,7 +19,7 @@ Oyunlarınız için uyumlu takım arkadaşlarıyla ve duo'larla eşleşin — iO
 
 Jynx, oyuncuların yeni nesil yardımcı uygulamasıdır — sonsuz LFG kanalı kaydırmak yerine oyun, rütbe ve oyun tarzına göre uyumlu takım arkadaşlarıyla eşleştiren ücretsiz bir LFG uygulaması.
 
-Brezilya pazarında Google Play'de 4,4 puan (123 değerlendirme, 10K+ yükleme) · App Store'da yeni · Aralık 2026 itibarıyla.
+Brezilya pazarında Google Play'de 4,3 puan (124 değerlendirme, 10K+ yükleme) · App Store'da yeni · Aralık 2026 itibarıyla.
 
 ## Jynx'i iOS, Android, Windows, Mac veya web'de edinin
 

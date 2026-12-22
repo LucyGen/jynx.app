@@ -3,7 +3,7 @@ title: "Jynx 다운로드 - 게임 소셜 플랫폼 및 LFG 앱"
 description: "Jynx를 iPhone, Android, Windows, Mac 또는 브라우저에서 무료로 다운로드하세요. 게이머들과 연결하고, 함께할 팀원을 찾고, 커뮤니티에 참여하고, 나와 잘 맞는 스쿼드와 바로 매치하세요. 웹 버전은 설치 없이 브라우저에서 바로 이용할 수 있습니다."
 canonical: "https://jynx.app/ko/download.html"
 locale: "ko"
-dateModified: "2026-12-12"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -19,7 +19,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Jynx는 게이머를 위한 차세대 컴패니언 앱입니다 — 게임, 랭크, 플레이 스타일이 맞는 팀원으로 매치해 주는 무료 LFG 앱. LFG 채널을 무한히 스크롤하는 대신 말이죠.
 
-브라질의 Google Play 평점 4.4 (123개 평가, 10K+회 설치) · App Store 신규 등록 · 2026년 12월 기준.
+브라질의 Google Play 평점 4.3 (124개 평가, 10K+회 설치) · App Store 신규 등록 · 2026년 12월 기준.
 
 ## iOS, Android, Windows, Mac 또는 웹에서 Jynx 만나기
 

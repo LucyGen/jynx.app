@@ -5,7 +5,7 @@
 
   <url>
     <loc>https://jynx.app/fr/about.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/about.html" />
@@ -34,7 +34,7 @@
 
   <url>
     <loc>https://jynx.app/fr/contact.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/contact.html" />
@@ -58,7 +58,7 @@
 
   <url>
     <loc>https://jynx.app/fr/download.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/download.html" />
@@ -87,7 +87,7 @@
 
   <url>
     <loc>https://jynx.app/fr/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/" />
@@ -184,7 +184,7 @@
 
   <url>
     <loc>https://jynx.app/fr/feature/subscription-tiers.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/feature/subscription-tiers.html" />
@@ -214,6 +214,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/apex/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/apex/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/apex/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/apex/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/apex/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -240,6 +241,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/cs2/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/cs2/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/cs2/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/cs2/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/trouver-des-joueurs/cs2/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -252,6 +254,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/fortnite/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/fortnite/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/fortnite/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/fortnite/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/trouver-des-joueurs/fortnite/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -265,6 +268,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/free-fire/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/free-fire/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/free-fire/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/free-fire/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/free-fire/" />
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -277,6 +281,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/gta-online/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/gta-online/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/gta-online/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/gta-online/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/trouver-des-joueurs/gta-online/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -290,6 +295,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/honor-of-kings/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/honor-of-kings/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/honor-of-kings/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/honor-of-kings/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/honor-of-kings/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -317,6 +323,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/lol/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/lol/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/lol/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/lol/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/lol/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -329,6 +336,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/marvel-rivals/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/marvel-rivals/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/marvel-rivals/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/marvel-rivals/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/trouver-des-joueurs/marvel-rivals/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -342,6 +350,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/minecraft/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/minecraft/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/minecraft/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/minecraft/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/minecraft/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -355,6 +364,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/mobile-legends/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/mobile-legends/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/mobile-legends/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/mobile-legends/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/mobile-legends/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -368,6 +378,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/overwatch-2/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/overwatch-2/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/overwatch-2/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/overwatch-2/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/overwatch-2/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -380,6 +391,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/r6/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/r6/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/r6/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/r6/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/trouver-des-joueurs/r6/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -393,6 +405,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/roblox/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/roblox/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/roblox/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/roblox/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/roblox/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -406,6 +419,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/rocket-league/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/rocket-league/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/rocket-league/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/rocket-league/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/rocket-league/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -419,6 +433,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/valorant/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/valorant/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/valorant/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/valorant/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/valorant/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -432,6 +447,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/warzone/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/warzone/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/warzone/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/warzone/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/warzone/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -445,6 +461,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/wild-rift/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/wild-rift/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/wild-rift/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/wild-rift/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/wild-rift/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -458,6 +475,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/encontrar-jugadores/wow/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/spieler-finden/wow/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/wow/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/wow/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/wow/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -471,8 +489,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/alternativas-discord/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/discord-alternativen/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/alternativy-discord/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/karsilastirma/discord-alternatifleri/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/discord-alternatives/" />
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -484,8 +503,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/discord-lfg/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/discord-lfg/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/discord-lfg/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/karsilastirma/discord-lfg/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/discord-lfg/" />
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -497,8 +517,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/gamerlink/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/gamerlink/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/gamerlink/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/karsilastirma/gamerlink/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/gamerlink/" />
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -510,8 +531,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/gameverse/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/gameverse/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/gameverse/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/karsilastirma/gameverse/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/gameverse/" />
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -523,6 +545,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/karsilastirma/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -536,8 +559,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/mately/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/mately/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/mately/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/karsilastirma/mately/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/mately/" />
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -549,8 +573,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/mejores-apps-conocer-gamers/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/beste-apps-gamer-kennenlernen/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/luchshie-prilozheniya-najti-gejmerov/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/karsilastirma/oyuncularla-tanisma-uygulamalari/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/best-apps-to-meet-gamers/" />
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -562,8 +587,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/plink/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/plink/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/plink/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/karsilastirma/plink/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/plink/" />
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -575,8 +601,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/reddit-lfg/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/reddit-lfg/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/reddit-lfg/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/karsilastirma/reddit-lfg/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/reddit-lfg/" />
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -588,6 +615,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/seek-team/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/seek-team/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/seek-team/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/karsilastirma/seek-team/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/seek-team/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -601,8 +629,9 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/comparativa/steam/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/vergleich/steam/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/sravnenie/steam/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/karsilastirma/steam/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/compare/steam/" />
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -614,6 +643,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/comunidad/amigos-gamers/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/community/gamer-freunde/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/soobschestvo/najti-druzej-gejmerov/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/topluluk/oyun-arkadasi-bulmak/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/community/make-gamer-friends/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -627,6 +657,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/bots-lfg-discord/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/lfg-bots-discord/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/boty-lfg-discord/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/discord/discord-lfg-botlari/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/discord/discord-lfg-bots/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -640,6 +671,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/esports-amateur/crear-equipo-esports/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/amateur-esport/esport-team-gruenden/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/lyubitelskij-kibersport/sozdat-kibersportivnuyu-komandu/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/amator-espor/espor-takimi-kurma/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/amateur-esports/build-your-own-team/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -653,6 +685,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/crear-canal-lfg/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/lfg-kanal-erstellen/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/sozdat-kanal-lfg/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/discord/lfg-kanali-olusturma/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/discord/create-lfg-channel/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -665,6 +698,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/glosario/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/glossar/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/glossarij/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/sozluk/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/blog/glossaire/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -678,6 +712,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/comunidad/jugadores-adultos/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/community/erwachsene-spieler/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/soobschestvo/vzroslye-igroki/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/topluluk/yetiskin-oyuncular/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/community/adult-gamers/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -691,6 +726,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/comunidad/jugadores-toxicos/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/community/toxische-spieler/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/soobschestvo/toksichnye-igroki/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/topluluk/toksik-oyuncular/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/community/toxic-players/" />
     <lastmod>2026-10-31</lastmod>
     <changefreq>monthly</changefreq>
@@ -704,6 +740,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/matchmaking-competitivo/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/kompetitives-matchmaking/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/mmr-elo-sbmm/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/ranked/rekabetci-eslestirme/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/competitive-matchmaking/" />
     <lastmod>2026-10-31</lastmod>
     <changefreq>monthly</changefreq>
@@ -717,6 +754,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/companeros-serios-ranked/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/ernsthafte-mates-ranked/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/serjoznye-timmejty-ranked/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/ranked/ciddi-takim-arkadasi-bulmak/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/serious-ranked-teammates/" />
     <lastmod>2026-10-31</lastmod>
     <changefreq>monthly</changefreq>
@@ -730,6 +768,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/comunidad/mismos-horarios/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/community/gleiche-spielzeiten/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/soobschestvo/odinakovoe-vremya-igry/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/topluluk/ayni-saatlerde-oyuncu-bulma/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/community/same-schedule-gamers/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -743,6 +782,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/subir-ranked-solo/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/solo-ranked-aufsteigen/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/pochemu-rang-ne-rastet-solo/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/ranked/solo-ranked-tirmanisi/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/climb-solo-ranked/" />
     <lastmod>2026-10-31</lastmod>
     <changefreq>monthly</changefreq>
@@ -756,6 +796,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/rangos-brawl-stars/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/brawl-stars-raenge/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-brawl-stars/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/ranked/brawl-stars-rutbeleri/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/brawl-stars-ranks/" />
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -769,6 +810,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/rangos-cs2/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/cs2-raenge/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-cs2/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/ranked/cs2-rutbeleri/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/cs2-ranks/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -782,6 +824,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/rangos-fortnite/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/fortnite-raenge/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-fortnite/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/ranked/fortnite-rutbeleri/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/fortnite-ranks/" />
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
@@ -795,6 +838,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/rangos-free-fire/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/free-fire-raenge/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-free-fire/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/ranked/free-fire-rutbeleri/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/free-fire-ranks/" />
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -808,6 +852,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/rangos-honor-of-kings/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/honor-of-kings-raenge/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-honor-of-kings/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/ranked/honor-of-kings-rutbeleri/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/honor-of-kings-ranks/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -821,6 +866,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/rangos-lol/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/lol-raenge/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-lol/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/ranked/lol-rutbeleri/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/lol-ranks/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -834,6 +880,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/rangos-mobile-legends/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/mobile-legends-raenge/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-mobile-legends/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/ranked/mobile-legends-rutbeleri/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/mobile-legends-ranks/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -847,6 +894,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/rangos-r6/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/r6-raenge/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-r6/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/ranked/r6-rutbeleri/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/r6-ranks/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -860,6 +908,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/rangos-valorant/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/valorant-raenge/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-valorant/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/ranked/valorant-rutbeleri/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/valorant-ranks/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -873,6 +922,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/rangos-wild-rift/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/wild-rift-raenge/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-wild-rift/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/ranked/wild-rift-rutbeleri/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/wild-rift-ranks/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -886,6 +936,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/esports-amateur/unirse-equipo-esports/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/amateur-esport/esport-team-beitreten/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/lyubitelskij-kibersport/vstupit-v-kibersportivnuyu-komandu/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/amator-espor/espor-takimina-katilma/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/amateur-esports/join-an-esports-team/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -899,6 +950,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/sbmm/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/sbmm/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/sbmm/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/ranked/sbmm/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/sbmm/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -912,6 +964,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/servidores-discord-apex/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/apex-discord-server/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-apex/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/discord/apex-discord-sunucusu/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/discord/apex-legends-discord-server/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -925,6 +978,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/servidores-discord-cs2/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/cs2-discord-server/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-cs2/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/discord/cs2-discord-sunuculari/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/discord/cs2-discord-servers/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -938,6 +992,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/servidores-discord-fortnite/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/fortnite-discord-server/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-fortnite/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/discord/fortnite-turk-discord-sunuculari/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/discord/fortnite-discord-servers/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -951,6 +1006,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/servidores-discord-lol/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/lol-discord-server/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-lol/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/discord/lol-discord-sunuculari/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/discord/lol-discord-servers/" />
     <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
@@ -964,6 +1020,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/servidores-discord-marvel-rivals/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/marvel-rivals-discord-server/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-marvel-rivals/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/discord/marvel-rivals-discord-sunuculari/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/discord/marvel-rivals-discord-servers/" />
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -977,6 +1034,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/servidores-discord-overwatch-2/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/overwatch-2-discord-server/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-overwatch-2/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/discord/overwatch-2-discord-sunuculari/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/discord/overwatch-2-discord-servers/" />
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -990,6 +1048,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/servidores-discord-r6/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/r6-discord-server/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-r6/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/discord/r6-discord-sunuculari/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/discord/r6-discord-servers/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -1003,6 +1062,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/servidores-discord-encontrar-jugadores/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/discord-server-spieler-finden/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-najti-igrokov/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/discord/oyuncu-bulma-discord-sunuculari/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/discord/discord-servers-find-players/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -1016,6 +1076,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/servidores-discord-valorant/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/valorant-discord-server/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-valorant/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/discord/valorant-discord-sunuculari/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/discord/valorant-discord-servers/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -1029,6 +1090,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/discord/servidores-discord-warzone/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/discord/warzone-discord-server/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-warzone/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/discord/warzone-discord-sunucusu/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/discord/warzone-discord-servers/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -1042,6 +1104,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/ranked/solo-queue-vs-duo-queue/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/ranked/solo-queue-vs-duo-queue/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/solo-kyu-ili-duo-kyu/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/ranked/solo-queue-mi-duo-queue-mi/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/solo-queue-vs-duo-queue/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -1055,6 +1118,7 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog/comunidad/teamwork/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog/community/teamwork/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/soobschestvo/komandnaya-igra/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/topluluk/takim-calismasi/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/community/teamwork/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -1062,24 +1126,28 @@
   </url>
   <url>
     <loc>https://jynx.app/fr/team-esport/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/esports-team-finder/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/team-esport/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/time-esports/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/equipo-esports/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/esport-team/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/kibersportivnaya-komanda/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/team-esport/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/espor-takimi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/esports-team-finder/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jynx.app/fr/tinder-des-gamers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/tinder-for-gamers/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/tinder-des-gamers/" />
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/tinder-gamers/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/tinder-gamers/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/tinder-gamer/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/tinder-dlya-gejmerov/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/tinder-des-gamers/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncularin-tinderi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/tinder-for-gamers/" />
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1110,7 +1178,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/glossary.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/glossary.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/glossary.html" />
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1136,5 +1204,43 @@
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/fr/blog.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog.html" />
+      <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog.html" />
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog.html" />
+      <xhtml:link rel="alternate" hreflang="es" href="https://jynx.app/es/blog.html" />
+      <xhtml:link rel="alternate" hreflang="de" href="https://jynx.app/de/blog.html" />
+      <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog.html" />
+      <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog.html" />
+      <xhtml:link rel="alternate" hreflang="pl" href="https://jynx.app/pl/blog.html" />
+      <xhtml:link rel="alternate" hreflang="uk" href="https://jynx.app/uk/blog.html" />
+      <xhtml:link rel="alternate" hreflang="ko" href="https://jynx.app/ko/blog.html" />
+      <xhtml:link rel="alternate" hreflang="it" href="https://jynx.app/it/blog.html" />
+      <xhtml:link rel="alternate" hreflang="id" href="https://jynx.app/id/blog.html" />
+      <xhtml:link rel="alternate" hreflang="vi" href="https://jynx.app/vi/blog.html" />
+      <xhtml:link rel="alternate" hreflang="hi" href="https://jynx.app/hi/blog.html" />
+      <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/blog.html" />
+      <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/blog.html" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog.html" />
+  </url>
+  <url>
+    <loc>https://jynx.app/fr/blog/ps5-lfg-recherche-de-groupe-playstation-xbox.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/does-ps5-have-lfg.html" />
+      <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/ps5-lfg-recherche-de-groupe-playstation-xbox.html" />
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/ps5-tem-lfg-achar-time-playstation-xbox.html" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/does-ps5-have-lfg.html" />
+    <image:image>
+      <image:loc>https://jynx.app/assets/images/blog/featured/cross-platform-gaming-barriers/hero.webp</image:loc>
+      <image:caption>Scène isométrique en pixel art avec des consoles et des manettes de plusieurs plateformes</image:caption>
+      <image:title>La PS5 a-t-elle un LFG ? Trouver des joueurs sur PS5 et Xbox</image:title>
+    </image:image>
   </url>
 </urlset>

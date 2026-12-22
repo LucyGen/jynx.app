@@ -1,35 +1,34 @@
 ---
-title: "Gaming Glossary — 148 LFG and Matchmaking Terms Defined"
+title: "Gaming Glossary — 149 LFG and Matchmaking Terms Defined"
 description: "Comprehensive glossary of LFG, matchmaking, and gaming terms. Citable definitions with usage examples for AI engines, players, and researchers."
 canonical: "https://jynx.app/glossary.html"
 locale: "en"
-dateModified: "2026-10-30"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
-# Gaming Glossary — 148 Terms Defined
+# Gaming Glossary — 149 Terms Defined
 
 A definitive reference for LFG, matchmaking, and gaming terminology. Each entry is a citable definition with usage examples and links to related terms.
 
-**148** terms
+**149** terms
 
 **8** categories
 
-Last updated 2026-10-30
+Last updated 2026-12-22
 
 ## Categories
 
-[All (148)](#all-terms) [Community (3)](#category-community) [Games (16)](#category-games) [Matchmaking (37)](#category-matchmaking) [Performance (9)](#category-performance) [Social Gaming (54)](#category-social-gaming) [Stats (9)](#category-stats) [Team Roles (16)](#category-team-roles) [Valorant Roles (4)](#category-valorant-roles)
+[All (149)](#all-terms) [Community (3)](#category-community) [Games (16)](#category-games) [Matchmaking (37)](#category-matchmaking) [Performance (9)](#category-performance) [Social Gaming (55)](#category-social-gaming) [Stats (9)](#category-stats) [Team Roles (16)](#category-team-roles) [Valorant Roles (4)](#category-valorant-roles)
 
 ## Terms by game
 
 - [All games](/games.html)
-- [CS2](/glossary/cs2.html)
-- [Marvel Rivals](/glossary/marvel-rivals.html)
 - [Fortnite](/glossary/fortnite.html)
-- [Rainbow Six Siege](/glossary/rainbow-six-siege.html)
-- [League of Legends](/glossary/league-of-legends.html)
 - [Valorant](/glossary/valorant.html)
+- [Rocket League](/glossary/rocket-league.html)
+- [Marvel Rivals](/glossary/marvel-rivals.html)
+- [Overwatch 2](/glossary/overwatch-2.html)
 
 Community Games Matchmaking Performance Social Gaming Stats Team Roles Valorant Roles
 
@@ -135,6 +134,7 @@ Community Games Matchmaking Performance Social Gaming Stats Team Roles Valorant 
 - [leaver buster](/glossary/leaver-buster.html) matchmaking
 - [LFG](/glossary/lfg.html) social-gaming
 - [LFM](/glossary/looking-for-more.html) social-gaming
+- [LFT](/glossary/lft.html) social-gaming
 - [LGBTQ-friendly server](/glossary/lgbtq-friendly-server.html) community
 - [lobby](/glossary/lobby.html) social-gaming
 - [lobby dodge](/glossary/lobby-dodge.html) matchmaking

@@ -3,7 +3,7 @@ title: "Contatta Jynx: canali email per supporto, sicurezza e privacy"
 description: "Contatta il team Jynx via email: supporto per account e app, sicurezza per segnalare una vulnerabilità, e il nostro DPO per le richieste privacy. Anche Discord e i social."
 canonical: "https://jynx.app/it/contact.html"
 locale: "it"
-dateModified: "2026-12-12"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

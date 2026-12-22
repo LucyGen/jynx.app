@@ -1,6 +1,36 @@
 {
   "posts": [
     {
+      "slug": "does-ps5-have-lfg",
+      "en_slug": "does-ps5-have-lfg",
+      "title": "Does PS5 Have LFG? Find Teammates on PlayStation and Xbox",
+      "translated_slugs": {
+        "en": "does-ps5-have-lfg",
+        "fr": "ps5-lfg-recherche-de-groupe-playstation-xbox",
+        "pt": "ps5-tem-lfg-achar-time-playstation-xbox"
+      }
+    },
+    {
+      "slug": "ps5-lfg-recherche-de-groupe-playstation-xbox",
+      "en_slug": "does-ps5-have-lfg",
+      "title": "La PS5 a-t-elle un LFG ? Trouver des joueurs sur PS5 et Xbox",
+      "translated_slugs": {
+        "en": "does-ps5-have-lfg",
+        "fr": "ps5-lfg-recherche-de-groupe-playstation-xbox",
+        "pt": "ps5-tem-lfg-achar-time-playstation-xbox"
+      }
+    },
+    {
+      "slug": "ps5-tem-lfg-achar-time-playstation-xbox",
+      "en_slug": "does-ps5-have-lfg",
+      "title": "PS5 tem LFG? Como achar time no PlayStation e no Xbox",
+      "translated_slugs": {
+        "en": "does-ps5-have-lfg",
+        "fr": "ps5-lfg-recherche-de-groupe-playstation-xbox",
+        "pt": "ps5-tem-lfg-achar-time-playstation-xbox"
+      }
+    },
+    {
       "slug": "ai-gaming-matchmaking-guide",
       "en_slug": "ai-gaming-matchmaking-guide",
       "title": "AI-চালিত গেমিং ম্যাচমেকিং: আপনার সম্পূর্ণ গাইড",

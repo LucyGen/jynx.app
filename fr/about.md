@@ -3,7 +3,7 @@ title: "À Propos de Jynx | La Plateforme Sociale Gaming Créée par des Gamers"
 description: "Découvrez Jynx, la plateforme communautaire gaming fondée par des gamers qui transforme le jeu solo en expérience sociale et vous aide à trouver des coéquipiers."
 canonical: "https://jynx.app/fr/about.html"
 locale: "fr"
-dateModified: "2026-12-12"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

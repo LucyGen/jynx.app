@@ -3,7 +3,7 @@ title: "Unduh Jynx - Platform Sosial Gaming dan Aplikasi LFG"
 description: "Unduh Jynx di iPhone, Android, Windows, Mac, atau di peramban Anda. Terhubung dengan gamer, temukan rekan tim, gabung komunitas, dan match dengan squad Anda."
 canonical: "https://jynx.app/id/download.html"
 locale: "id"
-dateModified: "2026-12-12"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -19,7 +19,7 @@ Match dengan rekan tim dan duo yang kompatibel untuk game Anda — gratis di iOS
 
 Jynx adalah aplikasi pendamping gamer generasi baru — aplikasi LFG gratis yang memadankan Anda dengan rekan tim yang kompatibel berdasarkan game, rank, dan gaya bermain, alih-alih menggulir channel LFG tanpa akhir.
 
-Dinilai 4,4 di Google Play di Brasil (123 rating, 10K+ instalasi) · Baru di App Store · per Desember 2026.
+Dinilai 4,3 di Google Play di Brasil (124 rating, 10K+ instalasi) · Baru di App Store · per Desember 2026.
 
 ## Dapatkan Jynx di iOS, Android, Windows, Mac, atau web
 

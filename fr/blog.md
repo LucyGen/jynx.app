@@ -11,6 +11,10 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Conseils d'experts pour trouver des coéquipiers, construire des communautés et maîtriser le gaming compétitif
 
+[![Scène isométrique en pixel art avec des consoles et des manettes de plusieurs plateformes](../assets/images/blog/featured/cross-platform-gaming-barriers/hero-1200.webp)Gaming Social 22 décembre 2026La PS5 a-t-elle un LFG ? Trouver des joueurs sur PS5 et XboxLa PS5 n'a pas de Recherche de groupe comme la Xbox. Ce que PlayStation propose à la place, où se trouve le LFG Xbox et comment trouver des joueurs. Jynx Team16 min de lecture](/fr/blog/ps5-lfg-recherche-de-groupe-playstation-xbox.html)
+
+Page 1 of 1
+
 ## Tous les guides
 
 [Classé et rangs Publié le 22 novembre 2026 · Mis à jour le 22 décembre 2026Rangs Fortnite : la liste complète et comment on progresseTous les rangs Fortnite dans l'ordre, de Bronze à Unreal, leurs divisions, le rang le plus haut (Légendes Unreal) et comment débloquer le mode classé. Équipe Jynx5 min de lecture](/fr/blog/guides-ranked/rangs-fortnite/)

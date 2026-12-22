@@ -1,5 +1,5 @@
 {
-  "gitSha": "f4ee461049cc6afdbdab10a09886135e6b6f5f3a",
+  "gitSha": "837188d89ebe5a2fd9ddf54681ec00288881c9b3",
   "generatedFrom": [
     {
       "source": "games",
@@ -11,7 +11,7 @@
     },
     {
       "source": "glossary",
-      "date": "2026-10-30"
+      "date": "2026-12-22"
     }
   ],
   "env": true

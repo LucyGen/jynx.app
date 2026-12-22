@@ -2,6 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://jynx.app/games/apex-legends/duo-finder.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/games/apex-legends/duo-finder.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/games/apex-legends/duo-finder.html" />
+  </url>
+  <url>
+    <loc>https://jynx.app/games/arc-raiders/duo-finder.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/games/arc-raiders/duo-finder.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/games/arc-raiders/duo-finder.html" />
+  </url>
+  <url>
+    <loc>https://jynx.app/games/battlefield-6/duo-finder.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/games/battlefield-6/duo-finder.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/games/battlefield-6/duo-finder.html" />
+  </url>
+  <url>
     <loc>https://jynx.app/games/brawl-stars/duo-finder.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
@@ -20,8 +44,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/games/brawl-stars/duo-finder.html" />
   </url>
   <url>
+    <loc>https://jynx.app/games/call-of-duty-black-ops-7/duo-finder.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/games/call-of-duty-black-ops-7/duo-finder.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/games/call-of-duty-black-ops-7/duo-finder.html" />
+  </url>
+  <url>
+    <loc>https://jynx.app/games/call-of-duty-warzone/duo-finder.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/games/call-of-duty-warzone/duo-finder.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/games/call-of-duty-warzone/duo-finder.html" />
+  </url>
+  <url>
     <loc>https://jynx.app/games/cs2/duo-finder.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/games/cs2/duo-finder.html" />
@@ -30,7 +70,7 @@
   </url>
   <url>
     <loc>https://jynx.app/pt/games/cs2/duo-finder.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/games/cs2/duo-finder.html" />
@@ -39,7 +79,7 @@
   </url>
   <url>
     <loc>https://jynx.app/games/fortnite/duo-finder.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/games/fortnite/duo-finder.html" />
@@ -65,15 +105,23 @@
   </url>
   <url>
     <loc>https://jynx.app/games/gta-online/duo-finder.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/games/gta-online/duo-finder.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/games/gta-online/duo-finder.html" />
   </url>
   <url>
+    <loc>https://jynx.app/games/helldivers-2/duo-finder.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/games/helldivers-2/duo-finder.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/games/helldivers-2/duo-finder.html" />
+  </url>
+  <url>
     <loc>https://jynx.app/games/league-of-legends/duo-finder.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/games/league-of-legends/duo-finder.html" />
@@ -82,7 +130,7 @@
   </url>
   <url>
     <loc>https://jynx.app/pt/games/league-of-legends/duo-finder.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/games/league-of-legends/duo-finder.html" />
@@ -91,7 +139,7 @@
   </url>
   <url>
     <loc>https://jynx.app/games/marvel-rivals/duo-finder.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/games/marvel-rivals/duo-finder.html" />
@@ -117,7 +165,7 @@
   </url>
   <url>
     <loc>https://jynx.app/games/overwatch-2/duo-finder.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/games/overwatch-2/duo-finder.html" />
@@ -125,7 +173,7 @@
   </url>
   <url>
     <loc>https://jynx.app/games/rainbow-six-siege/duo-finder.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/games/rainbow-six-siege/duo-finder.html" />
@@ -134,7 +182,7 @@
   </url>
   <url>
     <loc>https://jynx.app/pt/games/rainbow-six-siege/duo-finder.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/games/rainbow-six-siege/duo-finder.html" />
@@ -142,8 +190,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/games/rainbow-six-siege/duo-finder.html" />
   </url>
   <url>
+    <loc>https://jynx.app/games/rocket-league/duo-finder.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/games/rocket-league/duo-finder.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/games/rocket-league/duo-finder.html" />
+  </url>
+  <url>
     <loc>https://jynx.app/games/valorant/duo-finder.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/games/valorant/duo-finder.html" />
@@ -152,7 +208,7 @@
   </url>
   <url>
     <loc>https://jynx.app/pt/games/valorant/duo-finder.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/games/valorant/duo-finder.html" />
@@ -187,7 +243,7 @@
   </url>
   <url>
     <loc>https://jynx.app/games.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/games.html" />
@@ -195,7 +251,7 @@
   </url>
   <url>
     <loc>https://jynx.app/galaxy.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/galaxy.html" />

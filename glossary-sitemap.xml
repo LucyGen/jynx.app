@@ -5,55 +5,61 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/glossary.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/glossary.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/glossary.html"/>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/lfg.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/looking-for-more.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://jynx.app/glossary/lft.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/5-stack.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/stack.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/premade.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/solo-queue.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/duo-queue.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/duo-finder.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -65,25 +71,25 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/skill-based-matchmaking.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/elo.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/mmr.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/glicko-2.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -95,13 +101,13 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/rank.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/lp.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -119,55 +125,55 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/decay.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/smurf.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/smurf-detection.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/boosting.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/ping.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/latency.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/tick-rate.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/lag.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/packet-loss.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -179,13 +185,13 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/fps.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/frame-time.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -197,13 +203,13 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/afk.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/leaver-buster.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -227,7 +233,7 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/ranked.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -245,85 +251,85 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/kda.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/kd.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/adr.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/igl.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/entry.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/lurker.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/anchor.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/duelist.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/sentinel.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/controller.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/initiator.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/support.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/tank.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/dps.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -341,7 +347,7 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/carry.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -395,7 +401,7 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/ult.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -407,19 +413,19 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/meta.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/gg.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/glhf.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -431,25 +437,25 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/tilted.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/throwing.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/griefing.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/toxic.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -473,7 +479,7 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/callout.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -497,7 +503,7 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/voice-chat.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -515,19 +521,19 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/discord-lfg.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/stream-snipe.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/boost.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -539,7 +545,7 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/lgbtq-friendly-server.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -563,19 +569,19 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/static.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/1v9.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/dpm.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -587,19 +593,19 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/win-rate.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/elo-hell.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/gank.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -611,13 +617,13 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/cs2.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/tactical-fps.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -635,13 +641,13 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/league-of-legends.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/moba.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -653,7 +659,7 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/auto-battler.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -665,13 +671,13 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/battle-royale.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/apex.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -689,7 +695,7 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/overwatch-2.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -713,13 +719,13 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/wtb.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/wts.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -737,19 +743,19 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/main.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/one-trick.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/off-role.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -767,7 +773,7 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/clutch.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -779,13 +785,13 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/lobby-dodge.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/queue-dodge.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -803,19 +809,19 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/ratio.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/premiere.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/duo.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -833,61 +839,61 @@
   </url>
   <url>
     <loc>https://jynx.app/glossary/leaderboard.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/gold-elo.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/diamond-elo.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/playstyle.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/veto.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/ban.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/smurf-account.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/schedule-overlap.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/bo3.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jynx.app/glossary/bo5.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

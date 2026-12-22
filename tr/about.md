@@ -3,7 +3,7 @@ title: "Jynx Hakkında | Oyuncular Tarafından Geliştirilen Oyun Sosyal Platfor
 description: "Jynx hakkında daha fazla bilgi edinin. Oyuncular tarafından kurulan oyun topluluk platformu, solo oyunu sosyal bir deneyime dönüştürür ve takım arkadaşları bulmanıza yardımcı olur."
 canonical: "https://jynx.app/tr/about.html"
 locale: "tr"
-dateModified: "2026-12-12"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

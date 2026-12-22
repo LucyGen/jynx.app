@@ -1,7 +1,36 @@
 {
   "locale": "pt",
-  "post_count": 6,
+  "post_count": 7,
   "posts": [
+    {
+      "id": "ps5-tem-lfg-achar-time-playstation-xbox",
+      "title": "PS5 tem LFG? Como achar time no PlayStation e no Xbox",
+      "excerpt": "O PS5 não tem um Procurando por Grupo como o Xbox. Veja o que o PlayStation oferece no lugar, onde fica o LFG do Xbox e como achar time nos dois consoles.",
+      "tags": [
+        "playstation",
+        "xbox",
+        "lfg",
+        "console-gaming",
+        "team-finding",
+        "crossplay",
+        "matchmaking"
+      ],
+      "category": "social-gaming",
+      "slug": "ps5-tem-lfg-achar-time-playstation-xbox",
+      "date_published": "2026-12-22T10:00:00Z",
+      "featured_image": "/assets/images/blog/featured/cross-platform-gaming-barriers/hero.webp",
+      "featured_image_alt": "Cena isométrica em pixel art com consoles e controles de várias plataformas",
+      "reading_time": 16,
+      "locale": "pt",
+      "author": "jynx-team",
+      "keywords": [
+        "lfg ps5",
+        "procurando por grupo ps5",
+        "procurando por grupo xbox",
+        "como achar gente para jogar no ps5",
+        "achar time no xbox"
+      ]
+    },
     {
       "id": "como-entrar-em-um-time-de-valorant",
       "title": "De Solo Queue a 5-Stack: Como Entrar em um Time de Valorant",
@@ -175,5 +204,5 @@
       ]
     }
   ],
-  "generated_at": "content-169694f67e8f"
+  "generated_at": "content-0c0864b7ca5f"
 }

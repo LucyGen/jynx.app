@@ -3,7 +3,7 @@ title: "Game Directory: Browse Every Game & Find Teammates"
 description: "Browse the Jynx game directory and find teammates for any game with the rank, role, region, and language filters it supports. Free on web, mobile, and Mac."
 canonical: "https://jynx.app/galaxy.html"
 locale: "en"
-dateModified: "2026-12-15"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -55,7 +55,7 @@ Which games' players on Jynx send the most duo requests, counted as match-queue 
 | 17 | [Marvel Rivals](/games/marvel-rivals/duo-finder.html) | 51,676 | 22:00 |
 | 18 | [R.E.P.O.](/games/repo/catalog.html) | 47,776 | 22:00 |
 | 19 | [Minecraft: Bedrock Edition](/games/minecraft-bedrock/catalog.html) | 45,160 | 21:00 |
-| 20 | [Call of Duty: Warzone](/games/call-of-duty-warzone/catalog.html) | 44,099 | 23:00 |
+| 20 | [Call of Duty: Warzone](/games/call-of-duty-warzone/duo-finder.html) | 44,099 | 23:00 |
 | 21 | [Elden Ring](/games/elden-ring/catalog.html) | 37,272 | 18:00 |
 | 22 | [Cyberpunk 2077](/games/cyberpunk-2077/catalog.html) | 36,805 | 18:00 |
 | 23 | [Palworld](/games/palworld/catalog.html) | 36,195 | 22:00 |
@@ -1210,7 +1210,7 @@ Yes — Jynx is free on the web, on Android, on iOS, and on Mac. You can browse 
 
 ### Which games get a dedicated duo finder?
 
-12 titles have dedicated duo finder pages — Brawl Stars, Counter-Strike 2, Fortnite, Free Fire, GTA Online, League of Legends, League of Legends: Wild Rift, Marvel Rivals, Mobile Legends: Bang Bang, Overwatch 2, Rainbow Six Siege, and Valorant — and each page names only the filters that game offers in the app. Every listing, these included, links to its catalog entry, and new per-game pages ship as each game's page family grows.
+19 titles have dedicated duo finder pages — Apex Legends, ARC Raiders, Battlefield 6, Brawl Stars, Call of Duty: Black Ops 7, Call of Duty: Warzone, Counter-Strike 2, Fortnite, Free Fire, GTA Online, Helldivers 2, League of Legends, League of Legends: Wild Rift, Marvel Rivals, Mobile Legends: Bang Bang, Overwatch 2, Rainbow Six Siege, Rocket League, and Valorant — and each page names only the filters that game offers in the app. Every listing, these included, links to its catalog entry, and new per-game pages ship as each game's page family grows.
 
 ### Where does the game information come from?
 

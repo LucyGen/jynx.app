@@ -3,7 +3,7 @@ title: "Jynx: Oyun Eşleştirme Uygulaması | LFG Takım Arkadaşları Bul"
 description: "Jynx'in akıllı eşleştirmesiyle mükemmel oyun takım arkadaşlarınızı bulun. Yetenek, rol ve oyun tarzına göre eşleşin, topluluklara katılın ve artık yalnız oynamayı bırakın."
 canonical: "https://jynx.app/tr/"
 locale: "tr"
-dateModified: "2026-12-21"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -13,7 +13,7 @@ EŞLEŞ. KONUŞ. OYNA. — kadronun kurulduğu yerleşik sesli odalar.
 
 [Download Jynx on the App Store](https://apps.apple.com/tr/app/id6755744762?ct=hero&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero) [Jynx'i Mac App Store'dan indirin](https://apps.apple.com/tr/app/id6755744762?ct=hero-mac&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero-mac&platform=mac) [Get it on Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dhero) [Jynx'i Microsoft Store'dan indirin](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=hero)
 
-Brezilya pazarında Google Play'de 4,4 puan (123 değerlendirme, 10K+ yükleme) · App Store'da yeni · Aralık 2026 itibarıyla.
+Brezilya pazarında Google Play'de 4,3 puan (124 değerlendirme, 10K+ yükleme) · App Store'da yeni · Aralık 2026 itibarıyla.
 
 ## Birlikte Daha İyi Oyun
 
@@ -54,9 +54,9 @@ EŞLEŞTİĞİMİZ OYUNCU TİPLERİ
 
 ## Google Play'den gerçek yorumlar
 
-5 üzerinden 4,4 yıldız
+5 üzerinden 4,3 yıldız
 
-4,4 Brezilya pazarında Google Play'de 123 değerlendirme Aralık 2026 itibarıyla
+4,3 Brezilya pazarında Google Play'de 124 değerlendirme Aralık 2026 itibarıyla
 
 [Tüm yorumları Google Play'de okuyun](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 
@@ -89,13 +89,13 @@ Tam dökümü mü istiyorsunuz? Kurucularımızın yazdığı karşı karşıya 
 
 Oynadığınız oyunlar için duo bulucular ve LFG rehberleri — kadronuza daha hızlı ulaşın.
 
-- [GTA OnlineGTA heists run on leader-fronted setups, prep chains, and payout cuts. Jynx brings crews together by language and region, and platform, voice, and a weekly session get agreed in chat before anyone fronts a setup cost.](/games/gta-online/duo-finder.html)
-- [Counter-Strike 2Match on the ladder the client queues: Valve competitive rank from Silver I to Global Elite, language, region, and playstyle — Wingman duos through gold-band five-stacks.](/games/cs2/duo-finder.html)
-- [Marvel RivalsDracula joined the roster on December 11, 2026. Rank and role are the easy part; the Team-Up counterpart is what a Rivals duo must compare.](/games/marvel-rivals/duo-finder.html)
-- [FortniteStop filling squads with randoms who drop solo. Match Fortnite duos, trios, and squads on the ranked ladder from Bronze to Unreal, plus language and playstyle.](/games/fortnite/duo-finder.html)
-- [Rainbow Six SiegeSkip the Discord shuffle. Jynx filters Siege stacks on declared rank from Copper to Champion, roles from Hard Breach to Roamer, language, and region.](/games/rainbow-six-siege/duo-finder.html)
-- [ValorantSkip the rank-gap roulette. Jynx pairs Valorant duos on declared rank tier, Duelist/Initiator/Controller/Sentinel role, region, and language — Iron through Radiant.](/games/valorant/duo-finder.html)
-- [League of LegendsSolo/Duo ranked only lets two climb when ranks and roles line up. Jynx pairs LoL duos by ladder rank, role, server region, and language — the ADC to your Support, or the reverse.](/games/league-of-legends/duo-finder.html)
+- [GTA OnlineFind GTA Online heist teammates before the setup is paid for: filter crews by platform, language and region, then agree voice and a session time in chat.](/games/gta-online/duo-finder.html)
+- [Counter-Strike 2Find CS2 teammates for a Wingman duo or a Premier five-stack: filter players by declared Valve competitive rank from Silver I to Global Elite, language, and region.](/games/cs2/duo-finder.html)
+- [Marvel RivalsFind Marvel Rivals teammates for Competitive: filter players by the rank they declare, Bronze to One Above All, by Vanguard, Duelist or Strategist role, language, and platform.](/games/marvel-rivals/duo-finder.html)
+- [FortniteFind Fortnite teammates before you queue instead of filling with randoms: filter players on the ranked ladder from Bronze to Unreal, plus language and platform.](/games/fortnite/duo-finder.html)
+- [Rainbow Six SiegeFind Rainbow Six Siege teammates for Ranked Solo/Duo or a Flex five-stack: search by declared rank from Copper to Champion, roles from Hard Breach to Roamer, language, and region.](/games/rainbow-six-siege/duo-finder.html)
+- [ValorantFind Valorant teammates inside the party rules ranked enforces: Jynx filters duos on declared rank tier, Duelist/Initiator/Controller/Sentinel role, region, and language, Iron through Radiant.](/games/valorant/duo-finder.html)
+- [League of LegendsFind a League of Legends duo the Solo/Duo queue will seat: Jynx filters LoL duos by declared ladder rank, role, server region, and language, from Iron to Challenger.](/games/league-of-legends/duo-finder.html)
 - [Free FireBR squads and Clash Squad fours form fast when everyone's ladder number, language, and region line up. Jynx pairs Free Fire squads on the ranked ladder from Bronze to Grandmaster.](/games/free-fire/duo-finder.html)
 
 [Tüm oyunlar](/games.html)
@@ -152,3 +152,15 @@ Topluluk odaklı
 Geri bildiriminiz için teşekkürler!
 
 Spam yok. Yalnızca önemli Jynx haberleri ve güncellemeleriyle iletişime geçeriz.
+
+## Oyuncu bulmanın başka bir yolu
+
+Oyununuza, seviyenize veya oyun tarzınıza göre **takım arkadaşı bulmak** için rehberler ve karşılaştırmalar.
+
+- [Espor takımı: bir takım bulun ya da kendi takımınızı kurun](/tr/espor-takimi/) Amatör espor takımı: oyuncu alan bir takım bulun, kendi takımınızı kurun ve takımların bir adaydan ne beklediğini öğrenin. Kasım 2026 rehberi.
+- [Oyuncuların Tinder'ı: takım arkadaşı bulmak için kaydırın](/tr/oyuncularin-tinderi/) Oyuncuların Tinder'ı takım arkadaşı bulmak içindir, romantik partner için değil: kaydırma, eşleşme, sesli oda ve oyun oturumları, hepsi tek bir uygulamada.
+- [Oyuncu Bulmak İçin En İyi Discord Alternatifleri](/tr/karsilastirma/discord-alternatifleri/) Discord, takım arkadaşı bulmak için yeterli değil mi? Oyuncu aramak için 5 alternatifi keşfedin: özel uygulamalar, takım alım siteleri ve LFG botları.
+- [Jynx veya Discord LFG: Oyuncu bulmak için hangisini seçmelisiniz?](/tr/karsilastirma/discord-lfg/) Discord LFG mi, takım arkadaşları bulmak için özel bir uygulama mı? Jynx ile oyuncu arama, görüntülenen seviye ve maç organizasyonunu karşılaştırın.
+- [Oyuncularla tanışmak ve takım arkadaşı bulmak için en iyi uygulamalar](/tr/karsilastirma/oyuncularla-tanisma-uygulamalari/) Oyuncularla tanışmak ve takım arkadaşı bulmak için hangi uygulamayı seçmeli? İhtiyacınıza ve seviyenize göre Discord'dan Jynx'e kadar 5 çözümün karşılaştırması.
+
+[Oyuncu bulmak için tüm çözümleri karşılaştırın](/tr/karsilastirma/)

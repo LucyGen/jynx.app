@@ -3,7 +3,7 @@ title: "Про Jynx | Ігрова Соціальна Платформа, Ств
 description: "Дізнайтеся більше про Jynx, платформу ігрової спільноти, створену геймерами, яка перетворює гру наодинці на соціальний досвід і допомагає знаходити тіммейтів."
 canonical: "https://jynx.app/uk/about.html"
 locale: "uk"
-dateModified: "2026-12-12"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

@@ -3,7 +3,7 @@ title: "Jynx के बारे में | गेमर्स द्वार�
 description: "Jynx के बारे में और जानें — गेमर्स द्वारा स्थापित गेमिंग कम्युनिटी प्लेटफॉर्म, जो सोलो गेमिंग को सोशल अनुभव में बदल देता है और टीममेट्स खोजने में आपकी मदद करता है।"
 canonical: "https://jynx.app/hi/about.html"
 locale: "hi"
-dateModified: "2026-12-12"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

@@ -2,7 +2,23 @@
 
 > Jynx is the next-gen companion app for gamers: per-game rank, role, and region filters replace lobby roulette, and native voice rooms keep the squad in one app. Free on the web, Windows, Mac, Android, and iOS at https://jynx.app
 
-This file holds the short definitions of the Jynx gaming glossary and the full text of 8 guides from the Jynx blog about finding teammates and matchmaking.
+**What Jynx is:** Jynx (jynx.app) is a teammate-finding app for gamers. Players find duos and squads for the games they already play, match by swiping, and talk in built-in voice rooms.
+
+**What you can filter on:** Players filter teammates by game, platform, and language, and by declared rank, role, and region where the game supports them. A rank is what the player declares on their profile: Jynx does not check it against the game.
+
+**Platform filter:** Jynx has a platform filter: PC, PlayStation, Xbox, Switch, or mobile. It uses the platforms a player set on their profile, across all their games; players who set no platform still appear. It does not say whether a game supports cross-play.
+
+**On every profile:** Each profile shows the player's play style, so you can read it before you match.
+
+**Who can use it:** Jynx is for adults. Accounts are 18+.
+
+**Where it runs:** Jynx runs on iOS, Android, Mac, and the web.
+
+**Price:** Jynx is free to use, with an optional Jynx+ plan.
+
+**Not to be confused with:** Jynx the app is not the Pokémon Jynx and not the League of Legends champion Jinx.
+
+This file holds the facts above, 5 app-wide statistics, the short definitions of the Jynx gaming glossary and the full text of 8 guides from the Jynx blog about finding teammates and matchmaking.
 
 **Site summary:** https://jynx.app/llms.txt
 
@@ -27,17 +43,65 @@ Guides in this file:
 
 ---
 
+# Jynx statistics (app-wide)
+
+Scope: players on Jynx, most of them in Brazil. These are app-wide figures from aggregated, anonymized app data; they are not United States figures. Full tables and methods: https://jynx.app/stats/duo-index-br.html
+
+- 91.75% of the 1,248 new players who answered the Jynx onboarding survey between July 1, 2026 and October 14, 2026 said they came to find teammates or to meet people; 80.61% chose "find mates". [Method](https://jynx.app/stats/duo-index-br.html#methodology-friends-intent-share)
+- Of the 17,946 Jynx players with games on their profile (profiles created between March 4, 2026 and October 14, 2026), 78.06% play at least one mobile game, 88.30% play at least one PC game, and 66.66% play both. [Method](https://jynx.app/stats/duo-index-br.html#methodology-duo-platform-mix)
+- Of the 44,645 duos matched on Jynx between March 4, 2026 and October 14, 2026 that were old enough to measure, 5.84% were still messaging each other in the app 7 days or more after the match; at 30 days or more the share was 1.61% of 26,154 duos. [Method](https://jynx.app/stats/duo-index-br.html#methodology-duo-survival-curves)
+- Players created 954 LFG sessions by hand and 227 through auto-match on Jynx between August 3, 2026 and October 14, 2026. [Method](https://jynx.app/stats/duo-index-br.html#methodology-lfg-origin-mix)
+- 226 of the 465 LFG sessions analyzed on Jynx between August 3, 2026 and October 14, 2026 were set up for five players, the most common size. [Method](https://jynx.app/stats/duo-index-br.html#methodology-squad-size-mix)
+
+---
+
 <!-- BEGIN GENERATED: glossary definitions — scripts/generate-llms-txt.js from src/content/glossary/terms.json, DO NOT EDIT -->
 
 # Gaming glossary — short definitions
 
 Short answers from the Jynx gaming glossary (https://jynx.app/glossary.html), one per term, copied from each term page. Every term page adds the full definition, an example and related terms.
 
+## 1v9
+
+URL: https://jynx.app/glossary/1v9.html
+
+1v9 means one versus nine: slang for a match in which a player feels they carry alone against the enemy team and their own teammates.
+
 ## 5-stack
 
 URL: https://jynx.app/glossary/5-stack.html
 
-A 5-stack, or five-stack, is a group of five players who queue together as a full premade team, so no strangers join their side.
+A 5-stack, or five-stack, is a party of five players who queue together, which fills every slot of a team in five-player games.
+
+## ADR
+
+URL: https://jynx.app/glossary/adr.html
+
+ADR stands for average damage per round, a Counter-Strike stat equal to the total damage a player deals divided by the number of rounds played.
+
+## AFK
+
+URL: https://jynx.app/glossary/afk.html
+
+AFK stands for away from keyboard and describes a player who is not at their controls, for a short break or for the rest of the match.
+
+## anchor
+
+URL: https://jynx.app/glossary/anchor.html
+
+An anchor is the defender who stays on one site and holds it, often alone, while teammates rotate elsewhere.
+
+## ban
+
+URL: https://jynx.app/glossary/ban.html
+
+In gaming, a ban is either the removal of a character from a match during the draft or a penalty that blocks a player's account.
+
+## battle royale
+
+URL: https://jynx.app/glossary/battle-royale.html
+
+A battle royale is a genre in which many players or squads fight on a shrinking map until only one player or team remains.
 
 ## Bo3
 
@@ -50,6 +114,36 @@ Bo3 means best of three: a series of up to three games in which the first team o
 URL: https://jynx.app/glossary/bo5.html
 
 Bo5 means best of five: a series of up to five games in which the first team or player to win three games wins the match.
+
+## boosting
+
+URL: https://jynx.app/glossary/boosting.html
+
+Boosting is raising an account's rank with the help of a much stronger player, who plays on the account or carries its owner in a party.
+
+## carry
+
+URL: https://jynx.app/glossary/carry.html
+
+To carry means to win a match largely through one player's performance, and a carry is also the role expected to deal the most damage late in the game.
+
+## clutch
+
+URL: https://jynx.app/glossary/clutch.html
+
+A clutch is a round won by a player who is the last one alive on their team and beats the remaining opponents.
+
+## controller
+
+URL: https://jynx.app/glossary/controller.html
+
+A controller is one of the four agent roles in Valorant, an agent who cuts enemy vision and takes control of areas to set the team up.
+
+## CS2
+
+URL: https://jynx.app/glossary/cs2.html
+
+CS2 stands for Counter-Strike 2, the five-on-five tactical shooter that Valve released in 2023 as the successor to Counter-Strike: Global Offensive.
 
 ## CS:GO
 
@@ -69,6 +163,24 @@ URL: https://jynx.app/glossary/dpm.html
 
 In gaming, DPM stands for damage per minute: the total damage a player deals divided by the number of minutes they played.
 
+## DPS
+
+URL: https://jynx.app/glossary/dps.html
+
+DPS stands for damage per second, a measure of how fast damage is dealt, and it is also the name of the damage-dealing role.
+
+## duelist
+
+URL: https://jynx.app/glossary/duelist.html
+
+A duelist is one of the four agent roles in Valorant, a self-sufficient fragger expected to seek out fights first and open space for the team.
+
+## duo
+
+URL: https://jynx.app/glossary/duo.html
+
+A duo is a pair of players who team up, and to duo means to queue for matches together with one partner.
+
 ## duo queue
 
 URL: https://jynx.app/glossary/duo-queue.html
@@ -81,11 +193,65 @@ URL: https://jynx.app/glossary/elo.html
 
 Elo is a rating system, created by Arpad Elo for chess, that adds or removes points after every match based on the result and the opponent's rating.
 
+## Elo hell
+
+URL: https://jynx.app/glossary/elo-hell.html
+
+Elo hell is the belief that a player is stuck in a low rank because of bad teammates, and not because of their own level.
+
+## entry fragger
+
+URL: https://jynx.app/glossary/entry.html
+
+An entry fragger is the player who goes in first when their team attacks a site, to win the opening fight or to be traded by a teammate.
+
+## FPS
+
+URL: https://jynx.app/glossary/fps.html
+
+FPS stands for frames per second, the number of images a game draws each second, and it is also the short name of the first-person shooter genre.
+
+## gank
+
+URL: https://jynx.app/glossary/gank.html
+
+A gank is a surprise attack in which a player leaves their own area to ambush an opponent somewhere else on the map.
+
+## GG
+
+URL: https://jynx.app/glossary/gg.html
+
+GG stands for good game, a message players send at the end of a match to show sportsmanship to teammates and opponents.
+
+## GLHF
+
+URL: https://jynx.app/glossary/glhf.html
+
+GLHF stands for good luck, have fun, a friendly message players send in chat at the start of a match.
+
+## griefing
+
+URL: https://jynx.app/glossary/griefing.html
+
+Griefing is deliberately ruining a match for other players, usually teammates, through sabotage instead of honest play.
+
 ## healer
 
 URL: https://jynx.app/glossary/healer.html
 
 In games, a healer is a character or role whose main job is to restore the health of teammates and keep them alive.
+
+## IGL
+
+URL: https://jynx.app/glossary/igl.html
+
+IGL stands for in-game leader, the player who decides and calls the team's strategy before and during each round.
+
+## initiator
+
+URL: https://jynx.app/glossary/initiator.html
+
+An initiator is one of the four agent roles in Valorant, an agent who sets the team up to enter contested ground and push defenders away.
 
 ## K/D
 
@@ -93,11 +259,41 @@ URL: https://jynx.app/glossary/kd.html
 
 K/D, or KD, means kill/death ratio: the number of kills a player gets divided by the number of times they die.
 
+## KDA
+
+URL: https://jynx.app/glossary/kda.html
+
+KDA stands for kills, deaths and assists, shown as a score line such as 12/3/8 or as the ratio of kills plus assists to deaths.
+
+## lag
+
+URL: https://jynx.app/glossary/lag.html
+
+Lag is any noticeable delay between what a player does and what the game shows, caused by the network connection or by the device itself.
+
+## latency
+
+URL: https://jynx.app/glossary/latency.html
+
+Latency is the delay, measured in milliseconds, between a player's action and the moment its result appears in the game.
+
 ## LFG
 
 URL: https://jynx.app/glossary/lfg.html
 
 LFG means looking for group: a post or message from a player who wants other players to team up with for a game.
+
+## LFT
+
+URL: https://jynx.app/glossary/lft.html
+
+LFT means looking for team: a tag used by a player who wants to join an organized team for ranked play, scrims or tournaments.
+
+## LFM
+
+URL: https://jynx.app/glossary/looking-for-more.html
+
+LFM means looking for more: a tag posted by a group that already has some players and needs more to fill its remaining slots.
 
 ## looking for trade
 
@@ -105,17 +301,59 @@ URL: https://jynx.app/glossary/looking-for-trade.html
 
 Looking for trade means a player wants to exchange items, in-game currency or skins with another player.
 
+## LP
+
+URL: https://jynx.app/glossary/lp.html
+
+LP stands for League Points, the points a League of Legends player gains for ranked wins and loses for ranked losses to move through the divisions.
+
+## lurker
+
+URL: https://jynx.app/glossary/lurker.html
+
+A lurker is a player who plays apart from the rest of the team to flank opponents, gather information and catch late rotations.
+
+## main
+
+URL: https://jynx.app/glossary/main.html
+
+A main is the character, role or game that a player plays the most and knows best.
+
+## meta
+
+URL: https://jynx.app/glossary/meta.html
+
+The meta is the set of strategies, characters and builds that players consider the most effective in a game at a given time.
+
 ## MMR
 
 URL: https://jynx.app/glossary/mmr.html
 
-MMR stands for Matchmaking Rating, the skill number that games such as League of Legends, Valorant and Mobile Legends use to match players of similar ability.
+MMR stands for Matchmaking Rating, the number a game uses to rate your skill and match you with players of similar ability.
+
+## MOBA
+
+URL: https://jynx.app/glossary/moba.html
+
+MOBA stands for multiplayer online battle arena, a genre in which two teams of players, each controlling one character, fight to destroy the enemy base.
 
 ## off-role
 
 URL: https://jynx.app/glossary/off-role.html
 
 Off-role means playing a role or position that is not your usual main role, often because a teammate already took your role.
+
+## one-trick
+
+URL: https://jynx.app/glossary/one-trick.html
+
+A one-trick is a player who plays one character almost every match and knows it far better than any other.
+
+## packet loss
+
+URL: https://jynx.app/glossary/packet-loss.html
+
+Packet loss is the share of network data that never arrives at its destination, which makes an online game skip, stutter or ignore inputs.
 
 ## peel
 
@@ -129,11 +367,35 @@ URL: https://jynx.app/glossary/ping.html
 
 Ping is the time, in milliseconds (ms), that data takes to travel from your device to the game server and back; a lower ping means a faster response.
 
+## premade
+
+URL: https://jynx.app/glossary/premade.html
+
+A premade is a group of players who form their team before entering the queue, so matchmaking does not choose those teammates.
+
 ## rank
 
 URL: https://jynx.app/glossary/rank.html
 
 In games, a rank is the visible tier, such as Silver, Gold or Diamond, that shows a player's skill level in ranked play.
+
+## ranked
+
+URL: https://jynx.app/glossary/ranked.html
+
+Ranked is a competitive game mode in which each win or loss changes a player's visible rank or rating.
+
+## sentinel
+
+URL: https://jynx.app/glossary/sentinel.html
+
+A sentinel is one of the four agent roles in Valorant, a defensive expert who locks down areas and watches the team's flanks.
+
+## SBMM
+
+URL: https://jynx.app/glossary/skill-based-matchmaking.html
+
+SBMM stands for skill-based matchmaking, a system that places players in matches with and against others of similar skill.
 
 ## smurf
 
@@ -147,11 +409,83 @@ URL: https://jynx.app/glossary/smurf-account.html
 
 A smurf account is a secondary, low-ranked account owned by an experienced player, and its play is usually far stronger than its rank suggests.
 
+## smurf detection
+
+URL: https://jynx.app/glossary/smurf-detection.html
+
+Smurf detection is the set of automated checks a game uses to find skilled players who are playing on new or low-ranked accounts.
+
+## solo queue
+
+URL: https://jynx.app/glossary/solo-queue.html
+
+Solo queue means joining matchmaking alone, so that every teammate is a player chosen by the game.
+
+## stack
+
+URL: https://jynx.app/glossary/stack.html
+
+In gaming, a stack is a group of players who queue for a match together, named by its size from a 2-stack to a 5-stack.
+
+## support
+
+URL: https://jynx.app/glossary/support.html
+
+A support is a role focused on helping teammates, with healing, protection, vision or utility, more than on dealing damage.
+
+## tank
+
+URL: https://jynx.app/glossary/tank.html
+
+A tank is a role built to absorb damage and hold the front line, which creates space for the rest of the team.
+
 ## TFT
 
 URL: https://jynx.app/glossary/tft.html
 
 TFT stands for Teamfight Tactics, an auto-battler from Riot Games in which eight players build teams of champions that fight automatically.
+
+## tick rate
+
+URL: https://jynx.app/glossary/tick-rate.html
+
+Tick rate is the number of times per second that a game server updates the state of a match, counted in ticks per second or hertz.
+
+## tilted
+
+URL: https://jynx.app/glossary/tilted.html
+
+Tilted describes a player who is so frustrated or angry that they start to play worse than they normally do.
+
+## toxic
+
+URL: https://jynx.app/glossary/toxic.html
+
+In gaming, toxic describes a player or a behavior that is hostile toward others, from insults and blame to harassment and sabotage.
+
+## ult
+
+URL: https://jynx.app/glossary/ult.html
+
+Ult is short for ultimate, the most powerful ability of a character, which takes the longest to charge or to become available again.
+
+## win rate
+
+URL: https://jynx.app/glossary/win-rate.html
+
+Win rate is the percentage of matches that a player, a team or a character wins out of all the matches played.
+
+## WTB
+
+URL: https://jynx.app/glossary/wtb.html
+
+WTB stands for want to buy, a tag used in trade chat by a player who is looking to buy a specific item.
+
+## WTS
+
+URL: https://jynx.app/glossary/wts.html
+
+WTS stands for want to sell, a tag used in trade chat by a player who is offering a specific item to other players.
 
 <!-- END GENERATED: glossary definitions -->
 
@@ -1261,4 +1595,4 @@ A: Core leadership daily, even briefly; domain leads 4–5 times a week in their
 
 ---
 
-Generated by scripts/generate-llms-txt.js from src/content/entity.json, src/content/glossary/terms.json and the English posts listed in src/content/llms-full-manifest.json — DO NOT EDIT.
+Generated by scripts/generate-llms-txt.js from src/content/entity.json, the frozen statistics artifacts under docs/seo/metrics/proprietary/, src/content/glossary/terms.json and the English posts listed in src/content/llms-full-manifest.json — DO NOT EDIT.

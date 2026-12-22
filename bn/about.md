@@ -3,7 +3,7 @@ title: "Jynx সম্পর্কে | গেমারদের তৈরি �
 description: "Jynx সম্পর্কে আরও জানুন: গেমারদের প্রতিষ্ঠিত গেমিং কমিউনিটি প্ল্যাটফর্ম, যা একক গেমিংকে সামাজিক অভিজ্ঞতায় রূপান্তরিত করে এবং আপনাকে সতীর্থ খুঁজে পেতে সাহায্য করে।"
 canonical: "https://jynx.app/bn/about.html"
 locale: "bn"
-dateModified: "2026-12-12"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

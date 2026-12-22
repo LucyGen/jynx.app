@@ -3,7 +3,7 @@ title: "Jynx: Gaming Matchmaking App | Find LFG Teammates"
 description: "Find your perfect gaming teammates with Jynx's smart matchmaking. Match by skill, role and playstyle, join communities, and stop playing alone."
 canonical: "https://jynx.app/"
 locale: "en"
-dateModified: "2026-12-21"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -13,7 +13,7 @@ MATCH. TALK. PLAY. — native voice rooms where the squad formed.
 
 [Download Jynx on the App Store](https://apps.apple.com/us/app/id6755744762?ct=hero&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero) [Download Jynx on the Mac App Store](https://apps.apple.com/us/app/id6755744762?ct=hero-mac&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero-mac&platform=mac) [Get it on Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dhero) [Download Jynx on the Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=hero)
 
-Rated 4.4 on Google Play in Brazil (123 ratings, 10K+ installs) · New on the App Store · as of December 2026.
+Rated 4.3 on Google Play in Brazil (124 ratings, 10K+ installs) · New on the App Store · as of December 2026.
 
 ## Game Better, Together
 
@@ -54,9 +54,9 @@ THE PLAYER TYPES WE MATCH
 
 ## Real reviews from Google Play
 
-4.4 out of 5 stars
+4.3 out of 5 stars
 
-4.4 123 ratings on Google Play in Brazil as of December 2026
+4.3 124 ratings on Google Play in Brazil as of December 2026
 
 [Read all reviews on Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 
@@ -89,13 +89,13 @@ Want the full breakdown? Read the founder-written head-to-head: [Jynx vs Discord
 
 Duo finders and LFG guides for the games you play — find your squad faster.
 
-- [GTA OnlineGTA heists run on leader-fronted setups, prep chains, and payout cuts. Jynx brings crews together by language and region, and platform, voice, and a weekly session get agreed in chat before anyone fronts a setup cost.](/games/gta-online/duo-finder.html)
-- [Counter-Strike 2Match on the ladder the client queues: Valve competitive rank from Silver I to Global Elite, language, region, and playstyle — Wingman duos through gold-band five-stacks.](/games/cs2/duo-finder.html)
-- [Marvel RivalsDracula joined the roster on December 11, 2026. Rank and role are the easy part; the Team-Up counterpart is what a Rivals duo must compare.](/games/marvel-rivals/duo-finder.html)
-- [FortniteStop filling squads with randoms who drop solo. Match Fortnite duos, trios, and squads on the ranked ladder from Bronze to Unreal, plus language and playstyle.](/games/fortnite/duo-finder.html)
-- [Rainbow Six SiegeSkip the Discord shuffle. Jynx filters Siege stacks on declared rank from Copper to Champion, roles from Hard Breach to Roamer, language, and region.](/games/rainbow-six-siege/duo-finder.html)
-- [ValorantSkip the rank-gap roulette. Jynx pairs Valorant duos on declared rank tier, Duelist/Initiator/Controller/Sentinel role, region, and language — Iron through Radiant.](/games/valorant/duo-finder.html)
-- [League of LegendsSolo/Duo ranked only lets two climb when ranks and roles line up. Jynx pairs LoL duos by ladder rank, role, server region, and language — the ADC to your Support, or the reverse.](/games/league-of-legends/duo-finder.html)
+- [GTA OnlineFind GTA Online heist teammates before the setup is paid for: filter crews by platform, language and region, then agree voice and a session time in chat.](/games/gta-online/duo-finder.html)
+- [Counter-Strike 2Find CS2 teammates for a Wingman duo or a Premier five-stack: filter players by declared Valve competitive rank from Silver I to Global Elite, language, and region.](/games/cs2/duo-finder.html)
+- [Marvel RivalsFind Marvel Rivals teammates for Competitive: filter players by the rank they declare, Bronze to One Above All, by Vanguard, Duelist or Strategist role, language, and platform.](/games/marvel-rivals/duo-finder.html)
+- [FortniteFind Fortnite teammates before you queue instead of filling with randoms: filter players on the ranked ladder from Bronze to Unreal, plus language and platform.](/games/fortnite/duo-finder.html)
+- [Rainbow Six SiegeFind Rainbow Six Siege teammates for Ranked Solo/Duo or a Flex five-stack: search by declared rank from Copper to Champion, roles from Hard Breach to Roamer, language, and region.](/games/rainbow-six-siege/duo-finder.html)
+- [ValorantFind Valorant teammates inside the party rules ranked enforces: Jynx filters duos on declared rank tier, Duelist/Initiator/Controller/Sentinel role, region, and language, Iron through Radiant.](/games/valorant/duo-finder.html)
+- [League of LegendsFind a League of Legends duo the Solo/Duo queue will seat: Jynx filters LoL duos by declared ladder rank, role, server region, and language, from Iron to Challenger.](/games/league-of-legends/duo-finder.html)
 - [Free FireBR squads and Clash Squad fours form fast when everyone's ladder number, language, and region line up. Jynx pairs Free Fire squads on the ranked ladder from Bronze to Grandmaster.](/games/free-fire/duo-finder.html)
 
 [All games](/games.html)
@@ -157,8 +157,10 @@ No spam. We'll only contact you with important Jynx news and updates.
 
 Guides and comparisons to **find teammates**: by your game, your rank, or your playstyle.
 
+- [Esports team: find one or build your own](/esports-team-finder/) Amateur esports team: how to find a team that is recruiting, build your own, and learn what teams expect from an applicant. November 2026 guide.
+- [Tinder for gamers: swipe to find teammates](/tinder-for-gamers/) A Tinder for gamers that helps you find teammates, not a romantic partner: swipe, match, voice room and gaming sessions, everything in a single app.
 - [The best alternatives to Discord for finding players](/compare/discord-alternatives/) Discord isn't enough to find you teammates? Discover 5 alternatives for finding players: dedicated apps, team recruitment sites and LFG bots.
 - [Jynx or Discord LFG: which should you choose to find players?](/compare/discord-lfg/) Discord LFG or a dedicated app to find teammates? Compare the search, the displayed skill level and the way you organize your games with Jynx.
-- [The best apps to meet gamers and find teammates](/compare/best-apps-to-meet-gamers/) Which app should you pick to meet gamers and find teammates? A comparison of 5 solutions, from Discord to Jynx, according to your needs and skill level.
+- [The best apps to find gaming teammates: LFG apps compared](/compare/best-apps-to-meet-gamers/) Which app should you use to find gaming teammates? Jynx, GameTree, Teamplay.gg, GamerLink, Player 2, Discord LFG and more, compared and checked in late 2026.
 
 [Compare all ways to find players](/compare/)

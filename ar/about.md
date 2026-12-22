@@ -3,7 +3,7 @@ title: "من نحن — منصة الألعاب الاجتماعية التي ب
 description: "تعرف على المزيد حول Jynx، منصة مجتمع الألعاب التي أسسها لاعبون والتي تحوّل تجربة الألعاب الفردية إلى تجربة اجتماعية وتساعدك على إيجاد زملاء الفريق."
 canonical: "https://jynx.app/ar/about.html"
 locale: "ar"
-dateModified: "2026-12-12"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

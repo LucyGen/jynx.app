@@ -3,7 +3,7 @@ title: "Jynx : Application Matchmaking Gaming | Trouver des Coéquipiers LFG"
 description: "Trouvez vos coéquipiers parfaits avec le matchmaking intelligent de Jynx. Matchez par niveau, rôle et style de jeu, rejoignez des communautés et ne jouez plus seul."
 canonical: "https://jynx.app/fr/"
 locale: "fr"
-dateModified: "2026-12-21"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -13,7 +13,7 @@ MATCH. TALK. PLAY. — salons vocaux natifs là où la squad s'est formée.
 
 [Download Jynx on the App Store](https://apps.apple.com/fr/app/id6755744762?ct=hero&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero) [Téléchargez Jynx sur le Mac App Store](https://apps.apple.com/fr/app/id6755744762?ct=hero-mac&utm_source=jynx.app&utm_medium=web&utm_campaign=landing_cta&utm_content=hero-mac&platform=mac) [Get it on Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dhero) [Téléchargez Jynx sur le Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=hero)
 
-Noté 4,4 sur Google Play au Brésil (123 avis, 10K+ installations) · Nouveau sur l'App Store · à jour en décembre 2026.
+Noté 4,3 sur Google Play au Brésil (124 avis, 10K+ installations) · Nouveau sur l'App Store · à jour en décembre 2026.
 
 ## Jouez Mieux, Ensemble
 
@@ -54,9 +54,9 @@ LES TYPES DE JOUEURS QUE NOUS MATCHONS
 
 ## De vrais avis sur Google Play
 
-4,4 sur 5 étoiles
+4,3 sur 5 étoiles
 
-4,4 123 avis sur Google Play au Brésil au décembre 2026
+4,3 124 avis sur Google Play au Brésil au décembre 2026
 
 [Lire tous les avis sur Google Play](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dlanding_cta%26utm_content%3Dreviews)
 
@@ -170,6 +170,6 @@ Guides et comparatifs pour **trouver des coéquipiers** : selon votre jeu, votre
 - [Tinder des gamers : swiper pour trouver des coéquipiers](/fr/tinder-des-gamers/) Un Tinder des gamers pour trouver des coéquipiers, pas un partenaire amoureux : swipe, match, salon vocal et sessions de jeu, tout dans une seule app.
 - [Les meilleures alternatives à Discord pour trouver des joueurs](/fr/comparatif/alternatives-discord/) Discord ne suffit pas pour trouver des coéquipiers ? Découvrez 5 alternatives pour chercher des joueurs : applis dédiées, sites de recrutement et bots LFG.
 - [Jynx ou Discord LFG : que choisir pour trouver des joueurs ?](/fr/comparatif/discord-lfg/) Discord LFG ou application dédiée pour trouver des coéquipiers ? Comparez la recherche, le niveau affiché et l'organisation des parties avec Jynx.
-- [Les meilleures applis pour rencontrer des gamers et trouver des coéquipiers](/fr/comparatif/meilleures-applis-rencontrer-gamers/) Quelle appli choisir pour rencontrer des gamers et trouver des coéquipiers ? Comparatif de 5 solutions, de Discord à Jynx, selon votre besoin et votre niveau.
+- [Les meilleures applis pour rencontrer des gamers et trouver des coéquipiers](/fr/comparatif/meilleures-applis-rencontrer-gamers/) Quelle appli pour rencontrer des gamers et trouver des coéquipiers ? Jynx, GameTree, Teamplay.gg, GamerLink, Discord et d'autres, comparés et vérifiés fin 2026.
 
 [Comparer toutes les solutions pour trouver des joueurs](/fr/comparatif/)

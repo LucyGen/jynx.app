@@ -3,7 +3,7 @@ title: "Jynx 소개 | 게이머가 만든 게임 소셜 플랫폼"
 description: "게이머들이 창립한 게임 커뮤니티 플랫폼 Jynx에 대해 더 알아보세요. 혼자 하는 게임을 소셜 경험으로 바꾸고 팀원을 찾을 수 있도록 도와줍니다."
 canonical: "https://jynx.app/ko/about.html"
 locale: "ko"
-dateModified: "2026-12-12"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

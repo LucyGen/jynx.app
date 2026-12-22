@@ -26,6 +26,21 @@
       <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog.html" />
   </url>
   <url>
+    <loc>https://jynx.app/blog/does-ps5-have-lfg.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/does-ps5-have-lfg.html" />
+      <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/ps5-lfg-recherche-de-groupe-playstation-xbox.html" />
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/ps5-tem-lfg-achar-time-playstation-xbox.html" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/does-ps5-have-lfg.html" />
+    <image:image>
+      <image:loc>https://jynx.app/assets/images/blog/featured/cross-platform-gaming-barriers/hero.webp</image:loc>
+      <image:caption>Isometric pixel-art scene of game consoles and controllers from several platforms</image:caption>
+      <image:title>Does PS5 Have LFG? Find Teammates on PlayStation and Xbox</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://jynx.app/blog/ai-gaming-matchmaking-guide.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>

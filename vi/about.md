@@ -3,7 +3,7 @@ title: "Về Jynx | Nền Tảng Game Xã Hội Do Game Thủ Xây Dựng"
 description: "Tìm hiểu thêm về Jynx, nền tảng cộng đồng game do game thủ sáng lập, biến việc chơi game một mình thành trải nghiệm xã hội và giúp bạn tìm được đồng đội."
 canonical: "https://jynx.app/vi/about.html"
 locale: "vi"
-dateModified: "2026-12-12"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 

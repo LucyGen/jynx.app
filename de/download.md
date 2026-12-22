@@ -3,7 +3,7 @@ title: "Jynx herunterladen - Gaming-Social-Plattform und LFG-App"
 description: "Hol dir Jynx auf iPhone, Android, Windows, Mac oder im Browser. Verbinde dich mit Gamern, finde Teamkollegen, tritt Communities bei und matche mit deinem Squad."
 canonical: "https://jynx.app/de/download.html"
 locale: "de"
-dateModified: "2026-12-12"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -19,7 +19,7 @@ Matche mit kompatiblen Teamkollegen und Duos für deine Games — kostenlos auf 
 
 Jynx ist die Companion-App der nächsten Generation für Gamer — eine kostenlose LFG-App, die dich nach Spiel, Rang und Spielstil mit kompatiblen Teamkollegen matcht, statt endlosem Scrollen durch LFG-Kanäle.
 
-Mit 4,4 bewertet auf Google Play in Brasilien (123 Bewertungen, 10K+ Installationen) · Neu im App Store · Stand Dezember 2026.
+Mit 4,3 bewertet auf Google Play in Brasilien (124 Bewertungen, 10K+ Installationen) · Neu im App Store · Stand Dezember 2026.
 
 ## Hol dir Jynx auf iOS, Android, Windows, Mac oder im Web
 

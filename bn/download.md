@@ -3,7 +3,7 @@ title: "Jynx ডাউনলোড করুন - গেমিং সোশ্�
 description: "Jynx ডাউনলোড করুন iPhone, Android, Windows, Mac বা ব্রাউজারে। গেমারদের সাথে সংযোগ করুন, সতীর্থ খুঁজুন, কমিউনিটিতে যোগ দিন এবং আপনার স্কোয়াডের সাথে ম্যাচ করুন।"
 canonical: "https://jynx.app/bn/download.html"
 locale: "bn"
-dateModified: "2026-12-12"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -19,7 +19,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Jynx হলো গেমারদের জন্য নেক্সট-জেন কম্প্যানিয়ন অ্যাপ — একটি ফ্রি LFG অ্যাপ যা আপনাকে মানানসই সতীর্থদের সাথে মিলায় গেম, র্যাঙ্ক ও খেলার স্টাইল অনুযায়ী, অসীম LFG চ্যানেল স্ক্রলের বদলে।
 
-ব্রাজিল-এ Google Play-তে রেটিং ৪.৪ (১২৩ রেটিং, 10K+ ইনস্টল) · App Store-এ নতুন · ডিসেম্বর ২০২৬ অনুযায়ী।
+ব্রাজিল-এ Google Play-তে রেটিং ৪.৩ (১২৪ রেটিং, 10K+ ইনস্টল) · App Store-এ নতুন · ডিসেম্বর ২০২৬ অনুযায়ী।
 
 ## Jynx নিন iOS, Android, Windows, Mac বা ওয়েবে
 

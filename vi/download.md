@@ -3,7 +3,7 @@ title: "Tải Xuống Jynx | Nền Tảng Game Xã Hội và Ứng Dụng LFG"
 description: "Tải Jynx trên iPhone, Android, Windows, Mac hay trình duyệt. Kết nối với game thủ, tìm đồng đội, tham gia cộng đồng và ghép đôi với team của bạn."
 canonical: "https://jynx.app/vi/download.html"
 locale: "vi"
-dateModified: "2026-12-12"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -19,7 +19,7 @@ Ghép đôi với đồng đội và duo tương thích cho các game của bạ
 
 Jynx là ứng dụng bạn đồng hành thế hệ mới cho game thủ — một ứng dụng LFG miễn phí ghép bạn với đồng đội tương thích theo game, rank và phong cách chơi, thay vì cuộn vô hạn các kênh LFG.
 
-Đạt 4,4 trên Google Play tại Brazil (123 lượt đánh giá, 10K+ lượt cài đặt) · Mới trên App Store · tính đến tháng 12 năm 2026.
+Đạt 4,3 trên Google Play tại Brazil (124 lượt đánh giá, 10K+ lượt cài đặt) · Mới trên App Store · tính đến tháng 12 năm 2026.
 
 ## Tải Jynx trên iOS, Android, Windows, Mac hay web
 

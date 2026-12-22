@@ -11,6 +11,8 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Expert insights on finding teammates, building communities, and mastering competitive gaming
 
+[![Isometric pixel-art scene of game consoles and controllers from several platforms](/assets/images/blog/featured/cross-platform-gaming-barriers/hero-1200.webp)Social Gaming December 22, 2026Does PS5 Have LFG? Find Teammates on PlayStation and XboxPS5 has no Looking for Group board like Xbox. See what PlayStation offers instead, where Xbox LFG lives, and how to find teammates on both consoles. Jynx Team14 min read](/blog/does-ps5-have-lfg.html)
+
 [![AI-powered gaming matchmaking interface showing player compatibility scores](/assets/images/blog/featured/ai-gaming-matchmaking-guide/hero-1200.webp)FeaturedMatchmaking & AI October 28, 2025Updated on November 26, 2026AI Gaming Matchmaking: The Complete Guide for 2026How AI gaming matchmaking finds teammates by skill, playstyle, schedule, and personality—plus its history, privacy rules, and a practical checklist to build a squad that lasts. Jynx Team16 min read](/blog/ai-gaming-matchmaking-guide.html)
 
 [![Apex Legends squad coordinating strategy with compatible legend composition](/assets/images/blog/featured/apex-legends-playstyle-matching/hero-1200.webp)Matchmaking & AI October 28, 2025Updated on December 22, 2026Finding Apex Legends Teammates Who Match Your PlaystyleHow to find Apex Legends teammates who match your playstyle — the five compatibility axes, building chemistry on purpose, and a trial process that filters bad fits before your RP does. Jynx Team13 min read](/blog/apex-legends-playstyle-matching.html)

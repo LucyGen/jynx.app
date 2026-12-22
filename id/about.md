@@ -3,7 +3,7 @@ title: "Tentang Jynx | Platform Sosial Gaming yang Dibangun oleh Gamer"
 description: "Pelajari lebih lanjut tentang Jynx, platform komunitas gaming yang didirikan oleh gamer, mengubah gaming solo menjadi pengalaman sosial, dan membantu Anda menemukan rekan tim."
 canonical: "https://jynx.app/id/about.html"
 locale: "id"
-dateModified: "2026-12-12"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
