@@ -77,7 +77,7 @@ Swipe, match, dan chat, lalu ngobrol lewat voice saat kalian berdua mau. Ruang v
 | **Match, Chat, dan Telepon dalam Satu Aplikasi (setelah match Anda mengizinkan panggilan)** |  | Cari server dulu | ❌ |
 | **Voice Chat Native — ruang grup, panggilan 1:1, Chill Room selalu aktif** |  |  | ❌ |
 | **Screen Sharing di Ruang Voice** | Direncanakan |  | ❌ |
-| **Play Now — Matchmaking Instan** |  | ❌ | ❌ |
+| **Play Now — Matchmaking Instan** | Direncanakan | ❌ | ❌ |
 | **Game Sessions — jadwalkan dan atur sesi bermain** |  | Posting manual | Dasar |
 | **Penemuan Pemain Gaya Tinder** |  | ❌ | Bervariasi |
 | **Filter Rank yang Dideklarasikan** |  | ❌ | ❌ |

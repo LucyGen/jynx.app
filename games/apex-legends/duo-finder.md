@@ -1,6 +1,6 @@
 ---
 title: "Apex Legends LFG & Duo Finder: Find Ranked Teammates"
-description: "Apex Legends LFG app: find teammates for ranked by declared rank (Rookie to Predator), legend class, region, language and platform. Free on iOS, Android and web."
+description: "Apex Legends LFG app: find teammates for ranked by declared rank, legend class, region, language and platform. Free on iOS, Android, Windows, Mac and web."
 canonical: "https://jynx.app/games/apex-legends/duo-finder.html"
 locale: "en"
 dateModified: "2026-12-22"
@@ -31,19 +31,30 @@ To find Apex Legends teammates, use an LFG app you can filter before you invite:
 
 ## Why is it hard to find a squad for Apex Legends?
 
-- No fixed-role queue — legends sort into Assault, Skirmisher, Recon, Support, and Controller classes, but matchmaking never checks coverage. Three Skirmisher mains share one weakness, and the squad missing a scan or a heal loses endzone fights it otherwise wins.
+- No fixed-role queue — legends sort into Assault, Skirmisher, Recon, Support, and Controller classes, but matchmaking never checks coverage. Three Skirmisher mains can share one weakness, and a squad missing a scan or a heal can feel it in the endzone.
 - Ranked refuses a premade squad whose members sit more than two tiers apart — a Bronze can queue with Rookie through Gold, never Platinum — and the squad is matched on its highest-RP member, so a lopsided trio plays the top player's lobbies.
 - Ranks reset twice a season. The Split 2 reset drops every Diamond into Platinum and every Master or Predator to Platinum I, so last split's badge no longer tells you where a teammate sits — compare current tiers.
 - Apex has no in-game group finder: Respawn retired Clubs in Season 20, and TEAMS.gg, an LFG site that ran for six years, has switched off — leaving fill matchmaking, Discord servers, and third-party tools.
-- From Diamond up, every Ranked match bans two legends by lobby vote, so a trio built around one-trick picks can lose its comp at the ban screen; squads that cover classes rather than single legends survive it.
+- From Diamond up, every Ranked match bans two legends drawn from the lobby's requests, so a trio built around one-trick picks can lose its comp at the ban screen; covering classes rather than single legends gives you a fallback.
 - Ranked progress is separate on PC and console, so the same player can be Gold on one and Bronze on the other — a badge only means something next to the platform it was earned on.
 
-## Where to find Apex Legends teammates in 2026: in-game fill, Discord LFG, Jynx
+## Apex Legends party rules and cross-play
+
+| Party size limit | Three per squad in Ranked and Wildcard. You can enter Ranked alone, as a premade duo or as a full trio. |
+| --- | --- |
+| Rank spread allowed | Everyone in a premade Ranked squad must be within two ranks of the others, duos included, or matchmaking fails. The squad is matched on its highest RP value. |
+| Cross-play | On by default across PC, PlayStation, Xbox and Nintendo Switch 2. Console players can turn it off, and then only meet players on their platform who did the same. PC players cannot. |
+
+These are the game's own rules, not Jynx filters.
+
+Source: [EA Help: How Apex Legends Ranked works](https://help.ea.com/en/articles/apex-legends/ranked/), [EA Help: Apex Legends cross-play guide](https://help.ea.com/en/articles/apex-legends/add-friends-cross-play/), [EA Help: Apex Legends game modes](https://help.ea.com/en/articles/apex-legends/game-modes/). Checked on December 22, 2026.
+
+## Where to find Apex Legends teammates: in-game fill, Discord LFG, Jynx
 
 |  | In-game squad fill | Discord LFG servers | Jynx |
 | --- | --- | --- | --- |
 | Group finder | None — Clubs was retired in Season 20 | Post-and-scroll channels, server by server | Player profiles you filter before sending an invite |
-| Rank shown before you team up | No choice — fills are matched on RP | Self-reported in the post | Declared tier, Rookie to Predator — self-reported, so confirm RP in chat |
+| Rank shown before you team up | No choice — fills are matched on RP | Self-reported in the post | Declared tier — self-reported, so confirm RP in chat |
 | Two-tier premade limit | Enforced at queue: matchmaking fails outside it | Up to you to check | Rank filter you set to the window; Jynx does not enforce it |
 | Legend class coverage | Not considered | Whatever the poster writes | Class filter: Assault, Skirmisher, Recon, Support, Controller |
 | Region | Lowest-latency data center; you can switch manually | Depends on the server | Region filter, including NA East and NA West |
@@ -63,7 +74,7 @@ Start each split as a fixed three, right after the reset, when every badge is fr
 
 ### You play for the people
 
-Mixtape cycles Team Deathmatch, Control, and Gun Run every hour beside randoms who rarely talk, and since Clubs was retired the game has nowhere to keep a group together. TEAMS.gg has switched off, and Discord LFG channels move fast. The people who would enjoy an evening of terrible hot drops stay hard to find.
+Mixtape cycles Team Deathmatch, Control, and Gun Run every hour beside randoms who may not talk, and since Clubs was retired the game has nowhere to keep a group together. TEAMS.gg has switched off, and a Discord LFG post reaches whoever is reading. The people who would enjoy an evening of terrible hot drops can be hard to find.
 
 Play style is printed on every Jynx profile, so you can tell a casual squadmate from a ranked grinder before you invite, while filtering on language and region gives you voice chat you can follow and a fair ping. Keep the teammates you enjoy on your friends list, so next week starts with the same trio rather than a fresh set of usernames.
 
@@ -71,7 +82,7 @@ Keep the group in Unranked, Wildcard, and Mixtape while it settles — Wildcard 
 
 ### You grind alone — until you don't have to
 
-Solo-filling Ranked means squadmates matched on Ranked Points alone: nobody checked class coverage, language, or whether anyone talks. Legend picks are staggered, so you learn at the select screen that the fill locked a second Skirmisher. A lone fragger can win fights, but endzone circles still demand a trade partner and someone to craft your banner.
+Solo-filling Ranked means squadmates seated by matchmaking: nobody checked class coverage, language, or whether anyone talks. Legend picks are staggered, so you learn at the select screen that the fill locked a second Skirmisher. A lone fragger can win fights, but endzone circles still demand a trade partner and someone to craft your banner.
 
 Jynx stays out of the way until you need it: browse only when you want a teammate, filtered on declared rank, legend class, region, and language. One partner is enough — queue Ranked as a pair, let matchmaking fill the last slot, and use the class filter so the partner you pick covers scans or sustain rather than doubling your entry role.
 
@@ -79,11 +90,11 @@ Try candidates in Mixtape or Unranked first: a few casual matches show positioni
 
 ### You're coming back after a break
 
-Return to Apex after a long break and little is where you left it: 28 legends, Wildcard as a casual mode, legend bans in Diamond lobbies, entry costs that shift with the lobby's median rank, and a season-start tier assigned from a hidden skill value. The old trio is gone, and LFG posts read your current badge as your ceiling.
+Return to Apex after a long break and little is where you left it: a longer legend list, Wildcard as a casual mode, legend bans in Diamond lobbies, entry costs that shift with the lobby's median rank, and a season-start tier assigned from a hidden skill value. The old trio is gone, and strangers may read your current badge as your ceiling.
 
 On Jynx, set your profile to today's tier rather than your old peak, and use the bio to say you are rebuilding. The rank filter then surfaces teammates at your current level, and the class filter finds a squad whose picks cover your gaps while the aim returns. Re-check RP together after each split reset.
 
-Give your opening week to Mixtape, Wildcard, and the Firing Range, relearning recoil and the current legend pool, then enter Ranked right after a reset, when everyone is re-climbing at once. Season 32, announced for early 2027, renames part of the ladder — Iron replaces Rookie and Emerald arrives between Platinum and Diamond — so expect one more adjustment.
+Give your opening week to Mixtape, Wildcard, and the Firing Range, relearning recoil and the current legend pool, then enter Ranked right after a reset, when everyone is re-climbing at once. EA's ranked roadmap has Iron replace Rookie and adds Emerald between Platinum and Diamond from Season 32, so check which ladder an old badge belongs to.
 
 ## How to find Apex Legends teammates for a ranked trio
 
@@ -113,7 +124,7 @@ Yes. Ranked squads have three players, and EA's rank restrictions cover premade 
 
 Does Jynx verify Apex ranks?
 
-No. Ranks on Jynx are self-declared: you pick your tier, from Rookie to Predator, and other players filter on it. That matters in Apex, because the two-tier party rule reads your live rank, not your profile. Ask for a current-split screenshot, or check RP together in the lobby, before the first ranked game.
+No. Ranks on Jynx are self-declared: you pick the tier you hold, and other players filter on it. That matters in Apex, because the two-tier party rule reads your live rank, not your profile. Ask for a current-split screenshot, or check RP together in the lobby, before the first ranked game.
 
 Can I filter Apex teammates by platform or region on Jynx?
 
@@ -121,6 +132,7 @@ Yes to both. Jynx filters Apex players by declared rank, legend class, region, a
 
 ## Related Jynx resources
 
+- [Find Apex Legends teammates](/find-players/apex/)
 - [Apex Legends cornerstone guide](/blog/apex-legends-playstyle-matching.html)
 - [All blog posts](/blog.html)
 - [Glossary: lfg](/glossary/lfg.html)

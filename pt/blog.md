@@ -21,7 +21,7 @@ Insights especializados para encontrar companheiros, construir comunidades e dom
 
 [![Time de League of Legends coordenando estratégia em partida ranqueada](../assets/images/blog/featured/league-of-legends-teammate-guide/hero-1200.webp)DestaqueMatchmaking e IA 28 de outubro de 2025Atualizado em 22 de dezembro de 2026Guia Completo para Achar Duo e Time no League of LegendsDomine a arte de achar duo no LoL e companheiros de time compatíveis com seu estilo de jogo, elo e horário — e aprenda a testar, blindar contra tilt e manter a dupla viva na subida. Equipe Jynx14 min de leitura](/pt/blog/guia-procurar-duo-lol.html)
 
-[![Master Chief e esquadrão em gameplay co-op de Halo Campaign Evolved](../assets/images/blog/featured/halo-campaign-evolved-coop-guide-2026/hero-1200.webp)Jogos Sociais 28 de outubro de 2025Atualizado em 22 de dezembro de 2026Halo: Campaign Evolved Co-op: Monte Seu Fireteam 2026Halo chega ao PlayStation pela primeira vez com co-op online de 4 jogadores. Como a campanha funciona com squad, e como achar três players de confiança para o Legendary. Equipe Jynx11 min de leitura](/pt/blog/halo-campanha-evoluida-guia-coop-2026.html)
+[![Master Chief com um rifle de assalto em frente ao anel de Halo, ao lado do logo de Halo Campaign Evolved](../assets/images/blog/featured/halo-campaign-evolved-coop-guide-2026/hero-1200.webp)Jogos Sociais 28 de outubro de 2025Atualizado em 22 de dezembro de 2026Halo: Campaign Evolved Co-op: Como Montar Seu SquadA primeira campanha de Halo agora aceita quatro jogadores online, com crossplay. Veja como o co-op funciona, o que cada plataforma exige e onde achar seu squad. Equipe Jynx11 min de leitura](/pt/blog/halo-campanha-evoluida-guia-coop-2026.html)
 
 [![Gamers comparando plataformas diferentes em várias telas](../assets/images/blog/featured/where-to-find-gaming-teams/hero-1200.webp)Comunidades de Jogos 28 de outubro de 2025Atualizado em 22 de dezembro de 2026Onde Achar Time para Jogar: Discord, Reddit, Fórum ou App?Onde achar time para jogar, rápido: como rodar LFG no Discord, Reddit e fóruns, o que o crossplay muda e qual caminho resolve o seu objetivo hoje. Equipe Jynx11 min de leitura](/pt/blog/onde-achar-time-para-jogar.html)
 
@@ -29,7 +29,7 @@ Page 1 of 1
 
 ## Todos os guias
 
-[Ranqueada e ranks Publicado em 30 de novembro de 2026 · Atualizado em 22 de dezembro de 2026Ranks Brawl Stars: como funciona o modo ranqueadoA ranqueada do Brawl Stars libera com 5.000 troféus. Veja os 22 ranks de Bronze a Pro, os brawlers de nível 11 exigidos, os banimentos e o fim da temporada. Equipe Jynx5 min de leitura](/pt/blog/ranqueada/ranks-brawl-stars/)
+[Ranqueada e ranks Publicado em 30 de novembro de 2026 · Atualizado em 22 de dezembro de 2026Ranks Brawl Stars: como funciona o modo ranqueado Equipe Jynx5 min de leitura](/pt/blog/ranqueada/ranks-brawl-stars/)
 
 [Ranqueada e ranks Publicado em 22 de novembro de 2026 · Atualizado em 22 de dezembro de 2026Ranks do Fortnite: a lista completa e como progredirTodos os ranks do Fortnite em ordem, do Bronze ao Surreal, as divisões, o rank mais alto (Lendas Surreais) e como desbloquear o modo ranqueado. Equipe Jynx5 min de leitura](/pt/blog/ranqueada/ranks-fortnite/)
 
@@ -41,21 +41,21 @@ Page 1 of 1
 
 [Ranqueada e ranks Publicado em 30 de novembro de 2026 · Atualizado em 22 de dezembro de 2026Ranks Wild Rift: os onze tiers e as marcas ranqueadasOs 11 ranks de Wild Rift, de Ferro a Monarca, as marcas ranqueadas por divisão, as regras de grupo na ranqueada e as diferenças em relação ao LoL para PC. Equipe Jynx5 min de leitura](/pt/blog/ranqueada/ranks-wild-rift/)
 
-[Comunidade Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Como encontrar amigos gamers e fazer amigos nos jogos eletrônicosComo fazer amigos nos jogos eletrônicos: onde procurar, o que dizer e como passar de parceiro de jogo a amigo, mesmo se você for introvertido. Equipe Jynx3 min de leitura](/pt/blog/comunidade/amigos-gamers/)
+[Comunidade Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Como encontrar amigos gamers e fazer amigos nos jogos eletrônicos Equipe Jynx3 min de leitura](/pt/blog/comunidade/amigos-gamers/)
 
-[Discord Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Melhor bot de LFG no Discord: comparativo e limitesQual bot de LFG no Discord escolher? LFG Hub, Apollo, Sesh e Raid-Helper comparados, seus limites e quando passar para um app dedicado como a Jynx nas suas noites. Equipe Jynx4 min de leitura](/pt/blog/discord/bots-lfg-discord/)
+[Discord Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Melhor bot de LFG no Discord: comparativo e limites Equipe Jynx4 min de leitura](/pt/blog/discord/bots-lfg-discord/)
 
-[Esporte amador Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Como criar um time de esports: as etapas para montar um time amadorComo criar um time de esports: objetivo, jogo, recrutamento, funções, identidade, Discord, scrims, torneios e pontos de atenção sobre a associação. Equipe Jynx4 min de leitura](/pt/blog/esporte-amador/criar-time-esports/)
+[Esporte amador Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Como criar um time de esports: as etapas para montar um time amador Equipe Jynx4 min de leitura](/pt/blog/esporte-amador/criar-time-esports/)
 
-[Discord Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Como criar um canal LFG no Discord: guia passo a passoComo criar um canal LFG no Discord em 6 etapas: tipo de canal, permissões, regras, modelo de mensagem, cargos para mencionar e um bot opcional para a limpeza. Equipe Jynx4 min de leitura](/pt/blog/discord/criar-canal-lfg/)
+[Discord Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Como criar um canal LFG no Discord: guia passo a passo Equipe Jynx4 min de leitura](/pt/blog/discord/criar-canal-lfg/)
 
-[Comunidade Publicado em 31 de outubro de 2026 · Atualizado em 16 de dezembro de 2026Encontrar jogadores adultos (30 anos ou mais) para jogar de boaComo encontrar jogadores adultos e de boa para jogar no período da noite? Os critérios, as comunidades e os reflexos para evitar os lobbies tóxicos. Equipe Jynx2 min de leitura](/pt/blog/comunidade/jogadores-adultes/)
+[Comunidade Publicado em 31 de outubro de 2026 · Atualizado em 16 de dezembro de 2026Encontrar jogadores adultos (30 anos ou mais) para jogar de boa Equipe Jynx2 min de leitura](/pt/blog/comunidade/jogadores-adultes/)
 
-[Comunidade Publicado em 31 de outubro de 2026 · Atualizado em 16 de dezembro de 2026Jogar com gente que tem os mesmos horários que vocêComo encontrar companheiros de squad que jogam nos mesmos horários que você? Método em 5 passos e apps que mostram as disponibilidades antes de entrar em contato. Equipe Jynx2 min de leitura](/pt/blog/comunidade/mesmos-horarios/)
+[Comunidade Publicado em 31 de outubro de 2026 · Atualizado em 16 de dezembro de 2026Jogar com gente que tem os mesmos horários que você Equipe Jynx2 min de leitura](/pt/blog/comunidade/mesmos-horarios/)
 
 [Ranqueada e ranks Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Ranks CS2: Premier, ranks competitivos e faixas de CS RatingRanks de CS2 explicados: CS Rating do modo Premier e suas cores, 18 ranks competitivos por mapa, Faceit e ESEA em resumo e como encontrar companheiros de time. Equipe Jynx4 min de leitura](/pt/blog/ranqueada/ranks-cs2/)
 
-[Ranqueada e ranks Publicado em 30 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Ranks de Honor of Kings: patamares, estrelas e fim de temporadaOs ranks de Honor of Kings de Bronze a Grão-Mestre, as estrelas por patamar, os pontos de bravura, os patamares Mítico a Lenda e o fim de temporada. Equipe Jynx5 min de leitura](/pt/blog/ranqueada/ranks-honor-of-kings/)
+[Ranqueada e ranks Publicado em 30 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Ranks de Honor of Kings: patamares, estrelas e fim de temporada Equipe Jynx5 min de leitura](/pt/blog/ranqueada/ranks-honor-of-kings/)
 
 [Ranqueada e ranks Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Ranks LoL: todos os tiers, divisões e filas ranqueadasLista completa dos ranks LoL em ordem, de Ferro a Desafiante: 10 tiers, divisões IV a I, filas Solo/Duo e Flexível e ranks permitidos para jogar em duo. Equipe Jynx4 min de leitura](/pt/blog/ranqueada/ranks-lol/)
 
@@ -65,27 +65,27 @@ Page 1 of 1
 
 [Ranqueada e ranks Publicado em 31 de outubro de 2026 · Atualizado em 16 de dezembro de 2026O que é o SBMM e por que ele irrita você?O SBMM (skill-based matchmaking) coloca frente a frente jogadores de nível parecido: definição, jogos envolvidos, caso do Warzone, relação com o MMR e nossas dicas. Equipe Jynx4 min de leitura](/pt/blog/ranqueada/sbmm/)
 
-[Discord Publicado em 30 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Servidor de Discord de Apex: encontrar uma comunidade brasileira ativaServidor de Discord de Apex Legends BR: por que o Google engana, como reconhecer um servidor brasileiro ativo e escrever um anúncio de trio por plataforma e classe. Equipe Jynx4 min de leitura](/pt/blog/discord/servidores-discord-apex/)
+[Discord Publicado em 30 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Servidor de Discord de Apex: encontrar uma comunidade brasileira ativa Equipe Jynx4 min de leitura](/pt/blog/discord/servidores-discord-apex/)
 
-[Discord Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Servidor de Discord de CS2 BR: como escolher bemQual servidor de Discord de CS2 BR escolher? Critérios (Premier, FACEIT, moderação, trade), bons anúncios LFG e os limites do Discord para fechar um 5-stack. Equipe Jynx3 min de leitura](/pt/blog/discord/servidores-discord-cs2/)
+[Discord Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Servidor de Discord de CS2 BR: como escolher bem Equipe Jynx3 min de leitura](/pt/blog/discord/servidores-discord-cs2/)
 
-[Discord Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Servidor de Discord do Fortnite BR: como escolher bemQual servidor de Discord do Fortnite BR escolher? Tipos (oficial, comunidade, scrims, criativo), critérios para avaliar um bom, sinais de alerta e limites do duo. Equipe Jynx4 min de leitura](/pt/blog/discord/servidores-discord-fortnite/)
+[Discord Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Servidor de Discord do Fortnite BR: como escolher bem Equipe Jynx4 min de leitura](/pt/blog/discord/servidores-discord-fortnite/)
 
-[Discord Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Servidores de Discord de R6: como escolher o que combina com vocêDiscord R6: como escolher um servidor de Rainbow Six Siege (regras, moderação, canais LFG, plataforma), evitar armadilhas e achar mates confiáveis. Equipe Jynx3 min de leitura](/pt/blog/discord/servidores-discord-r6/)
+[Discord Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Servidores de Discord de R6: como escolher o que combina com você Equipe Jynx3 min de leitura](/pt/blog/discord/servidores-discord-r6/)
 
-[Discord Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Os melhores servidores de Discord para encontrar jogadores (e como escolhê-los)Qual servidor de Discord escolher para encontrar jogadores? Diretórios úteis, critérios para filtrar, anúncio LFG eficiente e limites do Discord (novembro de 2026). Equipe Jynx6 min de leitura](/pt/blog/discord/servidores-discord-encontrar-jogadores/)
+[Discord Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Os melhores servidores de Discord para encontrar jogadores (e como escolhê-los) Equipe Jynx6 min de leitura](/pt/blog/discord/servidores-discord-encontrar-jogadores/)
 
 [Discord Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Discord Valorant: como escolher o seu servidorDiscord Valorant: como escolher um servidor seguro e ativo, vincular a sua conta Riot ao Discord, usar os canais LFG por rank e função e conhecer os limites. Equipe Jynx3 min de leitura](/pt/blog/discord/servidores-discord-valorant/)
 
-[Discord Publicado em 30 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Servidor de Discord do Warzone BR: como encontrar o certoServidor de Discord do Warzone BR: os servidores visíveis no Google, os diretórios, um método para conferir a atividade e um anúncio LFG pronto para duo ou squad. Equipe Jynx4 min de leitura](/pt/blog/discord/servidores-discord-warzone/)
+[Discord Publicado em 30 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Servidor de Discord do Warzone BR: como encontrar o certo Equipe Jynx4 min de leitura](/pt/blog/discord/servidores-discord-warzone/)
 
-[Ranqueada e ranks Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Solo queue vs duo queue: o que escolher na ranqueada?Solo queue vs duo queue: vantagens, limites, regras de duo na ranqueada do LoL, como escolher o parceiro e quando jogar solo. Guia de novembro de 2026. Equipe Jynx4 min de leitura](/pt/blog/ranqueada/solo-queue-vs-duo-queue/)
+[Ranqueada e ranks Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Solo queue vs duo queue: o que escolher na ranqueada? Equipe Jynx4 min de leitura](/pt/blog/ranqueada/solo-queue-vs-duo-queue/)
 
-[Comunidade Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Trabalho em equipe nos jogos: como jogar de verdade em equipeTrabalho em equipe nos jogos: comunicação, funções, calls, controle da frustração e análise pós-partida. Os hábitos concretos para ganhar juntos. Novembro de 2026. Equipe Jynx4 min de leitura](/pt/blog/comunidade/jogar-em-equipe/)
+[Comunidade Publicado em 22 de novembro de 2026 · Atualizado em 16 de dezembro de 2026Trabalho em equipe nos jogos: como jogar de verdade em equipe Equipe Jynx4 min de leitura](/pt/blog/comunidade/jogar-em-equipe/)
 
 [Discord Publicado em 7 de dezembro de 2026 · Atualizado em 10 de dezembro de 2026Servidor de Discord de Overwatch: encontrar companheiros confiáveisServidor Discord Overwatch 2 BR: La Cavalerie, diretórios, rank por função, filas de mouse ou controles, anúncio LFG e scrims para achar companheiros confiáveis. Equipe Jynx6 min de leitura](/pt/blog/discord/servidores-discord-overwatch-2/)
 
-[Discord Publicado em 22 de novembro de 2026 · Atualizado em 9 de dezembro de 2026Melhor servidor de Discord de LoL: como escolherQual é o melhor servidor de Discord de LoL? Critérios de escolha (funções, EUW, moderação, 18+), uso dos canais LFG e limites do Discord para achar duo na ranked. Equipe Jynx3 min de leitura](/pt/blog/discord/servidores-discord-lol/)
+[Discord Publicado em 22 de novembro de 2026 · Atualizado em 9 de dezembro de 2026Melhor servidor de Discord de LoL: como escolher Equipe Jynx3 min de leitura](/pt/blog/discord/servidores-discord-lol/)
 
 [Discord Publicado em 5 de dezembro de 2026 · Atualizado em 9 de dezembro de 2026Servidor de Discord de Marvel Rivals BR: onde encontrar seus companheiros de squadServidor de Discord de Marvel Rivals BR: servidor oficial, comunidades em português, vínculo da conta do Discord no jogo e anúncio LFG conforme as regras de grupo. Equipe Jynx6 min de leitura](/pt/blog/discord/servidores-discord-marvel-rivals/)
 

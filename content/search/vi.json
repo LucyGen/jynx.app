@@ -4,8 +4,8 @@
   "posts": [
     {
       "id": "huong-dan-choi-coop-halo-campaign-evolved-2026",
-      "title": "Halo: Campaign Evolved Co-op: Tìm Đội Hình Hoàn Hảo Năm 2026",
-      "excerpt": "Halo lần đầu tiên ra mắt trên PlayStation với chế độ co-op 4 người chơi. Đây là tất cả những gì bạn cần biết về việc tìm đội hình hoàn hảo cho chế độ legendary.",
+      "title": "Halo: Campaign Evolved co-op: Cách chơi và lập fireteam",
+      "excerpt": "Chiến dịch đầu tiên của Halo nay chơi được bốn người qua mạng, có crossplay. Co-op hoạt động ra sao, mỗi nền tảng cần gì và tìm đồng đội ở đâu.",
       "tags": [
         "halo",
         "co-op",
@@ -19,16 +19,16 @@
       "slug": "huong-dan-choi-coop-halo-campaign-evolved-2026",
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/halo-campaign-evolved-coop-guide-2026/hero.webp",
-      "featured_image_alt": "Master Chief và đội hình trong gameplay co-op Halo Campaign Evolved",
-      "reading_time": 14,
+      "featured_image_alt": "Master Chief cầm súng trường tấn công trước vành đai Halo, cùng logo Halo Campaign Evolved",
+      "reading_time": 13,
       "locale": "vi",
       "author": "jynx-team",
       "keywords": [
         "halo campaign evolved",
         "halo co-op",
-        "halo 2026",
+        "halo firefight",
         "tìm đồng đội halo",
-        "legendary difficulty"
+        "độ khó legendary"
       ]
     },
     {
@@ -59,5 +59,5 @@
       ]
     }
   ],
-  "generated_at": "content-60ed7130bad4"
+  "generated_at": "content-8b44d670644d"
 }

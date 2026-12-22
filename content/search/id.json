@@ -33,8 +33,8 @@
     },
     {
       "id": "panduan-coop-halo-campaign-evolved-2026",
-      "title": "Halo: Campaign Evolved Co-op: Temukan Squad Sempurna untuk 2026",
-      "excerpt": "Halo hadir di PlayStation untuk pertama kalinya dengan co-op 4 pemain. Berikut semua yang perlu kamu ketahui tentang menemukan squad sempurna untuk menaklukkan legendary.",
+      "title": "Co-op Halo: Campaign Evolved: Panduan Menyusun Fireteam",
+      "excerpt": "Campaign pertama Halo kini bisa dimainkan berempat secara online dengan crossplay. Ini cara kerja co-op, syarat tiap platform, dan tempat cari tim.",
       "tags": [
         "halo",
         "co-op",
@@ -48,16 +48,16 @@
       "slug": "panduan-coop-halo-campaign-evolved-2026",
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/halo-campaign-evolved-coop-guide-2026/hero.webp",
-      "featured_image_alt": "Master Chief dan squad dalam gameplay co-op Halo Campaign Evolved",
-      "reading_time": 11,
+      "featured_image_alt": "Master Chief memegang assault rifle di depan cincin Halo, dengan logo Halo Campaign Evolved",
+      "reading_time": 10,
       "locale": "id",
       "author": "jynx-team",
       "keywords": [
         "halo campaign evolved",
-        "halo co-op",
-        "halo 2026",
+        "co-op halo",
+        "halo firefight",
         "cari rekan tim halo",
-        "kesulitan legendary"
+        "tingkat kesulitan legendary"
       ]
     },
     {
@@ -88,5 +88,5 @@
       ]
     }
   ],
-  "generated_at": "content-fcde58379fac"
+  "generated_at": "content-04ea22d12719"
 }

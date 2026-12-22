@@ -84,7 +84,7 @@ Dê o swipe, dê o match, troque mensagens e fale por voz quando os dois quisere
 | **Match, chat e chamada em um app só (quando seu match aceita suas chamadas)** |  | Ache um servidor primeiro | ❌ |
 | **Chat de voz nativo — salas em grupo, chamadas 1:1, Chill Rooms sempre abertas** |  |  | ❌ |
 | **Compartilhamento de tela nas salas de voz** | Planejado |  | ❌ |
-| **Play Now — matchmaking instantâneo** |  | ❌ | ❌ |
+| **Play Now — matchmaking instantâneo** | Planejado | ❌ | ❌ |
 | **Sessões de jogo — agende e organize as partidas** |  | Postagens manuais | Básico |
 | **Descoberta de Jogador Estilo Tinder** |  | ❌ | Varia |
 | **Filtro por Rank Declarado** |  | ❌ | ❌ |
@@ -104,7 +104,7 @@ Ache duo e squad para os jogos que você joga — monte seu time mais rápido.
 
 - [Free FireFiltre por rank declarado, idioma e região e feche seu squad de BR ou seu quarteto de Contra Squad (Clash Squad) no Jynx, do Bronze ao Desafiante (Grandmaster).](/pt/games/free-fire/duo-finder.html)
 - [ValorantSem roleta de rank gap: o Jynx filtra duos de Valorant pelo tier de rank declarado, função de agente, região e idioma — do Ferro ao Radiante.](/pt/games/valorant/duo-finder.html)
-- [League of LegendsSem desperdiçar LP: o Jynx pareia duos de Lol pela faixa de rank que você ajusta à janela da fila, rota, região do servidor e idioma — o ADC do seu Suporte, ou o contrário.](/pt/games/league-of-legends/duo-finder.html)
+- [League of LegendsSem desperdiçar PdL: o Jynx filtra duos de Lol pela faixa de rank que você ajusta à janela da fila, rota, região do servidor e idioma — o ADC do seu Suporte, ou o contrário.](/pt/games/league-of-legends/duo-finder.html)
 - [Counter-Strike 2Sem chutar rank: o Jynx filtra parceiro de CS2 pela ladder competitiva da Valve, de Prata I (Silver I) a Global Elite, mais idioma e região — com o nível da segunda ladder declarado junto do rank.](/pt/games/cs2/duo-finder.html)
 - [Rainbow Six SiegeAche duo pra ranqueada Solo/Duo ou feche o five da Flex: o Jynx filtra jogadores de Siege por rank declarado do Cobre ao Campeão, role de Hard Breach a Roamer, idioma e região.](/pt/games/rainbow-six-siege/duo-finder.html)
 - [Brawl StarsTrio de ranqueada só dura quando o rank está na mesma faixa, as classes se completam e o horário bate. No Jynx, app para maiores de 18, você acha jogadores de Brawl Stars do Bronze ao Pro.](/pt/games/brawl-stars/duo-finder.html)
@@ -170,10 +170,10 @@ Sem spam. Só entraremos em contato com novidades importantes sobre o Jynx.
 
 Guias e comparativos para **encontrar companheiros de squad**: pelo seu jogo, seu nível ou seu jeito de jogar.
 
-- [Time de esports: achar um time ou montar o seu](/pt/time-esports/) Time de esports amador: como achar um time que está recrutando, montar o seu e saber o que os times esperam de um candidato. Guia de novembro de 2026.
-- [Tinder dos gamers: dê swipe para achar companheiros de jogo](/pt/tinder-gamers/) Um Tinder de gamers para achar companheiros de jogo, e não um parceiro amoroso: swipe, match, sala de voz e sessões de jogo, tudo dentro de um só app.
-- [As melhores alternativas ao Discord para encontrar jogadores](/pt/comparativo/alternativas-discord/) O Discord não basta para encontrar companheiros de squad? Veja 5 alternativas para procurar jogadores: apps dedicados, sites de recrutamento e bots de LFG.
-- [Jynx ou Discord LFG: qual escolher para encontrar jogadores?](/pt/comparativo/discord-lfg/) Discord LFG ou um app dedicado para achar companheiros de squad? Compare a busca, o nível exibido e a organização das partidas com o app da Jynx.
-- [Os melhores apps para conhecer gamers e encontrar companheiros de squad](/pt/comparativo/melhores-apps-conhecer-gamers/) Qual app escolher para conhecer gamers e encontrar companheiros de squad? Comparativo de 5 soluções, do Discord à Jynx, conforme a sua necessidade e o seu nível.
+- [Time de esports: achar um time ou montar o seu](/pt/time-esports/)
+- [Tinder dos gamers: dê swipe para achar companheiros de jogo](/pt/tinder-gamers/)
+- [As melhores alternativas ao Discord para encontrar jogadores](/pt/comparativo/alternativas-discord/)
+- [Jynx ou Discord LFG: qual escolher para encontrar jogadores?](/pt/comparativo/discord-lfg/)
+- [Os melhores apps para conhecer gamers e encontrar companheiros de squad](/pt/comparativo/melhores-apps-conhecer-gamers/)
 
 [Comparar todas as soluções para encontrar jogadores](/pt/comparativo/)

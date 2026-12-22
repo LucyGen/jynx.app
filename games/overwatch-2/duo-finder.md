@@ -1,6 +1,6 @@
 ---
 title: "Overwatch 2 LFG & Duo Finder: Find Teammates by Role"
-description: "Overwatch 2 LFG app: find a duo or a team by declared rank tier, Tank, Damage or Support role, region and language. Free on iOS, Android and web."
+description: "Overwatch 2 LFG app: find a duo or a team by declared rank tier, Tank, Damage or Support role, region and language. Free on iOS, Android, Windows, Mac and web."
 canonical: "https://jynx.app/games/overwatch-2/duo-finder.html"
 locale: "en"
 dateModified: "2026-12-22"
@@ -31,11 +31,11 @@ Does Overwatch 2 have LFG? Not in the game: the Looking for Group browser was re
 
 ## Why a purpose-built duo finder
 
-- Every player carries three separate competitive ranks — Tank, Damage, Support — so 'what rank are you?' has no honest single answer, and a partner chosen off one number lands on the wrong ladder half the time.
+- Every player carries three separate competitive ranks — Tank, Damage, Support — so 'what rank are you?' has no honest single answer, and a partner chosen off one number can land on the wrong ladder.
 - Group windows are division math, not medals: in 5v5 Role Queue, five divisions keep Bronze-through-Diamond groups Narrow, fewer above Diamond — and Wide groups wait longer and earn no Challenger Score.
-- Role queue runs lopsided: two Damage slots absorb the biggest player share, so Damage queues tend to run longer than Support queues — the client shows an estimated wait per role, and a duo mixing roles can check both before locking in.
+- Role queue waits differ by role and move with the season and the hour: the client shows an estimated wait per role, and a duo mixing roles can check both before locking in.
 - The in-game Looking for Group browser died with the October 2022 client swap, so Overwatch teammate search has no native surface at all — just Discord channels, stat trackers, and word of mouth.
-- 5v5 Role Queue fields exactly one Tank; two Tank mains who duo force one off-role, which makes role-aware pairing the difference between a synergy duo and a queue-time penalty.
+- 5v5 Role Queue fields exactly one Tank; two Tank mains who duo force one off-role, which makes role-aware pairing the difference between a synergy duo and a game played off-role.
 - Competitive splits the population: 5v5 Role Queue, 6v6 Open Queue, and Stadium's own league ladder — so 'Competitive player' no longer names one queue.
 
 ## Player numbers
@@ -56,13 +56,24 @@ Source: [Jynx (aggregated app data)](/stats/duo-index-br.html#methodology-br-duo
 
 (as of 2026-10-14)
 
-## Where to find Overwatch 2 teammates in 2026: friends list, Discord, Jynx
+## Overwatch 2 party rules and cross-play
+
+| Party size limit | Teams have five players in 5v5 Role Queue and six in 6v6 Open Queue. Blizzard's group rules bar one size: a four-player Wide group cannot queue in 5v5 Role Queue. |
+| --- | --- |
+| Rank spread allowed | In 5v5 Role Queue, Bronze to Diamond groups stay Narrow within five divisions; the limit is tighter above Diamond, and wider groups only meet Wide groups. 6v6 Open Queue sets a maximum width. Stadium has no limit. |
+| Cross-play | PC and console friends can group outside Competitive. Competitive uses two pools: Controller (console only) and Mouse and Keyboard (all PC players, plus console players who switch to it). |
+
+These are the game's own rules, not Jynx filters.
+
+Source: [Blizzard: Defense Matrix, Narrow and Wide groups](https://overwatch.blizzard.com/en-us/news/24061006/defense-matrix-update-season-10-and-beyond/), [Blizzard: patch notes, November 2026](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/11/), [Blizzard: patch notes, August 2025 (input pools)](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2025/08/). Checked on December 22, 2026.
+
+## Where to find Overwatch 2 teammates: friends list, Discord, Jynx
 
 |  | In-game (friends list only) | Discord LFG + Overbuff | Jynx |
 | --- | --- | --- | --- |
 | Built-in group finder | None since October 2022 — invites only | Post-and-scroll channels, server by server | Profiles you filter by rank tier, role, region, and language |
 | Per-role rank (Tank, Damage, Support) | Manual career-profile inspection | Screenshots or BattleTag lookup | Rank tier filter on the role you set — list the other two in your bio |
-| Narrow-group window check | Learned only when queue times balloon | Never done — Wide duos form anyway | Tier filter narrows the pool; confirm divisions in chat before queueing |
+| Narrow-group window check | The game tells you when the roles you selected make a Wide group | Up to you to check | Tier filter narrows the pool; confirm divisions in chat before queueing |
 | Role fit for one Tank, two Damage, two Supports | None — invite by friendship | Free-text tags like 'DPS main' | Role filter, so a Damage main can look for Supports |
 | Queue intent (5v5 Role Queue, 6v6 Open Queue, Stadium) | None | Channel names at best | Not a filter — state your ladder intent on the profile |
 | Platform (PC or console) | Competitive runs a Controller Pool and a Mouse and Keyboard Pool | Depends on the server | Platform filter on what each profile declares; it does not know the pools — confirm yours in chat |
@@ -73,11 +84,11 @@ Last verified: 2026-12-22
 
 ### You build teams to climb
 
-Role queue hands every player three ranks, and Blizzard's full resets re-rank all of them at once — the February 2026 relaunch sent every role back through ten placements — so a stack assembled on yesterday's Support badge can be queue-illegal at Damage tonight. Above Diamond the Narrow window gets tighter and shrinks the eligible pool, and a Wide group forfeits Challenger Score for the whole roster.
+Role queue hands every player three ranks, and Blizzard's full resets re-rank all of them at once — the February 2026 relaunch sent every role back through ten placements — so a stack assembled on yesterday's Support badge can be a Wide group at Damage tonight. Above Diamond the Narrow window gets tighter and shrinks the eligible pool, and a Wide group forfeits Challenger Score for the whole roster.
 
 Jynx narrows the pool before anyone sends an invite: the rank-tier filter keeps candidates near your ladder, and the role filter means a Damage main browses pocket-ready Supports instead of a second hitscan fighting for the same slot. Divisions get settled in chat, where both players can read their exact Narrow math.
 
-Book two fixed Role Queue nights beside one steady partner rather than rotating stacks; duo win rates stabilize faster than five-stack roulette, and five-division windows forgive a tier of skill drift. Save 6v6 Open Queue for nights the pair wants zero role pressure on a shared ladder.
+Book two fixed Role Queue nights beside one steady partner rather than rotating stacks; you learn each other's habits sooner, and a five-division window leaves room for some skill drift. Save 6v6 Open Queue for nights the pair wants zero role pressure on a shared ladder.
 
 ### You play for the people
 
@@ -89,15 +100,15 @@ Run the weekly session through Quick Play and Mystery Heroes while the group gel
 
 ### You grind alone — until you don't have to
 
-Solo role queue means locking Damage behind a wait several minutes long, then landing beside a four-stack that speaks a language you do not. Carrying from Support or Tank is real in 5v5 — one frontline slot, one pocket — but half your impact dies when nobody trades your dives or calls flanks.
+Solo role queue means locking a role, waiting, then landing beside a four-stack that speaks a language you do not. Carrying from Support or Tank is possible in 5v5, but your impact drops when nobody trades your dives or calls flanks.
 
 Jynx leaves the grind on your terms: you browse partners only when you want one, filtered on rank tier, role, region, and language — the strangers you browse already sit near the tier and role you set for that night. No club, no mandatory five-stack — one duo is enough.
 
-Trial a candidate in Quick Play first — two casual maps expose habits faster than a ranked set — then promote the pair to Competitive on nights both roles' timers read short. Keep a Support-side and a Damage-side duo saved so an offline night never pushes you back into pure solo.
+Trial a candidate in Quick Play first — two casual maps show habits before any rank is at stake — then promote the pair to Competitive on nights both roles' timers read short. Keep a Support-side and a Damage-side duo saved so an offline night never pushes you back into pure solo.
 
 ### You're coming back after a break
 
-Return after a year off and the ladder barely resembles your memory: the game dropped the 2 in February 2026, Emerald now sits between Platinum and Diamond since August 2026, Top 500 became a Challenger Score race, and ten placements per role decide where you re-enter. The old squad disbanded long ago.
+Return after a year off and the ladder barely resembles your memory: the game dropped the 2 in February 2026, Emerald now sits between Platinum and Diamond since August 2026, Top 500 became a Challenger leaderboard with its own score to qualify, and ten placements per role decide where you re-enter. The old squad disbanded long ago.
 
 On Jynx a comeback is a fresh climb: list your current rank on the profile, not the one from 2024, and the tier filter surfaces partners at that level rather than a lobby that expects your old ceiling. A lapsed Grandmaster Support re-entering at Diamond finds Diamond partners.
 
@@ -105,9 +116,9 @@ Take week one in Quick Play while the new heroes settle in, then run one role's 
 
 ## How to find an Overwatch 2 duo across role queue
 
-1. **Match by the role you'll queue, not your highest rank** — If you're Diamond Support / Plat Damage / Gold Tank, match against someone who's also a Support primary — anything else burns your highest rank in slow queues.
-2. **Damage + Support is the highest-leverage duo** — Mercy pocketing a hitscan, Ana backing a brawling Reaper, Kiriko cleansing for dive — these pairings exist because the synergy is real and the mixed-role queue enters fast.
-3. **Don't duo two Tank players** — 5v5 means one Tank slot. Two Tank mains queueing together force one into Damage and stretch the wait badly. Match Tank with Support instead.
+1. **Match by the role you'll queue, not your highest rank** — If you're Diamond Support / Plat Damage / Gold Tank and you queue Support tonight, look for a Damage or Tank partner near Diamond — the rank that counts is the one for the role each of you queues.
+2. **Damage + Support is an easy duo to fit** — Mercy pocketing a hitscan, Ana backing a brawling Reaper, Kiriko cleansing for dive — these pairings exist because the synergy is real, and neither player gives up a main role.
+3. **Don't duo two Tank players** — 5v5 means one Tank slot. Two Tank mains queueing together force one of them off-role. Match Tank with Support instead.
 4. **Check per-role rank, not summary rank** — OW2 profiles show three separate competitive ranks. A duo finder that filters on 'Diamond at the role you're queueing' beats one that filters on best-of-three.
 
 ## Duo finder FAQ
@@ -124,9 +135,9 @@ How far apart in rank can Overwatch 2 duo partners be?
 
 In 5v5 Role Queue, Bronze through Diamond groups stay Narrow inside five divisions: Gold 3 reaches Platinum 3, and Emerald sits between Platinum and Diamond. Above Diamond the window is tighter and has changed more than once — read the Competitive Info page in the game. Wide groups wait longer and earn no Challenger Score; four-player Wide groups cannot queue.
 
-What's the best duo composition in Overwatch 2?
+What's a good duo composition in Overwatch 2?
 
-Damage plus Support. The 5v5 Role Queue fields one Tank, two Damage, and two Supports, so two Tank mains fight over a single slot and double Support splits healing duty evenly. A sustained Damage player beside a pocket or brawler Support — think Soldier 76 with Ana, or Genji with Kiriko — covers both slots and queues fast.
+Damage plus Support. The 5v5 Role Queue fields one Tank, two Damage, and two Supports, so two Tank mains fight over a single slot. A sustained Damage player beside a pocket or brawler Support — think Soldier 76 with Ana, or Genji with Kiriko — covers both slots without a role clash.
 
 How do I match duos when every player has three ranks?
 
@@ -138,10 +149,11 @@ Yes to both. Jynx filters Overwatch 2 players by declared rank, Tank, Damage, or
 
 Does a duo actually shorten Overwatch 2 queue times?
 
-It can. Role queue runs unevenly — Damage waits stretch several minutes while Support and Tank fill much faster — because two Damage slots serve the largest player share. A Damage player pairing with a Support enters on the faster clock. The client shows an estimated wait per role, so check both timers before locking the pair.
+Blizzard publishes nothing that promises it. It has said that role queue waits depend mostly on how many people queue for the least popular role, so they move with the season and the hour. The client shows an estimated wait per role: check both timers before locking the pair, and pick the combination that reads shorter.
 
 ## Related Jynx resources
 
+- [Find Overwatch 2 teammates](/find-players/overwatch-2/)
 - [Overwatch 2 cornerstone guide](/blog/overwatch-2-team-synergies.html)
 - [All blog posts](/blog.html)
 - [Glossary: mmr](/glossary/mmr.html)

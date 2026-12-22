@@ -31,8 +31,8 @@
     },
     {
       "id": "halo-campaign-evolved-coop-guide-2026",
-      "title": "헤일로 캠페인 이볼브드 협동 가이드: 완벽한 스쿼드 찾기와 레전더리 4인 플레이 2026",
-      "excerpt": "헤일로가 처음으로 플레이스테이션에 상륙하며 4인 협동 플레이를 제공합니다. 레전더리 난이도 클리어를 위한 완벽한 스쿼드 구성에 대해 알아야 할 모든 것을 소개합니다.",
+      "title": "Halo: Campaign Evolved 협동 가이드: 4인 플레이 방식과 팀원 찾는 법",
+      "excerpt": "헤일로의 첫 캠페인을 이제 최대 4명이 온라인에서 크로스 플레이로 즐길 수 있습니다. 협동 플레이의 작동 방식, 플랫폼별 준비물, 함께할 파이어팀을 찾는 곳을 정리했습니다.",
       "tags": [
         "halo",
         "co-op",
@@ -46,18 +46,18 @@
       "slug": "halo-campaign-evolved-coop-guide-2026",
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/halo-campaign-evolved-coop-guide-2026/hero.webp",
-      "featured_image_alt": "헤일로 캠페인 이볼브드 협동 플레이 중인 마스터 치프와 스쿼드",
-      "reading_time": 9,
+      "featured_image_alt": "헤일로 링을 배경으로 돌격소총을 든 마스터 치프와 Halo Campaign Evolved 로고",
+      "reading_time": 8,
       "locale": "ko",
       "author": "jynx-team",
       "keywords": [
         "헤일로 캠페인 이볼브드",
         "헤일로 협동",
-        "헤일로 2026",
+        "헤일로 파이어파이트",
         "헤일로 팀원 찾기",
-        "레전더리 난이도"
+        "헤일로 전설 난이도"
       ]
     }
   ],
-  "generated_at": "content-88f27a7d8b7b"
+  "generated_at": "content-7933bd82f367"
 }

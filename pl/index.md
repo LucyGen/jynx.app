@@ -77,7 +77,7 @@ Przesuń, dopasuj się i pisz, a potem porozmawiajcie, gdy oboje macie ochotę. 
 | **Dopasowanie, czat i rozmowy w jednej aplikacji (gdy dopasowana osoba zaakceptuje twoje połączenia)** |  | Najpierw znajdź serwer | ❌ |
 | **Natywny czat głosowy — pokoje grupowe, rozmowy 1:1, zawsze włączone Chill Roomy** |  |  | ❌ |
 | **Udostępnianie ekranu w pokojach głosowych** | W planach |  | ❌ |
-| **Play Now — natychmiastowy matchmaking** |  | ❌ | ❌ |
+| **Play Now — natychmiastowy matchmaking** | W planach | ❌ | ❌ |
 | **Sesje gier — planowanie i organizacja gry** |  | Ręczne posty | Podstawowe |
 | **Odkrywanie Graczy w Stylu Tinder** |  | ❌ | Różnie |
 | **Filtr Deklarowanej Rangi** |  | ❌ | ❌ |

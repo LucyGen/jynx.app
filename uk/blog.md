@@ -11,7 +11,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Експертні інсайти для пошуку тіммейтів, створення спільнот та освоєння змагального гейму
 
-[![Майстер Чіф та загін у кооперативному геймплеї Halo Campaign Evolved](../assets/images/blog/featured/halo-campaign-evolved-coop-guide-2026/hero-1200.webp)Соціальний гейминг 28 жовтня 2025 р.Оновлено 22 грудня 2026 р.Halo: Campaign Evolved Кооператив: Знайди Ідеальний ЗагінHalo вперше виходить на PlayStation з кооперативом на 4 гравців. Ось все, що тобі потрібно знати про пошук ідеального загону для проходження на легендарному рівні. Команда Jynx10 хв читання](/uk/blog/halo-campaign-evolved-kooperatyvnyi-gid-2026.html)
+[![Майстер Чіф зі штурмовою гвинтівкою на тлі кільця Halo та логотип Halo Campaign Evolved](../assets/images/blog/featured/halo-campaign-evolved-coop-guide-2026/hero-1200.webp)Соціальний гейминг 28 жовтня 2025 р.Оновлено 22 грудня 2026 р.Кооператив у Halo: Campaign Evolved — як зібрати сквадПершу кампанію Halo тепер можна пройти вчотирьох онлайн, з кросплеєм. Як працює кооператив, що потрібно на кожній платформі й де знайти сквад. Команда Jynx10 хв читання](/uk/blog/halo-campaign-evolved-kooperatyvnyi-gid-2026.html)
 
 [![Ілюстрація, на якій білий робот і геймер у шоломі з візором стоять обличчям одне до одного](../assets/images/blog/featured/ai-gaming-matchmaking-guide/hero-1200.webp)ОбранеМатчмейкінг та ШІ 28 жовтня 2025 р.Оновлено 22 грудня 2026 р.ШІ-матчмейкінг в іграх: що він уміє і чого не може знатиЩо насправді робить ШІ-матчмейкінг в іграх: які дані він читає, чого не може знати про тіммейта, і чекліст, щоб зібрати сквад надовго. Команда Jynx15 хв читання](/uk/blog/posibnik-matchmaking-ai-igri.html)
 

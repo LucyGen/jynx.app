@@ -77,7 +77,7 @@ Fai swipe, fai match e chatta, poi parlate quando lo volete entrambi. Le stanze 
 | **Match, Chat e Chiamata in un'Unica App (quando il tuo match accetta le tue chiamate)** |  | Prima trova un server | ❌ |
 | **Chat Vocale Nativa — stanze di gruppo, chiamate 1:1, Chill Room sempre attive** |  |  | ❌ |
 | **Condivisione dello Schermo nelle Stanze Vocali** | In programma |  | ❌ |
-| **Play Now — Matchmaking Istantaneo** |  | ❌ | ❌ |
+| **Play Now — Matchmaking Istantaneo** | In programma | ❌ | ❌ |
 | **Sessioni di Gioco — programma e organizza il gioco** |  | Post manuali | Base |
 | **Scoperta Giocatore Stile Tinder** |  | ❌ | Varia |
 | **Filtro per Rank Dichiarato** |  | ❌ | ❌ |

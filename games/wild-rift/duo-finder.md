@@ -1,6 +1,6 @@
 ---
 title: "Wild Rift LFG & Duo Finder: Find Teammates by Rank"
-description: "Wild Rift LFG app: find a duo inside Riot's premade rank window by declared tier (Iron to Challenger), lane, region and language. Free on iOS and Android."
+description: "Wild Rift LFG: find a duo inside Riot's premade rank window by declared tier, lane, region and language. Jynx is free on iOS, Android, Windows, Mac and web."
 canonical: "https://jynx.app/games/wild-rift/duo-finder.html"
 locale: "en"
 dateModified: "2026-12-22"
@@ -21,7 +21,7 @@ Game: League of Legends: Wild Rift (Mobile MOBA)
 
 Free. Filter by platform, language, rank, role, and region.
 
-A Wild Rift party is only as good as its row in Riot's premade table, so Jynx acts as a companion app that sorts partners by tier, lane, region and language before anyone taps invite.
+A Wild Rift party is only as good as its row in Riot's premade table, so Jynx acts as a companion app that filters partners by declared tier, lane, region and language before anyone taps invite.
 
 [Download Jynx on the App Store](https://apps.apple.com/us/app/id6755744762?ct=game_per-game-duo-finder&utm_source=jynx.app&utm_medium=web&utm_campaign=game_per-game-duo-finder&utm_content=games-wild-rift-duo-finder) [Get Jynx on Google Play](https://play.google.com/store/apps/details?id=app.jynx&hl=en&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dgame_per-game-duo-finder%26utm_content%3Dgames-wild-rift-duo-finder) [Download Jynx on the Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct)
 
@@ -34,7 +34,7 @@ To find a Wild Rift duo for ranked, start from Riot's premade table: Gold pairs 
 - A group of exactly four cannot queue ranked: Wild Rift seats solos, duos, trios and five-stacks only, so the four-friend group either breaks into pairs for the night or hunts a fifth who clears the looser five-stack table.
 - Diamond splits the duo table in two — Diamond IV–III partners stop at Diamond, while Diamond II–I may bring a Master — so a Master and a Diamond III friend are refused today and legal again after one division promotion.
 - Position preference has each player put the five lanes in order, and each lane holds one player; when two Mid-first friends share a party, someone lands in an off-choice, as Riot's own support article warns.
-- There are no placement games and, from Silver upward, a defeat normally costs a Ranked Mark. Since patch 7.2 the Ranked Energy system can shrink or cancel that loss after an exceptional individual game, so a duo that tilts together tends to pay on both accounts.
+- There are no placement games and, from Silver upward, a defeat normally costs a Ranked Mark. Since patch 7.2 an exceptional individual game can shrink or cancel that loss; without one, a duo that tilts together pays on both accounts.
 
 ## Player numbers
 
@@ -62,6 +62,17 @@ Source: [Jynx (aggregated app data)](/stats/duo-index-br.html#methodology-br-duo
 
 (as of 2026-10-14)
 
+## League of Legends: Wild Rift party rules and cross-play
+
+| Party size limit | Ranked takes one, two, three or five players; a party of four has to use the normal queue. Legendary Queue is solo only. |
+| --- | --- |
+| Rank spread allowed | Duos and trios: about one tier either way, tighter from Diamond up, and a Challenger cannot bring anyone below Challenger. Five-stacks get a wider table. Riot's Ranked Overview page lists every pairing. |
+| Cross-play | The game runs on iOS and Android only, and Riot publishes no rule that separates the two. The split is by server: accounts on the Americas servers cannot play with accounts in Europe and Asia. |
+
+These are the game's own rules, not Jynx filters.
+
+Source: [Riot Support: Wild Rift Ranked Overview](https://support.riotgames.com/en-us/wild-rift/gameplay/ranked-overview), [Riot Support: Wild Rift Legendary Queue](https://support.riotgames.com/en-us/wild-rift/gameplay/legendary-queue), [Riot Support: Americas/Rest-of-World Servers FAQ](https://support.riotgames.com/en-us/wild-rift/account/americasrest-of-world-servers-faq). Checked on December 22, 2026.
+
 ## Where Wild Rift duos form
 
 |  | In-game invite / Party Finder | Reddit / Discord LFG | Jynx |
@@ -85,9 +96,9 @@ Build the core around the narrower duo/trio table rather than the five-stack one
 
 ### You play for the people
 
-Your favourite Wild Rift nights happen in AAA ARAM or whatever rotating mode is live — URF, Arena — where nobody counts Marks. The trouble is that the people you laughed with disappear once the lobby closes, and phone-only friends rarely keep matching schedules long enough to become regulars.
+Your favourite Wild Rift nights happen in AAA ARAM or whatever rotating mode is live — URF, Arena — where nobody counts Marks. The trouble is that the people you laughed with disappear once the lobby closes, and nothing in the lobby tells you when they will be online again.
 
-On Jynx, set language and region first, which matters on a phone more than anywhere: someone in your own region who is online when you are is far easier to keep than a stranger twelve time zones away — say your hours on your profile. Add the people you click with and the group stays reachable between events.
+On Jynx, set language and region first: someone in your own region who is online when you are is far easier to keep than a stranger twelve time zones away — say your hours on your profile. Add the people you click with and the group stays reachable between events.
 
 Keep the opening week to ARAM, Co-Op vs AI warm-ups and the current rotating mode. When the group wants stakes, remember ranked never takes four: a trio can queue as it is, while a group of four either splits into pairs or finds a fifth.
 
@@ -135,6 +146,7 @@ No. The tier on a Jynx profile is self-declared, from Iron to Challenger, and ot
 ## Related Jynx resources
 
 - [League of Legends: Wild Rift ranks](/blog/ranked-guides/wild-rift-ranks/)
+- [Find League of Legends: Wild Rift teammates](/find-players/wild-rift/)
 - [All blog posts](/blog.html)
 - [Glossary: duo queue](/glossary/duo-queue.html)
 - [Glossary: premade](/glossary/premade.html)

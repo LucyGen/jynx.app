@@ -1,6 +1,6 @@
 ---
 title: "Warzone Squad Finder & LFG: Battle Royale and Resurgence"
-description: "Warzone LFG on Jynx: find teammates for Battle Royale and Resurgence by platform, declared rank, and language. Free on iOS, Android, Mac, and web."
+description: "Warzone LFG on Jynx: find teammates for Battle Royale and Resurgence by platform, declared rank, and language. Free on iOS, Android, Windows, Mac, and web."
 canonical: "https://jynx.app/games/call-of-duty-warzone/duo-finder.html"
 locale: "en"
 dateModified: "2026-12-22"
@@ -27,16 +27,27 @@ Jynx is a companion app for Warzone squads: filter players by platform, declared
 
 ## How do I find a squad for Call of Duty: Warzone?
 
-Warzone squads run from Solos to Quads, in Battle Royale on Hajin and in Resurgence on Zodiac and Rebirth Island. Jynx filters Warzone teammates by declared rank from Bronze to Top 250, plus language. You can also filter by platform, PlayStation, Xbox, Switch, or PC, as set on each profile; that filter does not know cross-play rules.
+Warzone playlists run from Solos to Quads, in Battle Royale on the large map and in the faster Resurgence mode on smaller ones. Jynx filters Warzone teammates by declared rank from Bronze to Top 250, plus language. You can also filter by platform, PlayStation, Xbox, Switch, or PC, as set on each profile; that filter does not know cross-play rules.
 
 ## Why is it hard to find a squad for Call of Duty: Warzone?
 
 - Warzone splits its players four ways before a match starts: Solos, Duos, Trios, and Quads are separate playlists, and the sizes on offer vary by mode and map. A duo that wants Trios needs exactly one more player, not two.
-- Battle Royale and Resurgence reward opposite habits. In Resurgence an eliminated player redeploys while a squadmate is alive, which pays for aggression; in Battle Royale an elimination means a 1v1 in the Gulag, which pays for patience. A teammate tuned for one can sink a squad in the other.
+- Battle Royale and Resurgence can reward different habits. In Resurgence an eliminated player redeploys while a squadmate is alive, which pays for aggression; in Battle Royale an elimination means a 1v1 in the Gulag, which pays for patience. A teammate tuned for one can sink a squad in the other.
 - The platform map was redrawn on November 6, 2026: Warzone stopped being playable on PlayStation 4 and Xbox One and launched on Nintendo Switch 2. A squad with one member still on an older console lost that seat, and has to fill it.
-- Ranked has no home right now. The last format, Ranked Play: Resurgence, launched in February 2026 as a Trios mode, and the Season 1 and Season 1 Reloaded notes list no ranked playlist. A rank in someone's bio is a result from the Black Ops 7 era.
+- A Warzone rank needs a date. Ranked Play: Resurgence launched in February 2026 as a Trios mode, and Activision's Season 1 Reloaded overview of December 2, 2026 names no ranked mode for Warzone. Ask which season the rank in someone's bio comes from.
 - Season 1 reset Player Level for everybody and moved the weapons of earlier titles to a Legacy tab that cannot be edited in Gunsmith. Two players with the same hours in Warzone can arrive with very different loadouts.
-- Private Match is switched off for the whole of Season 1 and returns in Season 2, so there is no closed lobby for a tryout. A new teammate is tested in a live match, with a real placement on the line.
+- Activision switched Private Match off for Season 1, with a return announced for Season 2. While it is off there is no closed lobby for a tryout: a new teammate is tested in a live match, with a real placement on the line.
+
+## Call of Duty: Warzone party rules and cross-play
+
+| Party size limit | Up to four. Playlists are split by squad size, from Solos to Quads, and the sizes on offer vary by mode and season. |
+| --- | --- |
+| Rank spread allowed | Activision's Season 1 Reloaded overview of December 2, 2026 names no ranked mode for Warzone and states no rank limit for squads. |
+| Cross-play | Activision announced full cross-platform play with the Switch 2 beta in August 2026, which included Warzone. Its support site has no cross-play page for the Modern Warfare 4 era, so no exceptions are published there. |
+
+These are the game's own rules, not Jynx filters.
+
+Source: [Call of Duty: Warzone Season 1 patch notes](https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes), [Activision Support: Modern Warfare 4 and Warzone Season 1 Reloaded](https://support.activision.com/modern-warfare-4/articles/modern-warfare-4-warzone-seasons), [Call of Duty blog: Modern Warfare 4 beta on Nintendo Switch 2](https://www.callofduty.com/blog/2026/08/call-of-duty-modern-warfare-4-nintendo-switch-2-beta). Checked on December 22, 2026.
 
 ## Finding Warzone teammates: in-game playlists vs the official Discord vs Jynx
 
@@ -44,7 +55,7 @@ Warzone squads run from Solos to Quads, in Battle Royale on Hajin and in Resurge
 | --- | --- | --- | --- |
 | Squad size: duo, trio, or quad | Separate playlists by size; the offer varies by mode and map | Typed into each post | Written in your profile and agreed in chat; not a filter |
 | Battle Royale or Resurgence | You choose the playlist, not the teammate | Depends on the post | Stated in your profile; not a filter |
-| Rank, Bronze to Top 250 | No ranked playlist in the Season 1 or Season 1 Reloaded notes | Self-reported in posts | Declared rank filter, Bronze to Top 250 |
+| Rank, Bronze to Top 250 | No ranked mode named in Activision's December 2026 season overview | Self-reported in posts | Declared rank filter, Bronze to Top 250 |
 | Play style | Casual variants beside the standard playlists | Up to each poster | Shown on each profile; not a filter |
 | Language | Proximity chat with whoever is nearby | One server for every Call of Duty title | Language filter |
 | Platform: PS5, Xbox Series X\|S, Switch 2, PC | The game runs on all four since Season 1 | Stated in posts | Platform filter, by the platform set on each profile |
@@ -56,27 +67,27 @@ Last verified: 2026-12-22
 
 ### You build teams to climb
 
-Warzone's competitive ladder is between homes. Ranked Play: Resurgence launched in February 2026 as a Trios mode that charged a Deployment Fee in SR from Silver upward, and the notes for Season 1 and Season 1 Reloaded mention no ranked playlist at all. A trio that climbed through the Black Ops 7 seasons has nothing ranked to queue for today.
+Warzone's competitive ladder dropped out of Activision's season overview at the end of 2026. Ranked Play: Resurgence launched in February 2026 as a Trios mode that charged a Deployment Fee in SR from Silver upward, and the Season 1 Reloaded overview names no ranked mode for Warzone. A trio that climbed through the Black Ops 7 seasons has to check the playlist before it plans another climb.
 
 On Jynx the Bronze to Top 250 tiers live on as a rank you declare, so a Crimson trio replacing its third can still search inside its own band, with language and platform as the other two filters. Ask which season the rank comes from; as of December 22, 2026 the newest possible answer is the Black Ops 7 era.
 
-Keep the three of you sharp in standard Resurgence on Zodiac, where an eliminated player redeploys only while a squadmate is alive, the same pressure the ranked format was built around. Settle who your third is now. A Trios ladder has no seat for a fourth friend, and the first day of a ranked season is a poor time for tryouts.
+Keep the three of you sharp in standard Resurgence on Zodiac, where an eliminated player redeploys only while a squadmate is alive, the same pressure the ranked format was built around. Settle who your third is now. If a new ladder is Trios again it has no seat for a fourth friend, so hold tryouts before it opens.
 
 ### You play for the people
 
-Proximity chat makes Warzone a shooter where strangers talk to you whether or not you asked, and a voice from behind a wall is rarely an invitation. The players who do want company are spread over four squad sizes, two core modes, and a rotating set of limited-time playlists, so the friendly ones seldom land in your lobby twice.
+Proximity chat makes Warzone a shooter where strangers talk to you whether or not you asked, and a voice from behind a wall is not always an invitation. The players who do want company are spread over four squad sizes, two core modes, and a rotating set of limited-time playlists, so the friendly ones may not land in your lobby twice.
 
 Every Warzone profile on Jynx displays the player's play style, which lets you read how someone treats a drop before you say hello; the filters themselves are platform, language, and declared rank. Use your profile to say whether you are here for Casual playlists, limited-time modes, or long Battle Royale evenings, and take the first real conversation into the voice room.
 
-Borrow the low-stakes rooms the game already has. Battle Royale Casual and Resurgence Casual run beside the standard playlists, and limited-time modes rotate in and out with each update: the December 2026 notes list Extreme Resurgence and Snipers and Launchers. One loose Casual session tells you more about a new squadmate than a week of messages.
+Borrow the low-stakes rooms the game already has. Battle Royale Casual and Resurgence Casual run beside the standard playlists, and limited-time modes rotate in and out with each update: the December 2026 notes list Extreme Resurgence and Snipers and Launchers. One loose Casual session shows you how a new squadmate plays, which messages cannot.
 
 ### You grind alone — until you don't have to
 
-Solos exists, so Warzone never forces a squad on you. The bill arrives when you enter Duos or Quads without one: Resurgence brings you back only while a teammate is still standing, and a partner who goes down on the far side of Zodiac ends your match along with theirs. Alone inside a team playlist, one death can be the whole game.
+Solos exists, so Warzone never forces a squad on you. The bill arrives when you enter Duos or Quads without one: Resurgence brings you back only while a teammate is still standing, and a partner who goes down on the far side of Zodiac can end your match along with theirs. Alone inside a team playlist, one death can be the whole game.
 
 A single dependable partner is enough for Duos, and that is the whole search. On Jynx, choose your platform, your language, and the declared rank band you play at, read the play style a profile shows, then talk to one Warzone player before you give up an evening. There is no clan tag to wear and no roster to join.
 
-Begin in Resurgence rather than Battle Royale: matches are short, a redeploy forgives a bad first fight, and within an hour you know whether your partner pushes or holds. Keep Solos for the nights they are offline. If the pair works, the third and fourth seats can stay empty until both of you want them filled.
+Begin in Resurgence rather than Battle Royale: matches are short, a redeploy forgives a bad first fight, and you soon see whether your partner pushes or holds. Keep Solos for the nights they are offline. If the pair works, the third and fourth seats can stay empty until both of you want them filled.
 
 ### You're coming back after a break
 
@@ -84,15 +95,15 @@ Return to Warzone after a year away and little on the menu is where you left it.
 
 Jynx lets you be upfront about the gap. Pick Warzone, leave the rank at Unranked or declare the last one you held, set your platform and language, and use the profile text to tell readers you are relearning the game on new maps. The players who read that and still say hello are the ones worth dropping with.
 
-Relearn in this order: a Casual playlist to meet the new gear with less at stake, then Resurgence on Zodiac for repetitions, then Battle Royale on Hajin once the map stops surprising you. Bring one patient teammate through all three steps instead of meeting a new stranger at each.
+Relearn in this order: a Casual playlist to meet the new gear with less at stake, then Resurgence on Zodiac for repetitions, then Battle Royale once the large map stops surprising you. Bring one patient teammate through all three steps instead of meeting a new stranger at each.
 
 ## How to find Warzone teammates who drop the way you do
 
 1. **Post the seats, not just the game** — Say how many players you have and how many you need: one for Duos, two for Trios, up to three for Quads. Warzone squads top out at four, and a request that hides the headcount collects replies from groups of the wrong size.
 2. **Choose Battle Royale or Resurgence first** — Battle Royale is a long match with one Gulag chance, played on Hajin as of the Season 1 Reloaded playlist of December 2026; Resurgence on Zodiac or Rebirth Island is short and brings you back while a squadmate lives. Tell a new teammate which one you mean before you compare anything else.
-3. **Make the first match a low-stakes one** — Battle Royale Casual and Resurgence Casual sit beside the standard playlists; in the December 2026 playlist both are Quads playlists. Use one of them to learn how a stranger communicates before a standard match puts a placement on the line.
+3. **Make the first match a low-stakes one** — Battle Royale Casual and Resurgence Casual sit beside the standard playlists. Use one of them to learn how a stranger communicates before a standard match puts a placement on the line.
 4. **Set your platform and filter by it** — Since Season 1 the game runs on PlayStation 5, Xbox Series X|S, Nintendo Switch 2, and PC, and no longer on PlayStation 4 or Xbox One. Set your platform on your Jynx profile and filter teammates by platform; players who have not set one still appear, so confirm the console in chat before the invite.
-5. **Give your rank a date** — The last ranked ladder ran from Bronze to Top 250, with Silver starting at 900 SR and Iridescent at 10,000 SR when the mode launched in February 2026. Add the season to the rank you state, because the Season 1 notes list no ranked playlist to climb in.
+5. **Give your rank a date** — The Black Ops 7-era ranked ladder ran from Bronze to Top 250, with Silver starting at 900 SR and Iridescent at 10,000 SR when the mode launched in February 2026. Add the season to the rank you state, because Activision's December 2026 season overview names no ranked mode for Warzone.
 
 ## Squad finder FAQ
 
@@ -102,7 +113,7 @@ Up to four. Playlists come in Solos, Duos, Trios, and Quads, and the sizes on of
 
 Does Warzone have ranked play right now?
 
-Not according to Activision's current notes. The Warzone notes for Season 1 and Season 1 Reloaded, published in November and December 2026, list no ranked mode. The last format was Ranked Play: Resurgence, which launched in February 2026 with a ladder from Bronze to Top 250 and ran through the Black Ops 7 seasons.
+Activision's Season 1 Reloaded overview of December 2, 2026, names no ranked mode for Warzone; a later season can change that, so check the in-game playlist. The Black Ops 7-era format was Ranked Play: Resurgence, which launched in February 2026 with a ladder from Bronze to Top 250 and ran through the Black Ops 7 seasons.
 
 Did Warzone ranked allow full squads of four?
 
@@ -122,6 +133,7 @@ Three routes. In the game, playlists group players by mode and squad size, and p
 
 ## Related Jynx resources
 
+- [Find Call of Duty: Warzone teammates](/find-players/warzone/)
 - [All blog posts](/blog.html)
 - [Glossary: lfg](/glossary/lfg.html)
 - [Glossary: battle royale](/glossary/battle-royale.html)

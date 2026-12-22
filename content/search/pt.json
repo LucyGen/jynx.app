@@ -147,8 +147,8 @@
     },
     {
       "id": "halo-campanha-evoluida-guia-coop-2026",
-      "title": "Halo: Campaign Evolved Co-op: Monte Seu Fireteam 2026",
-      "excerpt": "Halo chega ao PlayStation pela primeira vez com co-op online de 4 jogadores. Como a campanha funciona com squad, e como achar três players de confiança para o Legendary.",
+      "title": "Halo: Campaign Evolved Co-op: Como Montar Seu Squad",
+      "excerpt": "A primeira campanha de Halo agora aceita quatro jogadores online, com crossplay. Veja como o co-op funciona, o que cada plataforma exige e onde achar seu squad.",
       "tags": [
         "halo",
         "co-op",
@@ -162,15 +162,15 @@
       "slug": "halo-campanha-evoluida-guia-coop-2026",
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/halo-campaign-evolved-coop-guide-2026/hero.webp",
-      "featured_image_alt": "Master Chief e esquadrão em gameplay co-op de Halo Campaign Evolved",
+      "featured_image_alt": "Master Chief com um rifle de assalto em frente ao anel de Halo, ao lado do logo de Halo Campaign Evolved",
       "reading_time": 11,
       "locale": "pt",
       "author": "jynx-team",
       "keywords": [
         "halo campaign evolved",
         "halo co-op",
-        "halo 2026",
-        "encontrar companheiros halo",
+        "halo firefight",
+        "achar squad para halo",
         "dificuldade lendária"
       ]
     },
@@ -204,5 +204,5 @@
       ]
     }
   ],
-  "generated_at": "content-976d03a179e3"
+  "generated_at": "content-62d1daa13413"
 }

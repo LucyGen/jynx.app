@@ -77,7 +77,7 @@ Swipez, matchez et discutez, puis parlez-vous quand vous en avez tous les deux e
 | **Match, chat et appels dans une seule app (dès que votre match accepte vos appels)** |  | Trouvez d'abord un serveur | ❌ |
 | **Chat vocal natif — salons de groupe, appels 1:1, Chill Rooms toujours ouvertes** |  |  | ❌ |
 | **Partage d'écran dans les salons vocaux** | Planifié |  | ❌ |
-| **Play Now — matchmaking instantané** |  | ❌ | ❌ |
+| **Play Now — matchmaking instantané** | Planifié | ❌ | ❌ |
 | **Sessions de jeu — planifiez et organisez vos parties** |  | Publications manuelles | Basique |
 | **Découverte de Joueurs Style Tinder** |  | ❌ | Variable |
 | **Filtre par Rang Déclaré** |  | ❌ | ❌ |

@@ -1,6 +1,6 @@
 ---
 title: "Brawl Stars LFG & Team Finder: Find Teammates by Rank"
-description: "Brawl Stars LFG app: find teammates for Ranked duos and trios by declared tier (Bronze to Pro), Brawler class and language. Free on iOS and Android, 18+."
+description: "Brawl Stars LFG app: find teammates for Ranked duos and trios by declared tier (Bronze to Pro), Brawler class and language. Free app for adults (18+)."
 canonical: "https://jynx.app/games/brawl-stars/duo-finder.html"
 locale: "en"
 dateModified: "2026-12-22"
@@ -31,8 +31,8 @@ To find Brawl Stars teammates, filter by tier first: the game lets you queue Ran
 
 ## Why a purpose-built duo finder
 
-- Ranked bans every premade team from Masters I upward, so a trio that climbed together through Legendary is forced apart at the exact moment the ladder becomes hardest.
-- The November 2026 update raised the Ranked unlock to 5,000 Trophies for new players and now requires Power 11 Brawlers at every rank, so a friend who queued with you in October may lack enough Power 11 Brawlers to play the same ranks.
+- Ranked bans every premade team from Masters I upward, so a trio that climbed together through Legendary is forced apart just as it reaches the top tiers.
+- The November 2026 update raised the Ranked unlock to 5,000 Trophies for new players and now requires Power 11 Brawlers at every rank, so a friend who queued with you before it may lack enough Power 11 Brawlers to play the same ranks.
 - Diamond and every tier above require 12 Power 11 Brawlers: a teammate with three maxed favorites cannot queue there at all, and one who owns the 12 but plays only three gets stuck once bans remove two of them.
 - Trophies and Ranked are separate ladders: a 30,000-Trophy account says nothing about Elo, and a high Trophy count on a single Brawler can hide a shallow pool everywhere else.
 - From Diamond upward, each monthly season ends with a drop of two ranks, so a teammate's Legendary I screenshot from last month can describe a player who restarted in Mythic II.
@@ -56,16 +56,27 @@ Source: [Jynx (aggregated app data)](/stats/duo-index-br.html#methodology-br-duo
 
 (as of 2026-10-14)
 
+## Brawl Stars party rules and cross-play
+
+| Party size limit | Ranked: solo, duo or trio up to Legendary III, and solo only from Masters I. Standard 3v3 modes: up to three. Showdown: solo, duo or trio. |
+| --- | --- |
+| Rank spread allowed | Teammates can be up to 8 ranks apart from Bronze I to Diamond III, and up to 3 apart from Mythic I to Legendary III. Each division counts as one rank. No Ranked teams from Masters I. |
+| Cross-play | Brawl Stars runs on Android and iOS. Supercell’s guide to teams names no platform limit: you can team up with friends and Club members, or by team code, QR code or link. |
+
+These are the game's own rules, not Jynx filters.
+
+Source: [Supercell Support: Ranked Matchmaking](https://support.supercell.com/brawl-stars/en/articles/ranked-matchmaking-6.html), [Supercell Support: Game Modes](https://support.supercell.com/brawl-stars/en/articles/game-modes-14.html), [Supercell Support: Teams & Friendly Battles](https://support.supercell.com/brawl-stars/en/articles/friendly-games-4.html). Checked on December 22, 2026.
+
 ## Where Brawl Stars duos and trios actually form
 
 |  | In-game Club | Discord / WhatsApp groups | Jynx |
 | --- | --- | --- | --- |
-| Ranked tier | Rank-ups post in Club chat — entry reads Trophies | Typed by hand or a screenshot | Declared Ranked tier filtered — Bronze to Pro |
+| Ranked tier | Rank-ups post in Club chat — entry can require Trophies | Typed by hand or a screenshot | Declared Ranked tier filtered — Bronze to Pro |
 | Brawler class fit (tank, marksman, support…) | Not tracked | Mentioned in the post, if at all | Brawler class roles filtered |
-| Ranked unlock (5,000 Trophies, Power 11) | Not an entry criterion | Rarely asked | Not a filter — note it on your profile |
-| Masters solo wall | Not addressed | Not addressed | Tier filter lets you search below Masters, where teams are still allowed |
-| Language and evening hours | Only in the Club description, if at all | Mixed, often unclear | Language filtered; hours compared in chat |
-| Dead links and ghosting | Low, but limited to thirty members | High — invite links expire | In-app report and block |
+| Ranked unlock (5,000 Trophies, Power 11) | Not an entry criterion | Ask before you join | Not a filter — note it on your profile |
+| Masters solo wall | Up to the members to plan | Up to the group to plan | Tier filter lets you search below Masters, where teams are still allowed |
+| Language and evening hours | Only in the Club description, if at all | Whatever the post says | Language filtered; hours compared in chat |
+| Dead links and ghosting | No invite link needed; up to thirty members | Invite links can expire or be reset | In-app report and block |
 
 Last verified: 2026-12-22
 
@@ -73,15 +84,15 @@ Last verified: 2026-12-22
 
 ### You build teams to climb
 
-You want a stable trio for the climb, but Brawl Stars Ranked keeps breaking it. The team-up window shrinks from 8 ranks to 3 once you reach Mythic, bans remove your best picks, and from Masters I upward the game forbids premade teams entirely. Three players who lean on one shared main collapse in Mythic the first time the enemy bans it.
+You want a stable trio for the climb, but Brawl Stars Ranked keeps breaking it. The team-up window shrinks from 8 ranks to 3 once you reach Mythic, bans remove your best picks, and from Masters I upward the game forbids premade teams entirely. Three players who lean on one shared main have no plan left when the enemy bans it.
 
-Jynx filters Brawl Stars teammates by their declared Ranked tier, anywhere between Bronze and Pro, and by Brawler class, so you can fill the exact gap in your draft: a marksman for a tank-and-healer pair, or a frontline for two throwers. Filter by language as well, and all three of you will understand the calls during picks and bans.
+Jynx filters Brawl Stars teammates by their declared Ranked tier, anywhere between Bronze and Pro, and by Brawler class, so you can fill the exact gap in your draft: a marksman for a tank-and-healer pair, or a frontline for two throwers. Filter by language as well, so the three of you share a language for calls during picks and bans.
 
 Climb together while teams are still allowed, up to Legendary, and agree on a ban plan before each session once you reach Diamond, where bans begin. Keep at least two Brawlers ready at Power 11 in each class you play. When one of you reaches Masters, accept the solo stretch and keep the trio alive in Trophy modes.
 
 ### You play for the people
 
-Your Club chat is quiet most evenings, and the active members never seem to be online when you are. Club entry reads Trophies, so it groups players who share a number rather than a sense of humor or a language. Public Discord channels move too fast to make friends, and WhatsApp group links keep dying.
+Your Club chat is quiet most evenings, and the active members never seem to be online when you are. Club entry can require Trophies, so it groups players who share a number rather than a sense of humor or a language. Public Discord channels can move too fast to make friends, and WhatsApp group links can stop working.
 
 Jynx helps you meet Brawl Stars players who speak your language, through its language filter. Profiles show play style and favorite classes, so you can spot someone who wants a relaxed Brawl Ball night as much as you do, and the chat lets you agree on hours before the first invite, not after three missed evenings.
 
@@ -93,7 +104,7 @@ You queue Ranked alone because random teammates pick a third marksman, ignore th
 
 On Jynx you can look for just one reliable partner instead of a whole club. Voice stays optional, and the tier and class filters bring up players whose declared Ranked tier and preferred class fit yours, so a single steady duo can cover the draft gap your random third player keeps leaving open.
 
-Queue as a duo through Diamond, where bans begin, and Mythic, where a messy third pick costs the most, and choose a partner whose main class differs from yours. Learn two Brawlers at Power 11 in each class you play. Once you near Masters, switch to solo practice early, so the forced change does not cost you rank.
+Queue as a duo through Diamond, where bans begin, and Mythic, where picks go turn by turn, and choose a partner whose main class differs from yours. Learn two Brawlers at Power 11 in each class you play. Once you near Masters, switch to solo practice early, so the forced change is less of a surprise.
 
 ### You're coming back after a break
 
@@ -106,10 +117,10 @@ Spend your first sessions in Trophy modes to relearn maps and timings. The six f
 ## How Brawl Stars trios that last are actually put together
 
 1. **Check the unlock before the rank** — Since November 2026, new players open Ranked at 5,000 Trophies and every rank asks for Power 11 Brawlers. To compensate, free maxed Brawlers went from three to six each season, and from Bronze to Gold they are enough to enter. Ask a new partner whether they can already open Ranked before comparing tiers: a great player who has not cleared the unlock cannot join your Ranked party tonight.
-2. **Count Brawlers, not favorites** — Diamond and the tiers above need 12 Brawlers at Power 11, and bans can remove a player's best two picks in seconds. A teammate with a deep pool across tank, marksman, and support beats one who only plays a single main.
+2. **Count Brawlers, not favorites** — Diamond and the tiers above need 12 Brawlers at Power 11, and bans can remove a player's best two picks in seconds. Look for a teammate with a pool across tank, marksman, and support, not a single main.
 3. **Plan for the Masters split** — Teams are not allowed from Masters I upward. If your trio is close to Masters, decide in advance who keeps climbing solo and when you meet again in Trophy modes, so the split does not quietly end the group.
 4. **Fill the missing class** — Draft punishes three players who all want the same role. Look for partners whose favorite class fills your gap: a tank player needs a marksman and a healer, while an assassin main needs someone who opens fights for them.
-5. **Test in Showdown duos first** — A few Duo Showdown rounds show how a partner shares power cubes, reads the poison clouds, and reacts under pressure. It costs no Elo, takes minutes, and reveals more than a long chat about past seasons and old ranks.
+5. **Test in Showdown duos first** — A few Duo Showdown rounds show how a partner shares power cubes, reads the poison clouds, and reacts under pressure. It costs no Elo and takes minutes, so do it before you commit to a Ranked session.
 
 ## Duo finder FAQ
 
@@ -136,6 +147,7 @@ No. Jynx is for adults only: you must be at least 18 to create an account. Brawl
 ## Related Jynx resources
 
 - [Brawl Stars ranks](/blog/ranked-guides/brawl-stars-ranks/)
+- [Find Brawl Stars teammates](/find-players/brawl-stars/)
 - [All blog posts](/blog.html)
 - [Glossary: elo](/glossary/elo.html)
 - [Glossary: trio](/glossary/trio.html)

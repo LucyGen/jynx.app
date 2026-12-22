@@ -43,7 +43,7 @@ The two products side by side, feature by feature — including the rows where J
 | Native voice roomsVoice inside the app, no third-party tool to launch. | ✓ (Crew group rooms, 1:1 calls, always-on Chill Rooms) | ✓ (server voice channels, DM calls) |
 | Screen sharing in voice roomsShow your game to the room while you talk; on Jynx this sits on the roadmap. | Roadmap (not live yet) | ✓ |
 | Match → voice in one tapFrom 'we matched' to 'we're talking' without leaving the app. | Partial (one tap from the chat, once your match has accepted calls from you) | Partial (one tap from a DM, once you can message each other; or a server voice channel) |
-| Instant matchmaking (Play Now)One button that joins an open session for your game, or opens a new one. | ✓ | Bot-dependent (queue and LFG bots, per server) |
+| Instant matchmakingOne button or command that puts you in a group for your game. | ✗ (swipe, then chat once you match, or schedule a game session) | Bot-dependent (queue and LFG bots, per server) |
 | Multi-game profileOne identity that covers every game you play. | ✓ | Partial (one account; game widgets on the profile, shown on desktop and browser only) |
 | App-wide reporting & moderationReport or block a player once and it holds app-wide; the matching surface where you meet strangers is moderated by the app itself, not by each server's volunteer mods. | ✓ | Partial (blocks and reports to Discord's Safety team are account-wide; LFG channels are moderated per server) |
 | Game session schedulingPlan gaming nights ahead with committed players. | ✓ | ✓ (server scheduled events) |
@@ -72,7 +72,7 @@ A matchmaking app that closes the loop — find teammates and play with them in 
 
 - Filtered player profiles to swipe instead of scrolling LFG channel walls
 - Native voice in the same app — Crew group rooms, 1:1 calls, or always-on Chill Rooms
-- Play Now instant matchmaking and scheduled game sessions in the same app
+- Scheduled game sessions in the same app, next to chat and voice
 - Cross-game profile — one identity across every game you play
 - Declared rank and role filters (where the game has them) + app-wide reporting reduce the random-stranger lottery
 - Profiles show each player's play style and usual play times, so you can read them before you reach out
@@ -123,7 +123,7 @@ Since 2026 that ordering extends past the match — native voice rooms mean the 
 
 ## Real use cases — who picks what
 
-- Solo player in a new game, tonight Filter players by language and platform, or tap Play Now to join or open a session; you can call your match from the chat once they accept calls from you. **Recommendation:** Jynx
+- Solo player in a new game, tonight Filter players by language and platform, swipe, and chat as soon as you match; you can call your match from the chat once they accept calls from you. **Recommendation:** Jynx
 - Established friend group of 8, every weekend The squad exists; the clubhouse, bots, and persistent channels are the product. **Recommendation:** Discord
 - Competitive duo climbing ranked Declared rank and role filters, where the game has them, before the first message; 1:1 calls built in. **Recommendation:** Jynx
 - Community leader running a 500-member scene Moderation tooling, roles, and integrations — though Jynx Communities can feed it new members. **Recommendation:** Discord

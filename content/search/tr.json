@@ -4,8 +4,8 @@
   "posts": [
     {
       "id": "halo-campaign-evolved-koop-rehberi-2026",
-      "title": "Halo: Campaign Evolved Co-op: 2026 İçin Mükemmel Takımını Bul",
-      "excerpt": "Halo, tarihinde ilk kez 4 oyunculu co-op ile PlayStation'a geliyor. Efsanevi zorluk seviyesi için mükemmel takımı bulmak hakkında bilmen gereken her şey burada.",
+      "title": "Halo: Campaign Evolved Co-op: Takımınızı Nasıl Kurarsınız?",
+      "excerpt": "Halo'nun ilk senaryosu artık crossplay ile çevrim içi dört kişilik. Co-op nasıl işliyor, her platformda ne gerekiyor ve takım arkadaşı nerede bulunur?",
       "tags": [
         "halo",
         "co-op",
@@ -19,16 +19,16 @@
       "slug": "halo-campaign-evolved-koop-rehberi-2026",
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/halo-campaign-evolved-coop-guide-2026/hero.webp",
-      "featured_image_alt": "Halo Campaign Evolved co-op oynanışında Master Chief ve takımı",
-      "reading_time": 10,
+      "featured_image_alt": "Halo halkasının önünde saldırı tüfeği tutan Master Chief ve Halo Campaign Evolved logosu",
+      "reading_time": 9,
       "locale": "tr",
       "author": "jynx-team",
       "keywords": [
         "halo campaign evolved",
         "halo co-op",
-        "halo 2026",
-        "halo takım arkadaşı bul",
-        "legendary zorluk"
+        "halo firefight",
+        "halo takım arkadaşı bulma",
+        "legendary zorluk seviyesi"
       ]
     },
     {
@@ -59,5 +59,5 @@
       ]
     }
   ],
-  "generated_at": "content-3fab24605683"
+  "generated_at": "content-3f2dde7cf06f"
 }

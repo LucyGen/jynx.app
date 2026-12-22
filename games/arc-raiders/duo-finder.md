@@ -34,9 +34,20 @@ ARC Raiders squads hold up to three Raiders, and the only built-in matchmaking f
 - Three is the ceiling. Embark's launch guide says you go in alone or as a squad of up to 3 players, so a fourth friend always waits for the next raid and a regular group has to rotate seats instead of adding one.
 - Matchmaking reads how your squad behaves. Playstyle is tracked separately for Solo, Duo and Trio rounds since update 1.36.0, and Embark says every member contributes to the squad's profile, so the people you invite shape the sessions you land in.
 - Fill Squad gives you a body, not an agreement. Outside a Ceasefire map, a random squadmate may open fire on the Raiders you were greeting over proximity chat, or loot and extract alone, and nothing in the queue tells you which kind you drew.
-- Cross-play settings travel with the party: Embark's help center says the most restrictive player's setting applies to everyone, so one friend with cross-play off moves the whole squad into the smaller pool and slows the queue.
+- Cross-play settings travel with the party: Embark's help center says the most restrictive player's setting applies to everyone, so one friend with cross-play off moves the whole squad into the smaller pool and can slow the queue.
 - A Trials rank shows how hard someone pushes the weekly challenges, not how they fight other squads. It is a leaderboard of runs, earned from Level 15, and it tells you nothing about whether a partner shoots first.
 - The Expedition Project lets each Raider reset level, skills and stash on an eight-week cycle. A partner who has just departed is back to a fresh character while you still carry a full stash, and no fill lobby announces it.
+
+## ARC Raiders party rules and cross-play
+
+| Party size limit | Up to three Raiders: solo, duo or trio. |
+| --- | --- |
+| Rank spread allowed | No separate ranked queue: Trials is a weekly leaderboard. Embark publishes no rank limit for a squad. |
+| Cross-play | PC, PlayStation 5 and Xbox Series X\|S play together, and cross-play can be turned off. In a party, the most restrictive player's setting applies to everyone. |
+
+These are the game's own rules, not Jynx filters.
+
+Source: [ARC Raiders: Everything you need to know](https://arcraiders.com/news/everything-you-need-to-know), [Embark Help Center: Creating an account](https://id.embark.games/arc-raiders/support/faq/133-creating-an-account-1759328665), [Embark Help Center: Matchmaking troubleshooting](https://id.embark.games/arc-raiders/support/faq/148-matchmaking-troubleshooting---pc-console). Checked on December 22, 2026.
 
 ## Finding ARC Raiders teammates: Fill Squad vs Discord LFG servers vs Jynx
 
@@ -63,7 +74,7 @@ Fix a trio and work through the Trials across the week rather than on the last e
 
 ### You play for the people
 
-The best ARC Raiders stories come out of proximity chat: a stranger who holds fire, a shared extraction, a nervous trade. Fill squads rarely produce them on purpose, because a random partner may shoot the Raiders you were talking to, and the friend you made Topside is gone when the round ends.
+Good ARC Raiders stories can come out of proximity chat: a stranger who holds fire, a shared extraction, a nervous trade. Fill squads leave that to luck, because a random partner may shoot the Raiders you were talking to, and the friend you made Topside is gone when the round ends.
 
 Jynx lets you narrow the ARC Raiders list by region, language and platform, then read each profile for what no filter holds: play style, friendly or not, mic or no mic. Add the Raiders whose profiles fit yours, talk in a voice room, and your next duo is someone you chose instead of a queue result.
 
@@ -71,7 +82,7 @@ Invite them from the Social menu and switch on open party, which lets Embark and
 
 ### You grind alone — until you don't have to
 
-Solo raids are ARC Raiders at its quietest: matchmaking prioritizes other solos, and your Solo playstyle history is kept apart from your Duo and Trio history. The price is every large ARC you cannot bring down alone and every haul you cannot carry out, with Fill Squad as the only built-in answer.
+Solo raids are simple to start: matchmaking prioritizes other solos, and your Solo playstyle history is kept apart from your Duo and Trio history. The price is every large ARC you cannot bring down alone and every haul you cannot carry out, with Fill Squad as the only built-in answer.
 
 Jynx does not turn a solo Raider into a clan member. Filter by role for one player who complements you, an Engineer for your Assault in Jynx's own role labels, and read the play style on the profile before you message. Stop at a duo: your solo rounds stay exactly as they were, since the game tracks them on their own.
 
@@ -79,7 +90,7 @@ Since Solo vs. Squads left the matchmaking options in the 2.0 update, a lone Rai
 
 ### You're coming back after a break
 
-Raiders who left before October 2026 return to a different game: the 2.0 Frozen Trail update added the Pendola Pass map and revamped the skill tree, Trials has moved on to Season 6, and Xbox Game Pass brought in new players from December 3. Old squadmates may have reset through an Expedition or stopped logging in.
+Raiders who left before October 2026 return to a different game: the 2.0 Frozen Trail update added the Pendola Pass map and revamped the skill tree, a new Trials season opened the same day, and the game joined Xbox Game Pass on December 3. Old squadmates may have reset through an Expedition or stopped logging in.
 
 A Jynx profile carries your present Trials rank as you declare it, plus free text where you can admit you skipped a few updates. Filter by region and language, look for Raiders who say the same or who are happy to show a newcomer Pendola Pass, and settle expectations in chat before a raid is on the line.
 
@@ -88,10 +99,10 @@ Look over the revamped skill tree before your first serious run, since Embark ch
 ## How to find ARC Raiders teammates who play the raid your way
 
 1. **Say how you treat other Raiders** — Friendly unless fired on, PvP on sight, or quests only: put it in your profile and your first message. Say too whether you want Ceasefire maps: since December 8, 2026, that map condition, always active on at least one map, stops Raiders from damaging each other. Matchmaking builds a profile from the whole squad, so a mismatch costs more than one awkward raid.
-2. **Agree on cross-play before you party up** — The most restrictive cross-play setting in a party applies to all of you, and the Console-Only Crossplay option Embark began testing on December 15, 2026 is limited to console players in Europe. On Jynx you can filter by platform, for example PlayStation players only, but the filter reads the platform on a profile, not a cross-play setting, so ask.
+2. **Agree on cross-play before you party up** — The most restrictive cross-play setting in a party applies to all of you. Embark tested a console-only option in Europe for one week in December 2026, then switched it off. On Jynx you can filter by platform, for example PlayStation, but the filter reads the platform on a profile, not a cross-play setting, and players who set none still appear, so ask.
 3. **Use open party for regulars** — Open party lets Embark and platform friends join you directly, even while you are mid-raid: they wait in the lobby for your next match. Any squadmate can send invites, not only the party leader.
 4. **Decide on voice before the raid** — On PS5 the in-game voice chat and a PlayStation Party cannot be used at the same time. Pick one: party chat for a private squad, or in-game voice if you also want proximity chat with the Raiders you meet.
-5. **Start as a duo, then add the third** — Duos are matched with other duos where possible, which makes them the calmest way to learn a new partner's habits. Add a third Raider once you agree on loadouts, loot splits and when to extract.
+5. **Start as a duo, then add the third** — Duos are matched with other duos where possible, which makes them a good way to learn a new partner's habits. Add a third Raider once you agree on loadouts, loot splits and when to extract.
 
 ## Squad finder FAQ
 
@@ -109,7 +120,7 @@ Not in the game. The built-in options are the Social menu for inviting friends a
 
 Does ARC Raiders have cross-play?
 
-Yes. An Embark ID enables cross-platform play and cross-progression across Steam, Epic Games, PlayStation 5 and Xbox Series X|S. Cross-play can be switched off, and in a party the most restrictive member's setting applies to everyone. On December 15, 2026, Embark began testing a Console-Only Crossplay option for console players in Europe.
+Yes. PC, PlayStation 5 and Xbox Series X|S play together, and an Embark ID carries progress between PC, PlayStation 5 and Xbox Series X|S. Cross-play can be switched off, and in a party the most restrictive member's setting applies to everyone. In December 2026, Embark tested a console-only option in Europe for one week, then disabled it.
 
 Does ARC Raiders match you by playstyle?
 
@@ -117,7 +128,7 @@ Yes. Embark says matchmaking weighs squad size and playstyle, meaning how you en
 
 What are Trials ranks in ARC Raiders?
 
-Trials are weekly challenges that unlock at Level 15 and place you on a leaderboard. The ladder runs Rookie, Tryhard, Wildcard and Daredevil, each with tiers I to III, then Hotshot and Cantina Legend. Trials Season 6 began on October 8, 2026. It is a ranking of your runs, not a separate ranked queue.
+Trials are weekly challenges that unlock at Level 15 and place you on a leaderboard. The ladder runs Rookie, Tryhard, Wildcard and Daredevil, each with tiers I to III, then Hotshot and Cantina Legend. Trials run in seasons, and rewards follow your final rank. It is a ranking of your runs, not a separate ranked queue.
 
 What does Jynx filter on for ARC Raiders?
 

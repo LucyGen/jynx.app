@@ -1,6 +1,6 @@
 ---
 title: "Fortnite Duo Finder & LFG: Find Duos & Teammates"
-description: "Fortnite LFG and duo finder: find teammates for duos, trios and squads by ranked tier (Bronze to Unreal), language and platform. Free on mobile, Mac and web."
+description: "Fortnite LFG and duo finder: find duos, trios and squads by ranked tier (Bronze to Unreal), language and platform. Free on iOS, Android, Windows, Mac and web."
 canonical: "https://jynx.app/games/fortnite/duo-finder.html"
 locale: "en"
 dateModified: "2026-12-22"
@@ -33,8 +33,8 @@ To find a Fortnite duo, trio or squad, skip random fill and pick teammates befor
 
 - Build and Zero Build still play like different games, and Epic's ranked leaderboard page shows them sharing Ranked progress (Epic's help page still describes them as separate) — so a Diamond earned in Build's box-fights can sit on a Zero Build profile and a tier match can hide a complete aim mismatch; state which mode you actually earned your rank in.
 - Cross-platform with cross-input means a controller player on PS5 (aim assist) and a KBM PC player (no aim assist) bring asymmetric strengths — say which you play on up front.
-- Ranked is a toggle on top of the team size you pick, and each size queues apart, while Reload carries its own separate ladder — so the Duos pool you're searching is a slice of a slice; party-size intent belongs on every LFG profile.
-- Build-mode meta cycles ('mythics on, mythics off, NPCs back, etc.') change every chapter — a duo who hasn't played since the last chapter brings stale instincts.
+- Ranked is a toggle on top of the team size you pick, and each size queues apart (Epic's help center lists no Trios for Ranked Zero Build), while Reload carries its own separate ladder — so the Duos pool you're searching is a slice of a slice; party-size intent belongs on every LFG profile.
+- Build-mode meta cycles ('mythics on, mythics off, NPCs back, etc.') change every season — a duo who hasn't played since the last one brings stale instincts.
 
 ## Player numbers
 
@@ -62,47 +62,58 @@ Source: [Jynx (aggregated app data)](/stats/duo-index-br.html#methodology-duo-pl
 
 (as of 2026-10-14)
 
-## Where Fortnite players find duos, trios, and squads in 2026
+## Fortnite party rules and cross-play
+
+| Party size limit | Solo, Duos, Trios and Squads, so up to four on a team. Ranked sizes depend on the mode: Epic's help center lists Solo, Duos and Squads for Ranked Zero Build, with no Trios. |
+| --- | --- |
+| Rank spread allowed | Epic publishes no rank-gap limit for a party. A Ranked match is built on the rank of the highest-ranked member of your team. |
+| Cross-play | PC, PlayStation, Xbox, Nintendo Switch and mobile players can share a party. Epic lets console players turn cross-play off, except on Switch; some modes may then work only in Solo. |
+
+These are the game's own rules, not Jynx filters.
+
+Source: [Epic Games Support: How do I play Fortnite ranked mode?](https://www.epicgames.com/help/c-34254770/c-33726977/how-do-i-play-fortnite-ranked-mode-a24421350), [Epic Games Support: Can I play trios in Fortnite Zero Build Ranked?](https://www.epicgames.com/help/c-34254770/c-33726977/can-i-play-trios-in-fortnite-zero-build-ranked-a20014499), [Epic Games Support: How do I turn Fortnite crossplay On or Off from my console?](https://www.epicgames.com/help/c-34254770/c-33726977/how-do-i-turn-fortnite-crossplay-on-or-off-from-my-console-a22172953). Checked on December 22, 2026.
+
+## Where Fortnite players find duos, trios, and squads
 
 |  | Random squad fill | Discord / subreddit LFG | Jynx |
 | --- | --- | --- | --- |
-| Build vs Zero Build intent | Not selectable | Self-reported in thread titles | Mode intent stated on profiles |
-| Input device (controller vs KBM) | Hidden until the drop | Rarely mentioned | Stated in profile text, asked again in chat |
+| Build vs Zero Build intent | Set by the playlist you queue; what a teammate usually plays is not shown | Self-reported in thread titles | Mode intent stated on profiles |
+| Input device (controller vs KBM) | Hidden until the drop | Only if the poster mentions it | Stated in profile text, asked again in chat |
 | Squad-size fit (duo / trio / squad) | Fill locks the size | Scattered across channels | Party size stated up front in profile text |
-| Ranked tier shown | Hidden MMR, no display | Screenshots from old seasons | Current-season tier stated, Bronze to Unreal |
-| Lobby pricing (party rank) | Random | Unknown until you queue | Tier gap visible before you invite |
+| Ranked tier shown | Not shown before the drop | Typed or screenshotted by the poster | Tier stated by the player, Bronze to Unreal |
+| Lobby pricing (party rank) | Follows the highest-ranked teammate, whoever that turns out to be | Unknown until you queue | Tier gap visible before you invite |
 
-Last verified: 2026-12-06
+Last verified: 2026-12-22
 
 ## What kind of Fortnite player are you?
 
 ### You build teams to climb
 
-Grinding toward Unreal with squad fill means teammates who hot-drop, leave you boxing a 1v3, and queue out after one bad rotation. Duos and Squads lobbies are seeded at party rank — the highest teammate's tier — so one oversized pick drags every match into difficulty your placement math can't carry.
+Grinding toward Unreal with strangers can mean teammates who hot-drop, leave you boxing a 1v3, and queue out after one bad rotation. Duos and Squads lobbies are seeded at party rank — the highest teammate's tier — so one oversized pick drags every match into difficulty your placement math can't carry.
 
-Jynx narrows Fortnite parties by ranked tier from Bronze to Unreal plus language and platform; pick a partner whose tier you can play into, since the party system prices your lobby at the highest teammate's tier — current-season, stated on the profile, checked in chat. Build or Zero Build intent and input go in your profile text, so a Champion keyboard Build duos main can spot a Zero Build squad filler before the invite.
+Jynx narrows Fortnite parties by ranked tier from Bronze to Unreal plus language and platform; pick a partner whose tier you can play into, since the party system prices your lobby at the highest teammate's tier. The tier is stated on the profile, so check in chat that it is current. Build or Zero Build intent and input go in your profile text, so a Champion keyboard Build duos main can spot a Zero Build squad filler before the invite.
 
-Run ranked Duos as a standing pair on fixed nights; placement points reward coordinated rotations more than frags, so a synced duo outscores a stacked squad of strangers. Warm up in Reload first — respawn rules hand you a stack of real fights with a new partner before ranked stakes apply.
+Run ranked Duos as a standing pair on fixed nights; placement counts as well as eliminations, so a duo that rotates together has a real edge over strangers. Warm up in Reload first — respawn rules hand you a stack of real fights with a new partner before ranked stakes apply.
 
 ### You play for the people
 
-Squad fill is three strangers muted by default, half of them on consoles where party chat setup eats the opening minutes of every match. The big Discord servers move fast and forget you, and the friend list you built last chapter evaporates when the map rotates and everyone's schedule drifts.
+Squad fill is three strangers, often silent, and nothing tells you beforehand who wants to talk. The big Discord servers move fast and forget you, and the friend list you built last season evaporates when the map rotates and everyone's schedule drifts.
 
 Jynx filters squads by rank, language, and platform; each profile shows play style and mic preference, and the crew from a fun Thursday drop stays in your friends list instead of a username you scroll past next season.
 
-Keep one night a week in Reload or LTMs where losing is cheap and talking is the point; save ranked Squads for when the crew has a caller. A three-person core plus one matched fill survives chapter rollovers better than a four-stack assembled fresh each map.
+Keep one night a week in Reload or LTMs where losing is cheap and talking is the point; save ranked Squads for when the crew has a caller. Keep a three-person core and leave the fourth seat for someone you matched with.
 
 ### You grind alone — until you don't have to
 
-You drop solo because randos play like the lobby is theirs: no loot discipline, no rotate calls, instant leaves after a knocked teammate. But pure solo BR has a third-party problem — every fight you win gets collapsed on — and Reload reboots can't replace a second pair of eyes watching your box while you heal.
+You drop solo because randos play like the lobby is theirs: no loot discipline, no rotate calls, instant leaves after a knocked teammate. But pure solo BR has a third-party problem — a fight you win can draw in the next team — and Reload reboots can't replace a second pair of eyes watching your box while you heal.
 
 Jynx leaves solo habits intact: opt-in voice, no squad obligations, and ladder, language, and platform filters ready for nights you want company under ranked pressure only. State your input and a nightly window, and keep the circle at exactly one trusted duo until you decide to grow it.
 
-Treat the first week with a matched partner as tryouts in Reload and casual Duos; watch how they rotate off storm surge and split loot. If the timings click, move the pair into ranked Duos — one stable partner beats a friend-of-a-friend four-stack for holding placement points.
+Treat the first week with a matched partner as tryouts in Reload and casual Duos; watch how they rotate off storm surge and split loot. If the timings click, move the pair into ranked Duos — one stable partner is simpler to coordinate with than three near-strangers.
 
 ### You're coming back after a break
 
-Come back after a few chapters and the game is barely recognizable: new movement tech, vaulted and unvaulted weapons you've never held, a fresh map, and a ranked tier that reset while you were gone. Old squadmates moved on mid-season, and every LFG thread assumes you already know this season's mythic meta.
+Step away for several seasons and the game is barely recognizable: new movement tech, vaulted and unvaulted weapons you've never held, a fresh map, and a ranked tier that reset while you were gone. Old squadmates moved on mid-season, and an LFG thread may assume you already know the current mythic meta.
 
 Jynx's ladder filter runs from Bronze to Unreal and uses the tier you claim today, not a peak from seasons back. Say which mode you earned it in and how long you've been away; history lives in your profile text, where nobody takes a blurry screenshot on faith while you shake the rust off.
 
@@ -110,24 +121,24 @@ Spend the first sessions in Zero Build or Reload to relearn pacing without box-f
 
 ## How to find a Fortnite duo across Build vs Zero Build
 
-1. **Pick your mode FIRST: Build or Zero Build** — These are different games. A Build duo who can't aim in Zero Build will tilt; a Zero Build duo who panics when forced to build will die in box-fights. Lock the mode before you LFG.
-2. **Ask about input device explicitly** — Controller (aim assist) and KBM (precision) play different. Cross-input duos work but bring different fight philosophies. Saying 'PS5 controller' or 'PC KBM' in your first message prevents a chapter of confusion.
-3. **Ranked Reload is the practice mode** — Reload's fast respawns hand a new duo far more live fights per hour than any BR playlist. Use it to learn each other's aim/build preferences before the long-form BR grind.
-4. **Schedule matters in BR** — A full battle royale match runs roughly 20 minutes, so a two-hour block is only a handful of games. A duo who can't sync 2-hour blocks will struggle to reach Champion. Say your session length up front and hold the duo to it.
+1. **Pick your mode FIRST: Build or Zero Build** — These are different games. A strong Build duo can struggle on aim alone in Zero Build, and a Zero Build duo can struggle in box-fights. Lock the mode before you LFG.
+2. **Ask about input device explicitly** — Controller (aim assist) and KBM (precision) play different. Cross-input duos work but bring different fight philosophies. Saying 'PS5 controller' or 'PC KBM' in your first message prevents a season of confusion.
+3. **Ranked Reload is the practice mode** — Reload's respawns put a new duo back into live fights quickly. Use it to learn each other's aim/build preferences before the long-form BR grind.
+4. **Schedule matters in BR** — A full battle royale match takes time, so one evening is only a handful of games. A duo whose free hours rarely overlap gets few ranked games together. Say your session length up front and hold the duo to it.
 
 ## Duo finder FAQ
 
 Should I find a Build or Zero Build duo first?
 
-Pick the mode you actually queue. Build mode lives or dies on box-fight speed and edits; Zero Build rewards pure aim, positioning, and rotations. A teammate recruited for the wrong mode tilts within a week. State the mode up front — profile text, first message — and revisit only after the partnership survives a ranked push.
+Pick the mode you actually queue. Build mode lives or dies on box-fight speed and edits; Zero Build rewards pure aim, positioning, and rotations. A teammate recruited for the wrong mode is a poor fit from the first drop. State the mode up front — profile text, first message — and revisit only after the partnership survives a ranked push.
 
 Where do I start building a Fortnite trio or squad?
 
-Find one stable duo first, then grow. A matched pair that already rotates together can screen a third from Reload sessions you both enjoyed; a four-stack assembled cold from an LFG thread usually fragments after two bad games. Duos chemistry is the unit that survives squad-size switches.
+Find one stable duo first, then grow. A matched pair that already rotates together can screen a third from Reload sessions you both enjoyed; a four-stack assembled cold from an LFG thread can fall apart after two bad games. Good duo chemistry still helps when you change squad size.
 
 Does input device matter for Fortnite LFG?
 
-Yes, and it should be stated every time. Controller aim assist dominates close-range spray transfers; keyboard and mouse holds long-range AR pressure and builds faster in Build mode. Mixed-input duos can cover each range, but only when it's deliberate. Most lasting Fortnite duos pair same-input or explicitly want the cross-input trade — so ask before the first drop.
+Yes, and it should be stated every time. Controller players have aim assist; keyboard and mouse players do not, and the two inputs feel different when aiming and building. Mixed-input duos can work when the choice is deliberate. Pair same-input, or agree that you both want the cross-input trade — so ask before the first drop.
 
 Can a Fortnite LFG app verify your rank?
 

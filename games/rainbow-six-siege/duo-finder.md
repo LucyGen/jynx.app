@@ -31,8 +31,8 @@ To find a 5-stack or a duo in R6 Siege, match inside the limits Ranked enforces:
 
 ## Why a purpose-built duo finder
 
-- Pool depth beats a single main here: a Diamond attacker who only plays Ash turns into dead weight the moment the enemy team locks reinforced walls behind Bandit and Mute. Stacks that hold up are built on overlapping operator pools covering both sides, not one-trick identity — the one thing most LFG posts never mention, so ask in chat.
-- Scrim culture: serious Siege teams train in Custom Games more than ranked, so whether a recruit will scrim matters as much as their rank — a question Valorant or LoL boards rarely have to ask.
+- Pool depth beats a single main here: a Diamond attacker who only plays Ash turns into dead weight the moment the enemy team locks reinforced walls behind Bandit and Mute. Stacks that hold up are built on overlapping operator pools covering both sides, not one-trick identity, so ask about it in chat.
+- Scrim culture: teams that scrim train in Custom Games as well as ranked, so ask whether a recruit wants to scrim, not only what rank they hold.
 - The map ban phase requires team-level coordination across a ranked pool of about fifteen maps — Ubisoft ended the seasonal pool rotations with Y11S4 — so a stack labs its vetoes once and has to agree on them: an attacker-favored and a defender-favored stack veto opposite maps and self-cancel on a pool neither rehearsed.
 - Since Y11S4 (December 2026) Ranked is two playlists with two separate ranks — Solo/Duo for solo players and duos, Flex for solo players and squads of two, three, or five — and a squad of four cannot queue at all: a four-stack finds a fifth or splits, and a Flex rank says nothing about the same player in Solo/Duo.
 - Ranked 3.0 counts squad limits in full ranks: Copper through Emerald span three, Diamond and Champion only two. A Champion recruiting a Platinum, or a Diamond pulling in a Gold, builds a stack the game refuses to launch — posts that skip the rank check find out at the queue button.
@@ -56,7 +56,18 @@ Source: [Jynx (aggregated app data)](/stats/duo-index-br.html#methodology-br-duo
 
 (as of 2026-10-14)
 
-## Where Siege players actually find a 5-stack in 2026
+## Rainbow Six Siege party rules and cross-play
+
+| Party size limit | Ranked Solo/Duo takes one or two players. Ranked Flex takes one, two, three, or five; a squad of four cannot queue. Unranked still accepts squads of four. |
+| --- | --- |
+| Rank spread allowed | Squad members can be at most three ranks apart, or two for players in Diamond and above, in both Ranked playlists. Placement matches have no rank limit. |
+| Cross-play | PlayStation and Xbox can share a console pool. Console players can opt into the PC pool, and a squad with a PC player must use it. Ranked keeps a separate rank for the PC pool. PC players cannot join console pools. |
+
+These are the game's own rules, not Jynx filters.
+
+Source: [Ubisoft: Dev Blog, Ranked Solo/Duo and Ranked Flex](https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/374ks7gA7HjpWypiMzxzWp/dev-blog-ranked-soloduo-and-ranked-flex), [Ubisoft: Ranked 3.0 Update](https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/5fzYRZKVVHqqRkkv3m4MyF/ranked-30-update), [Ubisoft: Operation Collision Point, crossplay between PC and consoles](https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/collisionpoint). Checked on December 22, 2026.
+
+## Where Siege players actually find a 5-stack
 
 |  | In-game (Social Hub + parties) | R6 Tracker / Discord LFG | Jynx |
 | --- | --- | --- | --- |
@@ -65,7 +76,7 @@ Source: [Jynx (aggregated app data)](/stats/duo-index-br.html#methodology-br-duo
 | Finding players you have never met | Social Hub: friends list, recently met players, player search, Invite by Code | Channel posts and direct messages | Filters on declared rank, role, language, and region |
 | Operator pools (attack + defense) | None | Free-text role mentions | Role filter from Hard Breach to Flex |
 | Scrim partners for Custom Games | Lobby tool only, no matchmaking | Beg in recruitment channels | Scrim nights agreed in chat |
-| IGL / strat-caller tagging | None | Rare, buried in usernames | Roles Hard Breach–Flex; the caller slot is a team decision |
+| IGL / strat-caller tagging | None | Free text at best | Roles Hard Breach–Flex; the caller slot is a team decision |
 | Audition space for new stacks | Unranked exists but you party up blind | Screenshots in a scrollback channel | Rank filter, then trial the five in Unranked |
 
 Last verified: 2026-12-22
@@ -74,42 +85,42 @@ Last verified: 2026-12-22
 
 ### You build teams to climb
 
-Every season soft-resets RP, and the June 2026 Ranked 3.0 overhaul made the ladder brutal for stale rosters: Copper through Emerald squad inside three full ranks, Diamond and Champion inside two, and squad balancing drags your team toward its highest-RP player. Then Y11S4 split Ranked into Solo/Duo and Flex with separate ranks and stopped squads of four from queueing — so last season's five, or the four of you who are left, may no longer be a legal queue.
+Every season soft-resets RP, and the June 2026 Ranked 3.0 overhaul changed the ladder for settled rosters: Copper through Emerald squad inside three full ranks, Diamond and Champion inside two, and squads with a wide rank gap are weighted toward their higher-ranked player. Then Y11S4 split Ranked into Solo/Duo and Flex with separate ranks and stopped squads of four from queueing — so last season's five, or the four of you who are left, may no longer be a legal queue.
 
 Jynx filters Siege stacks on declared rank from Copper to Champion: set the range to Ubisoft's window — three full ranks through Emerald, two at Diamond and Champion — and confirm current ranks in chat. Role is the second filter — Hard Breach, Soft Breach, Intel, Anti-Intel, Anchor, Roamer, Support, Flex — and you fill those slots instead of four copies of your main; the caller slot stays a team decision.
 
-Spend each season's five placement matches queueing together — restrictions do not apply there, and squads that place together seed together. From the first ranked round onward, recruit inside your rank window, keep a fifth on call so the squad never sits at four, and move the core's practice into Custom Game scrims two nights a week before Diamond narrows the window to two ranks.
+Spend each season's five placement matches queueing together — restrictions do not apply there. From the first ranked round onward, recruit inside your rank window, keep a fifth on call so the squad never sits at four, and move the core's practice into Custom Game scrims two nights a week before Diamond narrows the window to two ranks.
 
 ### You play for the people
 
 Siege's best moments are shouted — a Caveira interrogate ping, a wallbang nobody believes, an overtime clutch at 2 AM. But Quick Match lobbies empty after one map, Unranked teams disband at the score screen, and the Discord recruitment channel that was fun on Tuesday has scrolled past you by Thursday night.
 
-Jynx keeps the people worth keeping: say mic-on or text-first on your profile, then open a voice room in one tap after the match, and keep whoever clicked so one good Unranked night can become a Thursday five — no tryout culture, no rank gate, just Siege players whose humor fits yours.
+Jynx keeps the people worth keeping: say mic-on or text-first on your profile, chat after the match, start a call once the other player accepts, and keep whoever clicked so one good Unranked night can become a Thursday five — no tryout culture, no rank gate, just Siege players you chose to keep.
 
-Let the group marinate in Unranked while callouts and map preferences surface; ranked punishes a five still learning each other's rotations far harder than casual does. When three of you start finishing callouts mid-sentence, take that exact five into ranked — Siege forgives missed shots far less often than it forgives silence.
+Let the group marinate in Unranked while callouts and map preferences surface; ranked is a hard place to learn each other's rotations. When three of you start finishing callouts mid-sentence, take that exact five into ranked.
 
 ### You grind alone — until you don't have to
 
-Solo queue in Siege means four strangers who never drone their entry, insta-lock operators, and leave you anchoring site alone on every defense round. Carrying works through Gold, but retake math demands a trade partner, and range time cannot replicate someone playing off your Bandit trick or holding your crossfire.
+Solo queue in Siege means four strangers who never drone their entry, insta-lock operators, and leave you anchoring site alone on every defense round. Carrying only goes so far: a retake needs a trade partner, and range time cannot replicate someone playing off your Bandit trick or holding your crossfire.
 
 Jynx respects the lone-wolf streak: voice stays optional, there is no clan paperwork, and matching only runs when you ask it to. Filter one partner on rank and role, and say in your profile you want one ranked duo, nothing more; the roster stays at that single trusted duo until a second genuinely earns a slot.
 
-Audition a partner in Unranked, never ranked: one rules-parity map exposes rotations, timeout habits, and tilt faster than a week of chat. Keep one anchor-side and one entry-side duo saved for nights your usual pick is offline, and re-queue Ranked Solo/Duo — where teams are built from solo players and duos, though cross-queue matchmaking can place a duo in a Flex lobby — only with the teammate whose crossfires you already trust.
+Audition a partner in Unranked, never ranked: one map under the same rules shows rotations, timeout habits, and tilt that a chat cannot. Keep one anchor-side and one entry-side duo saved for nights your usual pick is offline, and re-queue Ranked Solo/Duo — where teams are built from solo players and duos, though cross-queue matchmaking can place a duo in a Flex lobby — only with the teammate whose crossfires you already trust.
 
 ### You're coming back after a break
 
-Step away for a year and Siege moves on without you: Ranked 3.0 rebuilt progression around RP, Champion grew five divisions, reworks touched half an operator pool, and Y11S4 split Ranked into Solo/Duo and Flex, each with its own rank, on a pool of about fifteen maps you never got to learn. The old stack scattered two patches ago, and recruitment channels read a decayed rank as your ceiling.
+Step away for a year and Siege moves on without you: Ranked 3.0 rebuilt progression around RP, Champion grew five divisions, operators were reworked, and Y11S4 split Ranked into Solo/Duo and Flex, each with its own rank, on a pool of about fifteen maps you never got to learn. The old stack scattered two patches ago, and recruitment channels read a decayed rank as your ceiling.
 
 Jynx uses the rank you list now — confirm it in-game after placements, not last year's badge — so a lapsed Diamond re-enters as a rank to re-climb rather than a badge to trust. Say on your profile you're rebuilding, and look for players whose roles cover your gaps while your aim comes back. No fresh-Copper treatment for someone two seasons off peak.
 
-Relearn two site setups per map plus the current ban meta in Unranked during week one — the ranked pool holds about fifteen maps and no longer rotates mid-season, so what you lab stays useful — then re-enter through the next season's five placement matches, when squad restrictions lift. A steady partner halves the climb back toward where you left.
+Relearn two site setups per map plus the current ban meta in Unranked during week one — the ranked pool holds about fifteen maps and no longer rotates every season, so what you lab stays useful — then re-enter through the next season's five placement matches, when squad restrictions lift. A steady partner gives the climb back a routine.
 
 ## How to find a 5-stack in R6 Siege that scrims, not just ranks
 
-1. **Compare operator pool overlap, not a single operator** — A Thatcher main and a Maverick main both cover hard-breach utility — they're compatible. A Thatcher main and another Thatcher main fight for the same role. Pick partners with 3+ overlapping ops, not single-op identity.
-2. **Agree scrim nights early** — If you're serious about climbing past Diamond, you need scrims. A duo who's 'ranked only' is fine for Platinum-Emerald but won't get to Champion. Say 'open to scrim 1-2 nights/week' up front and agree the nights in chat — and keep one veto list between you: the ranked map pool no longer rotates mid-season.
-3. **Same-region servers, always** — Siege ping under 60ms is critical for pixel peeks and lean angles. A NA-EU duo will share 90+ ping every match — playable but always a degradation.
-4. **Name your caller early** — Siege above Platinum is strat-heavy. A 5-stack without a designated caller plays default every round and loses to teams who plan executes. Decide the voice in your first session together — it is a team decision the five make, not a matchmaking filter anyone runs for you.
+1. **Compare operator pool overlap, not a single operator** — A Thatcher main and a Maverick main both help the hard breach — they're compatible. A Thatcher main and another Thatcher main fight for the same role. Pick partners who share three or more operators with you, not just one main.
+2. **Agree scrim nights early** — Scrims let a stack rehearse executes that ranked gives no time to drill. If one of you wants 'ranked only' and the other wants scrims, find out before you commit. Say 'open to scrim 1-2 nights/week' up front and agree the nights in chat — and keep one veto list between you: the ranked map pool no longer rotates every season.
+3. **Same-region servers, always** — Low ping matters for pixel peeks and lean angles. In a NA-EU duo, at least one of you plays on a distant server every match — playable, but always a handicap.
+4. **Name your caller early** — A 5-stack without a designated caller tends to fall back on default every round, with nobody planning the execute. Decide the voice in your first session together — it is a team decision the five make, not a matchmaking filter anyone runs for you.
 5. **List the rank of the playlist you recruit for** — Since Y11S4, Ranked Solo/Duo and Ranked Flex each carry their own rank. Looking for a duo partner? List your Solo/Duo rank. Building a three or a five? List your Flex rank. Name the playlist in your bio either way, because the two ranks move separately and a recruit will read the wrong one.
 
 ## Duo finder FAQ

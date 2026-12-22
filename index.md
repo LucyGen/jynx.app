@@ -77,7 +77,7 @@ Swipe, match, and chat, then talk when you both want to. Voice rooms and chat li
 | **Match, Chat, and Call in One App (once your match accepts your calls)** |  | Find a server first | ❌ |
 | **Native Voice Chat — group rooms, 1:1 calls, always-on Chill Rooms** |  |  | ❌ |
 | **Screen Sharing in Voice Rooms** | Planned |  | ❌ |
-| **Play Now — Instant Matchmaking** |  | ❌ | ❌ |
+| **Play Now — Instant Matchmaking** | Planned | ❌ | ❌ |
 | **Game Sessions — schedule and organize play** |  | Manual posts | Basic |
 | **Tinder-Style Player Discovery** |  | ❌ | Varies |
 | **Filter by Declared Rank** |  | ❌ | ❌ |

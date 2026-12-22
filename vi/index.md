@@ -77,7 +77,7 @@ Vuốt, ghép đôi và chat, rồi nói chuyện khi cả hai cùng muốn. Ph�
 | **Ghép đôi, chat và gọi trong một ứng dụng (khi đối phương đã chấp nhận cuộc gọi từ bạn)** |  | Tìm server trước đã | ❌ |
 | **Voice chat native — phòng nhóm, gọi 1:1, Chill Rooms luôn trực tuyến** |  |  | ❌ |
 | **Chia sẻ màn hình trong phòng thoại** | Đã lên kế hoạch |  | ❌ |
-| **Play Now — Matchmaking tức thì** |  | ❌ | ❌ |
+| **Play Now — Matchmaking tức thì** | Đã lên kế hoạch | ❌ | ❌ |
 | **Game Sessions — lên lịch và tổ chức buổi chơi** |  | Đăng bài thủ công | Cơ bản |
 | **Khám Phá Người Chơi Kiểu Tinder** |  | ❌ | Khác nhau |
 | **Lọc Theo Rank Tự Khai** |  | ❌ | ❌ |

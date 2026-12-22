@@ -1,6 +1,6 @@
 ---
 title: "Black Ops 7 LFG: Find Teammates for Zombies & Endgame"
-description: "Black Ops 7 LFG on Jynx: find teammates for Zombies, Endgame, and multiplayer by platform, declared rank, language, and region. Free on iOS, Android, Mac, and web."
+description: "Black Ops 7 LFG: find Zombies, Endgame, and multiplayer teammates by platform, declared rank, language, and region. On iOS, Android, Windows, Mac, and web."
 canonical: "https://jynx.app/games/call-of-duty-black-ops-7/duo-finder.html"
 locale: "en"
 dateModified: "2026-12-22"
@@ -36,7 +36,18 @@ Black Ops 7 has no single LFG queue: Zombies and Endgame squads hold up to four,
 - Endgame puts up to 32 players on Avalon, yet your squad is at most four of them. A teammate who peels off toward a different objective leaves three people short in the escalating zones the mode is built around.
 - Ranked Play has had its last season in this game: Treyarch called Season 06 the final one and ran it as a three-week sprint from September 17, 2026. The rank a player quotes is a result from a closed ladder, not something a new match can confirm.
 - Cross-play puts PlayStation, Xbox, and PC players in the same lobbies, but console players need PlayStation Plus or Game Pass Essential for every mode except solo Co-Op Campaign. Platform and subscription are the first two things a reply has to settle.
-- Season 06, which began September 17, 2026, is the most recent Black Ops 7 season, and Modern Warfare 4 launched on October 23, 2026. A squad for last year's game now has to be built on purpose, one player at a time.
+- Season 06, which began September 17, 2026, is the most recent Black Ops 7 season, and Modern Warfare 4 launched on October 23, 2026. If your old squad moved on, say early in a request that you still play this one.
+
+## Call of Duty: Black Ops 7 party rules and cross-play
+
+| Party size limit | One to six in most core 6v6 playlists and up to 20 in Skirmish. Up to four in the Co-Op Campaign and in an Endgame squad. Treyarch describes a four-player squad in round-based Zombies. |
+| --- | --- |
+| Rank spread allowed | Season 06 was the final Ranked Play season. Activision's rules set one rank of distance from Crimson up, two for Diamond and no limit below. Iridescent and Top 250 players could only party in twos. |
+| Cross-play | Yes: Microsoft says cross-play lets PC players team up with friends on other platforms. Activision's support site has no Black Ops 7 cross-play page, so it publishes no exceptions there. |
+
+These are the game's own rules, not Jynx filters.
+
+Source: [Activision Support: Black Ops 7 Ranked Play](https://support.activision.com/black-ops-7/articles/black-ops-7-ranked-play), [Call of Duty: Black Ops 7 launch maps and modes](https://www.callofduty.com/blog/2025/11/call-of-duty-black-ops-7-multiplayer-maps-modes-launch), [Windows Experience Blog: Black Ops 7 before launch](https://blogs.windows.com/windowsexperience/2025/11/10/what-to-know-about-call-of-duty-black-ops-7-before-it-launches/). Checked on December 22, 2026.
 
 ## Finding Black Ops 7 teammates: in-game Squad Fill vs the official Discord vs Jynx
 
@@ -63,7 +74,7 @@ Build the party to the playlist: core 6v6 modes accept one to six players, so re
 
 ### You play for the people
 
-The friendliest corners of Black Ops 7 are the ones a fill teammate handles worst. Dead Ops Arcade 4 wants up to four people enjoying the same twin-stick chaos, and a Survival night on Tenshu only works when the whole squad agrees on the moment to exfil.
+Some of the friendlier corners of Black Ops 7 are awkward with a fill teammate. Dead Ops Arcade 4 wants up to four people enjoying the same twin-stick chaos, and a Survival night on Tenshu only works when the whole squad agrees on the moment to exfil.
 
 On Jynx you choose people before you choose a playlist. Language and region filters bring up Black Ops 7 players you can talk to, and a line in your profile says you are here for Zombies nights, Endgame runs, or party modes. Once you connect, the voice room sits in the same app.
 
@@ -71,7 +82,7 @@ Start in Endgame, which Activision presents as a social experience: up to 32 pla
 
 ### You grind alone — until you don't have to
 
-Black Ops 7 lets you do almost everything alone: round-based Zombies has a solo pause and a save-and-quit, Endgame accepts a squad of one, and Free-For-All is a party of one by rule. The wall arrives later, at a Main Quest boss fight, in Avalon's harder zones, or on a camo grind that goes faster with a second player covering the other door.
+Black Ops 7 lets you do almost everything alone: round-based Zombies has a solo pause and a save-and-quit, Endgame accepts a squad of one, and Free-For-All is a party of one by rule. The wall can arrive later, at a Main Quest boss fight, in Avalon's harder zones, or on a camo grind where a second player could cover the other door.
 
 You can use Jynx without joining a clan. Filter Black Ops 7 players by language, region, and declared rank, pick one person whose profile names the same goal, and stop there. Two players who settled on a Rex Infernus quest attempt before loading in are a different lobby from two players Squad Fill happened to seat together.
 
@@ -79,9 +90,9 @@ Keep Squad Fill off for the runs you want quiet and on when any fourth player wi
 
 ### You're coming back after a break
 
-Come back to Black Ops 7 now and the game you left has finished growing: six seasons of maps, a final round-based Zombies map in Rex Infernus, a Ranked Play ladder whose final season was Season 06, and a newer Call of Duty on the shelf since October 23, 2026. If your old squad followed it, the lobbies are still here and your teammates are not.
+Come back to Black Ops 7 now and the game you left has finished growing: six seasons of maps, a final round-based Zombies map in Rex Infernus, a Ranked Play ladder whose final season was Season 06, and a newer Call of Duty on the shelf since October 23, 2026. If your old squad followed it, you need new teammates for this one.
 
-Jynx lists players who still pick Black Ops 7 as their game, filtered by language and region, so you are not posting in a channel that has moved on to another title. Say in your profile that you are returning and what you missed; a declared rank from an early season tells a reader how long you were away.
+Jynx lists players who still pick Black Ops 7 as their game, filtered by language and region, so you are not posting in a channel that may have moved on to another title. Say in your profile that you are returning and what you missed; a declared rank from an early season tells a reader how long you were away.
 
 Catch up in the order the game opened up. Endgame has been available to every Black Ops 7 player without finishing the campaign since November 21, 2025, so start there for weapon levels, then run a Directed Mode quest on a map you never played. Leave Cursed and its Relics for the week when four of you have a rhythm.
 
@@ -89,7 +100,7 @@ Catch up in the order the game opened up. Endgame has been available to every Bl
 
 1. **Name the mode before the rank** — Open with Zombies, Endgame, or multiplayer, then the goal: a Main Quest, a round target on a Survival map, an Endgame Operation, a camo grind. A Black Ops 7 request that only says LFG gets answers from all three player bases at once.
 2. **Recruit to the real squad size** — Zombies and Endgame squads hold up to four, Dead Ops Arcade 4 runs solo or with up to four, and core 6v6 playlists accept parties of one to six. Count the open seats before you post, so nobody is left out when the party leader readies up.
-3. **Filter by platform and ask about the subscription** — The game runs on PlayStation 5, PlayStation 4, Xbox Series X|S, Xbox One, and PC with cross-play, so platform alone rarely blocks a squad. Set your platform on your Jynx profile and filter by it when you want console teammates. Online modes on console also need PlayStation Plus or Game Pass Essential, which is worth one question before you plan a session.
+3. **Filter by platform and ask about the subscription** — The game runs on PlayStation 5, PlayStation 4, Xbox Series X|S, Xbox One, and PC with cross-play, so platform alone should not block a squad. Set your platform on your Jynx profile and filter by it when you want console teammates. Online modes on console also need PlayStation Plus or Game Pass Essential, which is worth one question before you plan a session.
 4. **Date your Ranked Play rank** — The ladder ran from Bronze to Top 250 and its final season was Season 06. When you state a rank, add the season it comes from: a Crimson finish in the three-week sprint and a Crimson finish in Season 02 describe different amounts of play.
 5. **Try a new squad in Directed Mode first** — Directed Mode shows the Main Quest steps on screen, and on Rex Infernus it caps the match at round 15. It is a short, low-cost way to learn whether four people listen to each other before you spend a long Standard attempt on the same quest.
 

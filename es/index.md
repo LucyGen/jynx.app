@@ -77,7 +77,7 @@ Desliza, haz match y chatea, y hablen cuando ambos quieran. Las salas de voz y e
 | **Match, Chat y Llamadas en Una App (cuando tu match acepte tus llamadas)** |  | Encontrar un servidor primero | ❌ |
 | **Chat de Voz Nativo — salas de grupo, llamadas 1:1, Chill Rooms siempre activos** |  |  | ❌ |
 | **Uso Compartido de Pantalla en Salas de Voz** | Previsto |  | ❌ |
-| **Play Now — Emparejamiento Instantáneo** |  | ❌ | ❌ |
+| **Play Now — Emparejamiento Instantáneo** | Previsto | ❌ | ❌ |
 | **Sesiones de Juego — programa y organiza partidas** |  | Publicaciones manuales | Básico |
 | **Descubrimiento de Jugador Estilo Tinder** |  | ❌ | Varía |
 | **Filtro por Rango Declarado** |  | ❌ | ❌ |
@@ -163,10 +163,10 @@ Sin spam. Solo te contactaremos con noticias y novedades importantes de Jynx.
 
 Guías y comparativas para **encontrar compañeros de equipo**: según tu juego, tu nivel o tu forma de jugar.
 
-- [Equipo de esports: encontrar un equipo o formar el tuyo](/es/equipo-esports/) Equipo de esports amateur: encontrar un equipo que recluta, formar el tuyo y saber qué esperan los equipos de un candidato. Guía de noviembre de 2026.
-- [Tinder de gamers: desliza para encontrar compañeros de equipo](/es/tinder-gamers/) Un Tinder de gamers para encontrar compañeros de equipo, no una pareja: swipe, match, sala de voz y sesiones de juego, todo dentro de una sola app.
-- [Las mejores alternativas a Discord para encontrar jugadores](/es/comparativa/alternativas-discord/) ¿Discord no basta para encontrar compañeros de equipo? Descubre 5 alternativas para buscar jugadores: apps dedicadas, sitios de reclutamiento y bots de LFG.
-- [Jynx o Discord LFG: ¿cuál elegir para encontrar jugadores?](/es/comparativa/discord-lfg/) ¿Discord LFG o una aplicación dedicada para encontrar compañeros de equipo? Compara la búsqueda, el nivel que se muestra y la organización de las partidas con Jynx.
-- [Las mejores apps para conocer gamers y encontrar compañeros de equipo](/es/comparativa/mejores-apps-conocer-gamers/) ¿Qué app elegir para conocer gamers y encontrar compañeros de equipo? Comparativa de 5 soluciones, de Discord a Jynx, según lo que necesitas y tu nivel.
+- [Equipo de esports: encontrar un equipo o formar el tuyo](/es/equipo-esports/)
+- [Tinder de gamers: desliza para encontrar compañeros de equipo](/es/tinder-gamers/)
+- [Las mejores alternativas a Discord para encontrar jugadores](/es/comparativa/alternativas-discord/)
+- [Jynx o Discord LFG: ¿cuál elegir para encontrar jugadores?](/es/comparativa/discord-lfg/)
+- [Las mejores apps para conocer gamers y encontrar compañeros de equipo](/es/comparativa/mejores-apps-conocer-gamers/)
 
 [Comparar todas las soluciones para encontrar jugadores](/es/comparativa/)

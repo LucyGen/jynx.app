@@ -31,11 +31,22 @@ Helldivers 2 squads hold up to four players, and the game's own matchmaking, Qui
 
 ## Why is it hard to find a squad for Helldivers 2?
 
-- Friendly fire is permanent. Arrowhead's help page says it is a core part of the design and cannot be turned off, so a careless stranger's airstrike or turret kills you as surely as the enemy does. Who you dive with matters more here than in most co-op shooters.
+- Friendly fire is permanent. Arrowhead's help page says it is a core part of the design and cannot be turned off, so a careless stranger's airstrike or turret can kill you just as the enemy can. Who you dive with matters.
 - The harder difficulties are tuned for co-op, in Arrowhead's own words, and patch 7.1.0 made some missions more intense for lobbies of three and four. A squad that never discussed who brings anti-armor and who clears the swarm finds out on the ground.
-- Quickplay and the SOS Beacon fill seats with whoever is available. Neither asks what language you speak, whether you use a mic, or which stratagems you bring, and the squad usually scatters when the mission ends.
+- Quickplay and the SOS Beacon fill seats with whoever is available. Neither asks what language you speak, whether you use a mic, or which stratagems you bring, and nothing keeps the squad together when the mission ends.
 - Cross-play covers PC, PlayStation and Xbox, but there is no cross-progression and Arrowhead has no plans for it. A friend who changes platform starts again from level 1, and cross-platform friends are added one in-game friend code at a time.
 - There is no rank to compare. Levels now run to 300 and measure time served, not how someone plays, so a lobby's level numbers will not tell you who calls out their stratagems and who throws them at your feet.
+
+## Helldivers 2 party rules and cross-play
+
+| Party size limit | Up to four players in a squad. Solo play is possible, but Arrowhead does not recommend it. |
+| --- | --- |
+| Rank spread allowed | No ranked mode. Arrowhead publishes no level limit for joining a squad. |
+| Cross-play | PC, PlayStation and Xbox players can squad up together. Cross-play can be turned off in the game. There is no cross-progression between platforms. |
+
+These are the game's own rules, not Jynx filters.
+
+Source: [Arrowhead Help Center: Helldivers 2 FAQ](https://arrowhead.zendesk.com/hc/en-us/articles/12571604061212-Helldivers-2-FAQ), [Arrowhead Help Center: Does Helldivers 2 have cross-progression?](https://arrowhead.zendesk.com/hc/en-us/articles/12517679456156-Does-Helldivers-2-have-cross-progression-Can-I-transfer-my-stuff-to-another-account). Checked on December 22, 2026.
 
 ## Finding a Helldivers 2 squad: Quickplay and SOS Beacon vs the official Discord vs Jynx
 
@@ -62,7 +73,7 @@ Build a fixed four and hand out jobs before the drop: who cracks heavy armor, wh
 
 ### You play for the people
 
-Half the charm of Helldivers 2 is accidental comedy: a misjudged orbital strike, a salute before extraction, four strangers cheering on the landing pad. Quickplay delivers that for one mission and then the squad dissolves, leaving a Recent Players list full of names you will probably never message.
+Part of the charm of Helldivers 2 is accidental comedy: a misjudged orbital strike, a salute before extraction, four strangers cheering on the landing pad. Quickplay can deliver that for one mission, and afterwards all you have left is a Recent Players list.
 
 On Jynx you can look for Helldivers 2 players by platform and language and read the rest on each profile: play style, mic or text, which enemy they like to fight. Add the divers who sound like your kind of chaos and share a voice room, and the same four can drop again tomorrow.
 
@@ -78,19 +89,19 @@ Run a few missions as two before you open the lobby. If a hard mission still nee
 
 ### You're coming back after a break
 
-A Helldiver who last deployed in early 2025 returns to a longer war: the level cap went from 150 to 300 in update 7.0.0, friendly SEAF troops now fight beside squads on some planets, the Wings of Annihilation update landed on December 8, 2026, and Xbox players share the lobbies. Many names on the old friends list sit offline.
+A Helldiver who last deployed in early 2025 returns to a longer war: the level cap went from 150 to 300 in update 7.0.0, friendly SEAF troops now fight beside squads on some planets, the Wings of Annihilation update landed on December 8, 2026, and Xbox players share the lobbies. Some names on the old friends list may sit offline.
 
-A Jynx profile lets you write that you are back from a long break and which Warbonds you never unlocked. Filter by language and role to meet squadmates, and tell them your level and the difficulty you feel ready for. Divers who answer a profile like that are expecting some rust.
+A Jynx profile lets you write that you are back from a long break and which Warbonds you never unlocked. Filter by language and role to meet squadmates, and tell them your level and the difficulty you feel ready for. Divers who answer a profile like that know to expect some rust.
 
 Restart a few difficulties below where you stopped and relearn each enemy faction before chasing the hardest missions again. Ask your new squad which recent additions matter most, rebuild your loadout around the role you listed, and move up one difficulty at a time.
 
 ## How to build a Helldivers 2 squad that survives its own stratagems
 
-1. **Trade friend codes before the first drop** — On your ship, open the Social tab from the pause menu, generate a friend code and send it, or enter the code a squadmate gives you. It is the reliable way to add players on another platform; squadding up with them then needs cross-play enabled on both sides. For a same-platform squad, Jynx has a platform filter: PlayStation, Xbox or PC players only.
-2. **Split the jobs, not just the seats** — Decide who handles heavy armor, who clears the swarm, who carries supplies and who runs objectives before anyone picks stratagems. Four divers with the same loadout is the classic Quickplay failure; a planned four covers every problem a mission throws.
-3. **Agree on difficulty and enemy** — Say which difficulty you usually run and which faction you like to fight: Terminids, Automatons or the Illuminate. Loadouts that shred one faction struggle against another, and Arrowhead's patch notes raised the intensity on difficulty 9 and above.
+1. **Trade friend codes before the first drop** — On your ship, open the Social tab from the pause menu, generate a friend code and send it, or enter the code a squadmate gives you. It is how you add players on another platform; squadding up with them then needs cross-play enabled on both sides. For a same-platform squad, Jynx has a platform filter (PlayStation, Xbox or PC). It reads the platform set on a profile, and players who set none still appear.
+2. **Split the jobs, not just the seats** — Decide who handles heavy armor, who clears the swarm, who carries supplies and who runs objectives before anyone picks stratagems. Four divers with the same loadout leave gaps; a planned four can cover armor, swarms and supplies.
+3. **Agree on difficulty and enemy** — Say which difficulty you usually run and which faction you like to fight: Terminids, Automatons or the Illuminate. A loadout that works against one faction can struggle against another, and Arrowhead's patch notes raised the intensity on difficulty 9 and above.
 4. **Close the lobby when you have a plan** — A game set to Invite only is hidden from the Galactic War Map and cannot be joined uninvited. Open up on purpose instead: throwing an SOS Beacon makes the lobby public for the rest of that mission.
-5. **Talk about friendly fire first** — It cannot be turned off, so make calling stratagems a squad habit: say what you are throwing and where before it lands. A partner who does that on a low difficulty will do it when the mission gets hard.
+5. **Talk about friendly fire first** — It cannot be turned off, so make calling stratagems a squad habit: say what you are throwing and where before it lands. Practice it on a low difficulty, so the habit is there when the mission gets hard.
 
 ## Squad finder FAQ
 

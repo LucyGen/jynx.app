@@ -1,6 +1,6 @@
 ---
 title: "Mobile Legends LFG & Team Finder: Find an MLBB Duo"
-description: "Mobile Legends LFG app: find a team or an MLBB duo by declared rank (Warrior to Mythical Immortal), lane role, language and region. Free on iOS and Android."
+description: "Mobile Legends LFG app: find a team or an MLBB duo by declared rank (Warrior to Mythical Immortal), lane role, language and region. Free to use."
 canonical: "https://jynx.app/games/mobile-legends-bang-bang/duo-finder.html"
 locale: "en"
 dateModified: "2026-12-22"
@@ -54,6 +54,17 @@ Source: [Jynx (aggregated app data)](/stats/duo-index-br.html#methodology-br-duo
 
 (as of 2026-10-14)
 
+## Mobile Legends: Bang Bang party rules and cross-play
+
+| Party size limit | Ranked: solo, duo, trio or a full five, never four, according to community guides. We found no Moonton page that states it. Matches are 5v5. |
+| --- | --- |
+| Rank spread allowed | We found no limit published by Moonton, and guides disagree: most say one rank apart, one gives a full five more room, another says two ranks. Check in the lobby before you plan the night. |
+| Cross-play | The game runs on Android and iOS. The store pages do not say whether the two can team up, so send a test invite first. US app stores carry a separate edition, Mobile Legends: Bang Bang.US. |
+
+These are the game's own rules, not Jynx filters.
+
+Source: [App Store: Mobile Legends: Bang Bang (Moonton)](https://apps.apple.com/gb/app/id1160056295), [Moonton: About Us](https://en.moonton.com/about/index.html), [App Store: Mobile Legends: Bang Bang.US](https://apps.apple.com/us/app/mobile-legends-bang-bang-us/id6741568655). Checked on December 22, 2026.
+
 ## Where Mobile Legends duos and fives actually form
 
 |  | In-game Squads & lobby chat | Discord / WhatsApp groups | Jynx |
@@ -73,21 +84,21 @@ Pushing past Legend means stacking stars on a single Mythic counter where Honor,
 
 Jynx filters Mobile Legends recruits on declared rank and lane role, so a Gold Lane and Jungle core can look specifically for a Roam and an EXP Lane player who already sit near their tier. Language and region filters help keep draft calls and Lord timing in one tongue.
 
-Build toward five rather than four: lock a duo, add a lane your group lacks, then fill the last two slots before the season's opening weeks, when the reset mixes former Mythic players into Epic and Legend lobbies and a coordinated stack has the most to gain.
+Build toward five rather than four: lock a duo, add a lane your group lacks, then fill the last two slots before the season's opening weeks, when the reset mixes former Mythic players into Epic and Legend lobbies and an agreed plan helps.
 
 ### You play for the people
 
-Mobile Legends social life sits in Squads, lobby chat, and group chats that go quiet once the admin stops playing. You often find out late who plays at midnight, who wants Brawl chaos instead of Ranked pressure, or who speaks your language on voice.
+Mobile Legends social life sits in Squads, lobby chat, and group chats that can go quiet once the admin stops playing. You may find out late who plays at midnight, who wants Brawl chaos instead of Ranked pressure, or who speaks your language on voice.
 
 Jynx filters on language and region, so you meet players who share both and can agree on late-night hours in chat before the first game. Profiles leave room to say Classic and Brawl only, which keeps casual nights casual instead of drifting into a stressed star grind.
 
-Use Brawl as the icebreaker, since single-lane fights keep everyone talking, then try Classic on the full map. Hold Ranked back until the group has lasted a few nights together; a five of friends is more fun than a five of strangers, even a tier lower.
+Use Brawl as the icebreaker, since everyone fights in the same lane, then try Classic on the full map. Hold Ranked back until the group has lasted a few nights together.
 
 ### You grind alone — until you don't have to
 
-Solo queue hands you a lane before the draft, but not the four people around you: your Roam may be playing a second-choice lane, and nobody has agreed on Turtle or Lord calls. A star lost to a team without a plan teaches you little about your own play.
+Solo queue hands you a lane before the pick phase, but not the four people around you: your Roam may be playing a second-choice lane, and nobody has agreed on Turtle or Lord calls. A star lost to a team without a plan teaches you little about your own play.
 
-Jynx lets a solo player add a single teammate rather than joining a ready-made group: filter on your rank tier and the lane that complements yours, keep voice optional, and queue as a duo. Two lanes out of five that already know each other give the other three something to follow.
+Jynx lets a solo player add a single teammate rather than joining a ready-made group: filter on your rank tier and the lane that complements yours, keep voice optional, and queue as a duo. That way two lanes out of five start with an agreed plan.
 
 Choose someone whose main lane pairs with yours — Roam with Gold Lane, Mid with Jungle — and agree on a backup lane each, since your first choice is not guaranteed. Queue as a duo at an hour you both keep, then decide after a week whether the pair is worth growing into a trio.
 
@@ -95,16 +106,16 @@ Choose someone whose main lane pairs with yours — Roam with Gold Lane, Mid wit
 
 Coming back after a few seasons means a ladder that has reset more than once, a hero roster that kept growing, and item and emblem changes from patches you skipped. Your old Squad may be inactive, and an old Mythic finish says nothing about where your hands are today.
 
-Jynx lets a returning player filter by the rank tier they hold right now, not the one they remember, within their language and region; a note about the break lets partners plan for some rust. A patient partner whose lane pairs with yours makes the first ranked week far less punishing.
+Jynx lets a returning player filter by the rank tier they hold right now, not the one they remember, within their language and region; a note about the break lets partners plan for some rust. A patient partner whose lane pairs with yours can make the first ranked week easier.
 
 Start in Classic to relearn the map and the current heroes, use Brawl to warm up mechanics, then enter Ranked in the first weeks of a season, once the reset has dropped high-tier players into Epic and Legend and everyone around you is re-climbing too.
 
 ## How Mobile Legends duos grow into a full five
 
-1. **Pair lanes before ranks** — Settle lanes first: a Gold Lane carry wants a Roam partner who protects the farm, while a Jungle main gets the most from a Mid who rotates early for Turtle. Two players who want the same lane cannot both have it, so set different lanes before you search for a Ranked match.
+1. **Pair lanes before ranks** — Settle lanes first: a Gold Lane carry wants a Roam partner who protects the farm, while a Jungle main pairs well with a Mid who rotates early for Turtle. Two players who want the same lane cannot both have it, so set different lanes before you search for a Ranked match.
 2. **Plan for five, not four** — Community guides say Ranked turns away four-stacks, so a growing group should recruit with the final shape in mind. Pair becomes trio, trio becomes a full five; jumping straight past four means nobody gets benched at the queue screen.
 3. **Ask for this season's stars** — The Mythic star count is a running number that resets with every season. Ask where a recruit sits right now — back in Epic after the reset, or already in Mythical Glory — rather than accepting a peak screenshot from the previous ladder.
-4. **Test in Classic and Brawl first** — A few Classic games show whether lanes and rotations click; a Brawl round shows mechanics and temper. Neither costs ranked stars, and both expose habits that a profile and a chat message never will.
+4. **Test in Classic and Brawl first** — A few Classic games show whether lanes and rotations click; a Brawl round shows mechanics and temper. Neither costs ranked stars, so use them before you queue Ranked together.
 
 ## Duo finder FAQ
 
@@ -114,7 +125,7 @@ Lane first, current rank second. Look for someone whose lane complements yours �
 
 Can four friends play Mobile Legends Ranked together?
 
-Not as a four, according to community guides: they list Ranked premades of 1, 2, 3 or 5, and we found no Moonton page confirming it. A quartet can split into two pairs for the evening or bring in a fifth who covers the missing lane. A duo finder helps with that second route when you filter by lane.
+Not as a four, according to community guides: they list Ranked premades of 1, 2, 3 or 5, and we found no Moonton page confirming it. Most also want ranks within one of each other, but they disagree on a full five. A quartet can split into two pairs or bring in a fifth.
 
 What do Mythical Honor, Glory, and Immortal mean when picking a partner?
 
@@ -127,6 +138,7 @@ No. The rank on a Jynx profile is self-declared, from Warrior to Mythical Immort
 ## Related Jynx resources
 
 - [Mobile Legends: Bang Bang ranks](/blog/ranked-guides/mobile-legends-ranks/)
+- [Find Mobile Legends: Bang Bang teammates](/find-players/mobile-legends/)
 - [All blog posts](/blog.html)
 - [Glossary: mmr](/glossary/mmr.html)
 - [Glossary: smurf](/glossary/smurf.html)

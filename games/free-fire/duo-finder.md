@@ -1,6 +1,6 @@
 ---
 title: "Free Fire LFG & Duo Finder: Find a Squad by Rank"
-description: "Free Fire LFG app: find a duo partner or a squad by declared rank (Bronze to Grandmaster), language and region. Free on iOS, Android and web."
+description: "Free Fire LFG app: find a duo partner or a squad by declared rank (Bronze to Grandmaster), language and region. Free on iOS, Android, Windows, Mac and web."
 canonical: "https://jynx.app/games/free-fire/duo-finder.html"
 locale: "en"
 dateModified: "2026-12-22"
@@ -32,9 +32,9 @@ To find Free Fire teammates, filter before you invite: Grandmaster is a live reg
 ## Why a purpose-built duo finder
 
 - BR Ranked and Clash Squad Ranked are separate climbs — RP islands versus star-based 4v4 — so a recruit pitched on one ladder's badge can quietly fill the wrong queue.
-- A Grandmaster spot depends on everyone else: it goes only to the best players of each region, and the cutoff moves as they climb, so squad quality swings your standing every evening you queue together.
+- A Grandmaster spot depends on everyone else: it goes only to the best players of each region, and the cutoff moves as they climb, so your standing can move on an evening when you do not play.
 - Ranked seasons reset on a roughly two-month clock, which means a Grandmaster screenshot from last season may describe a player the reset already stepped back down the ladder.
-- Guild tags can name a mode, an activity level, or a mic habit, but they describe the guild, not the player: neither the tags nor the minimum rank say who is online tonight, so even a full guild still posts asking who is up for a match.
+- Guild tags can name a mode, an activity level, or a mic habit, but they describe the guild, not the player: neither the tags nor the minimum rank say who is online tonight, so you still have to ask who is up for a match.
 - Island matches run about ten minutes on phones, so a duo is a schedule-density problem: two shared evening hours mean ten drops together, not one long sitting.
 - Clash Squad economies punish freeloaders: weapons are bought from a shop between rounds, so a fourth who saves every round hands the enemy team a gear advantage for free.
 
@@ -96,6 +96,17 @@ Source: [Jynx (aggregated app data)](/stats/duo-index-br.html#methodology-duo-pl
 
 (as of 2026-10-14)
 
+## Free Fire party rules and cross-play
+
+| Party size limit | Battle Royale: solo, duo or a squad of up to four. Clash Squad: teams of four. Both modes have their own ranked ladder. |
+| --- | --- |
+| Rank spread allowed | Garena limits the rank gap in ranked parties, but we found no current table. The limits changed in 2026, for Clash Squad too, so check what the lobby accepts before you plan the night. |
+| Cross-play | Free Fire runs on Android and iOS. Garena says Free Fire and Free Fire MAX players can play all game modes together, whichever of the two apps they use. |
+
+These are the game's own rules, not Jynx filters.
+
+Source: [Google Play: Garena Free Fire](https://play.google.com/store/apps/details?id=com.dts.freefireth), [Garena patch notes: Team Rank Restrictions (September 2022)](https://ff.garena.com/en/article/871/), [Sea: Garena launches Free Fire MAX globally](https://www.sea.com/news/212). Checked on December 22, 2026.
+
 ## Where Free Fire duos and fours actually form
 
 |  | In-game guilds | WhatsApp / Discord groups | Jynx |
@@ -103,9 +114,9 @@ Source: [Jynx (aggregated app data)](/stats/duo-index-br.html#methodology-duo-pl
 | Rank screening | A join floor only — the leader sets a minimum BR and Clash Squad rank | What the player states or screenshots, any season | Declared rank filtered — Bronze to Grandmaster |
 | Ladder intent (BR RP vs CS stars) | Guild tags (Battle Royale, Clash Squad) and two join floors | Usually in the post text | Not a filter — name your ladder on the profile |
 | Squad-size fit (duo vs Clash Squad four) | Ask in guild chat | Coordinated by DM | Not a filter — say duo or four in your bio |
-| Season-reset awareness | A minimum rank at entry | No — stale badges circulate between seasons | Shows the rank each player declares — ask for the current season in chat |
+| Season-reset awareness | A minimum rank at entry | Ask when the screenshot was taken | Shows the rank each player declares — ask for the current season in chat |
 | Mobile reality (data ping, evening windows) | Region filter and activity tags, for the guild as a whole | Depends on the group | Region and language filters; hours compared in chat |
-| Dead-link and ghost exposure | Low but static | High — invite links churn | In-app report and block |
+| Dead-link and ghost exposure | No invite link needed; ask who is still active | Invite links can expire or be reset | In-app report and block |
 
 Last verified: 2026-12-22
 
@@ -117,39 +128,39 @@ Every ranked season resets Free Fire's ladders, so a Grandmaster push restarts a
 
 Jynx filters Free Fire squads on the ranked ladder from Bronze to Grandmaster, plus language and region. Which ladder each player climbs — RP or stars — goes in the bio, where both sides can read it before the invite, so an island grinder can pass on a 4v4 specialist who queues the wrong ladder.
 
-Anchor two standing sessions a week with a current-ladder duo in the season’s first fortnight, when resets have every lobby mixed. Below Elite Heroic, placement still carries RP; from Elite Heroic up, Season 53 (September 2026) cut placement weight and raised medal bonuses, so read the current season’s scoring in the game before you plan around hiding for a top-ten finish.
+Anchor two standing sessions a week with a current-ladder duo in the season’s first fortnight, when the reset has moved players down the ladder. RP scoring can change with the season: from Elite Heroic up, Season 53 (September 2026) cut placement weight and raised medal bonuses, so read the current season’s scoring in the game before you plan around hiding for a top-ten finish.
 
 ### You play for the people
 
-Free Fire's social layer lives in guilds with a limited number of places and WhatsApp groups that die when the admin stops playing. Guild tags cover style, active days, and mic use, but they describe the group, not each member, so the players who would genuinely enjoy your evening queue can sit in the same guild and stay strangers.
+Free Fire's social layer lives in guilds with a limited number of places and WhatsApp groups that can go quiet when the admin stops playing. Guild tags cover style, active days, and mic use, but they describe the group, not each member, so the players who would genuinely enjoy your evening queue can sit in the same guild and stay strangers.
 
-Language and region filters let the whole four actually talk to each other. Mic preference sits on the profile, and the bio can say whether tonight wants a duo or a full four. Friend the players who clicked, and one good random night turns into a regular four instead of a username the next reset erases.
+Language and region filters let the whole four actually talk to each other. Mic preference sits on the profile, and the bio can say whether tonight wants a duo or a full four. Friend the players who clicked, and one good night with randoms can turn into a regular four.
 
-Use casual BR drops and guild wars as your mixer; save ranked for the group that survives three sessions together. Clash Squad's short rounds generate more banter per hour than island drops, which makes 4v4 the natural first night for a squad still figuring itself out.
+Use casual BR drops and guild wars as your mixer; save ranked for the group that survives three sessions together. Clash Squad puts all four of you in short rounds together, which makes 4v4 a natural first night for a squad still figuring itself out.
 
 ### You grind alone — until you don't have to
 
-You drop alone because random squadmates treat ranked like a warmup: they hot-drop, disconnect on weak mobile data, or loot while you fight. Solo BR still climbs, but higher-tier lobbies punish one-against-four gloo-wall fights, and hours in the Training Grounds cannot teach a teammate to trade you.
+You drop alone because random squadmates can treat ranked like a warmup: they hot-drop, disconnect on weak mobile data, or loot while you fight. Solo BR still climbs, but higher-tier lobbies punish one-against-four gloo-wall fights, and hours in the Training Grounds cannot teach a teammate to trade you.
 
 Jynx protects the solo habit: voice stays optional, joining a guild stays unnecessary, and you filter by rank, language, and region until you find a single reliable partner for ranked evenings. Your contact list can stop at one duo whose declared rank sits near yours, and complementary kits stay a chat question before the invite.
 
-Audition candidates in an unranked Clash Squad match before committing ranked nights; a few short rounds expose buy discipline and gloo-wall timing faster than a full island drop. Keep one partner per mode, a BR pusher and a Clash Squad four, so ladder swings in either queue never leave you without a game.
+Audition candidates in an unranked Clash Squad match before committing ranked nights; a few short rounds show buy discipline and gloo-wall timing. Keep one partner per mode, a BR pusher and a Clash Squad four, so you have someone to play with on either ladder.
 
 ### You're coming back after a break
 
 Coming back means the ladder already reset at least once, your old guild disbanded around a dead chat, and new characters reshuffled the kit meta you remembered — Frey joined the roster in the December 2026 update alone.
 
-On Jynx a lower tier with a note about your break reads as getting back into form rather than hardstuck. Language and region filters narrow your first weeks back, and a line about rust on the profile keeps recruits hunting a Grandmaster carry away.
+On Jynx a lower tier with a note about your break reads as getting back into form rather than hardstuck. Language and region filters narrow your first weeks back, and a line about rust on the profile warns anyone hunting a Grandmaster carry.
 
-Rebuild in casual Clash Squad first, since 4v4 rounds compress reps into minutes, then re-enter BR Ranked once gloo-wall timing returns. The post-reset ladder is the kindest window: everyone is climbing from a step down, so early-season queues forgive rust better than any other point in the calendar.
+Rebuild in casual Clash Squad first, since 4v4 rounds compress reps into minutes, then re-enter BR Ranked once gloo-wall timing returns. The weeks after a reset are a good moment: most players are climbing from a step down, just like you.
 
 ## Where lasting Free Fire duos and squads come from
 
-1. **Screen for the ladder before the rank** — Ask whether someone climbs BR RP or Clash Squad stars first. The two modes train different skills — island rotations against 4v4 buy-round discipline — and the badge from one says nothing about the other. Mode-first screening removes many bad matchups before ranks are even compared.
-2. **Demand this season's number, not a career best** — Season resets make peak ranks expire quickly. A player who hit Diamond two seasons ago may be sitting in Gold today. Since the December 2026 update, the in-game profile shows the highest rank and peak points season by season, so ask to see the current season. That is the only number worth recruiting on.
-3. **Plan kits the way you plan roles** — A support running Alok's Drop the Beat aura or the Treatment Laser Gun multiplies an aggressive entry on an M590 or Trogon. Two identical kits overlap; complementary ones cover heals, rotations, and close-range fights. Ask what a recruit actually runs before locking the squad.
-4. **Treat shared hours as the real test** — Ten-minute island matches mean duos win on frequency: a partner who shares five evenings a week gives you fifty drops together. Play hours are not a Jynx filter, so compare actual play windows and time zones in chat before comparing ranks.
-5. **Audition in casual Clash Squad before ranked nights** — An unranked Clash Squad match runs seven rounds at most and costs no stars, which makes it the cheapest tryout Free Fire offers. Watch how a candidate spends between rounds, when they throw a gloo wall, and whether they tilt after a lost buy round. One casual match says more than days of messages.
+1. **Screen for the ladder before the rank** — Ask whether someone climbs BR RP or Clash Squad stars first. The two modes train different skills — island rotations against 4v4 buy-round discipline — and the badge from one says nothing about the other. Settle the mode first, then compare ranks.
+2. **Demand this season's number, not a career best** — Season resets make peak ranks expire quickly. A player who hit Diamond two seasons ago may be sitting in Gold today. Since the December 2026 update, the in-game profile shows the highest rank and peak points season by season, so ask to see the current season. Recruit on that number.
+3. **Plan kits the way you plan roles** — A support running Alok's Drop the Beat aura or the Treatment Laser Gun pairs well with an aggressive entry on an M590 or Trogon. Two identical kits overlap; complementary ones cover heals, rotations, and close-range fights. Ask what a recruit actually runs before locking the squad.
+4. **Treat shared hours as the real test** — An island match lasts about ten minutes, so shared evenings add up: at ten drops a night, five evenings a week make fifty drops together. Play hours are not a Jynx filter, so compare actual play windows and time zones in chat before comparing ranks.
+5. **Audition in casual Clash Squad before ranked nights** — An unranked Clash Squad match runs seven rounds at most and costs no stars, which makes it a cheap tryout. Watch how a candidate spends between rounds, when they throw a gloo wall, and whether they tilt after a lost buy round. Play that match before you commit a ranked night.
 
 ## Duo finder FAQ
 
@@ -172,6 +183,7 @@ Yes. Garena’s Firelink lets one account log into both apps with progress and i
 ## Related Jynx resources
 
 - [Free Fire ranks](/blog/ranked-guides/free-fire-ranks/)
+- [Find Free Fire teammates](/find-players/free-fire/)
 - [All blog posts](/blog.html)
 
 ## Stop solo-queueing

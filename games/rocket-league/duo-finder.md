@@ -1,6 +1,6 @@
 ---
 title: "Rocket League LFG & Team Finder: Find a 2v2 Partner"
-description: "Rocket League LFG app: find a 2v2 partner or 3v3 teammates by declared rank (Bronze to Supersonic Legend), language and platform. Free on iOS, Android and web."
+description: "Rocket League LFG app: find a 2v2 partner or 3v3 teammates by declared rank (Bronze to SSL), language and platform. Free on iOS, Android, Windows, Mac and web."
 canonical: "https://jynx.app/games/rocket-league/duo-finder.html"
 locale: "en"
 dateModified: "2026-12-22"
@@ -31,14 +31,25 @@ To find Rocket League teammates, use an LFG app you can filter before you invite
 
 ## Why a purpose-built duo finder
 
-- A Rocket League partner search is mostly a search for one person: Doubles has no third car to absorb mistakes, so rotation habits and temper matter more than in a five-stack, and neither shows on a rank badge.
-- A single rank cannot describe a Rocket League player: every Competitive playlist is rated separately, so Champion in Doubles, Diamond in Standard, and Platinum in Duel is a normal spread — a badge without its playlist tells a partner very little.
+- A Rocket League partner search is mostly a search for one person: Doubles has no third car to absorb mistakes, so rotation habits and temper matter, and neither shows on a rank badge.
+- A single rank cannot describe a Rocket League player: every Competitive playlist is rated separately, so Champion in Doubles, Diamond in Standard, and Platinum in Duel is a possible spread — a badge without its playlist tells a partner very little.
 - The party rule bites in exactly one place: a two-player party must be within three ranks to queue 3v3 Standard or a 3v3 Standard tournament — Platinum 2 with Diamond 3 is refused — while 2v2 and Extra Modes take any pair.
 - Party Skill is a weighted average that leans toward the highest-ranked member when ranks are far apart, and harder still at Champion and above, so the lower-ranked half of a lopsided duo plays lobbies above their level.
 - Crossplay is on by default across Epic Games Store, Steam, PlayStation, Xbox, and Nintendo Switch, and voice chat crosses platforms — but typed in-match messages reach only players on your own platform; everyone else sees Quick Chat.
 - The game has no group finder of its own: you can Party Up after a match or join an invite-only Club of up to 20 members, and Epic's help center sends players looking for teammates to a Discord channel.
 
-## Where to find Rocket League teammates in 2026: in-game, Discord, Jynx
+## Rocket League party rules and cross-play
+
+| Party size limit | Doubles teams have two players and Standard teams three; Duel is one against one. Epic calls a two-player party in 3v3 Standard undersized: matchmaking adds the third player. |
+| --- | --- |
+| Rank spread allowed | A two-player party in 3v3 Standard, ranked matches or tournaments, must be within three ranks; divisions are ignored. Parties in 2v2 and Extra Modes have no limit. |
+| Cross-play | On by default in online matches across PC, PlayStation, Xbox, and Nintendo Switch. You can turn it off in the Gameplay settings, with possibly longer waits, but you cannot exclude one platform only. |
+
+These are the game's own rules, not Jynx filters.
+
+Source: [Epic Games Help: rank restrictions for parties in Rocket League](https://www.epicgames.com/help/en-US/c-202300000001622/c-7261959845275/a202300000016338), [Epic Games Help: Rocket League Cross-Platform FAQ](https://www.epicgames.com/help/en-US/c-Category_RocketLeague/c-RocketLeague_TechnicalSupport/rocket-league-cross-platform-faq-a000084510). Checked on December 22, 2026.
+
+## Where to find Rocket League teammates: in-game, Discord, Jynx
 
 |  | In-game (Party Up, Clubs) | Official Discord #looking-for-group | Jynx |
 | --- | --- | --- | --- |
@@ -68,7 +79,7 @@ Casual Doubles with randoms is a few Quick Chat lines and a lobby that dissolves
 
 Jynx starts from vibe, not car control: you read a player's play style on their profile before you match, the language filter keeps the chat readable, and chat-heavy or quick-chat-only goes in your bio. When a Snow Day or Hoops lobby clicks, keep those players as friends so next Thursday has a crew instead of a username that disappears at logout.
 
-Keep the group in Casual and the Extra Modes — they suit a relaxed night better than ranked. When three of you click, start a Club to hold the group together, and try a Competitive Tournament: a fixed bracket time gives a social crew its weekly reason to log in.
+Keep the group in Casual, and try the Extra Modes when everyone wants a change of rules. When three of you click, start a Club to hold the group together, and try a Competitive Tournament: a fixed bracket time gives a social crew its weekly reason to log in.
 
 ### You grind alone — until you don't have to
 
@@ -106,7 +117,7 @@ Yes. Cross-platform play is on by default across Epic Games Store, Steam, PlaySt
 
 How far apart in rank can Rocket League teammates be?
 
-In 2v2 and Extra Modes there is no limit. In 3v3 Standard and 3v3 Standard tournaments, a two-player party must be within three ranks: Platinum 3 and Diamond 3 can queue, Platinum 2 and Diamond 3 cannot. Divisions are ignored. Party Skill then weights matchmaking toward the higher-ranked player when the gap is wide.
+In 2v2 and Extra Modes there is no limit. In 3v3 Standard and 3v3 Standard tournaments, a two-player party must be within three ranks: Platinum 3 and Diamond 3 can queue, Platinum 2 and Diamond 3 cannot. A brand-new player needs a partner at Gold 3 or below. With a wide gap, Party Skill weights matchmaking toward the higher-ranked player.
 
 What's the best way to find a Rocket League 2v2 partner?
 
@@ -122,6 +133,7 @@ By platform, yes: PC, PlayStation, Xbox, or Switch, as set on each player's prof
 
 ## Related Jynx resources
 
+- [Find Rocket League teammates](/find-players/rocket-league/)
 - [Rocket League cornerstone guide](/blog/rocket-league-chemistry-vs-skill.html)
 - [All blog posts](/blog.html)
 - [Glossary: mmr](/glossary/mmr.html)

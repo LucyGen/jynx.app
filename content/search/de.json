@@ -4,8 +4,8 @@
   "posts": [
     {
       "id": "halo-campaign-evolved-koop-guide-2026",
-      "title": "Halo: Campaign Evolved Koop: Finde dein perfektes Squad 2026",
-      "excerpt": "Halo kommt erstmals auf PlayStation mit 4-Spieler-Koop. Hier erfährst du alles über das Finden des perfekten Squads für legendäre Durchläufe.",
+      "title": "Halo: Campaign Evolved im Koop: So findest du dein Fireteam",
+      "excerpt": "Die erste Halo-Kampagne lässt sich jetzt online zu viert spielen, mit Crossplay. So läuft der Koop, das braucht jede Plattform, und hier findest du Leute.",
       "tags": [
         "halo",
         "co-op",
@@ -19,16 +19,16 @@
       "slug": "halo-campaign-evolved-koop-guide-2026",
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/halo-campaign-evolved-coop-guide-2026/hero.webp",
-      "featured_image_alt": "Master Chief und Squad im Halo Campaign Evolved Koop-Gameplay",
-      "reading_time": 10,
+      "featured_image_alt": "Der Master Chief mit Sturmgewehr vor dem Halo-Ring, daneben das Logo von Halo Campaign Evolved",
+      "reading_time": 11,
       "locale": "de",
       "author": "jynx-team",
       "keywords": [
         "halo campaign evolved",
         "halo koop",
-        "halo 2026",
-        "halo teammates finden",
-        "legendäre schwierigkeit"
+        "halo feuergefecht",
+        "halo mitspieler finden",
+        "schwierigkeitsgrad legendär"
       ]
     },
     {
@@ -59,5 +59,5 @@
       ]
     }
   ],
-  "generated_at": "content-22af653af32d"
+  "generated_at": "content-4ce680a24409"
 }
