@@ -17,19 +17,19 @@ Author: [Antoine Haie](https://jynx.app/about.html)
 
 Game: Apex Legends (Battle Royale)
 
-## Find your duo on Jynx
+## Find your squad on Jynx
 
-Free. Rank, role, and region filters.
+Free. Filter by platform, language, rank, role, and region.
 
 Use Jynx as the companion app to Apex Legends: find teammates by declared rank, legend class, region, language, and platform before you queue, so the trio in your lobby was chosen rather than filled.
 
 [Download Jynx on the App Store](https://apps.apple.com/us/app/id6755744762?ct=game_per-game-duo-finder&utm_source=jynx.app&utm_medium=web&utm_campaign=game_per-game-duo-finder&utm_content=games-apex-legends-duo-finder) [Get Jynx on Google Play](https://play.google.com/store/apps/details?id=app.jynx&hl=en&listing=apex_legends_duo_finder&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dgame_per-game-duo-finder%26utm_content%3Dgames-apex-legends-duo-finder) [Download Jynx on the Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct)
 
-## LFG in 60 seconds
+## How do I find a squad for Apex Legends?
 
 To find Apex Legends teammates, use an LFG app you can filter before you invite: Apex has no in-game group finder, and Ranked refuses premade squads more than two tiers apart. Jynx filters Apex trios on the ranked ladder from Rookie to Predator, legend class, region, and language. Platform is a filter too. Ranks are self-declared; confirm RP in chat.
 
-## Why a purpose-built duo finder
+## Why is it hard to find a squad for Apex Legends?
 
 - No fixed-role queue — legends sort into Assault, Skirmisher, Recon, Support, and Controller classes, but matchmaking never checks coverage. Three Skirmisher mains share one weakness, and the squad missing a scan or a heal loses endzone fights it otherwise wins.
 - Ranked refuses a premade squad whose members sit more than two tiers apart — a Bronze can queue with Rookie through Gold, never Platinum — and the squad is matched on its highest-RP member, so a lopsided trio plays the top player's lobbies.
@@ -51,7 +51,7 @@ To find Apex Legends teammates, use an LFG app you can filter before you invite:
 
 Last verified: 2026-12-22
 
-## Whatever kind of player you are
+## What kind of Apex Legends player are you?
 
 ### You build teams to climb
 
@@ -93,7 +93,7 @@ Give your opening week to Mixtape, Wildcard, and the Firing Range, relearning re
 4. **Set your platform and filter by it** — Crossplay is on by default across PC, PlayStation, Xbox, and Nintendo Switch 2, but ranked progress is separate on PC and console. Set your platform on your Jynx profile and filter teammates by it — the filter reads profiles and does not know Apex's crossplay rules.
 5. **Settle the schedule in chat** — Schedules are not a Jynx filter. A split lasts about half a season, so tell candidates which nights you play and for how long before anyone commits to a climb together.
 
-## Duo finder FAQ
+## Squad finder FAQ
 
 Does Apex Legends have built-in LFG?
 
@@ -130,6 +130,6 @@ Yes to both. Jynx filters Apex players by declared rank, legend class, region, a
 
 ## Stop solo-queueing
 
-Get Jynx and find your duo today.
+Get Jynx and find your squad today.
 
 [Download Jynx on the App Store](https://apps.apple.com/us/app/id6755744762?ct=game_per-game-duo-finder&utm_source=jynx.app&utm_medium=web&utm_campaign=game_per-game-duo-finder&utm_content=games-apex-legends-duo-finder) [Get Jynx on Google Play](https://play.google.com/store/apps/details?id=app.jynx&hl=en&listing=apex_legends_duo_finder&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dgame_per-game-duo-finder%26utm_content%3Dgames-apex-legends-duo-finder) [Download Jynx on the Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct)

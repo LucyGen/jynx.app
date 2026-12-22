@@ -19,7 +19,7 @@ Game: League of Legends: Wild Rift (Mobile MOBA)
 
 ## Find your duo on Jynx
 
-Free. Rank, role, and region filters.
+Free. Filter by platform, language, rank, role, and region.
 
 A Wild Rift party is only as good as its row in Riot's premade table, so Jynx acts as a companion app that sorts partners by tier, lane, region and language before anyone taps invite.
 

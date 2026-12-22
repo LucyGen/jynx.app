@@ -9,7 +9,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 # Tải Jynx Ứng dụng LFG Miễn phí cho Đồng đội Gaming
 
-Ghép đôi với đồng đội và duo tương thích cho các game của bạn — miễn phí trên iOS, Android, Windows, Mac và web.
+Tìm đồng đội và duo cho các game bạn chơi — miễn phí trên iOS, Android, Windows, Mac và web.
 
 [Download Jynx on the App Store](https://apps.apple.com/vn/app/id6755744762?ct=download-hero&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero) [Tải Jynx trên Mac App Store](https://apps.apple.com/vn/app/id6755744762?ct=download-hero-mac&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero-mac&platform=mac) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-hero) [Tải Jynx trên Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download)
 
@@ -17,17 +17,17 @@ Ghép đôi với đồng đội và duo tương thích cho các game của bạ
 
 ## Ứng dụng bạn đồng hành cho game thủ
 
-Jynx là ứng dụng bạn đồng hành thế hệ mới cho game thủ — một ứng dụng LFG miễn phí ghép bạn với đồng đội tương thích theo game, rank và phong cách chơi, thay vì cuộn vô hạn các kênh LFG.
+Jynx là ứng dụng bạn đồng hành thế hệ mới cho game thủ — một ứng dụng LFG miễn phí, nơi bạn lọc đồng đội theo game, nền tảng và ngôn ngữ, cùng rank tự khai, vai trò và khu vực với những game có các mục này, thay vì cuộn vô hạn các kênh LFG.
 
 Đạt 4,3 trên Google Play tại Brazil (124 lượt đánh giá, 10K+ lượt cài đặt) · Mới trên App Store · tính đến tháng 12 năm 2026.
 
 ## Tải Jynx trên iOS, Android, Windows, Mac hay web
 
-Jynx có trên mọi cửa hàng ứng dụng lớn và trong trình duyệt của bạn — chọn nền tảng và bắt đầu ghép đôi trong vài phút.
+Tải Jynx từ App Store, Mac App Store, Google Play hoặc Microsoft Store, hoặc mở ngay trong trình duyệt. Chọn nền tảng của bạn và bắt đầu vuốt.
 
-- Tìm đồng đội trên iOS Tải ứng dụng để tìm đồng đội gaming từ App Store và ghép đôi với người chơi gần trình độ của bạn. Yêu cầu iOS 15.5 trở lên. [Download Jynx on the App Store](https://apps.apple.com/vn/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
-- Tìm duo của bạn trên Android Tải ứng dụng tìm duo trên Google Play và kết bạn gaming trong vài phút. Yêu cầu Android 8.0 trở lên. [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
-- Tìm đồng đội trên Windows Tải ứng dụng tìm duo từ Microsoft Store và kết bạn gaming trong vài phút. [Tải Jynx trên Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
+- Tìm đồng đội trên iOS Tải ứng dụng từ App Store để tìm đồng đội gaming, và lọc người chơi theo rank tự khai trong các game có xếp hạng. Yêu cầu iOS 15.5 trở lên. [Download Jynx on the App Store](https://apps.apple.com/vn/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
+- Tìm duo của bạn trên Android Tải ứng dụng tìm duo trên Google Play và tìm đồng đội cho các game bạn chơi. Yêu cầu Android 7.0 trở lên. [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
+- Tìm đồng đội trên Windows Tải ứng dụng tìm duo từ Microsoft Store và tìm đồng đội ngay từ PC của bạn. [Tải Jynx trên Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
 - Tìm đồng đội trên Mac Tải ứng dụng Mac trên Mac App Store và kết bạn gaming ngay từ máy tính của bạn. Yêu cầu macOS 12.0 trở lên. [Tải Jynx trên Mac App Store](https://apps.apple.com/vn/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
 - Chơi trên web Mở ứng dụng web Jynx trong trình duyệt và bắt đầu ghép đôi ngay — không tải xuống, không cài đặt. Hoạt động trên desktop và di động. [Chơi trên web](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
@@ -51,11 +51,11 @@ Jynx có trên iOS, Android, Windows, Mac và web — cùng một ứng dụng t
 
 ### Làm cách nào để tải Jynx?
 
-Tải Jynx từ Apple App Store hoặc Google Play, hoặc chơi ngay trên web tại web.jynx.app — không cần cài đặt.
+Tải Jynx từ App Store, Mac App Store, Google Play hoặc Microsoft Store, hoặc mở ngay trong trình duyệt tại web.jynx.app — dùng trên trình duyệt thì không cần cài đặt.
 
 ### Yêu cầu hệ thống là gì?
 
-Jynx yêu cầu iOS 15.5 trở lên cho iPhone, macOS 12.0 trở lên cho Mac, và Android 8.0 trở lên cho thiết bị Android.
+Jynx yêu cầu iOS 15.5 trở lên cho iPhone, macOS 12.0 trở lên cho Mac, và Android 7.0 trở lên cho thiết bị Android.
 
 ### Có file APK của Jynx để tải không?
 

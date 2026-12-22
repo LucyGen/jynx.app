@@ -1,23 +1,22 @@
 {
   "meta": {
     "title": "Jynx: Aplikasi Matchmaking Gaming | Temukan Rekan LFG",
-    "description": "Temukan rekan tim gaming sempurna dengan matchmaking cerdas Jynx. Cocokkan berdasarkan skill, role, dan gaya bermain, bergabung dengan komunitas, dan berhenti bermain sendirian.",
-    "keywords": "aplikasi matchmaking gaming, smart matchmaking, temukan rekan tim gaming, platform sosial gaming, alternatif LFG, pencari squad gaming, gaming kompetitif, komunitas gaming, matchmaking esports, rekan tim League of Legends, matchmaking Valorant",
-    "og_title": "Jynx - Aplikasi Matchmaking Gaming Cerdas | Tempat Gaming Menjadi Sosial",
-    "og_description": "Temukan squad gaming sempurna dengan matchmaking cerdas. Berhenti bermain sendirian.",
+    "description": "Temukan rekan tim di Jynx: filter game, platform, dan bahasa, plus rank yang dideklarasikan, role, dan region jika tersedia. Swipe, match, ngobrol di ruang voice.",
+    "og_title": "Jynx: Aplikasi Matchmaking Gaming | Tempat Gaming Jadi Sosial",
+    "og_description": "Temukan duo dan squad untuk game yang Anda mainkan. Filter berdasarkan game, platform, dan bahasa, swipe untuk match, lalu ngobrol di aplikasi yang sama.",
     "og_image_alt": "Platform Matchmaking Gaming Jynx - Temukan Squad Sempurna Anda",
-    "twitter_title": "Jynx - Aplikasi Matchmaking Gaming Cerdas | Tempat Gaming Menjadi Sosial",
-    "twitter_description": "Temukan squad gaming sempurna dengan matchmaking cerdas. Berhenti bermain sendirian.",
+    "twitter_title": "Jynx: Aplikasi Matchmaking Gaming | Tempat Gaming Jadi Sosial",
+    "twitter_description": "Temukan duo dan squad untuk game yang Anda mainkan. Filter berdasarkan game, platform, dan bahasa, swipe untuk match, lalu ngobrol di aplikasi yang sama.",
     "twitter_image_alt": "Platform Matchmaking Gaming Jynx"
   },
   "about": {
     "meta": {
       "title": "Tentang Jynx | Platform Sosial Gaming yang Dibangun oleh Gamer",
       "description": "Pelajari lebih lanjut tentang Jynx, platform komunitas gaming yang didirikan oleh gamer, mengubah gaming solo menjadi pengalaman sosial, dan membantu Anda menemukan rekan tim.",
-      "og_title": "Tentang Jynx - Kenali Tim di Balik Smart Gaming Matchmaking",
+      "og_title": "Tentang Jynx: Kenali Tim di Balik Aplikasi Pencari Rekan Tim",
       "og_description": "Didirikan oleh gamer untuk gamer. Pelajari misi Jynx untuk mengubah gaming solo menjadi pengalaman sosial.",
       "og_image_alt": "Tim Jynx dan Tinjauan Platform",
-      "twitter_title": "Tentang Jynx - Kenali Tim di Balik Smart Gaming Matchmaking",
+      "twitter_title": "Tentang Jynx: Kenali Tim di Balik Aplikasi Pencari Rekan Tim",
       "twitter_description": "Didirikan oleh gamer untuk gamer. Pelajari misi Jynx.",
       "twitter_image_alt": "Tentang Platform Jynx"
     },
@@ -25,8 +24,8 @@
     "subtitle": "Mengubah gaming dari solo menjadi sosial",
     "story": {
       "title": "Kisah Kami",
-      "p1": "Didirikan pada tahun 2024, Jynx lahir dari visi yang sederhana namun kuat: mengubah cara gamer terhubung dan bermain bersama. Kami memahami frustrasi membuang waktu gaming berharga untuk mencari rekan tim yang kompatibel atau kesulitan menemukan pemain yang sesuai dengan level skill dan gaya gaming Anda.",
-      "p2": "Platform kami berfungsi sebagai jembatan antara pengalaman gaming solo dan team play yang memuaskan, memungkinkan Anda dengan cepat menemukan teman gaming sempurna berdasarkan level skill, gaya bermain, dan kepribadian."
+      "p1": "Didirikan pada tahun 2024, Jynx lahir dari visi yang sederhana namun kuat: mengubah cara gamer terhubung dan bermain bersama. Kami tahu betapa menyebalkannya membuang waktu bermain yang berharga untuk mencari rekan tim yang selevel dan benar-benar ingin bermain dengan cara yang sama seperti Anda.",
+      "p2": "Jynx membawa Anda dari bermain sendirian ke bermain dalam tim. Anda memfilter pemain berdasarkan game, platform, dan bahasa, plus rank yang dideklarasikan, role, dan region di game yang memilikinya. Setiap profil menampilkan gaya bermain pemainnya, jadi Anda bisa membacanya sebelum match."
     },
     "problem": {
       "title": "Masalah yang Kami Selesaikan",
@@ -37,7 +36,7 @@
         "disconnected": "Merasa terputus dari komunitas gaming yang lebih luas",
         "relationships": "Kesulitan membangun hubungan gaming yang langgeng"
       },
-      "conclusion": "Jynx mengatasi masalah-masalah ini dengan sistem matchmaking inovatif yang dirancang khusus untuk gamer, oleh gamer."
+      "conclusion": "Jynx mengatasi masalah-masalah ini dengan filter pemain, swipe untuk match, serta chat dan voice bawaan, dibuat oleh gamer, untuk gamer."
     },
     "founders": {
       "title": "Pendiri Kami",
@@ -55,8 +54,8 @@
     "features": {
       "title": "Yang Membuat Jynx Berbeda",
       "elo": {
-        "title": "Antrean Match Berbasis ELO",
-        "description": "Algoritma matching canggih kami mempertimbangkan level skill (ELO) Anda untuk menghubungkan Anda dengan rekan tim dan lawan yang memberikan tingkat tantangan dan kompatibilitas yang tepat."
+        "title": "Antrean Match dengan Filter Sungguhan",
+        "description": "Swipe pemain yang sudah difilter berdasarkan game, platform, dan bahasa, plus rank yang dideklarasikan, role, dan region di game yang memilikinya. Baca dulu profilnya, lalu Anda yang memutuskan mau match dengan siapa."
       },
       "chat": {
         "title": "Sistem Chat Global",
@@ -64,7 +63,7 @@
       },
       "guilds": {
         "title": "Komunitas Berbasis Guild",
-        "description": "Temukan rumah gaming Anda dengan sistem \"guild\" unik kami. Bergabung dengan komunitas yang ada berdasarkan game favorit atau gaya bermain Anda, atau buat guild Anda sendiri dan menjadi pemimpin komunitas. Bangun reputasi Anda, bentuk budaya tim, dan kembangkan jaringan sekutu gaming Anda."
+        "description": "Temukan rumah gaming Anda dengan sistem \"guild\" unik kami. Bergabung dengan komunitas yang ada berdasarkan game favorit Anda, atau buat guild Anda sendiri dan menjadi pemimpin komunitas. Bangun reputasi Anda, bentuk budaya tim, dan kembangkan jaringan sekutu gaming Anda."
       }
     },
     "for_everyone": {
@@ -149,7 +148,12 @@
       "twitter_image_alt": "Kebijakan Privasi"
     },
     "title": "Kebijakan Privasi",
-    "last_updated": "Terakhir diperbarui: 21 Desember 2026",
+    "last_updated": "Terakhir diperbarui: 22 Desember 2026",
+    "changelog_v115": {
+      "title": "Perubahan pada Versi 1.15 (22 Desember 2026)",
+      "i1": "Memperbaiki §5.2: pemain lain disarankan berdasarkan filter yang Anda pilih dan aktivitas terbaru. Menghapus penyebutan matching berdasarkan gaya bermain, hal yang tidak dilakukan oleh aplikasi.",
+      "i2": "Memperbaiki §3.2 dan §4.3: data Riot Games ditampilkan di profil Anda, mengisi rank dan region yang digunakan filter match, dan dibandingkan dengan batas yang ditetapkan sesi dan komunitas."
+    },
     "changelog_v114": {
       "title": "Perubahan pada Versi 1.14 (21 Desember 2026)",
       "i1": "Menulis ulang entri §9 untuk Google Cloud / Firebase: menyebutkan entitas yang berkontrak dan dasar hukum LGPD Pasal 33, serta mencantumkan lokasi data.",
@@ -158,7 +162,7 @@
       "i4": "Menambahkan satu paragraf pada §11 tentang cara perubahan pemroses diumumkan.",
       "i5": "Menghapus catatan historis di §9 yang tidak lagi sesuai dengan daftar pemroses."
     },
-    "version": "Versi: 1.14",
+    "version": "Versi: 1.15",
     "intro": {
       "title": "1. Pendahuluan",
       "p1": "Jynx (\"kami\", \"kami\", \"aplikasi\") adalah platform gaming sosial yang memungkinkan pemain untuk terhubung, membentuk tim, dan bermain bersama.",
@@ -225,7 +229,7 @@
         "stats": "Statistik champion",
         "matches": "Riwayat pertandingan terkini",
         "reason_label": "Alasan Pengumpulan:",
-        "reason": "Menampilkan profil pemain Anda dan meningkatkan matching dengan pemain lain."
+        "reason": "Menampilkan profil pemain Anda, mengisi rank dan region yang digunakan filter match, dan memeriksa apakah Anda memenuhi batas yang ditetapkan sesi atau komunitas."
       },
       "technical": {
         "title": "3.3. Data Penggunaan dan Teknis",
@@ -310,7 +314,7 @@
       },
       "riot": {
         "title": "4.3. Riot Games API",
-        "p1": "Saat Anda menghubungkan akun Riot Games, kami mengambil statistik game Anda melalui API resmi Riot Games. Data ini hanya digunakan untuk menampilkan profil Anda dan meningkatkan matching.",
+        "p1": "Saat Anda menghubungkan akun Riot Games, kami mengambil statistik game Anda melalui API resmi Riot Games. Data ini hanya digunakan untuk menampilkan profil Anda, mengisi rank dan region yang digunakan filter match, dan memeriksa apakah Anda memenuhi batas yang ditetapkan sesi atau komunitas.",
         "policy_label": "Kebijakan Privasi Riot Games:",
         "policy": "https://www.riotgames.com/en/privacy-notice"
       },
@@ -389,7 +393,7 @@
       },
       "personalization": {
         "title": "2. Personalisasi:",
-        "matching": "Merekomendasikan rekan tim yang kompatibel (matching berbasis game, rank, gaya)",
+        "matching": "Menyarankan pemain lain berdasarkan filter yang Anda pilih (seperti game, platform, bahasa, usia, dan, untuk beberapa game, rank, role, dan region yang ditampilkan di profil) serta aktivitas terbaru; §5.11 menjelaskan penggunaan lokasi dan jarak",
         "content": "Menampilkan konten yang relevan"
       },
       "communication": {
@@ -1292,17 +1296,11 @@
   },
   "features": {
     "title": "Bermain Lebih Baik, Bersama",
-    "subtitle": "Alat komunitas gaming cerdas yang dirancang untuk pemain modern",
-    "description": "Berhenti berteriak ke kekosongan. Jynx mengubah gaming solo menjadi pengalaman sosial dengan secara cerdas menghubungkan rekan tim berdasarkan preferensi gaming, gaya bermain, dan level skill",
+    "description": "Tidak perlu lagi mencari teman main tanpa ada yang menjawab. Jynx mengubah gaming solo menjadi pengalaman sosial: atur filter Anda, swipe orang-orang yang memainkan game Anda, dan match dengan mereka yang ingin Anda ajak queue.",
     "destination": "Temukan, match, dan ngobrol di satu tempat: Jynx memadukan matchmaking dengan ruang voice native, sehingga squad terbentuk dan bermain di aplikasi yang sama.",
     "cards": {
-      "scheduling": {
-        "title": "Matchmaking Cerdas",
-        "description": "Temukan squad gaming sempurna dalam hitungan detik - pemain yang sesuai dengan level skill, gaya bermain, dan jadwal Anda"
-      },
       "finder": {
-        "title": "Penemuan Komunitas",
-        "description": "Temukan komunitas gaming yang sempurna sesuai dengan minat dan gaya bermain Anda"
+        "title": "Penemuan Komunitas"
       },
       "communication": {
         "title": "Komunikasi Real-time",
@@ -1312,16 +1310,12 @@
         "title": "Sesi Gaming",
         "description": "Rencanakan malam gaming Anda sebelumnya dan jangan pernah bingung mencari rekan tim lagi"
       }
-    },
-    "title_seo": "Bermain Lebih Baik, Bersama dengan Smart Matchmaking"
+    }
   },
   "gaming_sections": {
     "intelligent_matchmaking": {
-      "title": "Matchmaking Cerdas",
-      "subtitle": "Temukan rekan tim gaming sempurna dalam hitungan detik. Cocokkan berdasarkan level skill, gaya bermain, dan role favorit. Tidak ada lagi spam LFG.",
-      "title_seo": "Matchmaking Gaming Cerdas",
-      "subtitle_header": "Temukan Rekan Tim yang Sesuai dengan Level Skill & Gaya Bermain Anda",
-      "subtitle_seo": "Algoritma matchmaking cerdas kami menganalisis profil gaming Anda, level skill (ELO), gaya bermain yang disukai, dan ketersediaan untuk menemukan squad gaming sempurna dalam hitungan detik. Tidak perlu lagi menjelajahi posting LFG tanpa akhir atau menunggu di lobi kosong. Biarkan sistem kami melakukan pekerjaan dan menghubungkan Anda dengan rekan tim yang kompatibel secara otomatis."
+      "title": "Swipe untuk Match",
+      "subtitle": "Baca dulu profil tiap pemain: rank yang dideklarasikan, role, gaya bermain, dan jam main biasanya. Swipe kanan pada pemain yang ingin diajak main. Kalau dia juga swipe kanan, kalian bisa mulai chat. Tidak ada lagi spam LFG."
     },
     "community_building": {
       "title": "Membangun Komunitas",
@@ -1332,7 +1326,7 @@
     },
     "global_chat": {
       "title": "Chat Global",
-      "subtitle": "Terlibat dalam percakapan real-time dengan gamer di seluruh dunia melalui chat global. Menonjol dengan ELO-mu, temukan rekan tim yang sesuai dengan kepribadian dan energimu.",
+      "subtitle": "Ngobrol dengan gamer di seluruh dunia secara real-time di chat global. Ceritakan game yang sedang dimainkan, kenalan dengan orang yang energinya asyik, dan lanjutkan obrolannya dari sana.",
       "title_seo": "Chat & Komunikasi Gaming Real-Time",
       "subtitle_header": "Terhubung dengan Ribuan Gamer di Seluruh Dunia"
     },
@@ -1349,11 +1343,9 @@
   },
   "solution": {
     "title": "Kenalkan Jynx",
-    "description": "Platform cerdas kami menghubungkan Anda dengan teman gaming sempurna berdasarkan preferensi gameplay aktual Anda, memastikan setiap match mengarah pada pengalaman gaming yang lebih baik.",
     "benefits": {
       "scheduling": "Jadwalkan sesi gaming yang sesuai dengan ketersediaan semua orang",
-      "time": "Hemat jam mencari rekan tim yang kompatibel",
-      "playstyle": "Terhubung dengan pemain yang berbagi gaya komunikasi dan pendekatan game Anda"
+      "time": "Hemat jam mencari rekan tim yang kompatibel"
     }
   },
   "collaborative": {
@@ -1474,57 +1466,24 @@
     "cta_button": "Hubungi Kami!",
     "q1": {
       "question": "Apakah ada aplikasi seperti Tinder untuk gamer mencari rekan tim?",
-      "answer": "Ya, dan sudah saatnya. LFG tradisional itu rusak — kamu spam channel LFG, posting di subreddit dari 3 hari lalu, dan berharap seseorang yang berbicara bahasamu dan bermain di rankmu benar-benar online saat kamu online. Itu bukan sistem, itu judi dengan waktumu.<br><br>Jynx memungkinkanmu memfilter yang benar-benar penting: level skill yang serupa, role, bahasa, dan preferensi gaming yang sama. Kamu swipe calon rekan tim yang memenuhi kriteria KAMU dan lewati cold messaging yang canggung.<br><br>Bedanya? Kamu tidak berteriak ke kekosongan berharap seseorang merespons. Kamu hanya melihat orang yang sudah sesuai dengan rank-mu, berbicara bahasamu, dan bermain game-mu. Lebih sedikit waktu spam 'LFG' di chat, lebih banyak waktu in-game dengan orang yang benar-benar ingin kamu ajak bermain lagi. Dan saat kalian berdua swipe kanan, ruang voice hanya satu ketukan jauhnya — di dalam aplikasi."
+      "answer": "Ya: Jynx adalah aplikasi swipe-to-match untuk mencari rekan tim gaming. Anda memfilter pemain berdasarkan game, platform, dan bahasa, plus rank yang dideklarasikan, role, dan region di game yang memilikinya. Kalau kalian berdua swipe kanan, kalian bisa chat, lalu saling menelepon setelah match Anda mengizinkan panggilan dari Anda. Jynx tersedia di iOS, Android, Windows, Mac, dan web."
     },
     "q2": {
       "question": "Bagaimana cara bertemu gamer online dan membangun grup teman gaming?",
-      "answer": "Menemukan gamer itu mudah. Menemukan gamer yang TEPAT — di situlah semua orang gagal.<br><br>Kamu butuh rekan tim yang tersedia saat kamu bermain, berkomunikasi dalam bahasamu, dan sesuai level skill-mu. Itu bukan minta terlalu banyak — itu standar minimum.<br><br><strong>Yang benar-benar berhasil:</strong><br><strong>• Filter sebelum berkomitmen</strong> — Jelajahi profil pemain dengan statistik, ketersediaan, dan gaya bermain sebelum terhubung<br><strong>• Prioritaskan kompatibilitas</strong> — Zona waktu, rank, dan gaya komunikasi lebih penting daripada sekadar bermain game yang sama<br><strong>• Bangun bertahap</strong> — Fokus menemukan 2-3 rekan tim solid daripada bergabung mega-komunitas di mana koneksi bermakna lebih sulit terbentuk<br><br>Hindari platform yang memaksamu spam 'LFG' dan berharap respons. Waktumu lebih berharga dari itu."
+      "answer": "Mulailah dengan aplikasi seperti Jynx: filter pemain berdasarkan game, platform, dan bahasa, lalu swipe. Setiap profil menampilkan gaya bermain dan jam main biasanya, jadi Anda bisa membacanya sebelum match. Pertahankan dua atau tiga orang yang asyik diajak main, lalu rencanakan sesi game bersama supaya grup itu berkumpul lagi."
     },
     "q3": {
       "question": "Bagaimana cara menemukan rekan tim untuk game ranked di League of Legends dan Valorant?",
-      "answer": "Menemukan rekan tim ranked yang baik bukan soal kuantitas — tapi kompatibilitas. Bermain dengan random yang tidak komunikasi, rage quit setelah first blood, atau main role yang tidak nyaman buat mereka itu merugikan LP dan kewarasanmu.<br><br>Yang harus dicari di rekan tim ranked:<br><strong>• Rank asli</strong> — Pastikan mereka benar-benar di ELO-mu (bukan smurf atau boosted)<br><strong>• Kompatibilitas role</strong> — Cek champion pool dan role yang disukai sebelum queue<br><strong>• Ketersediaan konsisten</strong> — Ranked grinding butuh main reguler — temukan orang dengan jadwal serupa<br><strong>• Gaya komunikasi</strong> — Beberapa pemain prefer shotcalling, lainnya mau chat minimal. Tentukan ini dari awal.<br><br>Pendekatan terbaik? Gunakan platform dengan filter rank asli dan role — filter datang sebelum chat. Kamu akan menghabiskan lebih sedikit waktu dodging di champ select dan lebih banyak waktu climbing. <a href=\"/blog/league-of-legends-teammate-guide.html\">Kami menulis panduan lengkap mencari rekan tim League</a> — dan ini <a href=\"/id/blog/panduan-matchmaking-ai-game.html\">cara kerja AI matchmaking sebenarnya di balik layar</a>."
+      "answer": "Di Jynx, pilih League of Legends atau Valorant, lalu filter pemain berdasarkan rank yang dideklarasikan, role, region, dan bahasa. Pemain menyatakan rank mereka sendiri, jadi bandingkan rank di chat dan cek aturan party game-nya sebelum queue. Baca <a href=\"/blog/league-of-legends-teammate-guide.html\">panduan mencari rekan tim League of Legends</a> dan <a href=\"/id/blog/panduan-matchmaking-ai-game.html\">panduan matchmaking AI di game</a> dari kami."
     },
     "q4": {
       "question": "Apa alternatif terbaik untuk Discord untuk menemukan rekan tim gaming?",
-      "answer": "Discord bagus untuk chatting dengan rekan tim yang SUDAH kamu punya. Untuk menemukan yang baru? Itu alat yang salah.<br><br>Ini realitanya: Posting 'LFG' di server dengan 10.000 member berarti pesanmu tertimbun dalam hitungan menit. Kamu tidak punya cara untuk memfilter berdasarkan level skill, role, atau gaya bermain sebelum menghubungi. Dan yang paling penting — kamu melakukan semua pekerjaan. Spam channel, DM orang asing, berharap seseorang merespons.<br><br><strong>Yang sebenarnya kamu butuhkan adalah platform yang dirancang untuk discovery:</strong><br><strong>• Profil pemain</strong> — Lihat rank seseorang, jadwal, dan role yang disukai SEBELUM mengirim pesan<br><strong>• Filtering cerdas</strong> — Cari berdasarkan kriteria yang penting (bahasa, wilayah, level skill)<br><strong>• Active matching</strong> — Dapatkan rekomendasi alih-alih berteriak ke kekosongan<br><br>Jynx menutup lingkaran itu dalam satu aplikasi: match, buka ruang voice bersama — grup, 1:1, atau Chill Room yang selalu aktif — tanpa pernah meninggalkan percakapan yang dimulai dari satu swipe. <a href=\"/blog/where-to-find-gaming-teams.html\">Lihat panduan tempat menemukan tim gaming</a>. Untuk perbandingan berdampingan yang lengkap, baca <a href=\"/vs/jynx-vs-discord.html\">perbandingan Jynx vs Discord LFG</a> tulisan pendiri kami — 16 fitur, termasuk di mana Discord menang."
+      "answer": "Jynx adalah alternatif Discord yang dibuat untuk menemukan rekan tim baru: Anda memfilter pemain berdasarkan game, platform, dan bahasa, bukan memposting di channel LFG. Discord tetap rumah yang bagus untuk grup yang sudah Anda punya. Lihat <a href=\"/blog/where-to-find-gaming-teams.html\">tempat menemukan tim gaming</a> dan <a href=\"/vs/jynx-vs-discord.html\">perbandingan Jynx vs Discord LFG</a> tulisan pendiri kami."
     },
     "q5": {
       "question": "Apakah ada aplikasi dan platform matchmaking gaming gratis?",
       "answer": "Ya. Jynx gratis digunakan: akun, matchmaking, chat, dan komunitas Anda tidak berbayar, dengan batasan harian untuk like, scroll profil, rewind, dan permintaan chat.<br><br>Paket Jynx+ opsional — Basic, Classic, dan Elite — mengangkat batasan tersebut dan menambahkan lebih banyak, serta dua add-on dapat ditumpuk dengan tingkat mana pun.<br><br>Lihat <a href=\"/feature/subscription-tiers.html\">paket Jynx+</a> untuk setiap manfaat, berdampingan."
     }
-  },
-  "how_it_works": {
-    "title": "Cara Kerja Smart Gaming Matchmaking",
-    "subtitle": "Temukan squad gaming sempurna dalam 4 langkah sederhana",
-    "step1": {
-      "title": "Buat Profil Gaming Anda",
-      "description": "Beri tahu kami tentang preferensi gaming Anda: game favorit, level skill (ELO), gaya bermain (agresif, defensif, support), role yang disukai, dan kapan Anda bermain. Atur rank per game dan role Anda — filter berjalan atas apa yang Anda nyatakan.",
-      "feature1": "Hubungkan akun League of Legends & Valorant",
-      "feature2": "Atur jadwal gaming Anda",
-      "feature3": "Pilih gaya komunikasi yang disukai"
-    },
-    "step2": {
-      "title": "Sistem Kami Menganalisis Profil Anda",
-      "description": "Algoritma matchmaking cerdas kami memproses data gaming Anda, pola bermain, dan preferensi untuk membuat profil gamer unik Anda. Sistem belajar dari interaksi Anda untuk meningkatkan kualitas match seiring waktu.",
-      "feature1": "Matching berbasis algoritma lanjutan",
-      "feature2": "Sistem skor kompatibilitas",
-      "feature3": "Analisis perilaku dan komunikasi"
-    },
-    "step3": {
-      "title": "Dapatkan Match dengan Squad Anda",
-      "description": "Terima rekomendasi rekan tim instan berdasarkan profil Anda. Jelajahi pemain yang kompatibel, periksa statistik mereka, dan kirim permintaan koneksi. Sistem cerdas kami memastikan Anda dipasangkan dengan gamer yang melengkapi gaya bermain Anda.",
-      "feature1": "Saran rekan tim cerdas",
-      "feature2": "Profil pemain terperinci dengan statistik",
-      "feature3": "Permintaan koneksi satu klik"
-    },
-    "step4": {
-      "title": "Bermain Bersama & Menang Lebih Banyak",
-      "description": "Gunakan chat bawaan untuk berkoordinasi, jadwalkan sesi gaming, dan bangun persahabatan yang langgeng. Bergabung atau buat komunitas di sekitar game favorit Anda. Lacak performa squad Anda dan naik rank bersama.",
-      "feature1": "Chat dan notifikasi real-time",
-      "feature2": "Penjadwalan sesi gaming",
-      "feature3": "Pelacakan performa squad"
-    },
-    "cta": "Mulai Temukan Rekan Tim Sekarang - Gratis"
   },
   "theme-feedback": {
     "submit": "Kirim Umpan Balik",
@@ -1538,7 +1497,7 @@
       "title": "Unduh Jynx - Platform Sosial Gaming dan Aplikasi LFG",
       "description": "Unduh Jynx di iPhone, Android, Windows, Mac, atau di peramban Anda. Terhubung dengan gamer, temukan rekan tim, gabung komunitas, dan match dengan squad Anda.",
       "og_title": "Unduh Aplikasi Jynx - Temukan Squad Gaming Anda",
-      "og_description": "Dapatkan aplikasi Jynx di iOS, Android, Windows, Mac, atau web. Mulai temukan rekan tim yang kompatibel dengan matchmaking AI.",
+      "og_description": "Dapatkan aplikasi Jynx di iOS, Android, Windows, Mac, atau web. Filter pemain berdasarkan game, platform, dan bahasa, dan mulai temukan rekan tim hari ini.",
       "og_image_alt": "Unduh Aplikasi Gaming Jynx",
       "twitter_title": "Unduh Aplikasi Jynx - Temukan Squad Gaming Anda",
       "twitter_description": "Dapatkan aplikasi Jynx di iOS, Android, Windows, Mac, atau web. Mulai temukan rekan tim hari ini.",
@@ -1550,7 +1509,7 @@
       "title_line2": "Platform Sosial Gaming",
       "h1_line1": "Unduh Jynx",
       "h1_line2": "Aplikasi LFG Gratis untuk Rekan Tim Gaming",
-      "tagline": "Match dengan rekan tim dan duo yang kompatibel untuk game Anda — gratis di iOS, Android, Windows, Mac, dan web.",
+      "tagline": "Temukan rekan tim dan duo untuk game yang Anda mainkan — gratis di iOS, Android, Windows, Mac, dan web.",
       "web_cta": "Atau main langsung di web"
     },
     "store": {
@@ -1571,8 +1530,7 @@
       "copy_link": "Salin Link"
     },
     "info": {
-      "title": "Transformasikan Pengalaman Gaming Anda",
-      "description": "Jynx mengubah gaming solo menjadi pengalaman sosial dengan secara cerdas menghubungkan pemain berdasarkan preferensi gaming, gaya bermain, dan minat komunitas. Temukan squad gaming sempurna Anda dan jangan pernah bermain sendirian lagi."
+      "title": "Transformasikan Pengalaman Gaming Anda"
     },
     "js_messages": {
       "share_twitter": "Lihat Jynx - platform sosial gaming yang mengubah gaming solo menjadi pengalaman sosial! 🎮",
@@ -1613,18 +1571,18 @@
     },
     "intro": {
       "title": "Aplikasi pendamping untuk gamer",
-      "description": "Jynx adalah aplikasi pendamping gamer generasi baru — aplikasi LFG gratis yang memadankan Anda dengan rekan tim yang kompatibel berdasarkan game, rank, dan gaya bermain, alih-alih menggulir channel LFG tanpa akhir."
+      "description": "Jynx adalah aplikasi pendamping gamer generasi baru — aplikasi LFG gratis tempat Anda memfilter rekan tim berdasarkan game, platform, dan bahasa, plus rank yang dideklarasikan, role, dan region di game yang memilikinya, alih-alih menggulir channel LFG tanpa akhir."
     },
     "install": {
       "title": "Dapatkan Jynx di iOS, Android, Windows, Mac, atau web",
-      "subtitle": "Jynx tersedia di semua app store utama dan di peramban Anda — pilih platform Anda dan mulai match dalam hitungan menit.",
+      "subtitle": "Dapatkan Jynx dari App Store, Mac App Store, Google Play, atau Microsoft Store, atau buka di peramban Anda. Pilih platform Anda dan mulai swipe.",
       "ios": {
         "title": "Temukan rekan tim di iOS",
-        "description": "Unduh aplikasi untuk menemukan rekan tim gaming dari App Store dan match dengan pemain di sekitar level skill Anda. Memerlukan iOS 15.5 atau lebih baru."
+        "description": "Unduh aplikasinya dari App Store untuk menemukan rekan tim gaming, dan filter pemain berdasarkan rank yang dideklarasikan di game ranked. Memerlukan iOS 15.5 atau lebih baru."
       },
       "android": {
         "title": "Temukan duo Anda di Android",
-        "description": "Dapatkan aplikasi duo finder di Google Play dan bertemu teman gaming dalam hitungan menit. Memerlukan Android 8.0 atau lebih baru."
+        "description": "Dapatkan aplikasi duo finder di Google Play dan temukan rekan tim untuk game yang Anda mainkan. Memerlukan Android 7.0 atau lebih baru."
       },
       "web": {
         "title": "Main di web",
@@ -1633,7 +1591,7 @@
       },
       "windows": {
         "title": "Temukan rekan tim di Windows",
-        "description": "Dapatkan aplikasi duo finder dari Microsoft Store dan bertemu teman gaming dalam hitungan menit."
+        "description": "Dapatkan aplikasi duo finder dari Microsoft Store dan temukan rekan tim dari PC Anda."
       },
       "macos": {
         "title": "Temukan rekan tim di Mac",
@@ -1656,11 +1614,11 @@
       },
       "how": {
         "q": "Bagaimana cara mengunduh Jynx?",
-        "a": "Unduh Jynx dari Apple App Store atau Google Play, atau main langsung di web di web.jynx.app — tanpa perlu instal."
+        "a": "Unduh Jynx dari App Store, Mac App Store, Google Play, atau Microsoft Store, atau buka di peramban Anda di web.jynx.app — tanpa perlu instal."
       },
       "requirements": {
         "q": "Apa saja persyaratan sistemnya?",
-        "a": "Jynx memerlukan iOS 15.5 atau lebih baru untuk iPhone, macOS 12.0 atau lebih baru untuk Mac, dan Android 8.0 atau lebih baru untuk perangkat Android."
+        "a": "Jynx memerlukan iOS 15.5 atau lebih baru untuk iPhone, macOS 12.0 atau lebih baru untuk Mac, dan Android 7.0 atau lebih baru untuk perangkat Android."
       },
       "apk": {
         "q": "Apakah ada APK Jynx yang bisa diunduh?",
@@ -1674,8 +1632,8 @@
   },
   "personas": {
     "main_title": "UNTUK SIAPA JYNX",
-    "subtitle_prefix": "TIPE PEMAIN",
-    "subtitle_highlight": "YANG KAMI MATCHKAN",
+    "subtitle_prefix": "KAMI MEMBUATNYA",
+    "subtitle_highlight": "UNTUK PARA PEMAIN INI",
     "type_badge": "Tipe pemain",
     "persona1": {
       "quote": "Menemukan rekan tim konsisten di ELO saya seharusnya tidak berarti spamming Discord selama berjam-jam. Saya butuh pemain yang berkomunikasi, datang tepat waktu, dan benar-benar main role utama mereka.",
@@ -1713,7 +1671,7 @@
   "comparisons": {
     "cta_download": "Unduh Jynx",
     "cta_more": "Baca lebih banyak dari Jynx",
-    "cta_paragraph": "Ujian paling adil bagi aplikasi matching mana pun adalah rutinitas gaming Anda sendiri. Jynx gratis untuk alur matching lengkap — instal, siapkan profil Anda, dan lihat apakah matching yang mengutamakan kompatibilitas mengalahkan alternatifnya untuk game yang benar-benar Anda mainkan.",
+    "cta_paragraph": "Ujian paling adil bagi aplikasi matching mana pun adalah rutinitas gaming Anda sendiri. Jynx gratis digunakan — instal, siapkan profil Anda, filter game yang benar-benar Anda mainkan, dan lihat apakah Jynx mengalahkan alternatifnya.",
     "hub_label": "Perbandingan",
     "label_by": "Oleh",
     "label_category": "Kategori:",
@@ -1737,22 +1695,23 @@
     "table_heading_best": "Tabel perbandingan utama — {apps} aplikasi × {features} fitur",
     "table_heading_vs": "Perbandingan fitur head-to-head — {features} fitur",
     "table_intro_best": "Setiap fitur dinilai di setiap pesaing. Kolom Jynx disorot karena artikel ini ditandatangani secara editorial oleh seorang pendiri Jynx — baca bagian eksplisit \"di mana Jynx kalah\" di bawah sebelum menarik kesimpulan.",
-    "table_intro_vs": "Setiap fitur di mana kedua produk berbeda — termasuk baris di mana Jynx kalah. Kolom Jynx disorot karena artikel ini ditandatangani oleh seorang pendiri Jynx.",
-    "who_picks_format": "Siapa yang sebaiknya memilih {name}"
+    "table_intro_vs": "Kedua produk berdampingan, fitur demi fitur — termasuk baris di mana Jynx kalah. Kolom Jynx disorot karena artikel ini ditandatangani oleh seorang pendiri Jynx.",
+    "who_picks_format": "Siapa yang sebaiknya memilih {name}",
+    "label_if": "Jika:"
   },
   "comparison": {
     "title": "Seluruh siklusnya, dalam satu aplikasi.",
-    "intro": "Swipe, match, dan mulai mengobrol. Ruang voice dan chat berada di aplikasi yang sama tempat Anda menemukan squad — tanpa aplikasi kedua, tanpa pindah-pindah server, tanpa berbagi tautan untuk masuk ke panggilan.",
+    "intro": "Swipe, match, dan chat, lalu ngobrol lewat voice saat kalian berdua mau. Ruang voice dan chat berada di aplikasi yang sama tempat Anda menemukan squad — tanpa aplikasi kedua, tanpa pindah-pindah server, tanpa berbagi tautan untuk masuk ke panggilan.",
     "table": {
       "feature": "Fitur",
       "lfg": "LFG Tradisional",
-      "match_to_voice": "Match → Ruang Voice dalam Satu Ketukan",
+      "match_to_voice": "Match, Chat, dan Telepon dalam Satu Aplikasi (setelah match Anda mengizinkan panggilan)",
       "native_voice_chat": "Voice Chat Native — ruang grup, panggilan 1:1, Chill Room selalu aktif",
       "screen_share": "Screen Sharing di Ruang Voice",
       "play_now_matchmaking": "Play Now — Matchmaking Instan",
       "smart_team_builder": "Smart Team Builder",
       "game_session_matchmaking": "Game Sessions — jadwalkan dan atur sesi bermain",
-      "elo_matching": "Matching Berbasis Skill (ELO)",
+      "elo_matching": "Filter Rank yang Dideklarasikan",
       "community_search": "Pencarian & Penemuan Komunitas",
       "chat": "Chat Real-Time",
       "tournaments": "Organisasi Turnamen",
@@ -1767,7 +1726,6 @@
       "manual_posts": "Posting manual",
       "basic": "Dasar",
       "by_game_skill": "Berdasarkan Game, rank & Bahasa",
-      "on_computer_only": "Hanya di komputer",
       "servers": "Cari server dulu",
       "teams": "Tim",
       "advanced": "Lanjutan",
@@ -1779,11 +1737,9 @@
       "free_varies": "Gratis/Bervariasi"
     },
     "roadmap_note": "Di roadmap: Screen Sharing di Ruang Voice, Integrasi Profil Pemain, dan Smart Team Builder — tim otomatis terbentuk dan seimbang",
-    "footnote": "Perbandingan per November 2026. Discord dan LFG Tradisional mencerminkan fitur yang tersedia publik; kolom Jynx mencerminkan kemampuan aplikasi Jynx.",
+    "footnote": "Perbandingan per Desember 2026. Discord dan LFG Tradisional mencerminkan fitur yang tersedia publik; kolom Jynx mencerminkan kemampuan aplikasi Jynx.",
     "cta": {
-      "title": "Siap Merasakan Perbedaannya?",
-      "description": "Bergabunglah dengan gamer di seluruh dunia yang menemukan squad sempurna mereka dengan matchmaking AI Jynx",
-      "button": "Mulai Matching dengan AI - Gratis Selamanya"
+      "title": "Siap Merasakan Perbedaannya?"
     },
     "vs_link": "Ingin rincian lengkapnya? Baca perbandingan head-to-head tulisan pendiri: <a href=\"/vs/jynx-vs-discord.html\">Jynx vs Discord LFG</a> — 16 fitur, termasuk kekalahan yang jujur."
   },
@@ -1797,7 +1753,7 @@
       "index_title": "Blog Jynx | Tips & Panduan Matchmaking Gaming",
       "index_description": "Temukan tips ahli tentang matchmaking gaming, membangun komunitas, dan menemukan rekan tim yang sempurna. Panduan, strategi, dan wawasan.",
       "og_title": "Blog Jynx - Tips Matchmaking Gaming & Panduan Komunitas",
-      "og_description": "Panduan ahli tentang matchmaking AI, komunitas gaming, dan menemukan rekan tim yang sempurna. Tips dan strategi untuk gamer kompetitif.",
+      "og_description": "Panduan ahli tentang matchmaking gaming, komunitas, dan cara menemukan rekan tim. Tips dan strategi untuk gamer kompetitif.",
       "twitter_title": "Blog Jynx - Tips Matchmaking Gaming & Panduan Komunitas",
       "twitter_description": "Panduan ahli tentang matchmaking gaming dan membangun komunitas."
     },
@@ -1850,7 +1806,8 @@
       "tags": "Tag :",
       "author": {
         "title": "Tentang Penulis",
-        "follow": "Ikuti di"
+        "follow": "Ikuti di",
+        "default_name": "Tim Jynx"
       },
       "related": {
         "title": "Artikel Terkait",
@@ -1867,7 +1824,7 @@
         "heading_mid": "Bergabunglah dengan Ribuan Gamer",
         "heading_final": "Mulai Perjalanan Gaming Anda dengan Jynx",
         "tagline": "Siap meningkatkan pengalaman gaming Anda?",
-        "description": "Unduh Jynx dan terhubung dengan rekan tim yang kompatibel dalam hitungan menit"
+        "description": "Unduh Jynx dan temukan rekan tim untuk game yang Anda mainkan"
       },
       "related_posts": "Artikel Terkait",
       "contextual_links": {
@@ -2076,12 +2033,12 @@
       "roles": "Role",
       "queues": "Jenis queue",
       "competitors": "Alat LFG lain",
-      "tools": "Lanskap alat LFG (2026)",
+      "tools": "Lanskap alat LFG",
       "pain": "Titik sakit LFG khusus per game",
       "faq": "Pertanyaan yang sering diajukan",
       "crosslinks": "Sumber Jynx terkait",
       "quick_answer": "LFG dalam 60 detik",
-      "what_looks_like": "Seperti apa LFG di 2026",
+      "what_looks_like": "Seperti apa LFG saat ini",
       "key_stats": "Jumlah pemain",
       "archetypes": "Apa pun tipe pemain Anda",
       "faq_duo": "FAQ duo finder",
@@ -2096,14 +2053,14 @@
     "cta": {
       "label": "Dapatkan Jynx",
       "heading": "Temukan duo Anda di Jynx",
-      "sub": "Gratis. Filter rank, role, dan region.",
-      "subNoRoles": "Gratis. Filter rank dan region.",
-      "subNoRanks": "Gratis. Filter role dan region.",
-      "subNeither": "Gratis. Filter region.",
-      "subNoRegion": "Gratis. Filter rank dan role.",
-      "subNoRolesNoRegion": "Gratis. Filter rank.",
-      "subNoRanksNoRegion": "Gratis. Filter role.",
-      "subNeitherNoRegion": "Gratis."
+      "sub": "Gratis. Filter platform, bahasa, rank, role, dan region.",
+      "subNoRoles": "Gratis. Filter platform, bahasa, rank, dan region.",
+      "subNoRanks": "Gratis. Filter platform, bahasa, role, dan region.",
+      "subNeither": "Gratis. Filter platform, bahasa, dan region.",
+      "subNoRegion": "Gratis. Filter platform, bahasa, rank, dan role.",
+      "subNoRolesNoRegion": "Gratis. Filter platform, bahasa, dan rank.",
+      "subNoRanksNoRegion": "Gratis. Filter platform, bahasa, dan role.",
+      "subNeitherNoRegion": "Gratis. Filter platform dan bahasa."
     },
     "cta_final": {
       "label": "Dapatkan Jynx",
@@ -2114,11 +2071,35 @@
       "rights": "Hak cipta dilindungi undang-undang."
     },
     "breadcrumb_duo": "Duo Finder",
-    "breadcrumb_guide": "Panduan LFG"
+    "breadcrumb_guide": "Panduan LFG",
+    "squad": {
+      "breadcrumb": "Squad Finder",
+      "section_why": "Mengapa squad finder ini",
+      "heading_why": "Mengapa squad finder yang dibangun khusus",
+      "heading_faq": "FAQ squad finder",
+      "cta_heading": "Temukan squad Anda di Jynx",
+      "cta_final_sub": "Dapatkan Jynx dan temukan squad Anda hari ini."
+    },
+    "question": {
+      "quick_answer_duo": "Bagaimana cara mencari duo untuk {game}?",
+      "quick_answer_squad": "Bagaimana cara mencari squad untuk {game}?",
+      "why_duo": "Mengapa sulit mencari duo untuk {game}?",
+      "why_squad": "Mengapa sulit mencari squad untuk {game}?",
+      "archetypes": "Anda tipe pemain {game} yang seperti apa?"
+    },
+    "party_rules": {
+      "heading": "Aturan party dan cross-play {game}",
+      "party_size": "Batas jumlah anggota party",
+      "rank_spread": "Selisih rank yang diizinkan",
+      "crossplay": "Cross-play",
+      "source": "Sumber",
+      "checked": "Diperiksa pada",
+      "note": "Ini aturan dari game itu sendiri, bukan filter Jynx."
+    }
   },
   "games_section": {
     "title": "Temukan Game Anda",
-    "sub": "Duo finder dan panduan LFG untuk game yang Anda mainkan — temukan squad Anda lebih cepat.",
+    "sub": "Duo finder dan squad finder untuk game yang Anda mainkan — temukan tim Anda lebih cepat.",
     "cta": "Semua game",
     "glossary_teaser": {
       "title": "Dari Glosarium Gaming",
@@ -2126,8 +2107,13 @@
     }
   },
   "entity": {
-    "description": "Jynx adalah aplikasi pendamping gamer generasi baru. Filter rank, role, dan region per game menggantikan roulette lobi — swipe, match, dan queue dengan duo dan squad yang benar-benar cocok dengan game yang sudah Anda mainkan, lalu ngobrol di ruang voice native tanpa keluar dari aplikasi. Gratis di web, Windows, Mac, Android, dan iOS.",
-    "canonical_phrase": "aplikasi pendamping gamer generasi baru"
+    "description": "Jynx adalah aplikasi pendamping gamer generasi baru. Filter pemain berdasarkan game, platform, dan bahasa, plus rank yang dideklarasikan, role, dan region di game yang memilikinya. Swipe, match, dan queue dengan duo dan squad, lalu ngobrol di ruang voice native tanpa keluar dari aplikasi. Gratis di web, Windows, Mac, Android, dan iOS.",
+    "canonical_phrase": "aplikasi pendamping gamer generasi baru",
+    "what_is": {
+      "title": "Apa itu Jynx?",
+      "body": "Jynx adalah aplikasi gratis untuk gamer yang mencari rekan tim. Anda memfilter pemain berdasarkan game, platform, dan bahasa, plus rank yang dideklarasikan, role, dan region di game yang memilikinya, match lewat swipe, dan ngobrol di ruang voice bawaan di iOS, Android, Windows, Mac, dan web.",
+      "homonym": "Aplikasi Jynx bukan Pokémon Jynx dan bukan Jinx, champion League of Legends."
+    }
   },
   "consent": {
     "banner": {

@@ -33,31 +33,31 @@
     },
     {
       "id": "ki-gaming-matchmaking-leitfaden",
-      "title": "Der vollständige Leitfaden für KI-gestütztes Gaming-Matchmaking",
-      "excerpt": "Entdecken Sie, wie KI-gestütztes Matchmaking Gamern hilft, perfekte Mitspieler basierend auf Fähigkeiten, Spielstil und Persönlichkeit zu finden. Vollständiger Leitfaden mit Tipps, Tools und Strategien.",
+      "title": "KI-Matchmaking im Gaming: Was es kann und was es nicht weiß",
+      "excerpt": "Was KI-Matchmaking im Gaming wirklich leistet: welche Daten es liest, was es über Mitspieler nicht wissen kann, und eine Checkliste für ein Squad, das hält.",
       "tags": [
-        "KI",
-        "Matchmaking",
-        "Gaming",
+        "AI",
+        "matchmaking",
+        "gaming",
         "LFG",
-        "Mitspieler"
+        "teammates"
       ],
       "category": "matchmaking",
       "slug": "ki-gaming-matchmaking-leitfaden",
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/ai-gaming-matchmaking-guide/hero.webp",
-      "featured_image_alt": "KI-gestütztes Gaming-Matchmaking-Interface mit Spieler-Kompatibilitätswerten",
-      "reading_time": 14,
+      "featured_image_alt": "Illustration eines weißen Roboters und eines Gamers mit Visier-Headset, die sich gegenüberstehen",
+      "reading_time": 16,
       "locale": "de",
       "author": "jynx-team",
       "keywords": [
+        "KI-Matchmaking",
+        "KI Gaming Matchmaking",
         "Gaming Matchmaking",
-        "Gaming Mitspieler finden",
-        "LFG Alternative",
-        "KI Mitspieler",
-        "fähigkeitsbasiertes Matchmaking"
+        "Mitspieler finden",
+        "LFG Alternative"
       ]
     }
   ],
-  "generated_at": "content-3f67507bcf2b"
+  "generated_at": "content-22af653af32d"
 }

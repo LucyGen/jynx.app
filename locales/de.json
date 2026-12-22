@@ -1,23 +1,22 @@
 {
   "meta": {
     "title": "Jynx: Gaming Matchmaking App | LFG-Teamkollegen finden",
-    "description": "Finde deine perfekten Gaming-Teamkollegen mit Jynx' smartem Matchmaking. Matche nach Skill, Rolle und Spielstil, tritt Communities bei und spiel nie mehr allein.",
-    "keywords": "Gaming Matchmaking App, intelligentes Matchmaking, Gaming-Teamkollegen finden, Gaming Social Plattform, LFG Alternative, Gaming Squad Finder, Competitive Gaming, Gaming Community, Esports Matchmaking, League of Legends Teamkollegen, Valorant Matchmaking",
-    "og_title": "Jynx - Smart Gaming Matchmaking App | Wo Gaming sozial wird",
-    "og_description": "Finde dein perfektes Gaming-Squad mit intelligentem Matchmaking. Hör auf, allein zu spielen.",
+    "description": "Finde Gaming-Teamkollegen auf Jynx: Filtere nach Spiel, Plattform und Sprache, je nach Spiel auch nach angegebenem Rang, Rolle und Region. Swipen, matchen, reden.",
+    "og_title": "Jynx: Gaming Matchmaking App | Wo Gaming sozial wird",
+    "og_description": "Finde Duos und Squads für die Games, die du spielst. Filtere nach Spiel, Plattform und Sprache, matche per Swipe und sprich in derselben App.",
     "og_image_alt": "Jynx Gaming Matchmaking Plattform - Finde dein perfektes Squad",
-    "twitter_title": "Jynx - Smart Gaming Matchmaking App | Wo Gaming sozial wird",
-    "twitter_description": "Finde dein perfektes Gaming-Squad mit intelligentem Matchmaking. Hör auf, allein zu spielen.",
+    "twitter_title": "Jynx: Gaming Matchmaking App | Wo Gaming sozial wird",
+    "twitter_description": "Finde Duos und Squads für die Games, die du spielst. Filtere nach Spiel, Plattform und Sprache, matche per Swipe und sprich in derselben App.",
     "twitter_image_alt": "Jynx Gaming Matchmaking Plattform"
   },
   "about": {
     "meta": {
       "title": "Über Jynx | Die von Gamern entwickelte Gaming-Social-Plattform",
       "description": "Erfahre mehr über Jynx, die von Gamern gegründete Gaming-Community-Plattform, die Solo-Gaming zum sozialen Erlebnis macht und dir hilft, Teamkollegen zu finden.",
-      "og_title": "Über Jynx - Lerne das Team hinter Smart Gaming Matchmaking kennen",
+      "og_title": "Über Jynx: das Team hinter der App für die Teamkollegen-Suche",
       "og_description": "Von Gamern für Gamer gegründet. Erfahre mehr über Jynx' Mission, Solo-Gaming in soziale Erlebnisse zu verwandeln.",
       "og_image_alt": "Jynx Team und Plattformübersicht",
-      "twitter_title": "Über Jynx - Lerne das Team hinter Smart Gaming Matchmaking kennen",
+      "twitter_title": "Über Jynx: das Team hinter der App für die Teamkollegen-Suche",
       "twitter_description": "Von Gamern für Gamer gegründet. Erfahre mehr über Jynx' Mission.",
       "twitter_image_alt": "Über die Jynx Plattform"
     },
@@ -25,8 +24,8 @@
     "subtitle": "Gaming von Solo zu Social verwandeln",
     "story": {
       "title": "Unsere Geschichte",
-      "p1": "Gegründet 2024, entstand Jynx aus einer einfachen, aber kraftvollen Vision: die Art und Weise zu verändern, wie Gamer sich verbinden und zusammen spielen. Wir verstehen die Frustration, wertvolle Gaming-Zeit mit der Suche nach kompatiblen Teamkollegen zu verschwenden oder Schwierigkeiten zu haben, Spieler zu finden, die deinem Skill-Level und Gaming-Stil entsprechen.",
-      "p2": "Unsere Plattform dient als Brücke zwischen Solo-Gaming-Erfahrungen und erfüllendem Teamplay, sodass du schnell deine perfekten Gaming-Gefährten basierend auf Skill-Level, Spielstil und Persönlichkeit finden kannst."
+      "p1": "Jynx wurde 2024 mit einer einfachen, aber starken Vision gegründet: zu verändern, wie Gamer zueinanderfinden und zusammen spielen. Wir kennen den Frust, wertvolle Gaming-Zeit mit der Suche nach Teamkollegen auf deinem Niveau zu verlieren, die auch wirklich so spielen wollen wie du.",
+      "p2": "Jynx bringt dich vom Solo-Spiel ins Team. Du filterst Spieler nach Spiel, Plattform und Sprache und, wo das Spiel sie hat, auch nach angegebenem Rang, Rolle und Region. Jedes Profil zeigt den Spielstil des Spielers, sodass du ihn vor dem Match lesen kannst."
     },
     "problem": {
       "title": "Das Problem, das wir lösen",
@@ -37,7 +36,7 @@
         "disconnected": "Sich von der breiteren Gaming-Community abgekoppelt fühlen",
         "relationships": "Schwierigkeiten, dauerhafte Gaming-Beziehungen aufzubauen"
       },
-      "conclusion": "Jynx adressiert diese Schmerzpunkte mit innovativen Matchmaking-Systemen, die speziell für Gamer von Gamern entwickelt wurden."
+      "conclusion": "Jynx geht diese Probleme mit Spielerfiltern, Matching per Swipe und integriertem Chat und Voice an, von Gamern für Gamer gemacht."
     },
     "founders": {
       "title": "Unsere Gründer",
@@ -55,8 +54,8 @@
     "features": {
       "title": "Was Jynx anders macht",
       "elo": {
-        "title": "ELO-basierte Match-Warteschlange",
-        "description": "Unser ausgeklügelter Matching-Algorithmus berücksichtigt dein Skill-Level (ELO), um dich mit Teamkollegen und Gegnern zu verbinden, die das richtige Maß an Herausforderung und Kompatibilität bieten."
+        "title": "Match-Warteschlange mit echten Filtern",
+        "description": "Swipe durch Spieler, gefiltert nach Spiel, Plattform und Sprache und, wo das Spiel sie hat, nach angegebenem Rang, Rolle und Region. Du liest erst das Profil und entscheidest dann, mit wem du matchst."
       },
       "chat": {
         "title": "Globales Chat-System",
@@ -64,7 +63,7 @@
       },
       "guilds": {
         "title": "Gilden-basierte Communities",
-        "description": "Finde dein Gaming-Zuhause mit unserem einzigartigen \"Gilden\"-System. Tritt bestehenden Communities basierend auf deinen Lieblingsspielen oder Spielstilen bei oder erstelle deine eigene Gilde und werde Community-Leader. Baue deinen Ruf auf, etabliere deine Team-Kultur und erweitere dein Netzwerk an Gaming-Verbündeten."
+        "description": "Finde dein Gaming-Zuhause mit unserem einzigartigen \"Gilden\"-System. Tritt bestehenden Communities basierend auf deinen Lieblingsspielen bei oder erstelle deine eigene Gilde und werde Community-Leader. Baue deinen Ruf auf, etabliere deine Team-Kultur und erweitere dein Netzwerk an Gaming-Verbündeten."
       }
     },
     "for_everyone": {
@@ -149,7 +148,12 @@
       "twitter_image_alt": "Datenschutzerklärung"
     },
     "title": "Datenschutzerklärung",
-    "last_updated": "Zuletzt aktualisiert: 21. Dezember 2026",
+    "last_updated": "Zuletzt aktualisiert: 22. Dezember 2026",
+    "changelog_v115": {
+      "title": "Änderungen in Version 1.15 (22. Dezember 2026)",
+      "i1": "Korrigiert §5.2: Andere Spieler werden anhand der von dir gewählten Filter und der letzten Aktivität vorgeschlagen. Entfernt einen Hinweis auf Matching nach Spielstil, das die App nicht durchführt.",
+      "i2": "Korrigiert §3.2 und §4.3: Daten von Riot Games werden in deinem Profil angezeigt, füllen Rang und Region aus, die die Match-Filter verwenden, und werden mit den Beschränkungen von Sessions und Communitys abgeglichen."
+    },
     "changelog_v114": {
       "title": "Änderungen in Version 1.14 (21. Dezember 2026)",
       "i1": "Überarbeitet den Eintrag in §9 zu Google Cloud / Firebase: benennt die Vertragspartei und die Rechtsgrundlage nach LGPD Art. 33 und führt die Datenstandorte auf.",
@@ -158,7 +162,7 @@
       "i4": "Ergänzt §11 um einen Absatz dazu, wie Änderungen bei Auftragsverarbeitern bekannt gegeben werden.",
       "i5": "Entfernt in §9 eine historische Anmerkung, die nicht mehr zur Liste der Auftragsverarbeiter passte."
     },
-    "version": "Version: 1.14",
+    "version": "Version: 1.15",
     "intro": {
       "title": "1. Einleitung",
       "p1": "Jynx (\"wir\", \"unser\", \"die Anwendung\") ist eine Social-Gaming-Plattform, die es Spielern ermöglicht, sich zu verbinden, Teams zu bilden und zusammen zu spielen.",
@@ -225,7 +229,7 @@
         "stats": "Champion-Statistiken",
         "matches": "Kürzlicher Match-Verlauf",
         "reason_label": "Erhebungsgrund:",
-        "reason": "Anzeige deines Spielerprofils und Verbesserung des Matchings mit anderen Spielern."
+        "reason": "Anzeige deines Spielerprofils, Eintragen von Rang und Region, die die Match-Filter verwenden, und Prüfung, ob du die von einer Session oder Community festgelegten Beschränkungen einhältst."
       },
       "technical": {
         "title": "3.3. Nutzungs- und technische Daten",
@@ -310,7 +314,7 @@
       },
       "riot": {
         "title": "4.3. Riot Games API",
-        "p1": "Wenn du dein Riot Games-Konto verknüpfst, rufen wir deine Spielstatistiken über die offizielle Riot Games API ab. Diese Daten werden nur verwendet, um dein Profil anzuzeigen und das Matching zu verbessern.",
+        "p1": "Wenn du dein Riot Games-Konto verknüpfst, rufen wir deine Spielstatistiken über die offizielle Riot Games API ab. Diese Daten werden nur verwendet, um dein Profil anzuzeigen, Rang und Region einzutragen, die die Match-Filter verwenden, und zu prüfen, ob du die von einer Session oder Community festgelegten Beschränkungen einhältst.",
         "policy_label": "Riot Games Datenschutzerklärung:",
         "policy": "https://www.riotgames.com/en/privacy-notice"
       },
@@ -389,7 +393,7 @@
       },
       "personalization": {
         "title": "2. Personalisierung:",
-        "matching": "Kompatible Teamkollegen zu empfehlen (spielbasiertes, rang-, stil-basiertes Matching)",
+        "matching": "Andere Spieler anhand der von dir gewählten Filter (etwa Spiel, Plattform, Sprache, Alter und bei manchen Spielen der im Profil angezeigte Rang, die Rolle und die Region) und der letzten Aktivität vorzuschlagen; §5.11 beschreibt, wie Standort und Entfernung verwendet werden",
         "content": "Relevante Inhalte anzuzeigen"
       },
       "communication": {
@@ -1292,17 +1296,11 @@
   },
   "features": {
     "title": "Besser spielen, zusammen",
-    "subtitle": "Intelligente Gaming-Community-Tools für moderne Spieler",
-    "description": "Hör auf, ins Leere zu schreien. Jynx verwandelt Solo-Gaming in ein soziales Erlebnis, indem es Teamkollegen intelligent basierend auf Gaming-Präferenzen, Spielstilen und Skill-Level verbindet",
+    "description": "Hör auf, ins Leere zu schreien. Jynx macht aus Solo-Gaming ein soziales Erlebnis: Stell deine Filter ein, swipe durch Leute, die deine Games spielen, und matche mit denen, mit denen du in die Queue willst.",
     "destination": "Finde, matche und sprich an einem Ort: Jynx kombiniert das Matchmaking mit nativen Sprachräumen, sodass das Squad in derselben App entsteht und spielt.",
     "cards": {
-      "scheduling": {
-        "title": "Intelligentes Matchmaking",
-        "description": "Finde dein perfektes Gaming-Squad in Sekunden - Spieler, die zu deinem Skill-Level, Spielstil und Zeitplan passen"
-      },
       "finder": {
-        "title": "Community-Entdeckung",
-        "description": "Entdecke Gaming-Communities, die perfekt zu deinen Interessen und deinem Spielstil passen"
+        "title": "Community-Entdeckung"
       },
       "communication": {
         "title": "Echtzeit-Kommunikation",
@@ -1312,16 +1310,12 @@
         "title": "Gaming-Sessions",
         "description": "Plane deine Gaming-Abende im Voraus und suche nie wieder in letzter Minute nach Teamkollegen"
       }
-    },
-    "title_seo": "Besser spielen, zusammen mit Smart Matchmaking"
+    }
   },
   "gaming_sections": {
     "intelligent_matchmaking": {
-      "title": "Intelligentes Matchmaking",
-      "subtitle": "Finde deine perfekten Gaming-Teamkollegen in Sekunden. Matche basierend auf Skill-Level, Spielstil und bevorzugten Rollen. Kein LFG-Spam mehr.",
-      "title_seo": "Smartes Gaming-Matchmaking",
-      "subtitle_header": "Finde Teamkollegen, die zu deinem Skill-Level & Spielstil passen",
-      "subtitle_seo": "Unsere Smart-Matchmaking-Algorithmen analysieren dein Gaming-Profil, Skill-Level (ELO), bevorzugten Spielstil und Verfügbarkeit, um dein perfektes Gaming-Squad in Sekunden zu finden. Kein endloses Durchsuchen von LFG-Posts oder Warten in leeren Lobbys mehr. Lass unser System die Arbeit erledigen und verbinde dich automatisch mit kompatiblen Teamkollegen."
+      "title": "Swipen und matchen",
+      "subtitle": "Lies zuerst das Profil: angegebener Rang, Rollen, Spielstil und übliche Spielzeiten. Swipe bei allen nach rechts, mit denen du spielen willst. Swipen sie auch nach rechts, könnt ihr chatten. Kein LFG-Spam mehr."
     },
     "community_building": {
       "title": "Community-Aufbau",
@@ -1332,7 +1326,7 @@
     },
     "global_chat": {
       "title": "Globaler Chat",
-      "subtitle": "Beteilige dich an Echtzeit-Gesprächen mit Gamern weltweit über den globalen Chat. Hebe dich mit deinem ELO ab und finde Teamkollegen, die zu deiner Persönlichkeit und Energie passen.",
+      "subtitle": "Sprich im globalen Chat in Echtzeit mit Gamern aus aller Welt. Sag, was du spielst, lerne Leute kennen, deren Energie dir gefällt, und führ das Gespräch von dort aus weiter.",
       "title_seo": "Echtzeit-Gaming-Chat & Kommunikation",
       "subtitle_header": "Verbinde dich mit Tausenden von Gamern weltweit"
     },
@@ -1349,11 +1343,9 @@
   },
   "solution": {
     "title": "Lerne Jynx kennen",
-    "description": "Unsere intelligente Plattform verbindet dich mit den perfekten Gaming-Gefährten basierend auf deinen tatsächlichen Gameplay-Präferenzen, um sicherzustellen, dass jedes Match zu einem besseren Gaming-Erlebnis führt.",
     "benefits": {
       "scheduling": "Plane Gaming-Sessions, die mit der Verfügbarkeit aller funktionieren",
-      "time": "Spare Stunden bei der Suche nach kompatiblen Teamkollegen",
-      "playstyle": "Verbinde dich mit Spielern, die deinen Kommunikationsstil und Spiel-Ansatz teilen"
+      "time": "Spare Stunden bei der Suche nach kompatiblen Teamkollegen"
     }
   },
   "collaborative": {
@@ -1364,7 +1356,7 @@
   "form": {
     "email": {
       "label": "E-Mail-Adresse",
-      "placeholder": "Geben Sie Ihre E-Mail-Adresse ein",
+      "placeholder": "Gib deine E-Mail-Adresse ein",
       "error": "Bitte gib eine gültige E-Mail-Adresse ein"
     },
     "optional": "Optional",
@@ -1393,7 +1385,7 @@
     "subtitle": "Kein Spam. Wir kontaktieren dich nur mit wichtigen Jynx-News und Updates.",
     "yes": "Ja",
     "no": "Nein",
-    "textarea": "Sagen Sie uns, was Sie denken...",
+    "textarea": "Sag uns, was du denkst...",
     "submit": "Senden",
     "note": "Für immer kostenlos",
     "submitting": "Wird übermittelt...",
@@ -1474,57 +1466,24 @@
     "cta_button": "Kontaktiere uns!",
     "q1": {
       "question": "Gibt es eine Tinder-ähnliche App für Gamer, um Teamkollegen zu finden?",
-      "answer": "Ja, und es wurde auch höchste Zeit. Traditionelles LFG ist kaputt — du spammst LFG-Kanäle, postest in drei Tage alten Subreddit-Threads und hoffst, dass jemand, der deine Sprache spricht und in deinem Rang spielt, auch tatsächlich online ist, wenn du es bist. Das ist kein System, das ist Glücksspiel mit deiner Zeit.<br><br>Jynx lässt dich nach dem filtern, was wirklich zählt: ähnliche Skill-Levels, Rollen, Sprache und gemeinsame Gaming-Präferenzen. Du swipst durch potenzielle Teamkollegen, die DEINEN Kriterien entsprechen, und sparst dir das unangenehme Anschreiben von Fremden.<br><br>Der Unterschied? Du schreist nicht ins Leere in der Hoffnung, dass jemand antwortet. Du siehst nur Leute, die bereits zu deinem Rang passen, deine Sprache sprechen und deine Spiele spielen. Weniger Zeit damit, 'LFG' im Chat zu spammen, mehr Zeit im Spiel mit Leuten, mit denen du wirklich wieder zusammenspielen willst. Und wenn ihr beide nach rechts swipt, ist der Sprachraum nur einen Fingertipp entfernt — direkt in der App."
+      "answer": "Ja: Jynx ist eine App, in der du per Swipe Gaming-Teamkollegen findest. Du filterst Spieler nach Spiel, Plattform und Sprache und, wo das Spiel sie hat, nach angegebenem Rang, Rolle und Region. Swipt ihr beide nach rechts, könnt ihr chatten und euch anrufen, sobald dein Match Anrufe von dir zulässt. Jynx läuft auf iOS, Android, Windows, Mac und im Web."
     },
     "q2": {
       "question": "Wie trifft man Gamer online und baut eine Gaming-Freundesgruppe auf?",
-      "answer": "Gamer zu finden ist einfach. Die RICHTIGEN Gamer zu finden — daran scheitern alle.<br><br>Du brauchst Teamkollegen, die verfügbar sind, wenn du spielst, in deiner Sprache kommunizieren und zu deinem Skill-Level passen. Das ist nicht zu viel verlangt — das ist das absolute Minimum.<br><br><strong>Was wirklich funktioniert:</strong><br><strong>• Filtere, bevor du dich verpflichtest</strong> — Durchsuche Spielerprofile mit Stats, Verfügbarkeit und Spielstil, bevor du dich verbindest<br><strong>• Priorisiere Kompatibilität</strong> — Zeitzone, Rang und Kommunikationsstil sind wichtiger als nur dasselbe Spiel zu spielen<br><strong>• Baue schrittweise auf</strong> — Konzentriere dich darauf, 2-3 solide Teamkollegen zu finden, anstatt riesigen Communities beizutreten, in denen bedeutungsvolle Verbindungen schwieriger aufzubauen sind<br><br>Vermeide Plattformen, die dich zwingen, 'LFG' zu spammen und auf Antworten zu hoffen. Deine Zeit ist mehr wert."
+      "answer": "Fang mit einer App wie Jynx an: Filtere Spieler nach Spiel, Plattform und Sprache und swipe dann. Jedes Profil zeigt Spielstil und übliche Spielzeiten, du kannst beides also vor dem Match lesen. Bleib bei den zwei oder drei Leuten, mit denen du gern spielst, und plant zusammen eine Gaming-Session, damit sich die Gruppe wieder trifft."
     },
     "q3": {
       "question": "Wie findet man Teamkollegen für Ranked-Spiele in League of Legends und Valorant?",
-      "answer": "Gute Ranked-Teamkollegen zu finden geht nicht um Quantität — es geht um Kompatibilität. Mit Randoms zu spielen, die nicht kommunizieren, nach First Blood rage-quitten oder Rollen spielen, auf denen sie sich nicht wohlfühlen, kostet dich LP und Nerven.<br><br>Worauf man bei Ranked-Teamkollegen achten sollte:<br><strong>• Echter Rang</strong> — Stelle sicher, dass sie wirklich auf deinem ELO sind (nicht gesmurf oder geboosted)<br><strong>• Rollen-Kompatibilität</strong> — Überprüfe ihren Champion-Pool und bevorzugte Rollen, bevor du queust<br><strong>• Konsistente Verfügbarkeit</strong> — Ranked-Grinding erfordert regelmäßiges Spielen — finde Leute mit ähnlichen Zeitplänen<br><strong>• Kommunikationsstil</strong> — Einige Spieler bevorzugen Shotcalling, andere wollen minimalen Chat. Kläre das vorab.<br><br>Der beste Ansatz? Nutze Plattformen mit echten Rang- und Rollen-Filtern — der Filter kommt vor dem Chat. Du wirst weniger Zeit im Champ-Select mit Dodgen verbringen und mehr Zeit mit Klettern. <a href=\"/blog/league-of-legends-teammate-guide.html\">Wir haben den Guide zum Finden von League-Teamkollegen geschrieben</a> — und hier ist, <a href=\"/de/blog/ki-gaming-matchmaking-leitfaden.html\">wie KI-Matchmaking unter der Haube wirklich funktioniert</a>."
+      "answer": "Wähle auf Jynx League of Legends oder Valorant und filtere Spieler nach angegebenem Rang, Rolle, Region und Sprache. Spieler geben ihren Rang selbst an: Vergleicht eure Ränge also im Chat und prüft die Gruppenregeln des Spiels, bevor ihr in die Queue geht. Lies unseren <a href=\"/blog/league-of-legends-teammate-guide.html\">Guide zum Finden von League-of-Legends-Teamkollegen</a> und unseren <a href=\"/de/blog/ki-gaming-matchmaking-leitfaden.html\">Leitfaden zu KI im Gaming-Matchmaking</a>."
     },
     "q4": {
       "question": "Was sind die besten Alternativen zu Discord, um Gaming-Teamkollegen zu finden?",
-      "answer": "Discord ist großartig zum Chatten mit Teamkollegen, die du BEREITS hast. Zum Finden neuer? Das falsche Tool.<br><br>Die Realität: 'LFG' in einem Server mit 10.000 Mitgliedern zu posten bedeutet, dass deine Nachricht in Minuten begraben wird. Du hast keine Möglichkeit, nach Skill-Level, Rolle oder Spielstil zu filtern, bevor du dich meldest. Und am wichtigsten — du machst die ganze Arbeit. Kanäle spammen, Fremde anschreiben, hoffen, dass jemand antwortet.<br><br><strong>Was du wirklich brauchst, ist eine Plattform, die für Entdeckung gemacht ist:</strong><br><strong>• Spielerprofile</strong> — Sieh Rang, Zeitplan und bevorzugte Rollen einer Person BEVOR du eine Nachricht schreibst<br><strong>• Intelligente Filterung</strong> — Suche nach Kriterien, die zählen (Sprache, Region, Skill-Level)<br><strong>• Aktives Matching</strong> — Erhalte Empfehlungen, anstatt ins Leere zu schreien<br><br>Jynx schließt diese Schleife in einer App: matchen, gemeinsam einen Sprachraum öffnen — Gruppe, 1:1 oder ein immer verfügbares Chill Room — ohne je das Gespräch zu verlassen, das mit einem Swipe begann. <a href=\"/blog/where-to-find-gaming-teams.html\">Unser Guide: Wo du Gaming-Teams findest</a>. Für den kompletten Direktvergleich lies unseren von einem Gründer geschriebenen <a href=\"/vs/jynx-vs-discord.html\">Jynx-vs-Discord-LFG-Vergleich</a> — 16 Funktionen, einschließlich der Bereiche, in denen Discord gewinnt."
+      "answer": "Jynx ist eine Alternative zu Discord, die für die Suche nach neuen Teamkollegen gebaut ist: Du filterst Spieler nach Spiel, Plattform und Sprache, statt in einem LFG-Kanal zu posten. Für eine Gruppe, die du schon hast, bleibt Discord ein gutes Zuhause. Lies, <a href=\"/blog/where-to-find-gaming-teams.html\">wo du Gaming-Teams findest</a>, und unseren von einem Gründer geschriebenen <a href=\"/vs/jynx-vs-discord.html\">Jynx-vs-Discord-LFG-Vergleich</a>."
     },
     "q5": {
       "question": "Gibt es kostenlose Gaming-Matchmaking-Apps und -Plattformen?",
       "answer": "Ja. Jynx ist kostenlos nutzbar: Dein Konto, Matchmaking, Chat und Communities kosten nichts, mit täglichen Limits für Likes, Profil-Scrolls, Rewinds und Chat-Anfragen.<br><br>Die optionalen Jynx+ Pläne — Basic, Classic und Elite — heben diese Limits auf und bieten mehr, und zwei Add-ons stapeln sich mit jeder Stufe.<br><br>Alle Vorteile im direkten Vergleich findest du auf der Seite zu den <a href=\"/feature/subscription-tiers.html\">Jynx+ Plänen</a>."
     }
-  },
-  "how_it_works": {
-    "title": "Wie Smart Gaming Matchmaking funktioniert",
-    "subtitle": "Finde dein perfektes Gaming-Squad in 4 einfachen Schritten",
-    "step1": {
-      "title": "Erstelle dein Gaming-Profil",
-      "description": "Erzähle uns von deinen Gaming-Präferenzen: Lieblingsspiele, Skill-Level (ELO), Spielstil (aggressiv, defensiv, Support), bevorzugte Rollen und wann du spielst. Verbinde dein Riot Games-Konto, um Rang und Spielstil automatisch zu übernehmen.",
-      "feature1": "League of Legends & Valorant-Konten verknüpfen",
-      "feature2": "Setze deinen Gaming-Zeitplan",
-      "feature3": "Wähle deinen bevorzugten Kommunikationsstil"
-    },
-    "step2": {
-      "title": "Unser System analysiert dein Profil",
-      "description": "Unsere Smart-Matchmaking-Algorithmen verarbeiten deine Gaming-Daten, Spielmuster und Präferenzen, um dein einzigartiges Gamer-Profil zu erstellen. Das System lernt aus deinen Interaktionen, um die Match-Qualität im Laufe der Zeit zu verbessern.",
-      "feature1": "Fortschrittliches algorithmusbasiertes Matching",
-      "feature2": "Kompatibilitäts-Bewertungssystem",
-      "feature3": "Verhaltens- und Kommunikationsanalyse"
-    },
-    "step3": {
-      "title": "Werde mit deinem Squad gematcht",
-      "description": "Erhalte sofortige Teamkollegen-Empfehlungen basierend auf deinem Profil. Durchsuche kompatible Spieler, überprüfe ihre Stats und sende Verbindungsanfragen. Unser intelligentes System stellt sicher, dass du mit Gamern gematcht wirst, die deinen Spielstil ergänzen.",
-      "feature1": "Intelligente Teamkollegen-Vorschläge",
-      "feature2": "Detaillierte Spielerprofile mit Stats",
-      "feature3": "Ein-Klick-Verbindungsanfragen"
-    },
-    "step4": {
-      "title": "Spielt zusammen & gewinnt mehr",
-      "description": "Nutze den integrierten Chat zur Koordination, plane Gaming-Sessions und baue dauerhafte Freundschaften auf. Tritt Communities rund um deine Lieblingsspiele bei oder erstelle sie. Verfolge die Performance deines Squads und klettere gemeinsam die Ränge hinauf.",
-      "feature1": "Echtzeit-Chat und Benachrichtigungen",
-      "feature2": "Gaming-Session-Planung",
-      "feature3": "Squad-Performance-Tracking"
-    },
-    "cta": "Fang jetzt an, Teamkollegen zu finden - Es ist kostenlos"
   },
   "theme-feedback": {
     "submit": "Feedback senden",
@@ -1538,7 +1497,7 @@
       "title": "Jynx herunterladen - Gaming-Social-Plattform und LFG-App",
       "description": "Hol dir Jynx auf iPhone, Android, Windows, Mac oder im Browser. Verbinde dich mit Gamern, finde Teamkollegen, tritt Communities bei und matche mit deinem Squad.",
       "og_title": "Jynx App herunterladen - Finde dein Gaming-Squad",
-      "og_description": "Hol dir die Jynx-App auf iOS, Android, Windows, Mac oder im Web. Fang an, kompatible Teamkollegen mit KI-Matchmaking zu finden.",
+      "og_description": "Hol dir die Jynx-App auf iOS, Android, Windows, Mac oder im Web. Filtere Spieler nach Spiel, Plattform und Sprache und such noch heute Teamkollegen.",
       "og_image_alt": "Jynx Gaming App herunterladen",
       "twitter_title": "Jynx App herunterladen - Finde dein Gaming-Squad",
       "twitter_description": "Hol dir die Jynx-App auf iOS, Android, Windows, Mac oder im Web. Fang heute an, Teamkollegen zu finden.",
@@ -1550,7 +1509,7 @@
       "title_line2": "Gaming-Social-Plattform",
       "h1_line1": "Jynx herunterladen",
       "h1_line2": "Die kostenlose LFG-App für Gaming-Teamkollegen",
-      "tagline": "Matche mit kompatiblen Teamkollegen und Duos für deine Games — kostenlos auf iOS, Android, Windows, Mac und im Web.",
+      "tagline": "Finde Teamkollegen und Duos für die Games, die du spielst — kostenlos auf iOS, Android, Windows, Mac und im Web.",
       "web_cta": "Oder spiele direkt im Web"
     },
     "store": {
@@ -1571,8 +1530,7 @@
       "copy_link": "Link kopieren"
     },
     "info": {
-      "title": "Verwandle dein Gaming-Erlebnis",
-      "description": "Jynx verwandelt Solo-Gaming in ein soziales Erlebnis, indem es Spieler intelligent basierend auf Gaming-Präferenzen, Spielstilen und Community-Interessen verbindet. Finde dein perfektes Gaming-Squad und spiele nie wieder allein."
+      "title": "Verwandle dein Gaming-Erlebnis"
     },
     "js_messages": {
       "share_twitter": "Schau dir Jynx an - die Gaming-Social-Plattform, die Solo-Gaming in soziale Erlebnisse verwandelt! 🎮",
@@ -1613,18 +1571,18 @@
     },
     "intro": {
       "title": "Die Companion-App für Gamer",
-      "description": "Jynx ist die Companion-App der nächsten Generation für Gamer — eine kostenlose LFG-App, die dich nach Spiel, Rang und Spielstil mit kompatiblen Teamkollegen matcht, statt endlosem Scrollen durch LFG-Kanäle."
+      "description": "Jynx ist die Companion-App der nächsten Generation für Gamer — eine kostenlose LFG-App, in der du Teamkollegen nach Spiel, Plattform und Sprache filterst und, wo das Spiel sie hat, auch nach angegebenem Rang, Rolle und Region, statt endlos durch LFG-Kanäle zu scrollen."
     },
     "install": {
       "title": "Hol dir Jynx auf iOS, Android, Windows, Mac oder im Web",
-      "subtitle": "Jynx ist in allen großen App-Stores und im Browser verfügbar — wähle deine Plattform und starte in Minuten mit dem Matchen.",
+      "subtitle": "Hol dir Jynx aus dem App Store, dem Mac App Store, bei Google Play oder aus dem Microsoft Store oder öffne es im Browser. Wähle deine Plattform und fang an zu swipen.",
       "ios": {
         "title": "Finde Teamkollegen auf iOS",
-        "description": "Lade die App aus dem App Store herunter, um Gaming-Teamkollegen zu finden und mit Spielern nahe deinem Skill-Level zu matchen. Erfordert iOS 15.5 oder neuer."
+        "description": "Lade die App aus dem App Store herunter, um Gaming-Teamkollegen zu finden, und filtere Spieler in Ranked-Games nach angegebenem Rang. Erfordert iOS 15.5 oder neuer."
       },
       "android": {
         "title": "Finde dein Duo auf Android",
-        "description": "Hol dir die Duo-Finder-App bei Google Play und triff Gaming-Freunde in Minuten. Erfordert Android 8.0 oder neuer."
+        "description": "Hol dir die Duo-Finder-App bei Google Play und finde Teamkollegen für die Games, die du spielst. Erfordert Android 7.0 oder neuer."
       },
       "web": {
         "title": "Spiele im Web",
@@ -1633,7 +1591,7 @@
       },
       "windows": {
         "title": "Finde Teamkollegen auf Windows",
-        "description": "Hol dir die Duo-Finder-App aus dem Microsoft Store und triff Gaming-Freunde in Minuten."
+        "description": "Hol dir die Duo-Finder-App aus dem Microsoft Store und finde Teamkollegen direkt am PC."
       },
       "macos": {
         "title": "Finde Teamkollegen auf Mac",
@@ -1656,11 +1614,11 @@
       },
       "how": {
         "q": "Wie lade ich Jynx herunter?",
-        "a": "Lade Jynx aus dem Apple App Store oder bei Google Play herunter oder spiele direkt im Web unter web.jynx.app — keine Installation nötig."
+        "a": "Lade Jynx aus dem App Store, dem Mac App Store, bei Google Play oder aus dem Microsoft Store herunter oder öffne es in deinem Browser unter web.jynx.app — dort ist keine Installation nötig."
       },
       "requirements": {
         "q": "Was sind die Systemvoraussetzungen?",
-        "a": "Jynx erfordert iOS 15.5 oder neuer für iPhone, macOS 12.0 oder neuer für Mac und Android 8.0 oder neuer für Android-Geräte."
+        "a": "Jynx erfordert iOS 15.5 oder neuer für iPhone, macOS 12.0 oder neuer für Mac und Android 7.0 oder neuer für Android-Geräte."
       },
       "apk": {
         "q": "Gibt es eine Jynx-APK zum Download?",
@@ -1674,8 +1632,8 @@
   },
   "personas": {
     "main_title": "FÜR WEN JYNX GEDACHT IST",
-    "subtitle_prefix": "DER SPIELER",
-    "subtitle_highlight": "TYPEN, DIE WIR MATCHEN",
+    "subtitle_prefix": "DIE SPIELER,",
+    "subtitle_highlight": "FÜR DIE WIR ES GEBAUT HABEN",
     "type_badge": "Spielertyp",
     "persona1": {
       "quote": "Zuverlässige Teamkollegen in meinem ELO zu finden sollte nicht bedeuten, stundenlang Discord vollzuspammen. Ich brauche Spieler, die kommunizieren, pünktlich erscheinen und tatsächlich ihre Hauptrolle spielen.",
@@ -1713,7 +1671,7 @@
   "comparisons": {
     "cta_download": "Jynx herunterladen",
     "cta_more": "Mehr von Jynx lesen",
-    "cta_paragraph": "Der fairste Test jeder Matching-App ist deine eigene Gaming-Routine. Jynx ist für den kompletten Matching-Workflow kostenlos — installiere die App, richte dein Profil ein und sieh, ob kompatibilitätsbasiertes Matching die Alternativen schlägt, für die Games, die du wirklich spielst.",
+    "cta_paragraph": "Der fairste Test jeder Matching-App ist deine eigene Gaming-Routine. Jynx ist kostenlos nutzbar — installiere die App, richte dein Profil ein, filtere nach den Games, die du wirklich spielst, und sieh selbst, ob sie die Alternativen schlägt.",
     "hub_label": "Vergleiche",
     "label_by": "Von",
     "label_category": "Kategorie:",
@@ -1737,22 +1695,23 @@
     "table_heading_best": "Master-Vergleichstabelle — {apps} Apps × {features} Funktionen",
     "table_heading_vs": "Direktvergleich der Funktionen — {features} Funktionen",
     "table_intro_best": "Jede Funktion bewertet bei jedem Konkurrenten. Die Jynx-Spalte ist hervorgehoben, weil der Artikel redaktionell von einem Jynx-Gründer unterzeichnet ist — lies den expliziten Abschnitt \"Wo Jynx verliert\" unten, bevor du Schlüsse ziehst.",
-    "table_intro_vs": "Jede Funktion, bei der sich die beiden Produkte unterscheiden — einschließlich der Zeilen, in denen Jynx verliert. Die Jynx-Spalte ist hervorgehoben, weil dieser Artikel von einem Jynx-Gründer unterzeichnet ist.",
-    "who_picks_format": "Wer {name} wählen sollte"
+    "table_intro_vs": "Die beiden Produkte im direkten Vergleich, Funktion für Funktion — einschließlich der Zeilen, in denen Jynx verliert. Die Jynx-Spalte ist hervorgehoben, weil dieser Artikel von einem Jynx-Gründer unterzeichnet ist.",
+    "who_picks_format": "Wer {name} wählen sollte",
+    "label_if": "Wenn:"
   },
   "comparison": {
     "title": "Die ganze Schleife, in einer App.",
-    "intro": "Swipen, matchen und anfangen zu reden. Sprachräume und Chat leben in derselben App, in der du dein Squad gefunden hast — keine zweite App, kein Server-Hopping, kein Link-Teilen, um in einen Anruf zu kommen.",
+    "intro": "Swipen, matchen, chatten und dann reden, wenn ihr beide wollt. Sprachräume und Chat leben in derselben App, in der du dein Squad gefunden hast — keine zweite App, kein Server-Hopping, kein Link-Teilen, um in einen Anruf zu kommen.",
     "table": {
       "feature": "Funktion",
       "lfg": "Traditionelles LFG",
-      "match_to_voice": "Match → Sprachraum mit einem Tipp",
+      "match_to_voice": "Matchen, chatten und anrufen in einer App (sobald dein Match Anrufe von dir zulässt)",
       "native_voice_chat": "Nativer Voice-Chat — Gruppenräume, 1:1-Anrufe, immer verfügbare Chill Rooms",
       "screen_share": "Bildschirmfreigabe in Sprachräumen",
       "play_now_matchmaking": "Play Now — Instant-Matchmaking",
       "smart_team_builder": "Smart Team Builder",
       "game_session_matchmaking": "Game Sessions — Spielen planen und organisieren",
-      "elo_matching": "Skill-basiertes Matching (ELO)",
+      "elo_matching": "Filter nach angegebenem Rang",
       "community_search": "Community-Suche & Entdeckung",
       "chat": "Echtzeit-Chat",
       "tournaments": "Turnier-Organisation",
@@ -1767,7 +1726,6 @@
       "manual_posts": "Manuelle Posts",
       "basic": "Basis",
       "by_game_skill": "Nach Spiel, Rang & Sprache",
-      "on_computer_only": "Nur am Computer",
       "servers": "Erst einen Server finden",
       "teams": "Teams",
       "advanced": "Erweitert",
@@ -1779,11 +1737,9 @@
       "free_varies": "Kostenlos/Variiert"
     },
     "roadmap_note": "Auf der Roadmap: Bildschirmfreigabe in Sprachräumen, Spielerprofil-Integration und Smart Team Builder — automatisch gebildete, ausgewogene Teams",
-    "footnote": "Vergleich Stand November 2026. Discord und traditionelles LFG spiegeln ihre öffentlich verfügbaren Funktionen wider; die Jynx-Spalte spiegelt die Fähigkeiten der Jynx-App wider.",
+    "footnote": "Vergleich Stand Dezember 2026. Discord und traditionelles LFG spiegeln ihre öffentlich verfügbaren Funktionen wider; die Jynx-Spalte spiegelt die Fähigkeiten der Jynx-App wider.",
     "cta": {
-      "title": "Bereit, den Unterschied zu erleben?",
-      "description": "Tritt Gamern weltweit bei und finde dein perfektes Squad mit Jynx KI-Matchmaking",
-      "button": "Fang an zu matchen mit KI - Für immer kostenlos"
+      "title": "Bereit, den Unterschied zu erleben?"
     },
     "vs_link": "Willst du die vollständige Aufschlüsselung? Lies den von einem Gründer geschriebenen Direktvergleich: <a href=\"/vs/jynx-vs-discord.html\">Jynx vs Discord LFG</a> — 16 Funktionen, ehrliche Niederlagen inklusive."
   },
@@ -1797,7 +1753,7 @@
       "index_title": "Jynx Blog | Gaming-Matchmaking Tipps & Anleitungen",
       "index_description": "Entdecken Sie Expertentipps zu Gaming-Matchmaking, Community-Aufbau und der Suche nach perfekten Teamkollegen. Anleitungen, Strategien und Einblicke.",
       "og_title": "Jynx Blog - Gaming-Matchmaking Tipps & Community-Anleitungen",
-      "og_description": "Expertenanleitungen zu KI-Matchmaking, Gaming-Communities und perfekten Teamkollegen. Tipps und Strategien für kompetitive Gamer.",
+      "og_description": "Expertenanleitungen zu Gaming-Matchmaking, Communities und der Suche nach Teamkollegen. Tipps und Strategien für kompetitive Gamer.",
       "twitter_title": "Jynx Blog - Gaming-Matchmaking Tipps & Community-Anleitungen",
       "twitter_description": "Expertenanleitungen zu Gaming-Matchmaking und Community-Aufbau."
     },
@@ -1850,7 +1806,8 @@
       "tags": "Tags :",
       "author": {
         "title": "Über den Autor",
-        "follow": "Folgen auf"
+        "follow": "Folgen auf",
+        "default_name": "Jynx-Team"
       },
       "related": {
         "title": "Verwandte Artikel",
@@ -1865,9 +1822,9 @@
         "button": "Jynx Herunterladen",
         "heading_early": "Bereit, Ihr Perfektes Squad zu Finden?",
         "heading_mid": "Schließen Sie sich Tausenden von Gamern an",
-        "heading_final": "Starte deine Gaming-Reise mit Jynx",
+        "heading_final": "Starten Sie Ihre Gaming-Reise mit Jynx",
         "tagline": "Bereit, Ihr Gaming-Erlebnis zu verbessern?",
-        "description": "Laden Sie Jynx herunter und verbinden Sie sich in Minuten mit kompatiblen Teamkollegen"
+        "description": "Laden Sie Jynx herunter und finden Sie Teamkollegen für die Games, die Sie spielen"
       },
       "related_posts": "Ähnliche Artikel",
       "contextual_links": {
@@ -1945,7 +1902,7 @@
     },
     "input": {
       "placeholder": "Artikel durchsuchen...",
-      "aria_label": "Suchsuchfeld"
+      "aria_label": "Suchfeld"
     },
     "button": {
       "text": "Suchen",
@@ -2076,12 +2033,12 @@
       "roles": "Rollen",
       "queues": "Queue-Typen",
       "competitors": "Andere LFG-Tools",
-      "tools": "LFG-Tools-Landschaft (2026)",
+      "tools": "LFG-Tools-Landschaft",
       "pain": "Spielspezifische LFG-Schmerzpunkte",
       "faq": "Häufig gestellte Fragen",
       "crosslinks": "Verwandte Jynx-Ressourcen",
       "quick_answer": "LFG in 60 Sekunden",
-      "what_looks_like": "Wie LFG 2026 aussieht",
+      "what_looks_like": "Wie LFG heute aussieht",
       "key_stats": "Spielerzahlen",
       "archetypes": "Egal, was für ein Spieler du bist",
       "faq_duo": "Duo-Finder-FAQ",
@@ -2096,14 +2053,14 @@
     "cta": {
       "label": "Hol dir Jynx",
       "heading": "Finde dein Duo auf Jynx",
-      "sub": "Kostenlos. Rang-, Rollen- und Regionsfilter.",
-      "subNoRoles": "Kostenlos. Rang- und Regionsfilter.",
-      "subNoRanks": "Kostenlos. Rollen- und Regionsfilter.",
-      "subNeither": "Kostenlos. Regionsfilter.",
-      "subNoRegion": "Kostenlos. Rang- und Rollenfilter.",
-      "subNoRolesNoRegion": "Kostenlos. Rangfilter.",
-      "subNoRanksNoRegion": "Kostenlos. Rollenfilter.",
-      "subNeitherNoRegion": "Kostenlos."
+      "sub": "Kostenlos. Filter für Plattform, Sprache, Rang, Rolle und Region.",
+      "subNoRoles": "Kostenlos. Filter für Plattform, Sprache, Rang und Region.",
+      "subNoRanks": "Kostenlos. Filter für Plattform, Sprache, Rolle und Region.",
+      "subNeither": "Kostenlos. Filter für Plattform, Sprache und Region.",
+      "subNoRegion": "Kostenlos. Filter für Plattform, Sprache, Rang und Rolle.",
+      "subNoRolesNoRegion": "Kostenlos. Filter für Plattform, Sprache und Rang.",
+      "subNoRanksNoRegion": "Kostenlos. Filter für Plattform, Sprache und Rolle.",
+      "subNeitherNoRegion": "Kostenlos. Filter für Plattform und Sprache."
     },
     "cta_final": {
       "label": "Hol dir Jynx",
@@ -2114,11 +2071,35 @@
       "rights": "Alle Rechte vorbehalten."
     },
     "breadcrumb_duo": "Duo-Finder",
-    "breadcrumb_guide": "LFG-Guide"
+    "breadcrumb_guide": "LFG-Guide",
+    "squad": {
+      "breadcrumb": "Squad-Finder",
+      "section_why": "Warum dieser Squad-Finder",
+      "heading_why": "Warum ein eigener Squad-Finder",
+      "heading_faq": "Squad-Finder-FAQ",
+      "cta_heading": "Finde dein Squad auf Jynx",
+      "cta_final_sub": "Hol dir Jynx und finde heute dein Squad."
+    },
+    "question": {
+      "quick_answer_duo": "Wie finde ich ein Duo für {game}?",
+      "quick_answer_squad": "Wie finde ich ein Squad für {game}?",
+      "why_duo": "Warum ist es schwer, ein Duo für {game} zu finden?",
+      "why_squad": "Warum ist es schwer, ein Squad für {game} zu finden?",
+      "archetypes": "Welcher Spielertyp bist du in {game}?"
+    },
+    "party_rules": {
+      "heading": "{game}: Gruppenregeln und Crossplay",
+      "party_size": "Maximale Gruppengröße",
+      "rank_spread": "Erlaubter Rangabstand",
+      "crossplay": "Crossplay",
+      "source": "Quelle",
+      "checked": "Geprüft am",
+      "note": "Das sind die Regeln des Spiels selbst, keine Jynx-Filter."
+    }
   },
   "games_section": {
     "title": "Finde dein Spiel",
-    "sub": "Duo-Finder und LFG-Guides für die Games, die du spielst — finde dein Squad schneller.",
+    "sub": "Duo- und Squad-Finder für die Games, die du spielst — finde dein Team schneller.",
     "cta": "Alle Games",
     "glossary_teaser": {
       "title": "Aus dem Gaming-Glossar",
@@ -2126,8 +2107,13 @@
     }
   },
   "entity": {
-    "description": "Jynx ist die Companion-App der nächsten Generation für Gamer. Pro Spiel abgestimmte Filter für Rang, Rolle und Region ersetzen das Lobby-Roulette — swipe, matche und queue mit Duos und Squads, die zu den Games passen, die du bereits spielst, und sprich dann in nativen Sprachräumen, ohne die App zu verlassen. Kostenlos im Web, auf Windows, Mac, Android und iOS.",
-    "canonical_phrase": "Companion-App der nächsten Generation für Gamer"
+    "description": "Jynx ist die Companion-App der nächsten Generation für Gamer. Filtere Spieler nach Spiel, Plattform und Sprache und, wo das Spiel sie hat, nach angegebenem Rang, Rolle und Region. Swipe, matche und queue mit Duos und Squads und sprich dann in nativen Sprachräumen, ohne die App zu verlassen. Kostenlos im Web, auf Windows, Mac, Android und iOS.",
+    "canonical_phrase": "Companion-App der nächsten Generation für Gamer",
+    "what_is": {
+      "title": "Was ist Jynx?",
+      "body": "Jynx ist eine kostenlose App für Gamer, die Teamkollegen suchen. Du filterst Spieler nach Spiel, Plattform und Sprache und, wo das Spiel sie hat, nach angegebenem Rang, Rolle und Region, matchst per Swipe und sprichst in integrierten Sprachräumen auf iOS, Android, Windows, Mac und im Web.",
+      "homonym": "Die App Jynx ist weder das Pokémon Rossana (Jynx) noch der League-of-Legends-Champion Jinx."
+    }
   },
   "consent": {
     "banner": {

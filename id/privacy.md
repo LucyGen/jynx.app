@@ -3,15 +3,20 @@ title: "Kebijakan Privasi Jynx | Cara Kami Melindungi Data Anda"
 description: "Pelajari bagaimana Jynx melindungi privasi Anda dan menangani data Anda. Kebijakan privasi kami yang transparan menguraikan praktik kami, hak Anda, dan pilihan Anda."
 canonical: "https://jynx.app/id/privacy.html"
 locale: "id"
-dateModified: "2026-12-21"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
 # Kebijakan Privasi
 
-Terakhir diperbarui: 21 Desember 2026
+Terakhir diperbarui: 22 Desember 2026
 
-Versi: 1.14
+Versi: 1.15
+
+### Perubahan pada Versi 1.15 (22 Desember 2026)
+
+- Memperbaiki §5.2: pemain lain disarankan berdasarkan filter yang Anda pilih dan aktivitas terbaru. Menghapus penyebutan matching berdasarkan gaya bermain, hal yang tidak dilakukan oleh aplikasi.
+- Memperbaiki §3.2 dan §4.3: data Riot Games ditampilkan di profil Anda, mengisi rank dan region yang digunakan filter match, dan dibandingkan dengan batas yang ditetapkan sesi dan komunitas.
 
 ### Perubahan pada Versi 1.14 (21 Desember 2026)
 
@@ -135,7 +140,7 @@ Kami mengambil dari Riot Games API (dengan persetujuan Anda):
 - Statistik champion
 - Riwayat pertandingan terkini
 
-**Alasan Pengumpulan:** Menampilkan profil pemain Anda dan meningkatkan matching dengan pemain lain.
+**Alasan Pengumpulan:** Menampilkan profil pemain Anda, mengisi rank dan region yang digunakan filter match, dan memeriksa apakah Anda memenuhi batas yang ditetapkan sesi atau komunitas.
 
 ### 3.3. Data Penggunaan dan Teknis
 
@@ -213,7 +218,7 @@ Kami menggunakan Sentry untuk pelacakan error dan performa. Data yang dikumpulka
 
 ### 4.3. Riot Games API
 
-Saat Anda menghubungkan akun Riot Games, kami mengambil statistik game Anda melalui API resmi Riot Games. Data ini hanya digunakan untuk menampilkan profil Anda dan meningkatkan matching.
+Saat Anda menghubungkan akun Riot Games, kami mengambil statistik game Anda melalui API resmi Riot Games. Data ini hanya digunakan untuk menampilkan profil Anda, mengisi rank dan region yang digunakan filter match, dan memeriksa apakah Anda memenuhi batas yang ditetapkan sesi atau komunitas.
 
 **Kebijakan Privasi Riot Games:** https://www.riotgames.com/en/privacy-notice
 
@@ -302,7 +307,7 @@ Kami menggunakan data Anda untuk:
 
 ### 2. Personalisasi:
 
-- Merekomendasikan rekan tim yang kompatibel (matching berbasis game, rank, gaya)
+- Menyarankan pemain lain berdasarkan filter yang Anda pilih (seperti game, platform, bahasa, usia, dan, untuk beberapa game, rank, role, dan region yang ditampilkan di profil) serta aktivitas terbaru; §5.11 menjelaskan penggunaan lokasi dan jarak
 - Menampilkan konten yang relevan
 
 ### 3. Komunikasi (operasional / transaksional):

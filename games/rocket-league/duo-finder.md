@@ -19,7 +19,7 @@ Game: Rocket League (Vehicular Soccer)
 
 ## Find your duo on Jynx
 
-Free. Rank filters.
+Free. Filter by platform, language, and rank.
 
 Rocket League players use Jynx as a companion app to find a 2v2 partner or 3v3 teammates by declared rank, language, and platform — and say up front which playlist the badge is from.
 

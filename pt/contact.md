@@ -15,7 +15,7 @@ Como falar com a equipe por trás do Jynx — canais de email, links da comunida
 
 O suporte do Jynx funciona por canais de email — nós não usamos formulário de contato. Cada endereço desta página chega a uma caixa de entrada acompanhada por uma pessoa de verdade: sua mensagem vai direto para a equipe. Escolha o canal certo para o seu pedido e inclua o máximo de detalhes possível.
 
-Nós lemos todas as mensagens. As respostas do suporte costumam chegar em poucos dias úteis; português e inglês funcionam.
+Nós lemos todas as mensagens. As respostas do suporte costumam chegar em poucos dias úteis; você pode escrever em francês ou em inglês.
 
 ## Canais de email
 

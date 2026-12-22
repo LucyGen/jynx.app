@@ -19,7 +19,7 @@ Game: Marvel Rivals (Hero Shooter)
 
 ## Find your duo on Jynx
 
-Free. Rank and role filters.
+Free. Filter by platform, language, rank, and role.
 
 Built as a companion app for Marvel Rivals queues, Jynx filters on the rank you declare for the current season, Vanguard/Duelist/Strategist role, language, and platform — so the duo you built in Season 11 can keep queuing with you through Season 11.5.
 

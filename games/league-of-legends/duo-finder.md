@@ -19,7 +19,7 @@ Game: League of Legends (MOBA)
 
 ## Find your duo on Jynx
 
-Free. Rank, role, and region filters.
+Free. Filter by platform, language, rank, role, and region.
 
 LoL duos deserve a companion app that guards the second seat: Jynx filters by role and by a rank range you set to the window the Solo/Duo queue accepts, across server region and language.
 

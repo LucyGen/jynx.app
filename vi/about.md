@@ -11,11 +11,17 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Biến đổi game từ đơn lẻ đến xã hội
 
+## Jynx là gì?
+
+Jynx là ứng dụng tìm đồng đội miễn phí dành cho game thủ. Bạn lọc người chơi theo game, nền tảng và ngôn ngữ, cùng rank tự khai, vai trò và khu vực với những game có các mục này, vuốt để ghép đôi, và trò chuyện trong phòng thoại tích hợp sẵn trên iOS, Android, Windows, Mac và web.
+
+Ứng dụng Jynx không phải là Pokémon Jynx, cũng không phải tướng Jinx trong League of Legends.
+
 ## Câu Chuyện Của Chúng Tôi
 
-Được thành lập vào năm 2024, Jynx ra đời từ một tầm nhìn đơn giản nhưng mạnh mẽ: thay đổi cách game thủ kết nối và chơi cùng nhau. Chúng tôi hiểu sự bực bội khi phải lãng phí thời gian quý báu để tìm kiếm đồng đội phù hợp hoặc khó khăn trong việc tìm người chơi phù hợp với trình độ kỹ năng và phong cách chơi game của bạn.
+Được thành lập vào năm 2024, Jynx ra đời từ một tầm nhìn đơn giản nhưng mạnh mẽ: thay đổi cách game thủ kết nối và chơi cùng nhau. Chúng tôi hiểu cảm giác bực bội khi phí thời gian chơi game quý báu để đi tìm những đồng đội cùng trình và thật sự muốn chơi theo cách của bạn.
 
-Nền tảng của chúng tôi đóng vai trò là cầu nối giữa trải nghiệm chơi game đơn lẻ và trải nghiệm chơi đội đầy ý nghĩa, cho phép bạn nhanh chóng tìm thấy những người bạn đồng hành hoàn hảo dựa trên trình độ kỹ năng, phong cách chơi và tính cách.
+Jynx đưa bạn từ chơi một mình đến chơi cùng team. Bạn lọc người chơi theo game, nền tảng và ngôn ngữ, cùng rank tự khai, vai trò và khu vực với những game có các mục này. Mỗi hồ sơ hiển thị phong cách chơi của người đó để bạn đọc trước khi ghép đôi.
 
 ## Vấn Đề Chúng Tôi Đang Giải Quyết
 
@@ -26,13 +32,13 @@ Là những game thủ, chúng tôi đã trải nghiệm những thách thức n
 - Cảm thấy bị ngắt kết nối khỏi cộng đồng game rộng lớn hơn
 - Khó khăn trong việc xây dựng mối quan hệ game lâu dài
 
-Jynx giải quyết những điểm đau này với hệ thống ghép cặp đổi mới được thiết kế đặc biệt cho game thủ, bởi game thủ.
+Jynx giải quyết những vấn đề này bằng bộ lọc người chơi, thao tác vuốt để ghép đôi, cùng chat và thoại tích hợp sẵn, do game thủ làm ra cho game thủ.
 
 ## Điều Gì Làm Jynx Khác Biệt
 
-- Hàng Đợi Ghép Cặp Dựa Trên ELO Thuật toán ghép cặp tinh vi của chúng tôi xem xét trình độ kỹ năng (ELO) của bạn để kết nối bạn với đồng đội và đối thủ cung cấp mức độ thách thức và tương thích phù hợp.
+- Hàng Chờ Ghép Đôi Với Bộ Lọc Thực Sự Vuốt qua những người chơi đã lọc theo game, nền tảng và ngôn ngữ, cùng rank tự khai, vai trò và khu vực nếu game có. Bạn đọc hồ sơ trước, rồi tự quyết định ghép đôi với ai.
 - Hệ Thống Trò Chuyện Toàn Cầu Duy trì kết nối với cộng đồng game rộng lớn hơn thông qua hệ thống trò chuyện toàn cầu sôi động của chúng tôi, nơi bạn có thể thảo luận chiến lược, chia sẻ trải nghiệm hoặc đơn giản là thư giãn cùng những game thủ đồng nghiệp.
-- Cộng Đồng Dựa Trên Guild Tìm ngôi nhà game của bạn với hệ thống "guild" độc đáo của chúng tôi. Tham gia các cộng đồng hiện có dựa trên game yêu thích hoặc phong cách chơi của bạn, hoặc tạo guild của riêng bạn và trở thành một nhà lãnh đạo cộng đồng. Xây dựng danh tiếng của bạn, thiết lập văn hóa đội của bạn và phát triển mạng lưới đồng minh game của bạn.
+- Cộng Đồng Dựa Trên Guild Tìm ngôi nhà game của bạn với hệ thống "guild" độc đáo của chúng tôi. Tham gia các cộng đồng hiện có dựa trên game yêu thích của bạn, hoặc tạo guild của riêng bạn và trở thành một nhà lãnh đạo cộng đồng. Xây dựng danh tiếng của bạn, thiết lập văn hóa đội của bạn và phát triển mạng lưới đồng minh game của bạn.
 
 ## Những Người Sáng Lập
 

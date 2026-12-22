@@ -19,7 +19,7 @@ Game: Counter-Strike 2 (Tactical Shooter)
 
 ## Find your duo on Jynx
 
-Free. Rank and region filters.
+Free. Filter by platform, language, rank, and region.
 
 The Jynx companion app lines CS2 stacks up before anyone locks a lobby: Valve rank from Silver I to Global Elite, language, and region filtered, with queue intent and any second-ladder numbers stated on the profile — the fields a season-reset roster needs to hold together.
 

@@ -4,29 +4,29 @@
   "posts": [
     {
       "id": "ai-gaming-matchmaking-guide",
-      "title": "AI-চালিত গেমিং ম্যাচমেকিং: আপনার সম্পূর্ণ গাইড",
-      "excerpt": "জানুন কিভাবে AI-চালিত ম্যাচমেকিং গেমারদের দক্ষতা, খেলার স্টাইল এবং ব্যক্তিত্বের ভিত্তিতে নিখুঁত টিমমেট খুঁজতে সাহায্য করে। টিপস, টুলস এবং কৌশল সহ সম্পূর্ণ গাইড।",
+      "title": "AI গেমিং ম্যাচমেকিং: কী পারে, আর কী জানতে পারে না",
+      "excerpt": "AI গেমিং ম্যাচমেকিং আসলে কী করে: কোন ডেটা পড়ে, একজন টিমমেট সম্পর্কে কী জানতে পারে না, আর টেকসই স্কোয়াড গড়ার একটি চেকলিস্ট।",
       "tags": [
         "AI",
         "matchmaking",
         "gaming",
         "LFG",
-        "টিমমেট"
+        "teammates"
       ],
       "category": "matchmaking",
       "slug": "ai-gaming-matchmaking-guide",
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/ai-gaming-matchmaking-guide/hero.webp",
-      "featured_image_alt": "প্লেয়ার সামঞ্জস্য স্কোর দেখানো AI-চালিত গেমিং ম্যাচমেকিং ইন্টারফেস",
-      "reading_time": 14,
+      "featured_image_alt": "মুখোমুখি দাঁড়ানো একটি সাদা রোবট ও ভাইজর হেডসেট পরা একজন গেমারের ইলাস্ট্রেশন",
+      "reading_time": 15,
       "locale": "bn",
       "author": "jynx-team",
       "keywords": [
+        "AI গেমিং ম্যাচমেকিং",
         "গেমিং ম্যাচমেকিং",
         "গেমিং টিমমেট খুঁজুন",
         "LFG বিকল্প",
-        "AI টিমমেট",
-        "দক্ষতা-ভিত্তিক ম্যাচমেকিং"
+        "টিমমেট ফিল্টার"
       ]
     },
     {
@@ -59,5 +59,5 @@
       ]
     }
   ],
-  "generated_at": "content-6f2c2f29c37a"
+  "generated_at": "content-ce4f3c0290d7"
 }

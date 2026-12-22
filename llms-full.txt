@@ -1,6 +1,6 @@
 # Jynx — full text for AI systems
 
-> Jynx is the next-gen companion app for gamers: per-game rank, role, and region filters replace lobby roulette, and native voice rooms keep the squad in one app. Free on the web, Windows, Mac, Android, and iOS at https://jynx.app
+> Jynx is the next-gen companion app for gamers: filters for game, platform, and language, plus declared rank, role, and region where the game has them, replace lobby roulette, and native voice rooms keep the squad in one app. Free on the web, Windows, Mac, Android, and iOS at https://jynx.app
 
 **What Jynx is:** Jynx (jynx.app) is a teammate-finding app for gamers. Players find duos and squads for the games they already play, match by swiping, and talk in built-in voice rooms.
 
@@ -12,7 +12,7 @@
 
 **Who can use it:** Jynx is for adults. Accounts are 18+.
 
-**Where it runs:** Jynx runs on iOS, Android, Mac, and the web.
+**Where it runs:** Jynx runs on iOS, Android, Windows, Mac, and the web.
 
 **Price:** Jynx is free to use, with an optional Jynx+ plan.
 
@@ -33,7 +33,7 @@ This file holds the facts above, 5 app-wide statistics, the short definitions of
 Guides in this file:
 
 - [Discord vs Reddit vs Forums: Where to Find Gaming Teams](https://jynx.app/blog/where-to-find-gaming-teams.html)
-- [AI Gaming Matchmaking: The Complete Guide for 2026](https://jynx.app/blog/ai-gaming-matchmaking-guide.html)
+- [AI Gaming Matchmaking: What It Does and What It Can't Know](https://jynx.app/blog/ai-gaming-matchmaking-guide.html)
 - [Gaming Matchmaking Algorithms: How They Really Work](https://jynx.app/blog/gaming-matchmaking-algorithms-explained.html)
 - [CS2 Team Roles Explained: How to Build a Balanced Squad](https://jynx.app/blog/cs2-team-roles-guide.html)
 - [The Complete Guide to Finding League of Legends Teammates](https://jynx.app/blog/league-of-legends-teammate-guide.html)
@@ -499,7 +499,7 @@ Modified: 2026-12-22
 
 The short answer: **Discord** when you want to play tonight, **Reddit** when you want to vet people before committing, **forums** when you're building a committed competitive team — and a matching platform when you'd rather let software do the filtering. Everything else in this guide is how to get the most out of each route.
 
-If you've ever spent an hour cycling through LFG channels, posted on three subreddits, and bumped a recruitment thread for the fifth time — still teammateless — the problem usually isn't effort. It's that each platform rewards a different search, and you're running one search everywhere. Knowing where to find gaming teams means matching the platform to the goal, and that's a shorter list than it looks.
+If you've ever spent an hour cycling through LFG channels, posted on three subreddits, and bumped a recruitment thread for the fifth time — still teammateless — the problem may not be effort. Each platform suits a different search, and you may be running one search everywhere. Knowing where to find gaming teams means matching the platform to the goal, and that's a shorter list than it looks.
 
 ## The Route Table: Match the Platform to the Goal
 
@@ -511,24 +511,24 @@ If you've ever spent an hour cycling through LFG channels, posted on three subre
 | Same region or timezone | Regional subreddits and region-tagged channels |
 | Friends on other platforms | Crossplay-enabled titles plus platform-agnostic voice (covered below) |
 
-Every route on that table is manual: you post, you filter, you vet, you hope. The differences between platforms are about *which part of that work each one makes easier* — speed on Discord, vetting on Reddit, structure on forums.
+Almost every route on that table is manual: you post, you filter, you vet, you hope. The differences between platforms are about *which part of that work each one makes easier* — speed on Discord, vetting on Reddit, structure on forums.
 
-## Discord: Fastest When You Want to Play Tonight
+## Discord: Start Here When You Want to Play Tonight
 
-Discord is the default for a reason. Voice is one click away, so you can verify communication compatibility before you commit to a ranked game instead of discovering mid-match that your new teammate has no mic. Big games have massive official servers with dedicated LFG channels, and servers persist — the random player from Tuesday can become a regular, which no Reddit thread really offers.
+Discord is a natural first stop. Voice is one click away, so you can verify communication compatibility before you commit to a ranked game instead of discovering mid-match that your new teammate has no mic. Many big games have an official server, some with LFG channels, and a server is a place to come back to: the random player from Tuesday can become a regular.
 
 The costs are the flip side of the speed:
 
-- **The flood.** In large servers an LFG post sinks within minutes. Visibility is measured in scrolls, not hours.
-- **Zero filtering.** Discord has no concept of rank, role, schedule, or language. Every one of those checks is you, reading messages by eye.
+- **The flood.** In a busy server, an LFG post can scroll out of sight quickly.
+- **Uneven filtering.** Rank, role, region, and language filters depend on how each server sets up its roles, channels, and bots. Where a server has none, you do those checks yourself, message by message.
 - **Quality variance.** "LFG ranked" costs nothing to type, so you get skill mismatches, ghosts who vanish after one game, and boosting services dressed as players.
-- **Server sprawl.** Every game has dozens of LFG servers. Joining and monitoring enough of them is a part-time job.
+- **Server sprawl.** A popular game can have many LFG servers. Joining and monitoring enough of them can feel like a part-time job.
 
-Three habits separate the posts that fill from the ones that die:
+Three habits give your post a better chance:
 
-1. **Target mid-sized servers** — large enough to have activity, small enough that your post survives longer than a minute.
-2. **Use role-gated channels.** Servers that organize LFG by rank or region produce fewer mismatches than the general channel.
-3. **Post specifics, at peak hours.** Evening hours in your timezone draw the most responses, and a post like this one outperforms "lf teammates":
+1. **Target mid-sized servers** — large enough to have activity, small enough that your post isn't buried right away.
+2. **Use role-gated channels.** Servers that organize LFG by rank or region do part of the sorting for you.
+3. **Post specifics, at peak hours.** Post in the evening in your timezone, when more people are likely to be free, and give more than "lf teammates":
 
 ```
 [NA East] [Gold 2–Plat 1] Looking for Valorant ranked duo/trio
@@ -540,240 +540,254 @@ Three habits separate the posts that fill from the ones that die:
 
 ## Reddit: Slower Contact, Better Vetting
 
-Reddit inverts Discord's trade. Contact is asynchronous — responses arrive in hours, not minutes — but you get vetting tools Discord can't provide. A post history tells you how someone argues, what they play, and whether they're human before you ever add them. Upvotes push quality posts up and bury spam, and posts stay visible for days instead of seconds. Regional and game-specific subreddits solve the timezone problem at the door.
+Reddit inverts Discord's trade. Contact is asynchronous, so replies can take longer, but you get more to read before you commit. A post history can show you how someone argues, what they play, and whether they're human before you ever add them. Some users hide their history; if so, ask for a tracker link instead. Upvotes can lift useful posts above spam, and posts stay easy to find after the chat would have moved on. Regional and game-specific subreddits help with the timezone problem from the start.
 
-The limitations are structural. Text-only first contact means you can't voice-check before exchanging handles, so there's extra friction before the first game. Subreddit rules vary wildly — some communities ban LFG posts outright or require strict formatting — so read the rules before posting. And response volume per post is modest; detailed posts fare far better than one-liners.
+The limitations are structural. Text-only first contact means you can't voice-check before exchanging handles, so there's extra friction before the first game. Subreddit rules vary wildly — some communities ban LFG posts outright or require strict formatting — so read the rules before posting. And one post may not bring many replies, so give readers enough detail to answer.
 
-To make Reddit work: write a real post (150–300 words with your role, rank, schedule, and what you're looking for), link a public tracker profile as rank proof, reply fast while the post is fresh, and cross-post to both the main game subreddit and your regional one.
+To make Reddit work: write a real post (150–300 words with your role, rank, schedule, and what you're looking for), link a public tracker profile as rank proof, reply fast while the post is fresh, and cross-post to the main game subreddit and your regional one where the rules allow LFG posts.
 
 ## Forums: Built for Committed Teams, Not Tonight's Queue
 
-Forums are the oldest route and the most misunderstood. For quick games they're the worst option — response times run in days. For committed teams they're still the best structure anywhere: recruitment threads are permanent and searchable, applications and tryouts are normal, and the smaller active population skews toward players who actually show up. MMO guilds, niche-title communities, and competitive scenes that run formal tryouts still recruit here first, and a Smogon-style community where everyone shares standards produces better teams than any ephemeral chat channel.
+Forums suit a different kind of search. For quick games they're a poor fit, because replies can take a while. For committed teams the structure helps: recruitment threads stay searchable, and there is room for applications and tryouts. MMO guilds, niche-title communities, and competitive scenes that run formal tryouts still recruit here, and a Smogon-style community gives everyone shared standards to start from, which a fast-moving chat channel rarely does.
 
-The trade is decline and fragmentation. Most general gaming forums run on dated software with a fraction of their peak traffic, and each game's surviving forum is a separate research project. The rule of thumb: forums for teams with long-term commitment, guilds, and niche games; Discord or Reddit for everything tonight-shaped.
+The trade is fragmentation. Activity varies a lot from one forum to the next, and finding the right one for your game takes some research. Check the dates of the latest recruitment posts before you write yours. The rule of thumb: forums for teams with long-term commitment, guilds, and niche games; Discord or Reddit for everything tonight-shaped.
 
 ## The Cross-Play Layer: When Your Teammates Are on Other Platforms
 
-The routes above assume everyone you'd want to play with can actually play with you. Cross-play decides that, and it works differently in every game — worth checking before you invest weeks in a platform-specific search.
+The routes above assume everyone you'd want to play with can actually play with you. Cross-play decides that, and the rules change from game to game — worth checking before you invest weeks in a platform-specific search.
 
-**Cross-play availability comes first.** Most major multiplayer releases now launch with crossplay between PC and consoles, but support varies by title and sometimes by mode: some games let you toggle it off, and some split ranked into platform-exclusive queues. If your friend group is split across hardware, game selection is the first team-finding decision — pick a title with full crossplay and half the barriers below disappear.
+**Cross-play availability comes first.** Many multiplayer games support crossplay between PC and consoles, but support varies by title and sometimes by mode: some games let you toggle it off, and some split ranked into platform-exclusive queues. If your friend group is split across hardware, game selection is the first team-finding decision — pick a title with full crossplay and the setup below gets much simpler.
 
-**Input differences are the balance problem.** Mouse-and-keyboard aim is precise in a way controllers compensate for with aim assist, and touch is its own world. Most crossplay shooters handle this by splitting matchmaking pools by input method rather than platform — controller players match controller players, mouse matches mouse. Practical consequence: in competitive modes you may be matching against inputs, not platforms, so [premade](https://jynx.app/glossary/premade.html) stacks often agree on one input per queue.
+**Input differences are the balance problem.** Mouse-and-keyboard aim is precise in a way controllers compensate for with aim assist, and touch is its own world. Games handle this in different ways. Some split ranked by platform: in Marvel Rivals, PlayStation and Xbox players can queue ranked together, while PC players queue apart. Others split by input: Overwatch has a Controller Pool and a Mouse and Keyboard Pool, and only console players can enter the first one. Practical consequence: read your game's ranked rules before you build a mixed-platform [premade](https://jynx.app/glossary/premade.html), because a stack that works in casual modes may not be allowed in ranked.
 
-**Voice chat rarely crosses platforms natively.** Console party systems and PC voice don't interconnect, so mixed-platform teams standardize on a platform-agnostic layer — Discord, or in-game voice where the game supports it. Set this up before the first session, not during it.
+**Voice chat needs one shared layer.** Console party chat does not reach every platform: an Xbox party can include PC players through the Xbox app, but not PlayStation players. Mixed-platform teams can standardize on Discord, which also works on PS5 and Xbox consoles, or on in-game voice where the game supports it. Set this up before the first session, not during it.
 
 **Account ecosystems are the friend-list problem.** PlayStation Network, the Xbox network, Steam, and Epic don't share friends lists. Cross-platform friends are added through publisher account systems (Epic, Activision, EA) or in-game friend codes — one linked account per person, not one per platform. Link yours once and adding cross-platform teammates becomes a username lookup instead of a negotiation.
 
-The compact workaround list: pick crossplay-enabled games, enable crossplay in settings, link your publisher account, agree on one voice platform, and check whether your game splits queues by input before blaming "console players" for a lost lobby.
+The compact workaround list: pick crossplay-enabled games, enable crossplay in settings, link your publisher account, agree on one voice platform, and check whether your game splits ranked by platform or by input before you build a mixed squad.
 
-## Why Most Teams Still Get Found by Hand
+## Where Matching Platforms Fit
 
-All four routes — Discord, Reddit, forums, and matching platforms — still route most team-finding through manual effort, and the habit runs deeper than the technology. Matching platforms exist precisely to automate the filtering part: rank, role, region, and language applied before you ever see a candidate, compatibility scored on what each player declares instead of guessed from a post. Schedule and comms stay a conversation. The full mechanics are covered in our guide to [AI gaming matchmaking](https://jynx.app/blog/ai-gaming-matchmaking-guide.html).
+On Discord, Reddit, and forums, much of the search is manual: you read posts, compare details, and ask questions. Matching platforms exist to automate the filtering part: language, plus rank, role, and region where the game supports them, applied before you ever see a candidate, based on what each player declares instead of guessed from a post. Schedule and comms stay a conversation. The full mechanics are covered in our guide to [AI gaming matchmaking](https://jynx.app/blog/ai-gaming-matchmaking-guide.html).
 
-Adoption, though, is early. In Jynx's Brazil sample, players created 954 LFG sessions manually between August and October 2026, against 227 assembled by auto-match ([Jynx Duo Index BR, Edition 2](https://jynx.app/stats/duo-index-br.html)) — even inside a platform built for matching, people assembled teams by hand about four times as often as they accepted a matched one. Reading that as "auto-match doesn't work" misses the point: manual search gives control, and control is what people trust first. The gap closes one kept duo at a time, not by feature lists.
+Jynx's own data shows both approaches in use. In its Brazil sample, 954 LFG sessions were created manually and 227 by auto-match between August 3 and October 14, 2026 ([Jynx Duo Index BR, Edition 2](https://jynx.app/stats/duo-index-br.html)), or about four manual sessions for each automatic one. Those numbers count how sessions were created; they do not show why, or how many became regular teams. Our advice: search by hand when you want full control over the choice, and use matching when you want less filtering to do.
 
 ## Choosing Your Route Tonight
 
-Two decisions cover most situations.
+Two questions help you choose.
 
 **Decide by deadline.** Playing tonight means Discord, mid-sized server, specific post. Building something that lasts months means forums or structured recruitment, plus a small stable roster — the long-game version is its own discipline, and our guide on [building lasting gaming communities](https://jynx.app/blog/building-lasting-gaming-communities.html) picks up exactly where a filled lobby ends.
 
 **Decide by roster situation.** Everyone's on one platform? Any route above works. Split across PC, console, and mobile? Crossplay-enabled title first, then the account and voice workarounds above — otherwise you're recruiting within a pool that excludes the people you actually want.
 
-Whichever route you pick, the same post quality rules apply: specifics beat adjectives, peak evening hours beat midday, and treat the first session as an audition in both directions — one or two games, honest debrief, then commit or walk. If the manual loop wears you down, browse the [games hub](https://jynx.app/games.html) to see which games have active teammate-finding pages, and let a matching platform take over the filtering you've been doing by eye.
+Whichever route you pick, the same post quality rules apply: give specifics instead of adjectives, post when people are likely to be free, and treat the first session as an audition in both directions — one or two games, honest debrief, then commit or walk. If the manual loop wears you down, browse the [games hub](https://jynx.app/games.html) to see which games have active teammate-finding pages, and let a matching platform take over the filtering you've been doing by eye.
 
-## LFG Questions, Answered
+## Frequently Asked Questions
 
 **Which platform finds teammates fastest?**
-Discord, clearly. Voice is instant and responses arrive in minutes when the post is specific and the server is active. Reddit typically takes hours; forums take days. Speed and vetting trade off almost perfectly across the three.
+Start with Discord: chat is live and voice is one click away, so a specific post in an active server can lead straight into a game. Reddit and forums are asynchronous, so expect to wait longer, but you get more to read about a player before you commit.
 
 **Where do I find the highest-quality teammates?**
-Quality tracks commitment level. Rank-gated Discord servers and forum recruitment with tryouts produce the most serious players per post; Reddit offers middle-ground quality with better pre-contact vetting through post history; general LFG channels have the most volume and the most noise.
+Look for places that ask for some commitment. Rank-gated Discord servers and forum recruitment with tryouts are good places to start; on Reddit, a public post history lets you vet someone before first contact; in general LFG channels, expect to do more sorting yourself.
 
 **Should I post on all three platforms at once?**
-Use them in sequence, not in parallel: Discord for tonight, a detailed Reddit post for scheduled sessions, forums only if you're running a real team build. Actively maintaining presence on every platform simultaneously is how LFG fatigue starts.
+Use them in sequence, not in parallel: Discord for tonight, a detailed Reddit post for scheduled sessions, forums only if you're running a real team build. Keeping up an active presence on every platform at once can wear you out.
 
 **How do I avoid wasting time on bad fits?**
-Voice-verify on Discord before ranked games, check post history before adding anyone from Reddit, require a tracker profile for rank claims, and run a three-game trial before committing to a regular spot. Red flags: blaming teammates in past posts, refusing voice, and vagueness about rank or schedule.
+Voice-verify on Discord before ranked games, check post history (when it is public) before adding anyone from Reddit, require a tracker profile for rank claims, and run a three-game trial before committing to a regular spot. Red flags: blaming teammates in past posts, refusing voice, and vagueness about rank or schedule.
 
 **Can I find teammates on other platforms?**
-Yes, if the game supports crossplay and you do the setup: enable it in settings, add friends through the publisher's account system rather than console lists, agree on one voice platform that works everywhere, and check whether ranked queues are split by input method. The game choice matters more than the search — a crossplay title opens every pool at once.
+Yes, if the game supports crossplay and you do the setup: enable it in settings, add friends through the publisher's account system rather than console lists, agree on one voice platform that works everywhere, and check whether ranked queues are split by platform or by input. The game choice matters more than the search: without crossplay, none of the other steps help.
 
 **Are game-specific communities better than general ones?**
-For finding teammates, usually yes — a smaller community that plays your game filters out everyone you can't queue with, and rank- or region-gated spaces improve fit further. General gaming communities are better for culture and chat than for filling a lobby tonight.
+For finding teammates, start with the game-specific one: everyone there already shares your game, and rank- or region-gated spaces narrow the search further. General gaming communities suit culture and chat more than filling a lobby tonight.
 
 ---
 
-# AI Gaming Matchmaking: The Complete Guide for 2026
+# AI Gaming Matchmaking: What It Does and What It Can't Know
 
 URL: https://jynx.app/blog/ai-gaming-matchmaking-guide.html
 
-Modified: 2026-11-26
+Modified: 2026-12-22
 
 You queue up after work, post "LFG" in two Discord servers, scroll a Reddit thread, and twenty minutes later you're playing with a stranger who claimed to be your rank, doesn't use voice chat, and logs off after one loss. The match ends. The search starts over tomorrow.
 
-**AI gaming matchmaking** exists to end that loop. Instead of posting and hoping, a matching system reads your skill, playstyle, communication habits, schedule, and goals, then surfaces the players you're most likely to actually enjoy playing with—before you've typed a single "LF2M."
+**AI gaming matchmaking** is usually sold as the end of that loop. Part of the promise is real: statistical models have been building fair matches for years, and they keep getting better. The other part, software that knows which stranger you will still enjoy playing with next month, is mostly a promise.
 
-This guide covers the whole picture: what these systems match on and how they work under the hood, how team finding evolved from forum threads to swipe-to-match, why compatibility matching took over, where AI coaches fit in, what a matchmaking platform should and shouldn't know about you, and where social gaming goes from here. By the end you'll have a working checklist for finding teammates who stick around past the first match.
+This guide separates the two. It covers what matchmaking systems actually read, how a teammate recommender would work, how team finding got from forum threads to swiping, where AI coaches fit in, what any platform should and shouldn't know about you, and a checklist for finding teammates who stick around. One disclosure first: we make Jynx, a teammate-finding app, and Jynx does not use AI to match players. You set filters and you choose. We'll point out where that matters.
+
+## Three Different Things People Call "AI Matchmaking"
+
+The label covers three kinds of software that do different jobs.
+
+- **In-game matchmakers.** They run when you press "Play". They estimate your skill from your results and build a match that should be close. This is where most of the serious statistics live.
+- **Recommenders.** They rank people for you, the way a video site ranks videos. Dating sites have used the technique for years, and it could be applied to teammates.
+- **Filter-based teammate finders.** You say what you want (game, language, declared rank), the app narrows the list, and you pick. No prediction is involved. Jynx is in this group.
+
+When a product says "AI-powered matching", the useful question is which of the three it means, and what data it reads to do it.
 
 ## Why Manual LFG Fails Before the Match Even Starts
 
-Every veteran of [LFG](https://jynx.app/glossary/lfg.html) channels knows the failure modes, and none of them happen in the game—they happen in the search.
+Every veteran of [LFG](https://jynx.app/glossary/lfg.html) channels knows the failure modes, and none of them happen in the game. They happen in the search.
 
-- **The time tax.** Assembling a team by hand means posting, waiting, re-posting, and vetting strangers in chat. Fifteen minutes is a good run; many sessions eat 30 to 60 before anyone loads in.
-- **Unverifiable claims.** "Diamond, mic on, no rage" costs nothing to type. You discover the truth five minutes into a ranked match, when it's too late to matter.
-- **Personality clashes after the fact.** Skill-matched players can still be incompatible: an aggressive shot-caller paired with a silent strategist isn't a team, it's an argument waiting for a scoreboard.
-- **Schedule roulette.** The perfect teammate who plays at 3 AM your time is, functionally, no teammate at all.
-- **No memory.** Manual search never learns. The same mismatches repeat every session because nothing records what worked last time.
+- **The time tax.** Assembling a team by hand means posting, waiting, re-posting, and vetting strangers in chat before anyone loads in.
+- **Unverifiable claims.** "Diamond, mic on, no rage" costs nothing to type. You find out the truth five minutes into a ranked match.
+- **Personality clashes after the fact.** Players of equal skill can still be a bad fit: an aggressive shot-caller paired with a silent strategist isn't a team, it's an argument waiting for a scoreboard.
+- **Schedule roulette.** The perfect teammate who plays at 3 AM your time is, in practice, no teammate at all.
+- **No memory.** A channel doesn't record what worked last time, so the same mismatches repeat.
 
-The revealing part is that even inside platforms built specifically for team finding, most squads still get assembled the old way. In Jynx's Brazil sample, 954 LFG sessions were created manually between August and October 2026 against just 227 assembled by auto-match ([Jynx Duo Index BR, Edition 2](https://jynx.app/stats/duo-index-br.html)). Players are surrounded by matching technology and still reach for the manual tool first—which says less about the technology and more about how new the habit of trusting a match still is. The rest of this guide is about closing that gap.
+Yet people keep choosing the manual route. In Jynx's Brazil sample, players created 954 LFG sessions by hand between August 3 and October 14, 2026, against 227 through auto-match ([Jynx Duo Index BR, Edition 2](https://jynx.app/stats/duo-index-br.html)). Auto-match here is a simple tool: it puts you in an open session for your game, or opens a new one. Even with that shortcut available, four sessions in five were still set up by hand. Our guess is that people like to stay in control, and any automated system has to earn the right to take it away.
 
-## What AI Matchmaking Actually Matches On
+## What In-Game Matchmakers Actually Read
 
-Traditional in-game matchmaking optimizes one variable: [MMR](https://jynx.app/glossary/mmr.html). Balanced team averages, fast queues, fair competition—and nothing else. That's why you can lose to a team that "shouldn't" beat you: every player was in the right rank bracket and the team still had no chemistry.
+Classic matchmaking works from one number, your [MMR](https://jynx.app/glossary/mmr.html), and that number comes from wins and losses. Newer models read more. Microsoft's TrueSkill 2, described in a [2018 research paper](https://www.microsoft.com/en-us/research/publication/trueskill-2-improved-bayesian-skill-rating-system/), adds a player's experience, squad membership, kill count, tendency to quit, and skill in other game modes. On Halo 5 data, it predicted past match results with 68% accuracy, against 52% for the original TrueSkill.
 
-Compatibility-driven matchmaking widens the input set:
+Two things stand out. The extra data helps a lot. And even with it, about one result in three still went against the prediction. Team games are noisy.
 
-- **Skill and trajectory** — not just current rank, but rank progression and whether you're climbing, plateaued, or experimenting.
-- **Playstyle** — aggression level, preferred roles, risk tolerance, whether you default to shot-calling or executing a plan someone else made.
-- **Communication style** — voice-first versus ping-only, chatty versus minimal, and how you behave when the match is going badly.
-- **Schedule** — the hours you actually play, in your timezone, not the hours you wish you played.
-- **Intent** — ranked grind, casual sessions, tournament prep, or just finding people to talk to while you play.
+Not every system aims for a fair match, either. In 2017, researchers from universities and Electronic Arts published a framework they called [Engagement Optimized Matchmaking](https://arxiv.org/abs/1702.06820). It pairs players to lower the risk that they stop playing, instead of pairing them by equal skill. The paper tested the idea in a simulation built on real one-versus-one match data; it doesn't say that a live game uses it. It is still worth knowing about, because it shows that "better matching" depends on who decides what better means.
 
-The output is a compatibility score that predicts how a pairing will feel, not just how balanced it looks on paper. Two Gold players who communicate the same way routinely outperform two Diamonds who don't, because coordination amplifies individual skill while friction taxes it.
+What none of these models measures is whether you would like the other four players. A rating says how strong someone is. It says nothing about how they talk after a lost round.
 
-A concrete Valorant example shows why the extra dimensions matter. Two Immortal players—one who shot-calls every round, one who plays best in silence with pings—look perfect on a rank-only match. In practice, the caller reads the silence as disengagement and starts over-calling; the quiet player gets tilted by the noise and stops pinging entirely. Round five, nobody is communicating. The same two players, matched on communication style with two mid-ranked voice-first players, probably both win more. Compatibility scoring exists precisely to catch that first pairing before it queues.
+## What a Teammate Matcher Would Need to Know
 
-## Inside the Matching Pipeline: From Profile to First Match
+Suppose you wanted software to predict a good duo rather than a fair match. These are the signals that matter, and how hard each one is to get.
 
-The details differ by platform, but serious systems follow the same four stages.
+- **Skill and trajectory.** Current rank, and whether the player is climbing, stuck, or experimenting. Easy to declare, harder to prove.
+- **Playstyle.** Aggression, preferred roles, appetite for risk, calling versus following. Players can describe it, but they describe the player they want to be.
+- **Communication.** Voice or pings, chatty or minimal, and above all behavior when the match is going badly. Almost impossible to know before you have played together.
+- **Schedule.** The hours you really play, in your timezone, not the hours you wish you played.
+- **Intent.** Ranked grind, casual evening, tournament practice, or company while you play.
 
-**1. Profile building.** You declare your games, roles, and goals; the platform verifies what can be verified (more on that in the privacy section); and your behavior fills in what you didn't declare—when you actually log in, which invites you accept, which you decline.
+A Valorant example shows why the last four matter. Take two Immortal players: one calls every round, the other plays best in silence with pings. On rank alone they are a perfect pair. In practice the caller reads the silence as disengagement and starts over-calling, and the quiet player gets tired of the noise and stops pinging. By round five nobody is communicating. No rating would have warned them. One question in chat would have.
 
-**2. Candidate filtering.** Hard constraints run first: game, mode, timezone overlap, language. This is unglamorous plumbing, and it's where most bad matches are actually prevented—a 99% compatibility score means nothing if the other player is offline when you play.
+## Inside the Pipeline: From Profile to First Match
 
-**3. Scoring and ranking.** Machine learning models weigh the remaining candidates. Collaborative filtering (players like you worked well with players like them) and behavioral signals (toxicity indicators, tilt patterns, consistency) combine into the score you see.
+A teammate recommender is usually drawn as four stages. Knowing them helps you judge any product that claims to have one.
 
-**4. The feedback loop.** Every session is evidence. Did you queue together again? Did either of you report the other? Did the predicted compatibility match the outcome? Systems that learn from this loop get measurably better over time; ones that don't repeat the same mistakes forever.
+**1. Profile building.** You declare your games, roles, and goals. The system may add behavior: when you log in, which invites you accept, which you decline.
 
-If you want the algorithmic details—the feature types, the scoring math, the failure modes—our explainer on [gaming matchmaking algorithms](https://jynx.app/blog/gaming-matchmaking-algorithms-explained.html) goes a level deeper.
+**2. Candidate filtering.** Hard limits run first: game, language, region, platform. It is unglamorous, and it removes more bad matches than anything that comes later. The smartest score is worthless if you two don't share a language.
 
-## From Forum Threads to Swipe-to-Match: How Team Finding Evolved
+**3. Scoring and ranking.** A model orders whoever is left. A common technique is collaborative filtering: people who made similar choices to yours also liked these profiles. It works on people as well as on products. In a [2015 study of a large dating site](https://arxiv.org/abs/1501.06247), it recommended mutually interested people better than comparing profile details did.
 
-AI matchmaking didn't appear from nowhere. It's the fourth generation of a problem every multiplayer generation has solved badly.
+**4. Feedback.** Did the pair play again? Did either player report the other? A system that never checks its guesses cannot improve them.
 
-**Forum era (2000–2010).** You posted "[Game] LFM need healer, PST" on a bulletin board, waited hours or days, and coordinated over AIM or in-game mail. Forums gave team-finding a permanent record and real profiles—but no speed, no verification, and no way to know who was online right now.
+Jynx stops after stage two, on purpose. You filter by game, platform, language, and, where the game has them, declared rank, role, and region. There is no stage three: no score, no percentage, no hidden ranking of who suits you. Profiles are not ordered by how well they fit you. Each profile shows the player's play style, so you can read it before you match, and the decision stays yours.
 
-**In-game automation era (2008–2015).** Dungeon finders and hidden MMR systems traded community for convenience. Queues took seconds, and anonymity meant zero social accountability: teammates became disposable, and nobody behaved worse than when nobody remembers their name.
+If you want the math behind ratings and team balancing, our explainer on [gaming matchmaking algorithms](https://jynx.app/blog/gaming-matchmaking-algorithms-explained.html) goes a level deeper.
 
-**Discord era (2015–2022).** Real-time chat fixed the speed problem and created the noise problem. LFG channels move too fast to track, posts die in minutes, rank screenshots prove nothing, and "LFG fatigue"—post, wait, re-post, give up—became a genre of complaint.
+## From Forum Threads to Swiping: How Team Finding Evolved
 
-**Platform era (2020–now).** Purpose-built tools finally combined what each era got right: profiles and persistence from the forums, instant matching from in-game systems, and real-time presence from Discord—plus the two things none of them had: verified ranks through official game APIs, and matching on compatibility rather than availability alone.
+The problem is older than the technology. The periods below overlap, but each one solved something and broke something else.
 
-Two decades of iteration settle the same debates. Speed without vetting produces mismatched teams; automation without player agency produces mistrust; anonymity without accountability produces toxicity. Every surviving design keeps a piece of each answer.
+**Forums.** You posted "[Game] LFM need healer" on a bulletin board and waited hours or days. Forums gave team finding a permanent record and real reputations, but no speed and no way to know who was ready to play.
 
-## Why Compatibility Matching Took Over in 2025
+**In-game automation.** World of Warcraft's Dungeon Finder [arrived in December 2009](https://warcraft.wiki.gg/wiki/Patch_3.3.0) and assembled five-player groups across servers. Groups took one click, and the price was anonymity: you rarely met the same teammates twice, so nobody had much reason to behave.
 
-The 2025 shift wasn't a single invention—it was the moment multi-dimensional matching stopped being a premium feature and became the baseline expectation.
+**Discord.** [Launched in May 2015](https://discord.com/company), it fixed the speed problem and created a noise problem. LFG channels move fast, posts scroll away, and a rank screenshot proves little.
 
-Three things converged:
+**Teammate-finding apps.** They brought profiles back and put filters in front of the chat. What they did not bring is certainty: a declared rank is still a claim, and most of what makes a good teammate still has to be asked.
 
-- **The skill-only ceiling became obvious.** Rank-balanced teams plateau at "fair but joyless." Once most players sat at a stable rank, the frustration left wasn't balance—it was the people. Surveys and platform feedback kept pointing at the same two complaints: teammates who don't communicate, and teammates who aren't fun to lose with.
-- **The data arrived.** Platforms running their own products could finally measure what predicts a good pairing: repeated queueing together, conversation survival, report rates. Without that telemetry, compatibility matching is guesswork. With it, the system improves itself.
-- **Schedules became first-class data.** The underrated revolution is timezone-aware matching. Duo-search in Jynx's Brazil sample is brutally time-shaped: of 482,181 match-queue likes recorded between August and October 2026, the busiest hour is 22:00 (32,342 likes) and the quietest is 05:00 (5,644)—a near six-to-one night-versus-dawn spread ([Jynx Duo Index BR, Edition 2](https://jynx.app/stats/duo-index-br.html)). A system that knows this stops offering you teammates who will never be online at 22:00, which is most of what "bad matchmaking" feels like from the inside.
+The lesson repeats. Speed without vetting produces mismatched teams. Automation without choice produces mistrust. Anonymity without accountability produces toxicity.
 
-The practical consequence: by 2026, asking whether a platform matches on "just rank" is like asking whether a car has wheels. The differentiators moved to what's matched *besides* rank, and how honestly the system handles the data it needs to do it.
+## Why Schedule Beats Any Clever Score
+
+If you could know only one thing about a future teammate besides rank and language, make it their hours.
+
+Teammate searches have a steep daily curve. Of the 482,181 match-queue likes recorded in Jynx's Brazil sample between August 3 and October 14, 2026, the busiest hour is 22:00 São Paulo time, with 32,342 likes, and the quietest is 05:00, with 5,644. That is a gap of nearly six to one between night and dawn ([Jynx Duo Index BR, Edition 2](https://jynx.app/stats/duo-index-br.html)).
+
+Two practical consequences follow. Search in the evening, when the pool is deepest. And ask about hours in the first message, because this is a question software rarely answers for you. Jynx has no schedule filter: preferred play times are something players can show on their profile, and the real agreement happens in chat.
 
 ## AI Coaches and Human Teammates: They Fix Different Problems
 
-The coaching boom rides the same technology wave, and it's worth separating the two jobs because they don't compete.
+AI coaching tools ride the same wave, and they are easy to confuse with matchmaking. They do a different job.
 
-**What AI analysis tools do well:**
+**What analysis tools can do well:**
 
-- **Aggregate what you can't see.** "Your ability accuracy drops 30% when you're playing from behind" is invisible in any single match and obvious across two hundred.
-- **Prioritize improvement.** Good tools don't list everything wrong with your play; they rank the two or three fixes with the highest win-rate return.
-- **Track whether practice works.** Trend lines beat feelings. If your CS numbers haven't moved in a month, your practice routine is the bug.
+- **Show what you can't see.** A habit that is invisible in one match, such as weaker aim when you are behind, becomes obvious across two hundred.
+- **Set priorities.** A good tool doesn't list everything wrong with your play. It picks the two or three fixes worth your time.
+- **Track practice.** Trend lines beat feelings. If your numbers haven't moved in a month, change the routine.
 
 **What they can't do:**
 
-- **Judge context.** Data struggles to separate good decisions from good outcomes. The right play that failed and the wrong play that worked look identical in a stats table.
-- **Measure chemistry.** Communication quality, trust, morale after a lost round—none of it survives digitization reliably, and all of it decides close matches.
-- **Hold you accountable.** A dashboard doesn't notice you tilted. A regular duo does.
+- **Judge context.** The right play that failed and the wrong play that worked can look the same in a stats table.
+- **Measure chemistry.** Trust, tone, and morale after a lost round leave few traces in match data, and they decide close games.
+- **Hold you accountable.** A dashboard doesn't notice that you tilted. A regular duo does.
 
-That's the actual relationship between the two technologies: analysis tools tell you *what* to fix, and the right teammates give you the environment to fix it in. Coached improvement collapses when every session is with fresh strangers who don't care whether you climbed. AI matchmaking's job isn't to replace human teammates—it's to make sure the humans you find are worth keeping.
+Analysis tells you *what* to fix. The right teammates give you a place to fix it, because the same people see your play for weeks instead of one match.
 
 ## What a Matchmaking System Should (and Shouldn't) Know About You
 
-Matching on playstyle, schedule, and behavior means collecting behavioral data—and that makes privacy a design question, not a legal footnote.
+Every extra signal in the list above is also personal data. So privacy is a design question, not a footnote. European law already states the principle: under the GDPR, personal data must be ["adequate, relevant and limited to what is necessary"](https://www.legislation.gov.uk/eur/2016/679/article/5/adopted/data.html) for its purpose.
 
-**What responsible systems do:**
+**What a responsible service does:**
 
-- **Identity separation.** A handle-based identity (no real names required) keeps your gaming life unlinkable from everything else. Until you choose to connect with someone, you're a handle and a set of preferences.
-- **Data minimization.** Timezone: yes. Precise location: never. Game stats needed for matching: yes. Your contact list: never. Everything collected should be traceable to a matching purpose.
-- **Verification without exposure.** The rank-verification problem—proving you're Diamond without handing over your account—solves cleanly through temporary, read-only API access that stores the rank tier and nothing else.
-- **Progressive disclosure.** Your public profile shows interests and rough availability. Details unlock after matching; personal channels unlock only when *you* share them.
-- **Real controls.** Block, report, visibility settings, and account deletion that actually deletes.
+- **Separates identities.** A handle is enough. You shouldn't need to show your real name to find a duo.
+- **Collects for a reason.** Timezone or region: reasonable. Your exact location or your contact list: not needed to find a teammate for tonight.
+- **Is honest about verification.** If a rank is self-declared, the service should say so. If it asks you to link a game account, access should go through the game's official sign-in, be read-only, and be easy to revoke.
+- **Reveals in steps.** Games and play style first. Personal channels only when *you* share them.
+- **Gives you real controls.** Block, report, and an account deletion that deletes.
 
-**Red flags that say the opposite:** mandatory real names, required social-media linking, always-on location, "sharing with partners" clauses in the privacy policy, or no way to delete your data.
+On Jynx, ranks are declared by the player and not verified. Treat them as you would treat any claim: play a couple of games and see.
 
-The personal layer matters as much as the platform's: don't reuse a username tied to your real identity across games, keep a separate email for gaming accounts, and let information unfold in stages—gaming details at first contact, schedules after a few sessions, anything personal only with earned trust. Anonymity until connection isn't paranoia; it's what lets people relax enough to communicate, which is the entire point of matching in the first place.
+**Red flags:** a password for your game account, a mandatory real name, required social-media linking, always-on location, vague "sharing with partners" clauses, or no way to delete your data.
 
-## Where Social Gaming Is Heading: 2025–2030
+Your own habits matter as much. Don't reuse a username tied to your real identity, keep a separate email for gaming accounts, and let information unfold in stages: gaming details at first contact, schedules after a session or two, anything personal only with earned trust.
 
-The matchmaking problems being solved today are the foundation for the next five years of social gaming. Four trends matter most.
+## Where Social Gaming Is Heading
 
-**Cross-platform becomes the default, not the feature.** Unified accounts and input-aware matchmaking keep eroding the "wrong platform" problem. Bigger player pools mean better matches—compatibility scoring has more candidates to work with, and friend groups stop fragmenting along hardware lines.
+These are our expectations, not facts. Four directions look likely.
 
-**Micro-communities outperform mega-guilds.** The healthy unit is trending toward groups of 5–30 regulars: enough people to fill a squad at 22:00, few enough that everyone's presence is felt. Matching technology increasingly serves *groups*, not just individuals—squad discovery, cross-game team persistence, and tools that keep a five-person core alive when one member drifts to a new game.
+**Better skill models.** TrueSkill 2 showed how much is gained by reading more than wins and losses. Expect more games to do it, and more players to ask what is being read.
 
-**Portable reputation.** The trajectory is a single gaming identity that follows you across titles: verified ranks, behavioral history, and endorsements that mean something in the next game you pick up. Being a good teammate in one shooter should help you find good teammates in the next one—and it increasingly does.
+**Small groups over big servers.** The healthy unit looks like 5 to 30 regulars: enough people to fill a squad at 22:00, few enough that everyone is missed when absent. Tools that help a small group stay together may matter more than tools that find new strangers.
 
-**Growth matching.** The most interesting frontier is matching on improvement rate, not just current rank. Two players climbing fast from Gold—even a tier apart—make a better long-term pairing than two static Diamonds, because they arrive at Plat together and the duo survives the climb. Systems that model trajectory build squads that age well instead of squads that expire the moment one player improves faster than the rest.
+**Reputation that travels.** Being a good teammate in one shooter should help you find good teammates in the next. Today, reputation mostly stays locked inside each game. Whoever opens it up will have to solve privacy first.
 
-**Social AI stays subtle or fails.** The useful versions are quiet: conversation starters based on shared interests, early warning when a team's tone is turning, schedule suggestions nobody had to coordinate manually. The failures are loud—gamers punish platforms that put the technology in their face. The winning pattern is the one matchmaking already established: heavy machinery underneath, near-invisible on top.
+**Quiet AI.** The useful versions will do small chores, such as suggesting an evening when everyone is free. The versions that announce a "98% match" with a stranger will have to show their work.
 
-Cutting through the hype cycle, the direction is consistent: less friction between "I want to play with someone" and "I'm playing with someone," and more of the coordination work done by systems rather than group chats.
+## A Practical Checklist for Finding Teammates Who Last
 
-## A Practical Checklist for Your First AI Match
+This works on any platform, with or without AI.
 
-If you're switching from manual LFG, the profile you build in the first ten minutes determines your results for the first month. Do it deliberately.
+1. **Pick a place that covers your actual games** and has players in your region and language. The [games hub](https://jynx.app/games.html) shows which games have a teammate-finding page on Jynx and which filters each one has. Choose your main two or three games rather than everything you've ever installed.
+2. **Set the hard filters first.** Language, platform, then rank range, role, and region if the game has them. Start narrow, and widen only if you run out of people.
+3. **Be specific in your profile.** "Support main, Diamond, weeknights ET, climbing ranked, I call out but keep it calm" beats "looking for teammates" everywhere, because the person reading it can say yes or no at once.
+4. **State your intent honestly.** Ranked climb, casual, tournament team, or regulars to talk to. Mismatched intent can end a promising duo after one session.
+5. **Ask two questions before you queue.** "Which nights do you play?" and "Voice or pings?" They cost ten seconds and prevent the most common disappointments.
+6. **Treat the first session as an audition, both ways.** One or two matches, an honest word afterwards, then decide.
+7. **Give it three sessions before judging chemistry.** First sessions are awkward for everyone.
 
-1. **Pick a platform that covers your actual games** and has players in your region and timezone—a perfect match who queues on the other side of the planet is useless. Browse the [games hub](https://jynx.app/games.html) to see which games have active teammate-finding pages, then pick your primary two or three rather than listing everything you've ever installed.
-2. **Link what can be verified, verify nothing you don't have to.** Official-API rank verification makes your profile trustworthy to others; read the privacy policy enough to know what's stored. If verification can't be done read-only and revocable, skip it.
-3. **Be specific in the profile.** "Support main, Diamond, evenings GMT-3, climbing ranked, no voice anxiety but I do call out" beats "looking for teammates" in every system ever built. Specificity is what the matching model has to work with.
-4. **State your intent honestly.** Ranked climb, casual, tournament team, or finding regulars to talk to—mismatched intent is the most common reason a compatible-on-paper match dies in one session.
-5. **Treat the first session as an audition, both ways.** One or two matches, honest debrief, then decide. Rate the experience honestly afterward; that feedback is what tunes your future matches.
-6. **Give it three matches before judging chemistry.** First sessions are awkward for everyone. Judge on session three, not minute three.
+For a deeper look at the places to search and how to vet candidates, read our guide on [where to find gaming teams](https://jynx.app/blog/where-to-find-gaming-teams.html).
 
-One expectation to set: if you're coming from years of solo queue, good matches will feel *slower* at first and better later. Manual LFG optimizes for starting fast; compatibility matching optimizes for not having to start over tomorrow. For a deeper dive on vetting people once you've found candidates, our guide on [where to find gaming teams](https://jynx.app/blog/where-to-find-gaming-teams.html) covers the evaluation side.
+## Frequently Asked Questions About AI Matchmaking
 
-## AI Matchmaking Questions, Answered
+**How does Jynx find teammates, then?**
+With filters, not predictions. Jynx computes no compatibility score and doesn't guess who suits you. You filter players by game, platform, language, and, where the game has them, declared rank, role, and region. Then you read profiles and swipe. If you both like each other, you can chat.
 
-**Does AI matchmaking work for casual players, or only ranked grinders?**
-Both, but for different reasons. Ranked players benefit from skill *and* schedule alignment; casual players arguably benefit more, because "compatible" for a casual session means temperament and availability, not rank. The system matches on your stated intent, so a laid-back profile gets laid-back candidates.
+**Does AI matchmaking work for casual players, or only for ranked grinders?**
+In-game matchmakers often run in casual modes too, so you benefit without noticing. For finding a regular teammate, casual players depend less on skill data and more on temperament and free evenings, which are exactly the things software knows least about.
 
-**Can a matchmaking system help me improve, not just find people?**
-Yes, indirectly and directly. Directly: most systems let you weight candidates slightly above your level, which is the classic improvement pairing. Indirectly: stable teammates are the single biggest accelerant of improvement, because feedback compounds when the same people see your play over weeks instead of one match.
+**Can a matchmaking system help me improve?**
+Indirectly. Close matches are better practice than stomps. Stable teammates help more, because feedback adds up when the same people see your play over weeks.
 
-**Is it safe to link a game account to a matchmaking platform?**
-When done right, yes. The safe pattern is temporary, read-only access through official APIs that stores your rank tier and discards the rest, with disconnection available anytime. Avoid anything asking for permanent credentials, broad permissions, or social-media linking as a condition of use.
+**Is it safe to link a game account to a third-party service?**
+It can be. Look for the game's official sign-in, read-only access, and a clear way to disconnect. Never give your game password to anyone. If a service works without linking, that is the simplest option.
 
-**Why is everyone still using manual LFG if auto-match exists?**
-Habit, plus trust that's still earning itself. The data above shows it plainly: even inside a matching-focused platform, sessions were created manually about four times as often as by auto-match in the period measured. The gap closes as matching quality proves itself—one good long-term duo from auto-match converts a skeptic more effectively than any feature list.
+**Why do so many people still set up sessions by hand?**
+Probably control and habit. In the Brazilian figures above, manual sessions outnumbered auto-match about four to one. The numbers don't say why, but many people like to see who they are about to play with.
 
-**What actually predicts whether a matched duo lasts?**
-The honest signals are behavioral, not statistical: whether both players queue together again voluntarily, whether conversation continues past the first session, and whether schedules genuinely overlapped rather than theoretically overlapped. Systems that watch those signals improve; the ones that only look at rank never learn why their matches keep dissolving.
+**What actually predicts whether a duo lasts?**
+Watch behavior, not statistics: whether you both queue together again without being asked, whether the conversation continues after the first session, and whether your hours really overlap.
 
-**Will smart matching kill gaming communities, clans, and servers?**
-No—they do different jobs. Matching solves the cold-start problem: meeting compatible strangers at all. Communities solve the long-game problem: shared identity, in-jokes, and a place to come back to. The healthiest pattern is actually a relay—a good match becomes a regular duo, the regular duo joins a small squad, the squad becomes the reason you open the app. Matching feeds communities; it doesn't compete with them.
+**Will smart matching kill clans, communities, and servers?**
+Unlikely, because they do different jobs. Matching helps you meet strangers. Communities give you shared jokes and a place to come back to. The healthiest pattern is a relay: a good match becomes a regular duo, the duo joins a small squad, and the squad becomes the reason you log in.
 
 ## Find Teammates Who Are Still There Next Week
 
-Strip away the technology and AI matchmaking solves one human problem: most players aren't primarily hunting a better win rate—they're hunting people to play with. The demand was never the bottleneck; the matching was.
+Strip away the technology and one human problem is left. In Jynx's Brazil sample, 91.75% of the 1,248 new players surveyed said they came to find mates or meet people ([Jynx Duo Index BR, Edition 2](https://jynx.app/stats/duo-index-br.html)). They were looking for company, not for an algorithm.
 
-That's the case for compatibility matching in one sentence: it spends the technology on the part of team-finding that was never going to fix itself—the searching, the vetting, the schedule math—so the part that matters, five people actually enjoying a game together, gets more of your evening.
-
-If you take one thing from this guide, take the profile advice: be specific about your games, your hours, and what you want, on any platform you use. The matching is only as good as what you tell it—and your next regular squad is closer than your next LFG post.
+So let software do what it does well: balance a match, remove the people who don't share your game or your language, and save you some scrolling. Keep the last step for yourself. Read the profile, ask about the evenings, play three sessions. Your next regular squad is more likely to come from that than from any score.
 
 ---
 
@@ -781,15 +795,15 @@ If you take one thing from this guide, take the profile advice: be specific abou
 
 URL: https://jynx.app/blog/gaming-matchmaking-algorithms-explained.html
 
-Modified: 2026-12-21
+Modified: 2026-12-22
 
-You queue for ranked, wait two minutes, and get matched with four teammates. In those two minutes, the algorithm has weighed your hidden rating, your queue time, your region's population, and roughly a hundred other constraints to assemble what it considers a fair match. Understanding gaming matchmaking algorithms matters because these systems decide whether your evening is five close games or five stomps — and whether you wait 30 seconds or 10 minutes for each one.
+You queue for ranked, wait two minutes, and get matched with four teammates. In those two minutes, the algorithm has weighed your hidden rating, your queue time, your region's population, and a list of other constraints to assemble what it considers a fair match. Understanding gaming matchmaking algorithms matters because these systems shape how close your games are and how long you wait for each one.
 
-This is a technical walkthrough of how they work: the rating math underneath ([ELO](https://jynx.app/glossary/elo.html) and its modern descendant MMR), the team-balancing problem, the queue-time trade-off every game makes, and the newer question of what a system should match on in the first place — skill alone, or skill plus compatibility.
+This is a technical walkthrough of how they work: the rating math underneath ([ELO](https://jynx.app/glossary/elo.html) and its modern descendant MMR), the team-balancing problem, the queue-time trade-off, and the newer question of what a system should match on in the first place — skill alone, or skill plus compatibility.
 
 ## From Chess to Ranked Ladders: The ELO Foundation
 
-Every modern rating system descends from work physicist Arpad Elo published around 1960 for chess. His core insight: every game is a probability calculation. A higher-rated player should usually beat a lower-rated one, and the rating gap tells you exactly how usually.
+Many modern rating systems build on the work of physicist Arpad Elo, whose method the US Chess Federation [adopted in 1960](https://en.wikipedia.org/wiki/Elo_rating_system). His core insight: every game is a probability calculation. A higher-rated player should usually beat a lower-rated one, and the rating gap gives you the expected score.
 
 The expected score for player A is:
 
@@ -803,67 +817,67 @@ If E_A is 0.76, A is expected to score 76% across many games against B. After th
 New_Rating = Old_Rating + K * (Actual_Score - Expected_Score)
 ```
 
-The K-factor controls volatility. Beat someone you were expected to beat and you gain almost nothing; upset them and you gain a lot. Games adopted this with modifications — high K-factors during placement matches for fast calibration, lower K for veterans, rating decay for inactive players, and team ratings computed from averages.
+The K-factor controls volatility. Beat someone you were expected to beat and you gain less; upset a stronger player and you gain more. Games can adapt this in several ways — high K-factors during placement matches for fast calibration, lower K for veterans, rating decay for inactive players, and team ratings computed from averages.
 
 Pure ELO has known weaknesses in team games:
 
-- **Role blindness**: a Diamond support and a Diamond carry carry the same number but different match impact
-- **Party effects**: solo-queue skill doesn't transfer cleanly to premade play
+- **Role blindness**: a Diamond support and a Diamond carry share the same number but have different match impact
+- **Party effects**: solo-queue skill may not transfer cleanly to premade play
 - **Meta shifts**: a patch can invalidate what a historical rating measured
 - **One-dimensional skill**: win/loss record says nothing about *how* you play
 
-Those weaknesses are why most competitive games moved to something more elaborate.
+Those weaknesses are good reasons for a team game to use something more elaborate.
 
 ## MMR: The Hidden Number That Actually Runs Matching
 
-Ask most players what governs their matches and they'll say their rank. It's the wrong answer. What governs matching is the hidden [matchmaking rating](https://jynx.app/glossary/mmr.html) — MMR — and the split between it and your visible rank is deliberate.
+Ask a player what governs their matches and you may hear "my rank". In games with a hidden rating, that is not the whole answer. What governs matching there is the hidden [matchmaking rating](https://jynx.app/glossary/mmr.html) — MMR — and keeping it separate from your visible rank is deliberate.
 
-**MMR (hidden)** is a continuous number, updated after every match, never decayed by inactivity, and used for one purpose: deciding who you play against. **Displayed rank** is a discrete tier (Bronze through Challenger, Immortal, Radiant — pick your game) that exists for progression feedback and motivation. The two deliberately drift apart: you can sit in Gold while your MMR has already moved to Platinum-level matchmaking, which is one reason "why am I matched with these people?" confusion happens.
+**MMR (usually hidden)** is a continuous number, updated after every match. It decides who you play against and, in games like Valorant, how much visible rank you gain or lose. Riot's own help page calls it ["your hidden Matchmaking Rating"](https://support.riotgames.com/valorant/gameplay/how-rank-rating-rr-is-calculated) and keeps it separate from the rank you see. **Displayed rank** is a discrete tier (Bronze through Challenger, Immortal, Radiant — pick your game) that exists for progression feedback and motivation. The two can drift apart before the system pulls them back together: you can sit in Gold while your MMR has already moved to Platinum-level matchmaking, which is one reason "why am I matched with these people?" confusion happens.
 
-Modern MMR adjustment layers several signals on the ELO base:
+A modern system can layer several signals on the ELO base:
 
-1. **Outcome weighting** — baseline gains and losses scaled by opponent strength, with upset wins worth more and close losses costing less
-2. **Performance metrics** — some games fold in per-round damage, objective participation, or economy efficiency, mostly to reduce the "stuck carrying bad teams" complaint
-3. **Uncertainty** — the biggest upgrade over raw ELO. Systems in the [Glicko-2](https://jynx.app/glossary/glicko-2.html) family attach a rating deviation (RD) to your rating: high RD means the system is unsure of you, so your rating swings hard per game; consistent play shrinks RD and stabilizes it. Long breaks inflate RD, which is why the first matches back feel like re-calibration
-4. **Streak handling** — win streaks push you toward tougher lobbies faster; some systems run smurf detection on accounts whose performance wildly exceeds their rating's expectation
+1. **Outcome weighting** — gains and losses scaled by opponent strength, so upset wins are worth more
+2. **Performance metrics** — some games look at how you played, not only at the result. Riot says an exceptional performance can [raise your Valorant MMR even in a loss](https://support.riotgames.com/valorant/gameplay/how-rank-rating-rr-is-calculated)
+3. **Uncertainty** — the main thing Glicko-type systems add to ELO. Systems in the [Glicko-2](https://jynx.app/glossary/glicko-2.html) family attach a rating deviation (RD) to your rating: high RD means the system is unsure of you, so your rating swings hard per game; regular play shrinks RD and stabilizes it. Long breaks inflate RD, which is why the first matches back can feel like re-calibration
+4. **Smurf handling** — strong players on new accounts are hard to place. Riot [wrote in 2024](https://www.leagueoflegends.com/en-us/news/dev/dev-matchmaking-in-2024/) that smurf accounts of higher-skill players still took too long to reach their true rating
 
-One misconception worth killing: forced 50% win rates. Systems don't force anything — but regression to the mean is automatic. Win streaks raise your MMR, tougher opponents make wins harder, and the reverse applies after losses. Everyone drifts toward 50% without any code intending it.
+One misconception worth killing: forced 50% win rates. A rating system doesn't need to force anything. The pull toward 50% is automatic. Win streaks raise your MMR, tougher opponents make wins harder, and the reverse applies after losses. Most players drift toward 50% because even matches are the goal: Riot says it tries to give both teams [about a 50% chance of winning](https://support.riotgames.com/league-of-legends/gameplay/mmr-rank-and-lp) every game. That is not the same as rigging your next loss.
 
 ## Team Balancing: Why Five Similar Ranks Can Still Be a Bad Match
 
-Matching one pair of players is easy. Building two fair teams from ten is a combinatorial problem the system must solve in milliseconds, across hundreds of simultaneous queues.
+Matching one pair of players is easy. Building two fair teams from ten is a combinatorial problem the system must solve quickly, over and over, while more players keep joining the queue.
 
-A 5v5 with 10 players in queue has 252 possible team splits. Constrain by roles and parties, and only a handful remain viable — the algorithm optimizes among those for minimum skill variance. Team rating itself is computed a few ways:
+Ten players can be split into two teams of five in 126 different ways. Constrain by roles and parties, and fewer remain viable — the system then looks for the smallest skill gap between the teams. A team rating can be computed a few ways:
 
-- **Simple average**: fast, but a team of four Diamonds plus one Bronze averages the same as five Platinums while playing nothing like one
-- **Weighted average**: roles known to swing matches get heavier weights
-- **Confidence-adjusted**: teams with huge internal skill gaps get penalized, because variance is itself a predictor of stomps
+- **Simple average**: fast, but a team of four Diamonds plus one Bronze averages about the same as five Platinums and may play nothing like them
+- **Weighted average**: roles judged to swing matches more get heavier weights
+- **Confidence-adjusted**: teams with huge internal skill gaps get a penalty, on the idea that a wide gap makes a game harder to balance
 
-Premades complicate everything. A five-stack has a communication advantage five solo players don't, so most games apply an MMR penalty that grows with party size, cap the rank gap within a party (a Diamond can't queue with a Silver friend), and compute party strength partly from the highest member — all anti-boosting measures. Games with fixed roles add another layer: role-queued matchmaking with per-role MMR, and autofill — with reduced-loss protection — when strict role matching would blow the queue-time budget.
+Premades complicate everything. A five-stack can have a communication advantage five solo players don't, so games add rules for parties. In League of Legends, Riot [tries to give both teams similar premades](https://support.riotgames.com/league-of-legends/gameplay/ranked-tiers-divisions-and-queues) and limits how far apart Solo/Duo partners can rank: a Diamond can't duo with a Silver friend there. In Valorant, a five-stack with wide rank gaps [takes a penalty on its rank rating](https://support.riotgames.com/valorant/gameplay/how-rank-rating-rr-is-calculated). Games with fixed roles add another layer: role queue, and autofill when too few players want a role. Riot calls autofill [a necessity](https://www.leagueoflegends.com/en-us/news/dev/dev-matchmaking-in-2024/), because queue times would be much longer if everyone always got their primary role.
 
-If you've ever lost to a team that "shouldn't" have beaten you, this section is the answer: every player was in the right bracket, and the teams still weren't equivalent.
+If you've ever lost to a team that "shouldn't" have beaten you, this section may be the answer: every player can be in the right bracket and the teams still not be equivalent.
 
 ## The Queue-Time Trade-Off: Expanding Search
 
-Match quality and queue speed are in direct opposition, and every game resolves it the same way — a search that widens over time:
+Match quality and queue speed pull against each other; Riot describes its own work as [a balancing act](https://www.leagueoflegends.com/en-us/news/dev/dev-matchmaking-in-2024/) between the two. A common answer is a search that widens over time. Games rarely publish their thresholds, so read these timings as an illustration:
 
-- **First ~30 seconds**: strict MMR band, preferred roles only, preferred region. This catches most players.
-- **30–90 seconds**: wider rating band, autofill allowed, adjacent regions. This catches nearly all of the rest.
+- **First ~30 seconds**: strict MMR band, preferred roles only, preferred region.
+- **30–90 seconds**: wider rating band, autofill allowed, adjacent regions.
 - **90+ seconds**: wide rating tolerance, any playable region. Reserved for the edges of the distribution — very high and very low MMR, off-hours, thin regions.
 
-Population drives quality as much as the algorithm does. Evening queues are strict and fast because the candidate pool is deep; 3 AM queues relax criteria or simply wait. The pattern is remarkably consistent across games and regions: demand clusters in the evening everywhere and thins out sharply before dawn. Queue at the peak hour and the matcher has thousands of near-equal candidates to choose from; queue in the small hours and it's choosing among hundreds. You can see which games have dedicated teammate-finding pages on the [games hub](https://jynx.app/games.html) — the population there shapes how strict matching can be at any given hour.
+Population matters too. When the candidate pool is deep, a matcher can stay strict and still be fast; at 3 AM it may have to relax its criteria or make you wait. Teammate searches change by the hour too: in Jynx's Brazil sample, duo-search likes peak at 22:00 and bottom out at 05:00 ([Jynx Duo Index BR, Edition 2](https://jynx.app/stats/duo-index-br.html)). A deeper pool gives any matcher more near-equal candidates to choose from.
 
-## Skill-Based vs Personality-Based Matching: What Each One Predicts
+## Skill-Based vs Personality-Based Matching: What Each One Tells You
 
-Everything above optimizes one variable: win probability. Skill-based matchmaking (SBMM) measures win/loss record, performance statistics, consistency, and trend, then builds teams where either side could win. Done well, it delivers exactly what it promises — competitive balance, fair progression, ratings that mean something.
+Everything above serves one main goal: an even match at an acceptable wait. Skill-based matchmaking (SBMM) estimates your level from results, and in some games from performance too, then builds teams where either side could win. Done well, it gives you competitive balance and a rating that means something.
 
-The absorbed question is whether that's the *right* objective — and the honest answer is that skill and compatibility predict different things.
+The harder question is whether that's the *right* objective — and the honest answer is that skill and compatibility answer different questions.
 
-**Skill predicts the next match.** A tight MMR band genuinely produces a close game tonight. That's the context where SBMM shines: solo queue, 1v1 ladders, tournament seeding — anywhere team continuity doesn't matter.
+**Skill is about the next match.** A tight MMR band aims for a close game tonight. That's the context where SBMM shines: solo queue, 1v1 ladders, tournament seeding — anywhere team continuity doesn't matter.
 
-**Compatibility predicts whether the team survives.** The dimensions skill systems never see — communication style (voice vs. silent, dense callouts vs. minimal), playstyle (aggressive vs. methodical), schedule and timezone, language — determine whether five balanced strangers become a team or five people who never queue together again. Skill parity at match time clearly doesn't guarantee a pair that lasts. For what actually builds cohesion between people who do stick together, the [psychology of gaming team chemistry](https://jynx.app/blog/gaming-team-chemistry-psychology.html) covers the mechanisms in depth.
+**Compatibility is about whether the team survives.** The dimensions skill systems never see — communication style (voice vs. silent, dense callouts vs. minimal), playstyle (aggressive vs. methodical), schedule and timezone, language — can decide whether five balanced strangers become a team or five people who never queue together again. Skill parity at match time doesn't guarantee a pair that lasts. For what actually builds cohesion between people who do stick together, the [psychology of gaming team chemistry](https://jynx.app/blog/gaming-team-chemistry-psychology.html) covers the mechanisms in depth.
 
-This is why modern platforms treat the two as different layers rather than a choice. Platforms like Jynx keep rank as a baseline filter — the skill side still counts — and add compatibility filters on top (language, region, and playstyle where the game supports it), because a perfectly balanced match you abandon Thursday is worth less than a slightly looser one you're still playing a month later. The optimisation target is social before it is competitive: in Jynx's Brazil sample, 91.75% of the 1,248 players surveyed at onboarding said they had come looking for mates or to meet people ([Jynx Duo Index BR, Edition 2](https://jynx.app/stats/duo-index-br.html)) — a demand profile no rank-only objective was built to serve. Neither dimension wins outright: pure skill matching produces fair games nobody wants to repeat, and pure compatibility matching without a skill floor eventually produces friendly lopsided ones.
+This is why it helps to treat the two as different layers rather than a choice. The game's matchmaker handles the first one. For the second you need to pick the person, and that is a different kind of tool: Jynx, for example, computes no rating and no compatibility score. You filter players by declared rank, language, platform, and, where the game has them, role and region, and each profile shows the player's play style, so you can read it before you match. Schedule and communication style get settled in chat. We would take a slightly looser match you're still playing a month later over a perfectly balanced one you abandon Thursday. The demand has a strong social side: in Jynx's Brazil sample, 91.75% of the 1,248 players surveyed at onboarding said they had come looking for mates or to meet people ([Jynx Duo Index BR, Edition 2](https://jynx.app/stats/duo-index-br.html)) — something a rank-only objective does not look at. Neither dimension wins outright: pure skill matching can produce fair games nobody wants to repeat, and pure compatibility matching without a skill floor can produce friendly lopsided ones.
 
 If you're evaluating these systems as a product rather than a math problem — what they should match on, what they should never know about you, and how to use one well — our [AI gaming matchmaking guide](https://jynx.app/blog/ai-gaming-matchmaking-guide.html) covers that side.
 
@@ -871,30 +885,30 @@ If you're evaluating these systems as a product rather than a math problem — w
 
 Even a well-built system produces frustrating matches, for structural reasons worth understanding so you can set expectations.
 
-**The "ELO hell" debate.** The claim is that bad teammates trap you below your true rank. Statistically, the trap doesn't hold: over 100+ games you are the only constant on your team, and if you're genuinely better than your rank, a 51–55% win rate compounds into a climb. The feeling is real though — negativity bias means you remember the rage-quitter, not the five silent competent teammates, and tilt after a bad loss genuinely lowers your next game's performance. Ten games prove nothing; a hundred reveal the trend.
+**The "ELO hell" debate.** The claim is that bad teammates trap you below your true rank. The arithmetic is against it: over a long run of games you are the only constant on your team, and if you win even slightly more than you lose, your rating should climb. The feeling is real though — the rage-quitter is easier to remember than the quiet, competent teammates, and tilt after a bad loss can carry into your next game. Ten games tell you little; a hundred tell you more.
 
-**Your rating is an estimate, not a measurement.** A "true" Platinum player performs anywhere from mid-Gold to Diamond depending on sleep, comfort picks, off-roles, and meta shifts. The uncertainty (RD) machinery exists precisely because the system knows this.
+**Your rating is an estimate, not a measurement.** A "true" Platinum player can play above or below that level from one day to the next, depending on sleep, comfort picks, off-roles, and meta shifts. The uncertainty (RD) machinery exists to account for this.
 
-**Parties break assumptions.** Communication advantage is hard to quantify, coordination multiplies skill non-linearly, and no algorithm handles a duo where one player carries the other without frustrating somebody.
+**Parties break assumptions.** Communication advantage is hard to quantify, and a duo where one player carries the other is hard to place without frustrating somebody.
 
-**Population has hard edges.** At the top 0.1%, there aren't enough similar-skill opponents in the region at that hour — the system must choose between a long wait and a bad match, and neither is the algorithm's fault. The same applies to off-peak windows and thin regions. Matchmaking quality is ultimately a function of how many people are queued, and no formula conjures candidates that don't exist.
+**Population has hard edges.** At the very top, there may not be enough similar-skill opponents in the region at that hour — the system must then choose between a long wait and a bad match, and neither is the algorithm's fault. The same applies to off-peak windows and thin regions. Matchmaking quality depends on how many people are queued, and no formula conjures candidates that don't exist.
 
 ## Frequently Asked Questions
 
 **Q: Is MMR really hidden, and why don't games show it?**
-A: Yes, and the hiding is deliberate. A raw number that fluctuates every game is anxiety-inducing; discrete visible tiers are better progression feedback. Hidden MMR handles accurate matching while the visible rank handles motivation, and the gap between them explains most "why am I in this lobby?" moments.
+A: In League of Legends and Valorant, yes. Riot's reasoning is that MMR was built for its backend systems and is [less useful to players](https://support.riotgames.com/league-of-legends/gameplay/mmr-rank-and-lp) as a hard indicator of skill, so it translates the number into ranks. It is not universal: CS2's Premier mode shows its CS Rating, and Rocket League has let players [display their MMR](https://www.rocketleague.com/news/rocket-league-patch-notes-v2-66) since Season 22. Where the number stays hidden, the gap between it and your rank can explain some "why am I in this lobby?" moments.
 
 **Q: Why did I get matched with players far above or below my rank?**
-A: The usual causes: your hidden MMR differs from your displayed rank, low population forced the expanding search to widen its band, a party averaged its members' ratings, or a new account with high rating uncertainty got placed against you.
+A: Possible causes: your hidden MMR differs from your displayed rank, low population forced the expanding search to widen its band, a party mixed very different ratings, or a new account with high rating uncertainty got placed against you.
 
 **Q: Do matchmaking algorithms force a 50% win rate?**
-A: Not directly. But raising your MMR after wins means facing harder opponents, so wins get statistically harder to repeat — and the mirror image after losses. The 50% gravitational pull is regression to the mean, not a design goal.
+A: Not directly. But raising your MMR after wins means facing harder opponents, so wins get statistically harder to repeat — and the mirror image after losses. Even matches are the design goal; a win rate near 50% is what they produce over time, not a quota applied to you.
 
 **Q: How do placement matches determine my initial rank?**
-A: They run with a high K-factor and an estimated starting rating (from previous seasons or account signals), so each early game moves your hidden rating dramatically. After 5–10 games the system's confidence in the estimate has hardened enough to slow the swings.
+A: It depends on the game. An ELO-style system can run placements with a high K-factor, so each early game moves your rating a lot, then slow the swings as its confidence grows. Other games are gentler: Riot describes only [a slight MMR adjustment](https://support.riotgames.com/valorant/gameplay/how-rank-rating-rr-is-calculated) from Valorant's placement matches after a rank reset.
 
 **Q: Which matters more for finding a long-term teammate — skill or personality?**
-A: They answer different questions. Skill matching predicts how competitive tonight's game is; compatibility — schedule overlap, communication style, language — predicts whether the pair still exists in a month. For a recurring teammate, the compatibility layer does the heavy lifting; skill only sets the floor.
+A: They answer different questions. Skill matching is about how competitive tonight's game is; compatibility — schedule overlap, communication style, language — is about whether you still want to play together in a month. For a recurring teammate, we would weigh compatibility first and treat skill as the floor.
 
 ---
 
@@ -902,19 +916,19 @@ A: They answer different questions. Skill matching predicts how competitive toni
 
 URL: https://jynx.app/blog/cs2-team-roles-guide.html
 
-Modified: 2026-12-21
+Modified: 2026-12-22
 
-You know the spray patterns, the callouts, the common angles. Then you queue with four randoms: everyone wants the AWP, nobody buys a smoke, and the "strategy" is five players walking into the same angle one at a time. Individual skill got you here. It will not get you further.
+You know the spray patterns, the callouts, the common angles. Then you queue with four randoms: everyone wants the AWP, nobody buys a smoke, and the "strategy" is five players walking into the same angle one at a time. Individual skill got you here. Getting further is easier with a plan.
 
-Counter-Strike 2 is a role game dressed as a shooting game. Professional teams win because each player owns a job — opening sites, enabling others, holding long angles, making the calls, punishing rotations — and trusts the other four to own theirs. The same structure works at any rank. This guide covers what each of the five CS2 team roles actually owns, how to combine them, what clean communication sounds like in each seat, and how to find teammates who fill the gaps in your roster.
+Counter-Strike 2 is a role game dressed as a shooting game. Professional teams give each player a job — opening sites, enabling others, holding long angles, making the calls, punishing rotations — and the other four count on it being done. The same structure is worth copying at any rank. This guide covers what each of the five CS2 team roles actually owns, how to combine them, what clean communication sounds like in each seat, and how to find teammates who fill the gaps in your roster.
 
 ## What Each of the Five CS2 Team Roles Actually Owns
 
-A useful way to think about roles: each one is paid in a different currency. The entry fragger is paid in space, the support in utility value, the AWPer in map control, the [IGL](https://jynx.app/glossary/igl.html) in correct decisions, the lurker in information. Players who chase the wrong currency — the lurker hunting kills, the AWPer saving instead of holding — lose rounds even while their scoreboard looks fine.
+A useful way to think about roles: each one is paid in a different currency. The entry fragger is paid in space, the support in utility value, the AWPer in map control, the [IGL](https://jynx.app/glossary/igl.html) in correct decisions, the lurker in information. Players who chase the wrong currency — the lurker hunting kills, the AWPer saving instead of holding — can lose rounds even while their scoreboard looks fine.
 
 ### Entry Fragger: First Through the Door
 
-The entry fragger takes the first duel on every execute. The job is not the kill — it is forcing defenders to show their positions and creating a trade for the player behind you. A 1-for-1 that lets your team retake or plant is a won round contribution, even if the K/D line says otherwise.
+The entry fragger takes the first duel on every execute. The job is not the kill — it is forcing defenders to show their positions and creating a trade for the player behind you. A 1-for-1 that lets your team take the site and plant is a real contribution to the round, even if the K/D line says otherwise.
 
 - **Aim and crosshair placement first**: you take the fight everyone else avoids.
 - **Pre-aim knowledge**: common angles, shoulder peeks, when to jump-spot.
@@ -925,34 +939,34 @@ The classic mistake is peeking without utility. Un-flashed entries into a held a
 
 ### Support: The Utility Budget Owner
 
-Support players own the grenades that win rounds: the pop-flash that blinds two defenders before the entry, the smoke that cuts a rotation, the molotov that stalls a retake for exactly the plant duration. Support typically posts the lowest frag count and the highest round-swing impact.
+Support players own the grenades that win rounds: the pop-flash that blinds two defenders before the entry, the smoke that cuts a rotation, the molotov that blocks a choke for about seven seconds while the bomb goes down. Support often posts the lowest frag count on the team, and the scoreboard rarely shows how many rounds that utility set up.
 
 - **Utility depth**: lineups for the maps you play, not one flash you half-remember.
-- **Timing discipline**: utility thrown at minute zero is utility you will not have at minute 1:45.
+- **Timing discipline**: utility thrown in the first ten seconds is utility you will not have for the execute.
 - **Trading positioning**: standing where the refrag actually exists.
-- **Economy sacrifice**: full utility (two flashes, smoke, molotov, HE) over armor is often the correct buy. A support with grenades beats a support with a rifle.
+- **Economy sacrifice**: a full grenade set is four pieces, usually two flashes, a smoke, and a molotov. On a tight buy, paying for it before upgrading your own rifle is often the correct call.
 
 The failure mode is baiting: playing "support" as an excuse to hang back and loot kills. If your flash assist count and utility damage are near zero, you are not playing support — you are playing scared with extra steps.
 
 ### AWPer: Long Angles, Expensive Decisions
 
-The AWP is a one-shot kill to the chest at any range and a $4,750 liability when it dies. AWPer is therefore two jobs in one: hitting the shots, and managing when the weapon is on the map at all.
+The AWP kills with one shot to the chest, armor or not, and it is a $4,750 liability when it dies. AWPer is therefore two jobs in one: hitting the shots, and managing when the weapon is on the map at all.
 
 - **Angle patience**: holding the same sightline for 90 seconds without drifting.
 - **Repositioning judgment**: when a second peek from the same angle is free money versus a free AWP for the enemy.
-- **Economy honesty**: forcing an AWP buy at $3,000 team money hands the round and the gun to the other side.
-- **Rifle competence**: the best AWPers rifle on force rounds and eco rounds without complaint.
+- **Economy honesty**: forcing an AWP with no armor and no utility behind it often hands the round and the gun to the other side.
+- **Rifle competence**: a good AWPer picks up a rifle on force rounds, and a pistol on eco rounds, without complaint.
 
 Styles vary — the aggressive AWPer who contests early map control and the positional AWPer who anchors sites are both viable. What is not viable is ego-dueling the enemy AWPer every round for the clip.
 
 ### IGL: The Brain That Buys and Calls
 
-The [in-game leader](https://jynx.app/glossary/igl.html) runs the parts of CS2 nobody films: reading enemy economy from a pistol buy, timing a mid-round rotate, deciding whether the 5th round is a save or a force. A calm IGL with 12 kills regularly outvalues a fragger with 25, because correct collective decisions compound across a half.
+The [in-game leader](https://jynx.app/glossary/igl.html) runs the parts of CS2 nobody films: reading enemy economy from a pistol buy, timing a mid-round rotate, deciding whether the 5th round is a save or a force. A calm IGL with 12 kills can be worth more to the team than a fragger with 25, because good collective decisions add up across a half.
 
-- **Economy tracking on both sides**: most mid-round calls are really money calls.
+- **Economy tracking on both sides**: many mid-round calls are really money calls.
 - **Concise calls**: "Two mid, low HP, save the nade" beats a paragraph.
 - **Tilt management**: an IGL who flames after a lost execute teaches the team to hide information.
-- **Adaptation**: abandoning a losing default by round 8 instead of round 14.
+- **Adaptation**: abandoning a losing default by round 5 instead of at halftime.
 
 Two failure modes to avoid. Over-calling — dictating every position until players stop making their own reads — and post-loss blame, which converts every strategy failure into a morale debt. IGLs get blamed when plans fail; the thick skin is part of the job description.
 
@@ -963,65 +977,65 @@ While four players execute on A, the lurker holds the map's other half: cutting 
 - **Timing discipline**: knowing the standard rotation clock on each map and arriving one step ahead of it.
 - **Sound reading**: tracking enemy positions from footsteps you never see.
 - **Clutch composure**: lurkers live in 1vX endings by design.
-- **Unpredictability**: the same lurk spot every round is a spot the enemy pre-aims by round six.
+- **Unpredictability**: the same lurk spot every round is a spot the enemy learns to pre-aim.
 
-The golden rule: information over frags. Two kills that bait a full rotate against your team's execute are a net loss. If the lurk only ever produces kills and never produces a delayed rotation or a free plant, the position is being played as a second entry with worse teammates.
+The golden rule: information over frags. Two kills that bait a full rotate against your team's execute are usually a net loss. If the lurk only ever produces kills and never produces a delayed rotation or a free plant, the position is being played as a second entry, far from anyone who can trade.
 
 ## Five Roles, Five People: Composition and Flexibility
 
-The standard template: one entry, one or two supports, one AWPer, one IGL, one lurker. In practice the IGL slot usually overlaps — karrigan and FalleN built careers on IGL-plus-support — and lurker and entry swap on slower rounds. What matters is that every position has a primary owner, and every player has one or two secondary seats they can hold without the team collapsing.
+The standard template: one entry, one or two supports, one AWPer, one IGL, one lurker. In practice the IGL seat overlaps with another one, because the caller still has to play a position, and lurker and entry swap on slower rounds. What matters is that every position has a primary owner, and every player has one or two secondary seats they can hold without the team collapsing.
 
 Composition is also about temperament, not just roles:
 
-- **Aggression balance.** Five hyper-aggressive players take sites beautifully and lose every post-plant. Five passive players hold everything and take nothing. Aim for roughly 2–3 aggressive, 2–3 patient.
-- **One voice on decisions.** Five players who all want to IGL produce five mid-round plans and zero executes. One primary caller, one backup for when the IGL dies first.
+- **Aggression balance.** Five hyper-aggressive players can take sites well and then struggle in the post-plant. Five passive players can hold well and struggle to take anything. We would aim for roughly 2–3 aggressive, 2–3 patient.
+- **One voice on decisions.** Five players who all want to IGL can produce five competing mid-round plans and no execute. One primary caller, one backup for when the IGL dies first.
 - **AWP priority set in advance.** Agree before queueing who buys the AWP when both can afford it. "We'll figure it out in the buy menu" is how teams end up with two AWPers and one armorless entry.
 
 ## Communication Discipline: What Clean Comms Sound Like by Role
 
-Roles fail in voice chat before they fail on the map. The composition template above assumes information flows; these habits keep it flowing.
+Roles often fail in voice chat before they fail on the map. The composition template above assumes information flows; these habits keep it flowing.
 
 **Callouts that carry information.** "One short, AWP, low HP" is a callout. "He's there!" is noise. Every call should answer three questions: where, how many, and what state. If your squad's [callouts](https://jynx.app/glossary/callout.html) routinely fail that test, the fix is practice reps, not new players.
 
-**Dead players stop coaching.** The single most common comms defect in mid-rank CS2 is the spectating teammate narrating everyone else's mistakes. Once you are dead, your information is stale; keep it, or give one concise read and then stay silent.
+**Dead players stop coaching.** A common comms defect in CS2 is the spectating teammate narrating everyone else's mistakes. Once you are dead, your information is stale; keep it, or give one concise read and then stay silent.
 
-**Accountability language over blame language.** "I whiffed that flash, my next one is better" and "I'm stuck in this rank because every team I get is trash" describe the same round. The first version makes teammates share information; the second teaches everyone to play defense in voice chat. Players who externalize every loss do not improve, and they take the squad's comms quality down with them.
+**Accountability language over blame language.** "I whiffed that flash, my next one is better" and "I'm stuck in this rank because every team I get is trash" describe the same round. The first version makes teammates share information; the second teaches everyone to play defense in voice chat. Players who externalize every loss make it harder for themselves to improve, and they can drag the squad's comms down with them.
 
-**Role-appropriate volume.** The IGL talks the most, the lurker talks in bursts from the far side of the map, the entry talks fastest in the three seconds before contact, and the support mostly confirms: "flash out," "smoke down," "you're traded." If one player is silent all match or one player talks through all of it, the comms structure is broken regardless of skill.
+**Role-appropriate volume.** As a rule of thumb, the IGL talks the most, the lurker talks in bursts from the far side of the map, the entry talks fastest in the three seconds before contact, and the support mostly confirms: "flash out," "smoke down," "you're traded." If one player is silent all match or one player talks through all of it, the comms structure needs work, whatever the skill level.
 
-**Red flags worth acting on.** Hostility in the first conversation, rank-bragging in the introduction, one-role rigidity ("I only AWP") that signals a tilt incoming when the AWP is unaffordable, and describing every past team as terrible. None of these improve with practice. The green flags are their mirror: players who state weaknesses unprompted, ask what role you need before claiming one, and use "we" about goals.
+**Red flags worth acting on.** Hostility in the first conversation, rank-bragging in the introduction, one-role rigidity ("I only AWP") that signals a tilt incoming when the AWP is unaffordable, and describing every past team as terrible. We would not count on practice to fix them. The green flags are their mirror: players who state weaknesses unprompted, ask what role you need before claiming one, and use "we" about goals.
 
 ## Vetting a Teammate in Three Match Phases
 
 You cannot evaluate chemistry from a profile. Use a cheap, staged trial before committing:
 
 1. **First conversation (five minutes).** Respectful tone, asks about your preferences, balanced intro? Or blame and brags? Decline politely and move on — this stage is nearly free.
-2. **One unranked match.** Watch composure in lost rounds, callout quality under pressure, and whether they trade or bait. Good signs here buy a ranked tryout; bad ones end it.
-3. **Three to five ranked games across a week.** This is where performative positivity wears off. Consistent behavior, a reasonable tilt threshold, and constructive post-loss talk mean keep them; two flame-outs mean do not.
+2. **One low-stakes match.** Watch composure in lost rounds, callout quality under pressure, and whether they trade or bait. Good signs here buy a ranked tryout; bad ones end it.
+3. **Three to five ranked games across a week.** This is where performative positivity tends to wear off. Consistent behavior, a reasonable tilt threshold, and constructive post-loss talk mean keep them; two flame-outs mean do not.
 
-One bad match proves nothing. A pattern across two or more does — and it will not fix itself, because tilt behavior is a habit, not a mood.
+One bad match proves little. A pattern across two or more tells you more, and we would not wait for it to fix itself.
 
 ## Five Composition Mistakes That Cost Rounds
 
-These fail even teams with real individual skill:
+These can sink even teams with real individual skill:
 
-- **Three AWPers.** Only one is ever affordable. Set a priority: one primary AWPer, one rifle-first secondary, three riflers.
-- **No defined IGL.** Conflicting mid-round calls produce hesitation, and hesitation in CS2 is just dying with extra audio. Name one caller and one backup.
-- **All aggression, no patience.** Great entries, no post-plant discipline. Ensure 2–3 players are comfortable holding retakes.
-- **Zero utility buyers.** When everyone saves for rifles, no execute exists to run. Celebrate flash assists and utility damage out loud so support work gets scoreboard visibility.
-- **Rigid roles.** An AWPer who cannot rifle and an entry who cannot lurk means every forced buy and every early death is a 4v5. Everyone needs one primary and at least one competent secondary seat.
+- **Three AWPers.** The economy rarely supports more than one. Set a priority: one primary AWPer, one rifle-first secondary, three riflers.
+- **No defined IGL.** Conflicting mid-round calls cause hesitation, and hesitation gets players killed. Name one caller and one backup.
+- **All aggression, no patience.** Great entries, no post-plant discipline. Ensure 2–3 players are comfortable holding a post-plant.
+- **Zero utility buyers.** When everyone saves for rifles, there is little left to execute with. Celebrate flash assists and utility damage out loud so support work gets scoreboard visibility.
+- **Rigid roles.** An AWPer who cannot rifle and an entry who cannot lurk can make a forced buy or an early death feel like a 4v5. Everyone needs one primary and at least one competent secondary seat.
 
 ## Finding Teammates Who Actually Fill the Gaps
 
-The hard part is not understanding roles — it is finding four people who want the seats you don't. Discord LFG servers give you volume but no role filtering; in-game matchmaking gives you four randoms with the same "everyone AWPs" problem; friend-of-friend pools run dry fast. What actually works is narrowing the pool before you commit an evening, then settling the seats in chat. [Jynx's CS2 duo finder](https://jynx.app/games/cs2/duo-finder.html) covers the first half: swipe through CS2 players filtered by rank, playstyle, language, and region, then ask "who's playing support?" before match one instead of after round ten.
+The hard part is not understanding roles — it is finding four people who want the seats you don't. Discord LFG servers give you volume, but you may have to sort the posts by role yourself; in-game matchmaking can hand you four randoms with the same "everyone AWPs" problem; friend-of-friend pools can run dry. We would narrow the pool before committing an evening, then settle the seats in chat. [Jynx's CS2 duo finder](https://jynx.app/games/cs2/duo-finder.html) covers the first half: swipe through CS2 players filtered by declared rank, language, and region, then ask "who's playing support?" before match one instead of after round ten. There is no filter for AWPer or IGL, so that question is yours to ask.
 
-Timing matters too. Duo-searching follows a sharp daily curve, and CS2 is no exception: in Jynx's Brazil sample, CS2 duo-search likes peak at 22:00, with 5,508 likes recorded in that hour between August 3 and October 14, 2026 ([Jynx Duo Index BR, Edition 2](https://jynx.app/stats/duo-index-br.html)). The practical takeaway is boring but real: set your availability flags for the evening hours when the pool is largest, because that is when the role you need is actually online to be found.
+Timing matters too. In Jynx's Brazil sample, duo-searching follows a sharp daily curve, and CS2 is no exception: CS2 duo-search likes peak at 22:00, with 5,508 likes recorded in that hour between August 3 and October 14, 2026 ([Jynx Duo Index BR, Edition 2](https://jynx.app/stats/duo-index-br.html)). The practical takeaway: try searching in the evening first, when more people are likely to be looking, and test other hours if your region behaves differently.
 
-When you do land a first good teammate, resist the urge to fill all five seats in a week. Build the squad the way structured teams do — a solid duo, then a trio, then a core four — and vet at each step. The stage-by-stage version of that process is in [from solo queue to a Valorant 5-stack](https://jynx.app/blog/valorant-solo-to-team.html), and the same gradual-build logic holds for CS2. If your target is a more siege-shaped game, [the Rainbow Six Siege team-building guide](https://jynx.app/blog/rainbow-six-siege-team-building.html) covers the same roles problem with destructible-map twists.
+When you do land a first good teammate, resist the urge to fill all five seats in a week. Build the squad in steps — a solid duo, then a trio, then a core four — and vet at each step. The stage-by-stage version of that process is in [from solo queue to a Valorant 5-stack](https://jynx.app/blog/valorant-solo-to-team.html), and the same gradual-build logic holds for CS2. If your target is a more siege-shaped game, [the Rainbow Six Siege team-building guide](https://jynx.app/blog/rainbow-six-siege-team-building.html) covers the same roles problem with destructible-map twists.
 
 ## Practice Structure That Makes Roles Stick
 
-Roles exist on paper until they survive contact. Thirty focused minutes beats three hours of mindless ranked:
+Roles exist on paper until they survive contact. We would take thirty focused minutes over three hours of mindless ranked:
 
 - **Entry**: prefire workshop maps; peek drills against every utility combo; 1v1 servers for raw aim.
 - **Support**: lineup reps until the standard smokes and pop-flashes are muscle memory; trade drills with your entry until the refrag is automatic.
@@ -1029,24 +1043,24 @@ Roles exist on paper until they survive contact. Thirty focused minutes beats th
 - **IGL**: VOD review of your own losses, not pro matches; call drills in scrims where the clock is running.
 - **Lurker**: rotation-timing drills per map; sound-reading practice with comms muted on purpose.
 
-Then layer team structure over it: weeks one and two on role definition and two or three set executes per map, weeks three and four on coordination (full-utility executes, trade scenarios, group VOD review), and only then counter-strat adjustments and scrims. Teams that skip straight to scrims practice their mistakes at speed.
+Then layer team structure over it: weeks one and two on role definition and two or three set executes per map, weeks three and four on coordination (full-utility executes, trade scenarios, group VOD review), and only then counter-strat adjustments and scrims. Teams that skip straight to scrims risk practicing their mistakes at speed.
 
 ## Frequently Asked Questions
 
 **Q: Can one player fill multiple roles on the same team?**
-A: Yes, and most real teams require it. IGL-plus-support is the classic overlap, and entries lurk on slow rounds. What matters is a clear primary owner for each role plus everyone holding a secondary seat.
+A: Yes, and it is normal: the IGL has to play a position too. IGL-plus-support is one workable overlap, and an entry can lurk on slow rounds. What matters is a clear primary owner for each role plus everyone holding a secondary seat.
 
 **Q: What role should a beginner start with?**
-A: Support. You learn utility, positioning, and timing without owning the first duel, and the habits transfer to every other seat. Avoid starting as IGL — the role is mostly economy and pattern knowledge you have not built yet.
+A: We would start with support. You learn utility, positioning, and timing without owning the first duel, and the habits transfer to every other seat. Avoid starting as IGL — the role is mostly economy and pattern knowledge you have not built yet.
 
-**Q: How much do roles matter in Silver and Gold?**
-A: Less than at high ranks, but not zero. One consistent smoke-thrower and one entry who waits for the flash already beats a fully uncoordinated lobby. Role discipline scales with rank; it never becomes irrelevant.
+**Q: How much do roles matter in Silver and Gold Nova?**
+A: They are still worth having. One consistent smoke-thrower and one entry who waits for the flash is already a plan, and a simple plan is a good start at any rank.
 
 **Q: What if two players want the same role?**
-A: Split by map or by form. One players entry on their stronger maps, the other on theirs — or whoever performs the role better in practice reps keeps it for officials. Honest conversation in week one prevents the silent resentment version in week five.
+A: Split by map or by form. One player takes entry on their stronger maps, the other on theirs — or whoever performs the role better in practice reps keeps it for officials. Honest conversation in week one can prevent the silent resentment version in week five.
 
 **Q: Should I give a tilted teammate another chance?**
-A: One bad session is data-free; two is a pattern. If a direct, specific conversation ("when you flame after deaths, I stop calling") produces real change, keep them. If it produces defensiveness, the slot is open — and there are more players looking for a squad than you think.
+A: One bad session tells you little; two start to look like a pattern. If a direct, specific conversation ("when you flame after deaths, I stop calling") produces real change, keep them. If it produces defensiveness, we would open the slot.
 
 ---
 

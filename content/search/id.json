@@ -4,8 +4,8 @@
   "posts": [
     {
       "id": "apex-legends-playstyle-matching",
-      "title": "Menemukan Rekan Tim Apex Legends yang Cocok dengan",
-      "excerpt": "Temukan cara menemukan rekan tim Apex Legends yang melengkapi playstyle, preferensi legend, dan strategi rotasi Anda untuk kesuksesan ranked yang konsisten.",
+      "title": "Cara Menemukan Rekan Tim Apex Legends yang Cocok Denganmu",
+      "excerpt": "Cara menemukan rekan tim Apex Legends yang gaya bermainnya cocok: lima aspek kecocokan, cara membangun kekompakan, dan masa uji coba sepuluh game.",
       "tags": [
         "apex-legends",
         "matchmaking",
@@ -19,16 +19,16 @@
       "slug": "apex-legends-playstyle-matching",
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/apex-legends-playstyle-matching/hero.webp",
-      "featured_image_alt": "Squad Apex Legends mengoordinasikan strategi dengan komposisi legend yang kompatibel",
-      "reading_time": 11,
+      "featured_image_alt": "Squad Apex Legends menyusun strategi dengan komposisi legend yang saling melengkapi",
+      "reading_time": 12,
       "locale": "id",
       "author": "jynx-team",
       "keywords": [
         "rekan tim apex legends",
-        "kompatibilitas playstyle apex",
+        "gaya bermain apex legends",
+        "kekompakan tim ranked apex",
         "sinergi legend apex",
-        "tim ranked apex",
-        "cari rekan tim apex"
+        "cari teman main apex"
       ]
     },
     {
@@ -62,8 +62,8 @@
     },
     {
       "id": "panduan-matchmaking-ai-game",
-      "title": "Panduan Lengkap Matchmaking Gaming Berbasis AI",
-      "excerpt": "Temukan bagaimana matchmaking berbasis AI membantu gamer menemukan rekan tim yang sempurna berdasarkan skill, playstyle, dan kepribadian. Panduan lengkap dengan tips, tools, dan strategi.",
+      "title": "Matchmaking AI di Game: Cara Kerja dan Batas Kemampuannya",
+      "excerpt": "Apa yang sebenarnya dilakukan matchmaking AI di game: data yang dibacanya, hal yang tidak bisa ia ketahui soal rekan tim, dan checklist membangun squad awet.",
       "tags": [
         "AI",
         "matchmaking",
@@ -75,18 +75,18 @@
       "slug": "panduan-matchmaking-ai-game",
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/ai-gaming-matchmaking-guide/hero.webp",
-      "featured_image_alt": "Antarmuka matchmaking gaming berbasis AI menampilkan skor kompatibilitas pemain",
-      "reading_time": 14,
+      "featured_image_alt": "Ilustrasi robot putih dan seorang gamer dengan headset visor yang saling berhadapan",
+      "reading_time": 15,
       "locale": "id",
       "author": "jynx-team",
       "keywords": [
-        "matchmaking gaming",
+        "matchmaking AI game",
+        "matchmaking game",
         "cari rekan tim game",
-        "alternatif LFG",
-        "rekan AI",
-        "matchmaking berbasis skill"
+        "cari teman main game",
+        "alternatif LFG"
       ]
     }
   ],
-  "generated_at": "content-fc1844ea4311"
+  "generated_at": "content-fcde58379fac"
 }

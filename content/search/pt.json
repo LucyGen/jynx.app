@@ -91,8 +91,8 @@
     },
     {
       "id": "guia-matchmaking-ia-jogos",
-      "title": "Matchmaking com IA em Jogos: O Guia Completo para 2026",
-      "excerpt": "Como o matchmaking com IA encontra companheiros por habilidade, estilo de jogo, horário e personalidade—mais a história do LFG, privacidade e um checklist prático para montar um squad que dura.",
+      "title": "Matchmaking com IA em Jogos: O Que Faz e o Que Não Sabe",
+      "excerpt": "O que o matchmaking com IA faz de verdade: os dados que ele lê, o que ele não sabe sobre um parceiro e um checklist para fechar um squad que dura.",
       "tags": [
         "AI",
         "matchmaking",
@@ -104,8 +104,8 @@
       "slug": "guia-matchmaking-ia-jogos",
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/ai-gaming-matchmaking-guide/hero.webp",
-      "featured_image_alt": "Interface de matchmaking de jogos com IA mostrando pontuações de compatibilidade de jogadores",
-      "reading_time": 18,
+      "featured_image_alt": "Ilustração de um robô branco e um gamer com visor, frente a frente",
+      "reading_time": 16,
       "locale": "pt",
       "author": "jynx-team",
       "keywords": [
@@ -176,7 +176,7 @@
     },
     {
       "id": "onde-achar-time-para-jogar",
-      "title": "Onde Achar Time para Jogar: Discord, Grupo de Zap ou App?",
+      "title": "Onde Achar Time para Jogar: Discord, Reddit, Fórum ou App?",
       "excerpt": "Onde achar time para jogar, rápido: como rodar LFG no Discord, Reddit e fóruns, o que o crossplay muda e qual caminho resolve o seu objetivo hoje.",
       "tags": [
         "discord",
@@ -204,5 +204,5 @@
       ]
     }
   ],
-  "generated_at": "content-0c0864b7ca5f"
+  "generated_at": "content-976d03a179e3"
 }

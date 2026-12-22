@@ -3,15 +3,20 @@ title: "Jynx प्राइवेसी पॉलिसी | हम आपक�
 description: "जानें कि Jynx आपकी प्राइवेसी कैसे सुरक्षित रखता है और आपका डेटा कैसे संभालता है। हमारी पारदर्शी प्राइवेसी पॉलिसी हमारी प्रैक्टिसेज़, आपके अधिकार और विकल्प बताती है।"
 canonical: "https://jynx.app/hi/privacy.html"
 locale: "hi"
-dateModified: "2026-12-21"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
 # प्राइवेसी पॉलिसी
 
-आखिरी अपडेट: 21 दिसंबर 2026
+आखिरी अपडेट: 22 दिसंबर 2026
 
-संस्करण: 1.14
+संस्करण: 1.15
+
+### संस्करण 1.15 में परिवर्तन (22 दिसंबर 2026)
+
+- §5.2 को सही किया गया है: दूसरे प्लेयर्स आपके चुने हुए फ़िल्टर और हाल की एक्टिविटी के आधार पर सुझाए जाते हैं। प्ले स्टाइल के आधार पर मैचिंग का उल्लेख हटाया गया है; ऐप ऐसी मैचिंग नहीं करता।
+- §3.2 और §4.3 को सही किया गया है: Riot Games का डेटा आपकी प्रोफ़ाइल पर दिखाया जाता है, मैच फ़िल्टर में इस्तेमाल होने वाली रैंक और रीजन भरता है, और सेशन व कम्युनिटी की तय की हुई लिमिट से मिलाया जाता है।
 
 ### संस्करण 1.14 में परिवर्तन (21 दिसंबर 2026)
 
@@ -135,7 +140,7 @@ LGPD के उद्देश्यों के लिए, Jynx Group आप�
 - चैंपियन स्टैट्स
 - हाल की match history
 
-**एकत्र करने का कारण:** आपकी player profile display करना और अन्य players के साथ matching में सुधार करना।
+**एकत्र करने का कारण:** आपकी player profile display करना, match filters में इस्तेमाल होने वाली rank और region भरना, और यह जांचना कि आप किसी session या community की तय की हुई limits पूरी करते हैं या नहीं।
 
 ### 3.3. Usage और Technical Data
 
@@ -213,7 +218,7 @@ Jynx, LiveKit की रिकॉर्डिंग, ट्रांसक्र
 
 ### 4.3. Riot Games API
 
-जब आप अपना Riot Games account link करते हैं, तो हम official Riot Games API के माध्यम से आपकी game statistics retrieve करते हैं। यह data केवल आपकी profile display करने और matching में सुधार के लिए उपयोग किया जाता है।
+जब आप अपना Riot Games account link करते हैं, तो हम official Riot Games API के माध्यम से आपकी game statistics retrieve करते हैं। यह data केवल आपकी profile display करने, match filters में इस्तेमाल होने वाली rank और region भरने, और यह जांचने के लिए उपयोग किया जाता है कि आप किसी session या community की तय की हुई limits पूरी करते हैं या नहीं।
 
 **Riot Games प्राइवेसी पॉलिसी:** https://www.riotgames.com/en/privacy-notice
 
@@ -302,7 +307,7 @@ Cloudflare हमारी वेबसाइट (§1) के लिए कं�
 
 ### 2. पर्सनलाइज़ेशन:
 
-- Compatible teammates की recommend करना (game-based, rank, style matching)
+- आपके चुने हुए filters (जैसे game, platform, language, उम्र और कुछ games में profiles पर दिखाई गई rank, role और region) और हाल की activity के आधार पर दूसरे players सुझाना; location और दूरी का उपयोग कैसे होता है, यह §5.11 में बताया गया है
 - Relevant content display करना
 
 ### 3. कम्युनिकेशन (ऑपरेशनल / ट्रांज़ैक्शनल):

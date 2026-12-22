@@ -33,8 +33,8 @@
     },
     {
       "id": "yapay-zeka-oyun-eslestirme-rehberi",
-      "title": "Yapay Zeka Destekli Oyun Eşleştirme için Eksiksiz",
-      "excerpt": "Yapay zeka destekli eşleştirmenin oyunculara beceri, oyun tarzı ve kişiliğe göre mükemmel takım arkadaşları bulmada nasıl yardımcı olduğunu keşfedin. İpuçları, araçlar ve stratejilerle eksiksiz rehber.",
+      "title": "Yapay Zeka ile Oyun Eşleştirme: Ne Yapar, Neyi Bilemez?",
+      "excerpt": "Yapay zeka ile oyun eşleştirme gerçekte ne yapar: hangi verileri okur, bir takım arkadaşı hakkında neyi bilemez ve kalıcı bir squad için kontrol listesi.",
       "tags": [
         "AI",
         "matchmaking",
@@ -46,18 +46,18 @@
       "slug": "yapay-zeka-oyun-eslestirme-rehberi",
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/ai-gaming-matchmaking-guide/hero.webp",
-      "featured_image_alt": "Oyuncu uyumluluk puanlarını gösteren yapay zeka destekli oyun eşleştirme arayüzü",
+      "featured_image_alt": "Karşı karşıya duran beyaz bir robot ile vizörlü başlık takmış bir oyuncunun illüstrasyonu",
       "reading_time": 13,
       "locale": "tr",
       "author": "jynx-team",
       "keywords": [
+        "yapay zeka ile oyun eşleştirme",
         "oyun eşleştirme",
-        "oyun takım arkadaşları bul",
-        "LFG alternatifi",
-        "yapay zeka takım arkadaşları",
-        "beceri tabanlı eşleştirme"
+        "oyun arkadaşı bulma",
+        "takım arkadaşı bulma",
+        "LFG alternatifi"
       ]
     }
   ],
-  "generated_at": "content-fcb5c7153d2d"
+  "generated_at": "content-3fab24605683"
 }

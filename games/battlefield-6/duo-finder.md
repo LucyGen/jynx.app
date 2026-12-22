@@ -17,9 +17,9 @@ Author: [Arthur Bonvallet](https://jynx.app/about.html)
 
 Game: Battlefield 6 (Large-Scale FPS)
 
-## Find your duo on Jynx
+## Find your squad on Jynx
 
-Free. Rank, role, and region filters.
+Free. Filter by platform, language, rank, role, and region.
 
 Jynx works as a companion app for Battlefield 6: find squadmates by platform, declared REDSEC rank, class, language and region, then party up in the game through EA Connect.
 
@@ -29,7 +29,7 @@ Jynx works as a companion app for Battlefield 6: find squadmates by platform, de
 
 Battlefield 6 squads hold four players in most modes, three in Rapid Royale Trios, and EA Connect has had an in-game Party Finder since June 2026. Jynx filters Battlefield 6 squadmates by declared rank from Rookie to Elite, class (Assault, Engineer, Support, Recon), language, and region. The rank is your REDSEC Ranked tier; a platform filter applies too.
 
-## Why a purpose-built duo finder
+## Why a purpose-built squad finder
 
 - Party Finder, the EA Connect tab added in June 2026, matches players on a short questionnaire: play style, mic, gameplay preferences and preferred class, according to launch reports. REDSEC rank, language and region are not on that reported list, and players on EA's forums say the tab needs cross-play enabled and is missing for some accounts.
 - A squad is four players in Multiplayer and Battle Royale Quads and three in Rapid Royale Trios. A group of five or six cannot ride in one squad, so a regular Battlefield 6 group has to be organized in threes and fours rather than the larger stacks other shooters allow.
@@ -93,7 +93,7 @@ Use your opening sessions for Casual Battle Royale, which EA recommends to new R
 4. **Add each other as EA friends, not only platform friends** — Open EA Connect, use Player search with an EA or platform ID, and send a friend request. EA Help states that an EA friend stays reachable if they switch platform, which keeps a cross-play squad intact through hardware changes.
 5. **Use Party Finder for tonight, a shortlist for the season** — Party Finder is the quick in-game route to a full squad. For REDSEC Ranked, where rank, platform and language decide whether four people can queue and talk, keep a shortlist of players you have already spoken to and add them as EA friends.
 
-## Duo finder FAQ
+## Squad finder FAQ
 
 Is there a party finder or LFG in Battlefield 6?
 
@@ -134,6 +134,6 @@ Platform, declared REDSEC rank from Rookie to Elite, class, language and region.
 
 ## Stop solo-queueing
 
-Get Jynx and find your duo today.
+Get Jynx and find your squad today.
 
 [Download Jynx on the App Store](https://apps.apple.com/us/app/id6755744762?ct=game_per-game-duo-finder&utm_source=jynx.app&utm_medium=web&utm_campaign=game_per-game-duo-finder&utm_content=games-battlefield-6-duo-finder) [Get Jynx on Google Play](https://play.google.com/store/apps/details?id=app.jynx&hl=en&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dgame_per-game-duo-finder%26utm_content%3Dgames-battlefield-6-duo-finder) [Download Jynx on the Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct)

@@ -19,7 +19,7 @@ Game: Brawl Stars (Mobile Team Brawler)
 
 ## Find your duo on Jynx
 
-Free. Rank and role filters.
+Free. Filter by platform, language, rank, and role.
 
 Jynx is the companion app for Brawl Stars players who want a steady trio: filter by declared Ranked tier between Bronze and Pro, Brawler class, and language before the draft starts.
 

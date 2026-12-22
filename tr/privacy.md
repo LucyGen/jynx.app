@@ -3,15 +3,20 @@ title: "Jynx Gizlilik Politikası | Verilerinizi Nasıl Koruyoruz"
 description: "Jynx'in gizlilik politikasını okuyun. Bilgilerinizi nasıl topladığımızı, kullandığımızı ve koruduğumuzu öğrenin. Şeffaf gizlilik politikamız uygulamalarımızı, haklarınızı ve seçeneklerinizi özetler."
 canonical: "https://jynx.app/tr/privacy.html"
 locale: "tr"
-dateModified: "2026-12-21"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
 # Gizlilik Politikası
 
-Son güncelleme: 21 Aralık 2026
+Son güncelleme: 22 Aralık 2026
 
-Versiyon: 1.14
+Versiyon: 1.15
+
+### Sürüm 1.15'teki Değişiklikler (22 Aralık 2026)
+
+- §5.2'yi düzeltir: diğer oyuncular, seçtiğiniz filtrelere ve son etkinliğe göre önerilir. Uygulamada bulunmayan, oyun tarzına göre eşleştirmeye ilişkin bir ifadeyi kaldırır.
+- §3.2 ve §4.3'ü düzeltir: Riot Games verileri profilinizde gösterilir, eşleşme filtrelerinin kullandığı rütbe ve bölgeyi doldurur ve oturumların ve toplulukların koyduğu sınırlarla karşılaştırılır.
 
 ### Sürüm 1.14'teki Değişiklikler (21 Aralık 2026)
 
@@ -135,7 +140,7 @@ Riot Games API'sinden (onayınızla) şunları alıyoruz:
 - Şampiyon istatistikleri
 - Son maç geçmişi
 
-**Toplama Nedeni:** Oyuncu profilinizi göstermek ve diğer oyuncularla eşleştirmeyi iyileştirmek.
+**Toplama Nedeni:** Oyuncu profilinizi göstermek, eşleşme filtrelerinin kullandığı rütbe ve bölgeyi doldurmak ve bir oturumun veya topluluğun koyduğu sınırlara uyup uymadığınızı kontrol etmek.
 
 ### 3.3. Kullanım ve Teknik Veriler
 
@@ -213,7 +218,7 @@ Hata ve performans takibi için Sentry kullanıyoruz. Toplanan veriler şunları
 
 ### 4.3. Riot Games API
 
-Riot Games hesabınızı bağladığınızda, resmi Riot Games API'si aracılığıyla oyun istatistiklerinizi alırız. Bu veriler yalnızca profilinizi görüntülemek ve eşleştirmeyi iyileştirmek için kullanılır.
+Riot Games hesabınızı bağladığınızda, resmi Riot Games API'si aracılığıyla oyun istatistiklerinizi alırız. Bu veriler yalnızca profilinizi görüntülemek, eşleşme filtrelerinin kullandığı rütbe ve bölgeyi doldurmak ve bir oturumun veya topluluğun koyduğu sınırlara uyup uymadığınızı kontrol etmek için kullanılır.
 
 **Riot Games Gizlilik Politikası:** https://www.riotgames.com/tr/privacy-notice
 
@@ -302,7 +307,7 @@ Verilerinizi şu amaçlarla kullanırız:
 
 ### 2. Kişiselleştirme:
 
-- Uyumlu takım arkadaşları önermek (oyun tabanlı, rütbe, tarz eşleştirme)
+- Seçtiğiniz filtrelere (oyun, platform, dil, yaş ve bazı oyunlarda profillerde gösterilen rütbe, rol ve bölge gibi) ve son etkinliğe göre başka oyuncular önermek; konum ve mesafenin nasıl kullanıldığı §5.11'de açıklanır
 - İlgili içeriği göstermek
 
 ### 3. İletişim (operasyonel / işlemsel):

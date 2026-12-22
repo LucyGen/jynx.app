@@ -33,31 +33,31 @@
     },
     {
       "id": "przewodnik-matchmaking-ai-gry",
-      "title": "Kompletny Przewodnik po Matchmakingu Gier Opartym na",
-      "excerpt": "Odkryj, jak matchmaking oparty na AI pomaga graczom znaleźć idealnych towarzyszy gry na podstawie umiejętności, stylu gry i osobowości. Kompletny przewodnik z poradami, narzędziami i strategiami.",
+      "title": "Matchmaking AI w grach: co potrafi, a czego nie może wiedzieć",
+      "excerpt": "Co naprawdę robi matchmaking AI w grach: jakie dane czyta, czego nie wie o współgraczu i jak krok po kroku zbudować squad, który przetrwa.",
       "tags": [
         "AI",
         "matchmaking",
         "gaming",
         "LFG",
-        "towarzysze"
+        "współgracze"
       ],
       "category": "matchmaking",
       "slug": "przewodnik-matchmaking-ai-gry",
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/ai-gaming-matchmaking-guide/hero.webp",
-      "featured_image_alt": "Interfejs matchmakingu gier opartego na AI pokazujący wyniki kompatybilności graczy",
-      "reading_time": 13,
+      "featured_image_alt": "Ilustracja białego robota i gracza w goglach, zwróconych do siebie twarzami",
+      "reading_time": 15,
       "locale": "pl",
       "author": "jynx-team",
       "keywords": [
-        "matchmaking gier",
-        "znaleźć towarzyszy gry",
-        "alternatywa LFG",
-        "towarzysze AI",
-        "matchmaking oparty na umiejętnościach"
+        "matchmaking AI w grach",
+        "matchmaking w grach",
+        "jak znaleźć współgraczy",
+        "alternatywa dla LFG",
+        "filtry współgraczy"
       ]
     }
   ],
-  "generated_at": "content-8bce6d054326"
+  "generated_at": "content-4c3977a665d4"
 }

@@ -19,7 +19,7 @@ Game: Overwatch 2 (Hero Shooter)
 
 ## Find your duo on Jynx
 
-Free. Rank, role, and region filters.
+Free. Filter by platform, language, rank, role, and region.
 
 Role queue gives every Overwatch 2 player three ranks and no single answer — the Jynx companion app pairs on the rank tier and role you set for tonight, Tank/Damage/Support, plus region and language, with divisions checked in chat so the duo can stay Narrow.
 

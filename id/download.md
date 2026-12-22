@@ -9,7 +9,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 # Unduh Jynx Aplikasi LFG Gratis untuk Rekan Tim Gaming
 
-Match dengan rekan tim dan duo yang kompatibel untuk game Anda — gratis di iOS, Android, Windows, Mac, dan web.
+Temukan rekan tim dan duo untuk game yang Anda mainkan — gratis di iOS, Android, Windows, Mac, dan web.
 
 [Download Jynx on the App Store](https://apps.apple.com/id/app/id6755744762?ct=download-hero&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero) [Unduh Jynx di Mac App Store](https://apps.apple.com/id/app/id6755744762?ct=download-hero-mac&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero-mac&platform=mac) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-hero) [Unduh Jynx di Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download)
 
@@ -17,17 +17,17 @@ Match dengan rekan tim dan duo yang kompatibel untuk game Anda — gratis di iOS
 
 ## Aplikasi pendamping untuk gamer
 
-Jynx adalah aplikasi pendamping gamer generasi baru — aplikasi LFG gratis yang memadankan Anda dengan rekan tim yang kompatibel berdasarkan game, rank, dan gaya bermain, alih-alih menggulir channel LFG tanpa akhir.
+Jynx adalah aplikasi pendamping gamer generasi baru — aplikasi LFG gratis tempat Anda memfilter rekan tim berdasarkan game, platform, dan bahasa, plus rank yang dideklarasikan, role, dan region di game yang memilikinya, alih-alih menggulir channel LFG tanpa akhir.
 
 Dinilai 4,3 di Google Play di Brasil (124 rating, 10K+ instalasi) · Baru di App Store · per Desember 2026.
 
 ## Dapatkan Jynx di iOS, Android, Windows, Mac, atau web
 
-Jynx tersedia di semua app store utama dan di peramban Anda — pilih platform Anda dan mulai match dalam hitungan menit.
+Dapatkan Jynx dari App Store, Mac App Store, Google Play, atau Microsoft Store, atau buka di peramban Anda. Pilih platform Anda dan mulai swipe.
 
-- Temukan rekan tim di iOS Unduh aplikasi untuk menemukan rekan tim gaming dari App Store dan match dengan pemain di sekitar level skill Anda. Memerlukan iOS 15.5 atau lebih baru. [Download Jynx on the App Store](https://apps.apple.com/id/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
-- Temukan duo Anda di Android Dapatkan aplikasi duo finder di Google Play dan bertemu teman gaming dalam hitungan menit. Memerlukan Android 8.0 atau lebih baru. [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
-- Temukan rekan tim di Windows Dapatkan aplikasi duo finder dari Microsoft Store dan bertemu teman gaming dalam hitungan menit. [Unduh Jynx di Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
+- Temukan rekan tim di iOS Unduh aplikasinya dari App Store untuk menemukan rekan tim gaming, dan filter pemain berdasarkan rank yang dideklarasikan di game ranked. Memerlukan iOS 15.5 atau lebih baru. [Download Jynx on the App Store](https://apps.apple.com/id/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
+- Temukan duo Anda di Android Dapatkan aplikasi duo finder di Google Play dan temukan rekan tim untuk game yang Anda mainkan. Memerlukan Android 7.0 atau lebih baru. [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
+- Temukan rekan tim di Windows Dapatkan aplikasi duo finder dari Microsoft Store dan temukan rekan tim dari PC Anda. [Unduh Jynx di Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
 - Temukan rekan tim di Mac Dapatkan aplikasi Mac di Mac App Store dan bertemu teman gaming dari desktop Anda. Memerlukan macOS 12.0 atau lebih baru. [Unduh Jynx di Mac App Store](https://apps.apple.com/id/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
 - Main di web Buka aplikasi web Jynx di peramban Anda dan langsung mulai match — tanpa unduh, tanpa instal. Berfungsi di desktop dan mobile. [Main di web](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
@@ -51,11 +51,11 @@ Jynx tersedia di iOS, Android, Windows, Mac, dan web — aplikasi yang sama di p
 
 ### Bagaimana cara mengunduh Jynx?
 
-Unduh Jynx dari Apple App Store atau Google Play, atau main langsung di web di web.jynx.app — tanpa perlu instal.
+Unduh Jynx dari App Store, Mac App Store, Google Play, atau Microsoft Store, atau buka di peramban Anda di web.jynx.app — tanpa perlu instal.
 
 ### Apa saja persyaratan sistemnya?
 
-Jynx memerlukan iOS 15.5 atau lebih baru untuk iPhone, macOS 12.0 atau lebih baru untuk Mac, dan Android 8.0 atau lebih baru untuk perangkat Android.
+Jynx memerlukan iOS 15.5 atau lebih baru untuk iPhone, macOS 12.0 atau lebih baru untuk Mac, dan Android 7.0 atau lebih baru untuk perangkat Android.
 
 ### Apakah ada APK Jynx yang bisa diunduh?
 

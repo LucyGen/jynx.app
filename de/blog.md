@@ -11,9 +11,9 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Experten-Einblicke zum Finden von Teamkollegen, Aufbau von Communities und Meistern von kompetitivem Gaming
 
-[![Master Chief und Squad im Halo Campaign Evolved Koop-Gameplay](../assets/images/blog/featured/halo-campaign-evolved-coop-guide-2026/hero-1200.webp)Social Gaming 28. Oktober 2025Aktualisiert am 22. Dezember 2026Halo: Campaign Evolved Koop: Finde dein perfektes Squad 2026Halo kommt erstmals auf PlayStation mit 4-Spieler-Koop. Hier erfährst du alles über das Finden des perfekten Squads für legendäre Durchläufe. Jynx Team10 Min. Lesezeit](/de/blog/halo-campaign-evolved-koop-guide-2026.html)
+[![Master Chief und Squad im Halo Campaign Evolved Koop-Gameplay](../assets/images/blog/featured/halo-campaign-evolved-coop-guide-2026/hero-1200.webp)Social Gaming 28. Oktober 2025Aktualisiert am 22. Dezember 2026Halo: Campaign Evolved Koop: Finde dein perfektes Squad 2026Halo kommt erstmals auf PlayStation mit 4-Spieler-Koop. Hier erfährst du alles über das Finden des perfekten Squads für legendäre Durchläufe. Jynx-Team10 Min. Lesezeit](/de/blog/halo-campaign-evolved-koop-guide-2026.html)
 
-[![KI-gestütztes Gaming-Matchmaking-Interface mit Spieler-Kompatibilitätswerten](../assets/images/blog/featured/ai-gaming-matchmaking-guide/hero-1200.webp)EmpfohlenMatchmaking & KI 28. Oktober 2025Aktualisiert am 22. Dezember 2026Der vollständige Leitfaden für KI-gestütztes Gaming-MatchmakingEntdecken Sie, wie KI-gestütztes Matchmaking Gamern hilft, perfekte Mitspieler basierend auf Fähigkeiten, Spielstil und Persönlichkeit zu finden. Vollständiger Leitfaden mit Tipps, Tools und Strategien. Jynx Team14 Min. Lesezeit](/de/blog/ki-gaming-matchmaking-leitfaden.html)
+[![Illustration eines weißen Roboters und eines Gamers mit Visier-Headset, die sich gegenüberstehen](../assets/images/blog/featured/ai-gaming-matchmaking-guide/hero-1200.webp)EmpfohlenMatchmaking & KI 28. Oktober 2025Aktualisiert am 22. Dezember 2026KI-Matchmaking im Gaming: Was es kann und was es nicht weißWas KI-Matchmaking im Gaming wirklich leistet: welche Daten es liest, was es über Mitspieler nicht wissen kann, und eine Checkliste für ein Squad, das hält. Jynx-Team16 Min. Lesezeit](/de/blog/ki-gaming-matchmaking-leitfaden.html)
 
 Page 1 of 1
 

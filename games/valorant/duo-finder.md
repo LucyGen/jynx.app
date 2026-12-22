@@ -19,17 +19,17 @@ Game: Valorant (Tactical Shooter)
 
 ## Find your duo on Jynx
 
-Free. Rank, role, and region filters.
+Free. Filter by platform, language, rank, role, and region.
 
 Jynx is the companion app for Valorant players who queue with intent — declared rank tiers, role-fit duos, region and language aligned, instead of lobby roulette.
 
 [Download Jynx on the App Store](https://apps.apple.com/us/app/id6755744762?ct=game_per-game-duo-finder&utm_source=jynx.app&utm_medium=web&utm_campaign=game_per-game-duo-finder&utm_content=games-valorant-duo-finder) [Get Jynx on Google Play](https://play.google.com/store/apps/details?id=app.jynx&hl=en&listing=valorant_duo_finder&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dgame_per-game-duo-finder%26utm_content%3Dgames-valorant-duo-finder) [Download Jynx on the Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct)
 
-## LFG in 60 seconds
+## How do I find a duo for Valorant?
 
 To find a Valorant duo, stay inside the party rules ranked enforces: from Platinum a duo sits within one tier, four-stacks are banned, and Immortal 1 and above allows solo, duo, or five-stack only. Jynx filters Valorant duos on the ranked ladder from Iron to Radiant, Duelist/Initiator/Controller/Sentinel role, region, and language. Ranks are declared, not pulled from Riot.
 
-## Why a purpose-built duo finder
+## Why is it hard to find a duo for Valorant?
 
 - One-rank party window from Platinum upward means most random LFG matches pair you with someone the queue itself will refuse, and the Immortal 1+ trio ban shrinks eligible stacks even further.
 - Four-player parties are banned in Competitive, so a group of four friends has to bench someone or recruit a stranger as the fifth — and that stranger is exactly where rank spread starts costing the stack RR.
@@ -74,7 +74,7 @@ Source: [Jynx (aggregated app data)](/stats/duo-index-br.html#methodology-duo-su
 
 Last verified: 2026-12-15
 
-## Whatever kind of player you are
+## What kind of Valorant player are you?
 
 ### You build teams to climb
 

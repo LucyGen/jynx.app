@@ -33,8 +33,8 @@
     },
     {
       "id": "huong-dan-ghep-cap-game-ai",
-      "title": "Hướng Dẫn Hoàn Chỉnh Về Ghép Cặp Game Bằng AI",
-      "excerpt": "Khám phá cách ghép cặp bằng AI giúp game thủ tìm đồng đội hoàn hảo dựa trên kỹ năng, phong cách chơi và tính cách. Hướng dẫn đầy đủ với mẹo, công cụ và chiến lược.",
+      "title": "Ghép cặp game bằng AI: Làm được gì và không thể biết gì",
+      "excerpt": "Ghép cặp game bằng AI thật ra làm gì: hệ thống đọc dữ liệu nào, không thể biết gì về đồng đội, kèm checklist để lập một team chơi được lâu dài.",
       "tags": [
         "AI",
         "matchmaking",
@@ -46,18 +46,18 @@
       "slug": "huong-dan-ghep-cap-game-ai",
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/ai-gaming-matchmaking-guide/hero.webp",
-      "featured_image_alt": "Giao diện ghép cặp game bằng AI hiển thị điểm tương thích của người chơi",
-      "reading_time": 20,
+      "featured_image_alt": "Tranh minh họa một robot trắng và một game thủ đeo kính visor đứng đối mặt nhau",
+      "reading_time": 21,
       "locale": "vi",
       "author": "jynx-team",
       "keywords": [
+        "ghép cặp game bằng AI",
         "ghép cặp game",
-        "tìm đồng đội game",
+        "tìm đồng đội chơi game",
         "thay thế LFG",
-        "đồng đội AI",
-        "ghép cặp theo kỹ năng"
+        "bộ lọc đồng đội"
       ]
     }
   ],
-  "generated_at": "content-b835bce32908"
+  "generated_at": "content-60ed7130bad4"
 }

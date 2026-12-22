@@ -3,15 +3,20 @@ title: "Política de Privacidade do Jynx | Como Protegemos Seus Dados"
 description: "Saiba como o Jynx protege sua privacidade e lida com seus dados. Nossa política de privacidade transparente descreve nossas práticas, seus direitos e suas escolhas."
 canonical: "https://jynx.app/pt/privacy.html"
 locale: "pt"
-dateModified: "2026-12-21"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
 # Política de Privacidade
 
-Última atualização: 21 de dezembro de 2026
+Última atualização: 22 de dezembro de 2026
 
-Versão: 1.14
+Versão: 1.15
+
+### Alterações na Versão 1.15 (22 de dezembro de 2026)
+
+- Corrige o §5.2: outros jogadores são sugeridos com base nos filtros que você escolhe e na atividade recente. Remove uma menção à correspondência por estilo de jogo, que o app não faz.
+- Corrige os §3.2 e §4.3: os dados da Riot Games são exibidos no seu perfil, preenchem o rank e a região usados pelos filtros de match e são comparados com os limites definidos por sessões e comunidades.
 
 ### Alterações na Versão 1.14 (21 de dezembro de 2026)
 
@@ -135,7 +140,7 @@ Recuperamos da Riot Games API (com seu consentimento):
 - Estatísticas de campeões
 - Histórico de partidas recente
 
-**Razão da Coleta:** Exibir seu perfil de jogador e melhorar a correspondência com outros jogadores.
+**Razão da Coleta:** Exibir seu perfil de jogador, preencher o rank e a região usados pelos filtros de match e verificar se você atende aos limites definidos por uma sessão ou comunidade.
 
 ### 3.3. Dados de Uso e Técnicos
 
@@ -213,7 +218,7 @@ Usamos Sentry para rastreamento de erros e desempenho. Os dados coletados inclue
 
 ### 4.3. API da Riot Games
 
-Quando você vincula sua conta Riot Games, recuperamos suas estatísticas de jogo via API oficial da Riot Games. Estes dados são usados apenas para exibir seu perfil e melhorar a correspondência.
+Quando você vincula sua conta Riot Games, recuperamos suas estatísticas de jogo via API oficial da Riot Games. Estes dados são usados apenas para exibir seu perfil, preencher o rank e a região usados pelos filtros de match e verificar se você atende aos limites definidos por uma sessão ou comunidade.
 
 **Política de Privacidade Riot Games:** https://www.riotgames.com/en/privacy-notice
 
@@ -302,7 +307,7 @@ Usamos seus dados para:
 
 ### 2. Personalização:
 
-- Recomendar companheiros compatíveis (correspondência baseada em jogo, rank, estilo)
+- Sugerir outros jogadores com base nos filtros que você escolhe (como jogo, plataforma, idioma, idade e, em alguns jogos, o rank, a função e a região exibidos nos perfis) e na atividade recente; o §5.11 descreve como a localização e a distância são usadas
 - Exibir conteúdo relevante
 
 ### 3. Comunicação:
@@ -375,7 +380,7 @@ Salvaguardas. Usuários que sabemos ter menos de 18 anos, e perfis cuja idade n�
 
 ### 5.11. Localização e distância de match
 
-**O que processamos.** Se você escolher compartilhar a sua localização, o Jynx a usa para um único propósito: exibir a distância aproximada entre você e outros jugadores (“~12 km”) na fila de matchs e, se você ativar a ordenação por proximidade, ordenar essa fila por distância. Processamos apenas localização aproximada: a permissão solicitada é a de localização aproximada / de precisão reduzida do sistema operacional, e antes de qualquer armazenamento as suas coordenadas são ajustadas nos nossos servidores para uma grade de cerca de 0,02° (aproximadamente 2,2 km); a célula de localização resultante tem cerca de 11 km de extensão. Coordenadas GPS brutas nunca são armazenadas.
+**O que processamos.** Se você escolher compartilhar a sua localização, o Jynx a usa para um único propósito: exibir a distância aproximada entre você e outros jogadores (“~12 km”) na fila de matchs e, se você ativar a ordenação por proximidade, ordenar essa fila por distância. Processamos apenas localização aproximada: a permissão solicitada é a de localização aproximada / de precisão reduzida do sistema operacional, e antes de qualquer armazenamento as suas coordenadas são ajustadas nos nossos servidores para uma grade de cerca de 0,02° (aproximadamente 2,2 km); a célula de localização resultante tem cerca de 11 km de extensão. Coordenadas GPS brutas nunca são armazenadas.
 
 **Recurso opcional, baseado no consentimento.** Este é um recurso opcional: nada é coletado sem a permissão de localização do sistema operacional E sem que a chave de localização no aplicativo esteja ativada. A localização nunca é processada em segundo plano — ela é usada somente enquanto você está usando o aplicativo. A sua localização nunca é mostrada a outros usuários como um ponto em um mapa, nunca é usada para publicidade e nunca é compartilhada com plataformas de anúncios (ver §4.9: nenhum dado de localização é incluído no que é compartilhado para atribuição ou mensuração publicitária). Os nossos eventos de análise não contêm coordenadas, nomes de cidades nem identificadores de célula de localização — apenas sinais anônimos de adoção e de escolha de ordenação. O aviso de permissão do sistema operacional é como o seu consentimento é capturado, e a chave no aplicativo é como você o retira (§7.6).
 

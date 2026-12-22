@@ -1,23 +1,22 @@
 {
   "meta": {
     "title": "Jynx: Ứng Dụng Ghép Đôi Gaming | Tìm Đồng Đội LFG",
-    "description": "Tìm đồng đội game hoàn hảo với hệ thống ghép đôi thông minh của Jynx. Kết nối theo kỹ năng, vai trò và phong cách chơi, tham gia cộng đồng và đừng chơi một mình nữa.",
-    "keywords": "nền tảng xã hội game, ghép đôi game thủ, cộng đồng game, tìm bạn League of Legends, đồng đội Valorant, mạng game, ứng dụng game xã hội, nền tảng LFG, kết nối game thủ, ghép đôi đa người chơi",
-    "og_title": "Jynx - Ứng Dụng Ghép Đôi Game | Nơi Game Trở Nên Xã Hội",
-    "og_description": "Tìm đội game hoàn hảo của bạn với ghép đôi thông minh. Đừng chơi một mình nữa.",
+    "description": "Tìm đồng đội trên Jynx: lọc theo game, nền tảng, ngôn ngữ, cùng rank tự khai, vai trò và khu vực nếu game có. Vuốt, ghép đôi và trò chuyện trong phòng thoại.",
+    "og_title": "Jynx: Ứng Dụng Ghép Đôi Game | Nơi Game Trở Nên Xã Hội",
+    "og_description": "Tìm duo và team cho các game bạn chơi. Lọc theo game, nền tảng và ngôn ngữ, vuốt để ghép đôi rồi trò chuyện ngay trong cùng ứng dụng.",
     "og_image_alt": "Nền Tảng Ghép Đôi Game Jynx - Tìm Đội Hoàn Hảo Của Bạn",
-    "twitter_title": "Jynx - Ứng Dụng Ghép Đôi Game | Nơi Game Trở Nên Xã Hội",
-    "twitter_description": "Tìm đội game hoàn hảo của bạn với ghép đôi thông minh. Đừng chơi một mình nữa.",
+    "twitter_title": "Jynx: Ứng Dụng Ghép Đôi Game | Nơi Game Trở Nên Xã Hội",
+    "twitter_description": "Tìm duo và team cho các game bạn chơi. Lọc theo game, nền tảng và ngôn ngữ, vuốt để ghép đôi rồi trò chuyện ngay trong cùng ứng dụng.",
     "twitter_image_alt": "Nền Tảng Ghép Đôi Game Jynx"
   },
   "about": {
     "meta": {
       "title": "Về Jynx | Nền Tảng Game Xã Hội Do Game Thủ Xây Dựng",
       "description": "Tìm hiểu thêm về Jynx, nền tảng cộng đồng game do game thủ sáng lập, biến việc chơi game một mình thành trải nghiệm xã hội và giúp bạn tìm được đồng đội.",
-      "og_title": "Về Jynx - Đội Ngũ Đằng Sau Ghép Đôi Game",
+      "og_title": "Về Jynx: Đội Ngũ Đằng Sau Ứng Dụng Tìm Đồng Đội",
       "og_description": "Được thành lập bởi game thủ cho game thủ. Tìm hiểu về sứ mệnh của Jynx chuyển đổi game đơn lẻ thành trải nghiệm xã hội.",
       "og_image_alt": "Đội Ngũ Jynx và Tổng Quan Nền Tảng",
-      "twitter_title": "Về Jynx - Đội Ngũ Đằng Sau Ghép Đôi Game",
+      "twitter_title": "Về Jynx: Đội Ngũ Đằng Sau Ứng Dụng Tìm Đồng Đội",
       "twitter_description": "Được thành lập bởi game thủ cho game thủ. Tìm hiểu về sứ mệnh của Jynx.",
       "twitter_image_alt": "Về Nền Tảng Jynx"
     },
@@ -25,8 +24,8 @@
     "subtitle": "Biến đổi game từ đơn lẻ đến xã hội",
     "story": {
       "title": "Câu Chuyện Của Chúng Tôi",
-      "p1": "Được thành lập vào năm 2024, Jynx ra đời từ một tầm nhìn đơn giản nhưng mạnh mẽ: thay đổi cách game thủ kết nối và chơi cùng nhau. Chúng tôi hiểu sự bực bội khi phải lãng phí thời gian quý báu để tìm kiếm đồng đội phù hợp hoặc khó khăn trong việc tìm người chơi phù hợp với trình độ kỹ năng và phong cách chơi game của bạn.",
-      "p2": "Nền tảng của chúng tôi đóng vai trò là cầu nối giữa trải nghiệm chơi game đơn lẻ và trải nghiệm chơi đội đầy ý nghĩa, cho phép bạn nhanh chóng tìm thấy những người bạn đồng hành hoàn hảo dựa trên trình độ kỹ năng, phong cách chơi và tính cách."
+      "p1": "Được thành lập vào năm 2024, Jynx ra đời từ một tầm nhìn đơn giản nhưng mạnh mẽ: thay đổi cách game thủ kết nối và chơi cùng nhau. Chúng tôi hiểu cảm giác bực bội khi phí thời gian chơi game quý báu để đi tìm những đồng đội cùng trình và thật sự muốn chơi theo cách của bạn.",
+      "p2": "Jynx đưa bạn từ chơi một mình đến chơi cùng team. Bạn lọc người chơi theo game, nền tảng và ngôn ngữ, cùng rank tự khai, vai trò và khu vực với những game có các mục này. Mỗi hồ sơ hiển thị phong cách chơi của người đó để bạn đọc trước khi ghép đôi."
     },
     "problem": {
       "title": "Vấn Đề Chúng Tôi Đang Giải Quyết",
@@ -37,7 +36,7 @@
         "disconnected": "Cảm thấy bị ngắt kết nối khỏi cộng đồng game rộng lớn hơn",
         "relationships": "Khó khăn trong việc xây dựng mối quan hệ game lâu dài"
       },
-      "conclusion": "Jynx giải quyết những điểm đau này với hệ thống ghép cặp đổi mới được thiết kế đặc biệt cho game thủ, bởi game thủ."
+      "conclusion": "Jynx giải quyết những vấn đề này bằng bộ lọc người chơi, thao tác vuốt để ghép đôi, cùng chat và thoại tích hợp sẵn, do game thủ làm ra cho game thủ."
     },
     "founders": {
       "title": "Những Người Sáng Lập",
@@ -55,8 +54,8 @@
     "features": {
       "title": "Điều Gì Làm Jynx Khác Biệt",
       "elo": {
-        "title": "Hàng Đợi Ghép Cặp Dựa Trên ELO",
-        "description": "Thuật toán ghép cặp tinh vi của chúng tôi xem xét trình độ kỹ năng (ELO) của bạn để kết nối bạn với đồng đội và đối thủ cung cấp mức độ thách thức và tương thích phù hợp."
+        "title": "Hàng Chờ Ghép Đôi Với Bộ Lọc Thực Sự",
+        "description": "Vuốt qua những người chơi đã lọc theo game, nền tảng và ngôn ngữ, cùng rank tự khai, vai trò và khu vực nếu game có. Bạn đọc hồ sơ trước, rồi tự quyết định ghép đôi với ai."
       },
       "chat": {
         "title": "Hệ Thống Trò Chuyện Toàn Cầu",
@@ -64,7 +63,7 @@
       },
       "guilds": {
         "title": "Cộng Đồng Dựa Trên Guild",
-        "description": "Tìm ngôi nhà game của bạn với hệ thống \"guild\" độc đáo của chúng tôi. Tham gia các cộng đồng hiện có dựa trên game yêu thích hoặc phong cách chơi của bạn, hoặc tạo guild của riêng bạn và trở thành một nhà lãnh đạo cộng đồng. Xây dựng danh tiếng của bạn, thiết lập văn hóa đội của bạn và phát triển mạng lưới đồng minh game của bạn."
+        "description": "Tìm ngôi nhà game của bạn với hệ thống \"guild\" độc đáo của chúng tôi. Tham gia các cộng đồng hiện có dựa trên game yêu thích của bạn, hoặc tạo guild của riêng bạn và trở thành một nhà lãnh đạo cộng đồng. Xây dựng danh tiếng của bạn, thiết lập văn hóa đội của bạn và phát triển mạng lưới đồng minh game của bạn."
       }
     },
     "for_everyone": {
@@ -149,7 +148,12 @@
       "twitter_image_alt": "Chính Sách Bảo Mật"
     },
     "title": "Chính Sách Bảo Mật",
-    "last_updated": "Cập nhật lần cuối: 21 tháng 12 năm 2026",
+    "last_updated": "Cập nhật lần cuối: 22 tháng 12 năm 2026",
+    "changelog_v115": {
+      "title": "Thay đổi trong Phiên bản 1.15 (22 tháng 12 năm 2026)",
+      "i1": "Sửa §5.2: người chơi khác được gợi ý dựa trên các bộ lọc bạn chọn và hoạt động gần đây. Xóa nội dung nói về ghép đôi theo phong cách chơi, điều mà ứng dụng không thực hiện.",
+      "i2": "Sửa §3.2 và §4.3: dữ liệu Riot Games được hiển thị trên hồ sơ của bạn, điền rank và khu vực mà bộ lọc ghép đôi sử dụng, và được đối chiếu với các giới hạn do phiên chơi và cộng đồng đặt ra."
+    },
     "changelog_v114": {
       "title": "Thay đổi trong Phiên bản 1.14 (21 tháng 12 năm 2026)",
       "i1": "Viết lại mục §9 về Google Cloud / Firebase: nêu tên pháp nhân ký hợp đồng và cơ sở theo Điều 33 LGPD, đồng thời liệt kê các địa điểm lưu trữ dữ liệu.",
@@ -158,7 +162,7 @@
       "i4": "Bổ sung một đoạn vào §11 về cách thông báo các thay đổi liên quan đến bên xử lý dữ liệu.",
       "i5": "Xóa một ghi chú lịch sử tại §9 không còn phù hợp với danh sách các bên xử lý dữ liệu."
     },
-    "version": "Phiên bản: 1.14",
+    "version": "Phiên bản: 1.15",
     "intro": {
       "title": "1. Giới Thiệu",
       "p1": "Jynx (\"chúng tôi\", \"của chúng tôi\", \"ứng dụng\") là nền tảng game xã hội cho phép người chơi kết nối, thành lập đội và chơi cùng nhau.",
@@ -225,7 +229,7 @@
         "stats": "Thống kê tướng",
         "matches": "Lịch sử trận đấu gần đây",
         "reason_label": "Lý Do Thu Thập:",
-        "reason": "Hiển thị hồ sơ người chơi của bạn và cải thiện việc ghép cặp với người chơi khác."
+        "reason": "Hiển thị hồ sơ người chơi của bạn, điền rank và khu vực mà bộ lọc ghép đôi sử dụng, và kiểm tra xem bạn có đáp ứng các giới hạn do phiên chơi hoặc cộng đồng đặt ra hay không."
       },
       "technical": {
         "title": "3.3. Dữ Liệu Sử Dụng và Kỹ Thuật",
@@ -310,7 +314,7 @@
       },
       "riot": {
         "title": "4.3. Riot Games API",
-        "p1": "Khi bạn liên kết tài khoản Riot Games, chúng tôi lấy thống kê game của bạn qua Riot Games API chính thức. Dữ liệu này chỉ được sử dụng để hiển thị hồ sơ của bạn và cải thiện việc ghép cặp.",
+        "p1": "Khi bạn liên kết tài khoản Riot Games, chúng tôi lấy thống kê game của bạn qua Riot Games API chính thức. Dữ liệu này chỉ được sử dụng để hiển thị hồ sơ của bạn, điền rank và khu vực mà bộ lọc ghép đôi sử dụng, và kiểm tra xem bạn có đáp ứng các giới hạn do phiên chơi hoặc cộng đồng đặt ra hay không.",
         "policy_label": "Chính Sách Bảo Mật Riot Games:",
         "policy": "https://www.riotgames.com/en/privacy-notice"
       },
@@ -389,7 +393,7 @@
       },
       "personalization": {
         "title": "2. Cá Nhân Hóa:",
-        "matching": "Đề xuất đồng đội tương thích (dựa trên game, rank, phong cách)",
+        "matching": "Gợi ý người chơi khác dựa trên các bộ lọc bạn chọn (như game, nền tảng, ngôn ngữ, độ tuổi và, đối với một số game, cả rank, vai trò và khu vực hiển thị trên hồ sơ) và hoạt động gần đây; §5.11 mô tả cách sử dụng vị trí và khoảng cách",
         "content": "Hiển thị nội dung liên quan"
       },
       "communication": {
@@ -1292,17 +1296,11 @@
   },
   "features": {
     "title": "Chơi Game Tốt Hơn, Cùng Nhau",
-    "subtitle": "Công cụ cộng đồng game thông minh được thiết kế cho game thủ hiện đại",
-    "description": "Đừng hét vào hư không nữa. Jynx biến game đơn thành trải nghiệm xã hội bằng cách kết nối đồng đội một cách thông minh dựa trên sở thích game, phong cách chơi và trình độ kỹ năng",
-    "destination": "Tìm, ghép đôi và trò chuyện tại một nơi: Jynx ghép cặp matchmaking với phòng thoại native, để team được thành lập và chơi ngay trong cùng một ứng dụng.",
+    "description": "Đừng hét vào hư không nữa. Jynx biến việc chơi game một mình thành trải nghiệm xã hội: đặt bộ lọc, vuốt qua những người chơi cùng game với bạn và ghép đôi với những ai bạn muốn vào hàng cùng.",
+    "destination": "Tìm, ghép đôi và trò chuyện tại một nơi: Jynx kết hợp ghép đôi với phòng thoại tích hợp sẵn, để team được thành lập và chơi ngay trong cùng một ứng dụng.",
     "cards": {
-      "scheduling": {
-        "title": "Ghép Đôi Thông Minh",
-        "description": "Tìm đội game hoàn hảo của bạn trong vài giây - những người chơi phù hợp với trình độ, phong cách chơi và lịch trình của bạn"
-      },
       "finder": {
-        "title": "Khám Phá Cộng Đồng",
-        "description": "Khám phá các cộng đồng game phù hợp hoàn hảo với sở thích và phong cách chơi của bạn"
+        "title": "Khám Phá Cộng Đồng"
       },
       "communication": {
         "title": "Giao Tiếp Thời Gian Thực",
@@ -1312,16 +1310,12 @@
         "title": "Phiên Game",
         "description": "Lên kế hoạch cho các buổi chơi game trước và không bao giờ phải vật lộn tìm đồng đội nữa"
       }
-    },
-    "title_seo": "Chơi Game Tốt Hơn Cùng Nhau với Ghép Đôi Thông Minh"
+    }
   },
   "gaming_sections": {
     "intelligent_matchmaking": {
-      "title": "Ghép Đôi Thông Minh",
-      "subtitle": "Tìm đồng đội game hoàn hảo trong vài giây. Ghép đôi theo trình độ, phong cách chơi và vai trò yêu thích. Không còn spam LFG nữa.",
-      "title_seo": "Ghép Đôi Game Thông Minh",
-      "subtitle_header": "Tìm Đồng Đội Phù Hợp Với Trình Độ và Phong Cách Chơi Của Bạn",
-      "subtitle_seo": "Thuật toán ghép đôi thông minh của chúng tôi phân tích hồ sơ game, trình độ (ELO), phong cách chơi ưa thích và khả năng của bạn để tìm đội game hoàn hảo trong vài giây. Không còn duyệt qua vô số bài đăng LFG hoặc chờ đợi trong sảnh trống. Hãy để hệ thống của chúng tôi làm việc và tự động kết nối bạn với đồng đội tương thích."
+      "title": "Vuốt Để Ghép Đôi",
+      "subtitle": "Đọc hồ sơ người chơi trước: rank tự khai, vai trò, phong cách chơi và khung giờ hay chơi. Vuốt phải những ai bạn muốn chơi cùng. Nếu họ cũng vuốt phải, hai bên có thể bắt đầu chat. Không còn spam LFG nữa."
     },
     "community_building": {
       "title": "Xây Dựng Cộng Đồng",
@@ -1332,7 +1326,7 @@
     },
     "global_chat": {
       "title": "Trò Chuyện Toàn Cầu",
-      "subtitle": "Tham gia trò chuyện thời gian thực với game thủ toàn thế giới qua global chat. Nổi bật với ELO của bạn, tìm đồng đội phù hợp với tính cách và năng lượng của bạn.",
+      "subtitle": "Trò chuyện thời gian thực với game thủ khắp thế giới trong global chat. Kể bạn đang chơi gì, làm quen với những người bạn thấy hợp gu, rồi tiếp tục câu chuyện từ đó.",
       "title_seo": "Trò Chuyện và Giao Tiếp Game Thời Gian Thực",
       "subtitle_header": "Kết Nối Với Hàng Nghìn Game Thủ Trên Toàn Thế Giới"
     },
@@ -1349,11 +1343,9 @@
   },
   "solution": {
     "title": "Làm quen với Jynx",
-    "description": "Nền tảng thông minh của chúng tôi kết nối bạn với những người bạn đồng hành game hoàn hảo dựa trên sở thích game thực tế của bạn, đảm bảo mỗi trận đấu dẫn đến trải nghiệm game tốt hơn.",
     "benefits": {
       "scheduling": "Lên lịch phiên game phù hợp với khả năng sẵn có của mọi người",
-      "time": "Tiết kiệm hàng giờ tìm kiếm đồng đội tương thích",
-      "playstyle": "Kết nối với người chơi chia sẻ phong cách giao tiếp và cách tiếp cận game của bạn"
+      "time": "Tiết kiệm hàng giờ tìm kiếm đồng đội tương thích"
     }
   },
   "collaborative": {
@@ -1478,7 +1470,7 @@
       "title": "Tải Xuống Jynx | Nền Tảng Game Xã Hội và Ứng Dụng LFG",
       "description": "Tải Jynx trên iPhone, Android, Windows, Mac hay trình duyệt. Kết nối với game thủ, tìm đồng đội, tham gia cộng đồng và ghép đôi với team của bạn.",
       "og_title": "Tải ứng dụng Jynx - Tìm Team Gaming của bạn",
-      "og_description": "Tải ứng dụng Jynx trên iOS, Android, Windows, Mac hay web. Bắt đầu tìm đồng đội tương thích với matchmaking AI.",
+      "og_description": "Tải ứng dụng Jynx trên iOS, Android, Windows, Mac hay web. Lọc người chơi theo game, nền tảng, ngôn ngữ và bắt đầu tìm đồng đội ngay hôm nay.",
       "og_image_alt": "Trang Tải Xuống Jynx",
       "twitter_title": "Tải ứng dụng Jynx - Tìm Team Gaming của bạn",
       "twitter_description": "Tải ứng dụng Jynx trên iOS, Android, Windows, Mac hay web. Bắt đầu tìm đồng đội ngay hôm nay.",
@@ -1490,7 +1482,7 @@
       "title_line2": "Nền Tảng Xã Hội Gaming",
       "h1_line1": "Tải Jynx",
       "h1_line2": "Ứng dụng LFG Miễn phí cho Đồng đội Gaming",
-      "tagline": "Ghép đôi với đồng đội và duo tương thích cho các game của bạn — miễn phí trên iOS, Android, Windows, Mac và web.",
+      "tagline": "Tìm đồng đội và duo cho các game bạn chơi — miễn phí trên iOS, Android, Windows, Mac và web.",
       "web_cta": "Hoặc chơi ngay trên web"
     },
     "features": {
@@ -1533,8 +1525,7 @@
       "copy_link": "Sao Chép Liên Kết"
     },
     "info": {
-      "title": "Biến Đổi Trải Nghiệm Game Của Bạn",
-      "description": "Jynx biến game đơn lẻ thành trải nghiệm xã hội bằng cách kết nối thông minh người chơi dựa trên sở thích game, phong cách chơi và sở thích cộng đồng. Tìm đội game hoàn hảo của bạn và không bao giờ chơi một mình nữa."
+      "title": "Biến Đổi Trải Nghiệm Game Của Bạn"
     },
     "js_messages": {
       "share_twitter": "Xem Jynx - nền tảng game xã hội biến game đơn lẻ thành trải nghiệm xã hội! 🎮",
@@ -1553,18 +1544,18 @@
     },
     "intro": {
       "title": "Ứng dụng bạn đồng hành cho game thủ",
-      "description": "Jynx là ứng dụng bạn đồng hành thế hệ mới cho game thủ — một ứng dụng LFG miễn phí ghép bạn với đồng đội tương thích theo game, rank và phong cách chơi, thay vì cuộn vô hạn các kênh LFG."
+      "description": "Jynx là ứng dụng bạn đồng hành thế hệ mới cho game thủ — một ứng dụng LFG miễn phí, nơi bạn lọc đồng đội theo game, nền tảng và ngôn ngữ, cùng rank tự khai, vai trò và khu vực với những game có các mục này, thay vì cuộn vô hạn các kênh LFG."
     },
     "install": {
       "title": "Tải Jynx trên iOS, Android, Windows, Mac hay web",
-      "subtitle": "Jynx có trên mọi cửa hàng ứng dụng lớn và trong trình duyệt của bạn — chọn nền tảng và bắt đầu ghép đôi trong vài phút.",
+      "subtitle": "Tải Jynx từ App Store, Mac App Store, Google Play hoặc Microsoft Store, hoặc mở ngay trong trình duyệt. Chọn nền tảng của bạn và bắt đầu vuốt.",
       "ios": {
         "title": "Tìm đồng đội trên iOS",
-        "description": "Tải ứng dụng để tìm đồng đội gaming từ App Store và ghép đôi với người chơi gần trình độ của bạn. Yêu cầu iOS 15.5 trở lên."
+        "description": "Tải ứng dụng từ App Store để tìm đồng đội gaming, và lọc người chơi theo rank tự khai trong các game có xếp hạng. Yêu cầu iOS 15.5 trở lên."
       },
       "android": {
         "title": "Tìm duo của bạn trên Android",
-        "description": "Tải ứng dụng tìm duo trên Google Play và kết bạn gaming trong vài phút. Yêu cầu Android 8.0 trở lên."
+        "description": "Tải ứng dụng tìm duo trên Google Play và tìm đồng đội cho các game bạn chơi. Yêu cầu Android 7.0 trở lên."
       },
       "web": {
         "title": "Chơi trên web",
@@ -1573,7 +1564,7 @@
       },
       "windows": {
         "title": "Tìm đồng đội trên Windows",
-        "description": "Tải ứng dụng tìm duo từ Microsoft Store và kết bạn gaming trong vài phút."
+        "description": "Tải ứng dụng tìm duo từ Microsoft Store và tìm đồng đội ngay từ PC của bạn."
       },
       "macos": {
         "title": "Tìm đồng đội trên Mac",
@@ -1596,11 +1587,11 @@
       },
       "how": {
         "q": "Làm cách nào để tải Jynx?",
-        "a": "Tải Jynx từ Apple App Store hoặc Google Play, hoặc chơi ngay trên web tại web.jynx.app — không cần cài đặt."
+        "a": "Tải Jynx từ App Store, Mac App Store, Google Play hoặc Microsoft Store, hoặc mở ngay trong trình duyệt tại web.jynx.app — dùng trên trình duyệt thì không cần cài đặt."
       },
       "requirements": {
         "q": "Yêu cầu hệ thống là gì?",
-        "a": "Jynx yêu cầu iOS 15.5 trở lên cho iPhone, macOS 12.0 trở lên cho Mac, và Android 8.0 trở lên cho thiết bị Android."
+        "a": "Jynx yêu cầu iOS 15.5 trở lên cho iPhone, macOS 12.0 trở lên cho Mac, và Android 7.0 trở lên cho thiết bị Android."
       },
       "apk": {
         "q": "Có file APK của Jynx để tải không?",
@@ -1615,7 +1606,7 @@
   "comparisons": {
     "cta_download": "Tải Jynx",
     "cta_more": "Đọc thêm từ Jynx",
-    "cta_paragraph": "Thử thách công bằng nhất với bất kỳ ứng dụng ghép đôi nào là thói quen gaming của chính bạn. Jynx miễn phí cho toàn bộ quy trình ghép đôi — cài đặt, thiết lập hồ sơ, và xem liệu ghép đôi ưu tiên độ tương thích có vượt qua các phương án thay thế cho những game bạn thực sự chơi.",
+    "cta_paragraph": "Thử thách công bằng nhất với bất kỳ ứng dụng ghép đôi nào là thói quen gaming của chính bạn. Jynx miễn phí để sử dụng — cài đặt, thiết lập hồ sơ, lọc theo những game bạn thực sự chơi, và xem nó có vượt qua các phương án thay thế hay không.",
     "hub_label": "So sánh",
     "label_by": "Bởi",
     "label_category": "Thể loại:",
@@ -1639,22 +1630,23 @@
     "table_heading_best": "Bảng so sánh tổng — {apps} ứng dụng × {features} tính năng",
     "table_heading_vs": "So sánh tính năng đối đầu — {features} tính năng",
     "table_intro_best": "Mọi tính năng được chấm điểm trên mọi ứng viên. Cột Jynx được làm nổi vì bài viết được ký biên tập bởi một nhà sáng lập Jynx — hãy đọc mục \"Jynx thua ở đâu\" rõ ràng bên dưới trước khi rút ra kết luận.",
-    "table_intro_vs": "Mọi tính năng nơi hai sản phẩm khác nhau — bao gồm cả các hàng Jynx thua. Cột Jynx được làm nổi vì bài viết này do một nhà sáng lập Jynx ký tên.",
-    "who_picks_format": "Ai nên chọn {name}"
+    "table_intro_vs": "Hai sản phẩm đặt cạnh nhau, so từng tính năng — bao gồm cả các hàng Jynx thua. Cột Jynx được làm nổi vì bài viết này do một nhà sáng lập Jynx ký tên.",
+    "who_picks_format": "Ai nên chọn {name}",
+    "label_if": "Nếu:"
   },
   "comparison": {
     "title": "Toàn bộ vòng lặp, trong một ứng dụng.",
-    "intro": "Vuốt, ghép đôi và bắt đầu trò chuyện. Phòng thoại và chat nằm ngay trong ứng dụng nơi bạn tìm thấy team — không cần ứng dụng thứ hai, không phải nhảy server, không phải chia link để vào cuộc gọi.",
+    "intro": "Vuốt, ghép đôi và chat, rồi nói chuyện khi cả hai cùng muốn. Phòng thoại và chat nằm ngay trong ứng dụng nơi bạn tìm thấy team — không cần ứng dụng thứ hai, không phải nhảy server, không phải chia link để vào cuộc gọi.",
     "table": {
       "feature": "Tính năng",
       "lfg": "LFG Truyền thống",
-      "match_to_voice": "Ghép đôi → Phòng thoại trong một chạm",
+      "match_to_voice": "Ghép đôi, chat và gọi trong một ứng dụng (khi đối phương đã chấp nhận cuộc gọi từ bạn)",
       "native_voice_chat": "Voice chat native — phòng nhóm, gọi 1:1, Chill Rooms luôn trực tuyến",
       "screen_share": "Chia sẻ màn hình trong phòng thoại",
       "play_now_matchmaking": "Play Now — Matchmaking tức thì",
       "smart_team_builder": "Smart Team Builder",
       "game_session_matchmaking": "Game Sessions — lên lịch và tổ chức buổi chơi",
-      "elo_matching": "Ghép Đôi Dựa Trên Kỹ Năng (ELO)",
+      "elo_matching": "Lọc Theo Rank Tự Khai",
       "community_search": "Tìm Kiếm và Khám Phá Cộng Đồng",
       "chat": "Trò Chuyện Thời Gian Thực",
       "tournaments": "Tổ Chức Giải Đấu",
@@ -1669,7 +1661,6 @@
       "manual_posts": "Đăng bài thủ công",
       "basic": "Cơ bản",
       "by_game_skill": "Theo Game, rank & Ngôn ngữ",
-      "on_computer_only": "Chỉ trên máy tính",
       "servers": "Tìm server trước đã",
       "teams": "Đội",
       "advanced": "Nâng cao",
@@ -1681,18 +1672,16 @@
       "free_varies": "Miễn phí/Khác nhau"
     },
     "roadmap_note": "Trên lộ trình: Chia sẻ màn hình trong phòng thoại, Tích hợp Hồ sơ Người chơi và Smart Team Builder — team tự động thành lập, cân bằng",
-    "footnote": "So sánh tính đến tháng 11/2026. Discord và LFG Truyền thống phản ánh các tính năng công khai của họ; cột Jynx phản ánh năng lực ứng dụng Jynx.",
+    "footnote": "So sánh tính đến tháng 12/2026. Discord và LFG Truyền thống phản ánh các tính năng công khai của họ; cột Jynx phản ánh năng lực ứng dụng Jynx.",
     "cta": {
-      "title": "Sẵn Sàng Trải Nghiệm Sự Khác Biệt?",
-      "description": "Tham gia game thủ trên toàn thế giới đang tìm đội hoàn hảo với ghép đôi AI của Jynx",
-      "button": "Bắt Đầu Ghép Đôi Với AI - Miễn Phí Mãi Mãi"
+      "title": "Sẵn Sàng Trải Nghiệm Sự Khác Biệt?"
     },
     "vs_link": "Muốn bản phân tích đầy đủ? Đọc bài đối đầu do nhà sáng lập viết: <a href=\"/vs/jynx-vs-discord.html\">Jynx vs Discord LFG</a> — 16 tính năng, kể cả những chỗ thua thẳng thắn."
   },
   "personas": {
     "main_title": "JYNX DÀNH CHO AI",
-    "subtitle_prefix": "MỌI KIỂU",
-    "subtitle_highlight": "NGƯỜI CHƠI CHÚNG TÔI GHÉP ĐÔI",
+    "subtitle_prefix": "JYNX RA ĐỜI VÌ",
+    "subtitle_highlight": "NHỮNG NGƯỜI CHƠI NÀY",
     "type_badge": "Kiểu người chơi",
     "persona1": {
       "quote": "Việc tìm đồng đội ổn định ở ELO của tôi không nên có nghĩa là phải spam Discord hàng giờ. Tôi cần những người chơi biết giao tiếp, xuất hiện đúng giờ và thực sự chơi vai trò chính của họ.",
@@ -1735,57 +1724,24 @@
     "cta_button": "Liên hệ với chúng tôi!",
     "q1": {
       "question": "Có ứng dụng kiểu Tinder cho game thủ để tìm đồng đội không?",
-      "answer": "Đúng vậy, và đã đến lúc rồi. LFG truyền thống đã hỏng — bạn spam các kênh LFG, đăng trên subreddit từ 3 ngày trước, và hy vọng ai đó nói ngôn ngữ của bạn, chơi cùng rank thực sự online khi bạn online. Đó không phải hệ thống, đó là đánh bạc với thời gian của bạn.<br><br>Jynx cho phép bạn lọc theo những gì thực sự quan trọng: trình độ kỹ năng tương tự, vai trò, ngôn ngữ và sở thích game chung. Bạn vuốt qua các đồng đội tiềm năng đáp ứng tiêu chí CỦA BẠN và bỏ qua tin nhắn lạnh lùng khó xử.<br><br>Sự khác biệt? Bạn không hét vào hư không hy vọng ai đó trả lời. Bạn chỉ thấy những người đã phù hợp với rank của bạn, nói ngôn ngữ của bạn và chơi game của bạn. Ít thời gian spam 'LFG' trong chat, nhiều thời gian in-game với những người bạn thực sự muốn chơi cùng lần nữa. Và khi cả hai vuốt phải, phòng thoại chỉ cách một chạm — ngay trong ứng dụng."
+      "answer": "Có: Jynx là ứng dụng vuốt để ghép đôi, giúp bạn tìm đồng đội chơi game. Bạn lọc người chơi theo game, nền tảng và ngôn ngữ, cùng rank tự khai, vai trò và khu vực nếu game có. Khi cả hai cùng vuốt phải, hai bên có thể chat, rồi gọi cho nhau khi đối phương đã đồng ý nhận cuộc gọi từ bạn. Jynx chạy trên iOS, Android, Windows, Mac và web."
     },
     "q2": {
       "question": "Làm thế nào để gặp game thủ trực tuyến và xây dựng nhóm bạn chơi game?",
-      "answer": "Tìm game thủ thì dễ. Tìm ĐÚNG game thủ mới là chỗ ai cũng thất bại.<br><br>Bạn cần đồng đội có mặt khi bạn chơi, giao tiếp bằng ngôn ngữ của bạn và phù hợp với trình độ kỹ năng. Đó không phải đòi hỏi quá đáng — đó là yêu cầu tối thiểu.<br><br><strong>Những gì thực sự hiệu quả:</strong><br><strong>• Lọc trước khi cam kết</strong> — Duyệt hồ sơ người chơi với thống kê, khả năng sẵn có và phong cách chơi trước khi kết nối<br><strong>• Ưu tiên tương thích</strong> — Múi giờ, rank và phong cách giao tiếp quan trọng hơn việc chỉ chơi cùng game<br><strong>• Xây dựng dần dần</strong> — Tập trung tìm 2-3 đồng đội đáng tin cậy thay vì tham gia mega-community nơi kết nối ý nghĩa khó hơn<br><br>Tránh nền tảng buộc bạn spam 'LFG' rồi hy vọng phản hồi. Thời gian của bạn đáng giá hơn thế."
+      "answer": "Hãy bắt đầu với một ứng dụng như Jynx: lọc người chơi theo game, nền tảng và ngôn ngữ, rồi vuốt. Mỗi hồ sơ hiển thị phong cách chơi và khung giờ hay chơi để bạn đọc trước khi ghép đôi. Giữ liên lạc với hai ba người bạn thích chơi cùng, và cùng lên lịch một phiên game để nhóm gặp lại nhau."
     },
     "q3": {
       "question": "Làm thế nào để tìm đồng đội cho trận xếp hạng trong League of Legends và Valorant?",
-      "answer": "Tìm đồng đội rank tốt không phải về số lượng — mà về tương thích. Chơi với người ngẫu nhiên không giao tiếp, rage quit sau first blood, hoặc chơi role họ không thoải mái sẽ tốn LP và tốn cả thần kinh.<br><br>Điều cần tìm ở đồng đội xếp hạng:<br><strong>• Rank thực</strong> — Đảm bảo họ thực sự ở ELO của bạn (không phải smurf hoặc boosted)<br><strong>• Tương thích vai trò</strong> — Kiểm tra kho tướng và role ưa thích trước khi xếp hàng<br><strong>• Lịch trình ổn định</strong> — Grind rank cần chơi đều đặn — tìm người có lịch tương tự<br><strong>• Phong cách giao tiếp</strong> — Có người thích shotcalling, có người muốn chat tối thiểu. Khớp điều này từ đầu.<br><br>Cách tốt nhất? Dùng các nền tảng có bộ lọc rank và role thực — bộ lọc đến trước cuộc trò chuyện. Ít thời gian dodge chọn tướng, nhiều thời gian leo rank hơn. <a href=\"/blog/league-of-legends-teammate-guide.html\">Hướng dẫn tìm đồng đội League do chính chúng tôi viết</a> — và đây là <a href=\"/vi/blog/huong-dan-ghep-cap-game-ai.html\">cách AI matchmaking thực sự hoạt động đằng sau hậu trường</a>."
+      "answer": "Trên Jynx, chọn League of Legends hoặc Valorant, rồi lọc người chơi theo rank tự khai, vai trò, khu vực và ngôn ngữ. Người chơi tự khai rank của mình, nên hãy so rank trong chat và xem quy định lập nhóm của game trước khi vào hàng. Đọc <a href=\"/blog/league-of-legends-teammate-guide.html\">hướng dẫn tìm đồng đội League of Legends</a> và <a href=\"/vi/blog/huong-dan-ghep-cap-game-ai.html\">hướng dẫn về AI trong ghép cặp game</a> của chúng tôi."
     },
     "q4": {
       "question": "Các lựa chọn thay thế Discord tốt nhất để tìm đồng đội game là gì?",
-      "answer": "Discord tuyệt vời để chat với đồng đội bạn ĐÃ CÓ. Để tìm người mới? Sai công cụ rồi.<br><br>Thực tế là: Đăng 'LFG' trên server 10.000 thành viên nghĩa là tin nhắn bị chôn trong vài phút. Bạn không có cách lọc theo trình độ, vai trò hoặc phong cách chơi trước khi tiếp cận. Và quan trọng nhất — bạn đang làm tất cả công việc. Spam kênh, DM người lạ, hy vọng ai đó trả lời.<br><br><strong>Bạn thực sự cần một nền tảng được thiết kế cho khám phá:</strong><br><strong>• Hồ sơ người chơi</strong> — Xem rank, lịch trình và role ưa thích của ai đó TRƯỚC KHI nhắn tin<br><strong>• Lọc thông minh</strong> — Tìm kiếm theo tiêu chí quan trọng (ngôn ngữ, khu vực, trình độ)<br><strong>• Ghép đôi chủ động</strong> — Nhận đề xuất thay vì hét vào hư không<br><br>Jynx khép kín vòng lặp đó trong một ứng dụng: ghép đôi, mở phòng thoại cùng nhau — nhóm, 1:1, hoặc Chill Room luôn trực tuyến — mà không rời cuộc trò chuyện bắt đầu từ một lượt vuốt. <a href=\"/blog/where-to-find-gaming-teams.html\">Xem hướng dẫn tìm đội chơi game</a>. Để có bản so sánh đầy đủ, đọc bài <a href=\"/vs/jynx-vs-discord.html\">Jynx vs Discord LFG</a> do nhà sáng lập viết — 16 tính năng, kể cả những chỗ Discord thắng."
+      "answer": "Jynx là lựa chọn thay thế Discord được làm ra để tìm đồng đội mới: bạn lọc người chơi theo game, nền tảng và ngôn ngữ thay vì đăng bài trong kênh LFG. Discord vẫn là nơi tốt cho một nhóm bạn đã có sẵn. Xem <a href=\"/blog/where-to-find-gaming-teams.html\">nơi tìm team chơi game</a> và <a href=\"/vs/jynx-vs-discord.html\">bài so sánh Jynx vs Discord LFG</a> do nhà sáng lập viết."
     },
     "q5": {
       "question": "Có ứng dụng và nền tảng ghép đôi game miễn phí không?",
       "answer": "Có. Jynx miễn phí để sử dụng: tài khoản, ghép cặp, chat và cộng đồng của bạn không tốn gì, với giới hạn hàng ngày cho lượt thích, lượt lướt, lượt hoàn tác và yêu cầu trò chuyện.<br><br>Các gói Jynx+ tùy chọn — Basic, Classic và Elite — dỡ bỏ những giới hạn đó và thêm nhiều hơn, và hai tiện ích bổ sung kết hợp với bất kỳ bậc nào.<br><br>Xem <a href=\"/feature/subscription-tiers.html\">các gói Jynx+</a> với mọi quyền lợi được so sánh song song."
     }
-  },
-  "how_it_works": {
-    "title": "Cách Ghép Đôi Game Thông Minh Hoạt Động",
-    "subtitle": "Tìm đội game hoàn hảo của bạn trong 4 bước đơn giản",
-    "step1": {
-      "title": "Tạo Hồ Sơ Game Của Bạn",
-      "description": "Cho chúng tôi biết về sở thích game của bạn: game yêu thích, trình độ kỹ năng (ELO), phong cách chơi (tấn công, phòng thủ, hỗ trợ), vai trò ưa thích và khi nào bạn chơi.  Tự đặt rank theo từng game và vai trò của bạn — bộ lọc chạy trên những gì bạn khai báo.",
-      "feature1": "Liên kết tài khoản League of Legends và Valorant",
-      "feature2": "Đặt lịch chơi game của bạn",
-      "feature3": "Chọn phong cách giao tiếp ưa thích"
-    },
-    "step2": {
-      "title": "Hệ Thống Của Chúng Tôi Phân Tích Hồ Sơ Của Bạn",
-      "description": "Thuật toán ghép đôi thông minh của chúng tôi xử lý dữ liệu game, mẫu chơi và sở thích của bạn để tạo hồ sơ game thủ độc đáo. Hệ thống học từ các tương tác để cải thiện chất lượng ghép đôi theo thời gian.",
-      "feature1": "Ghép đôi dựa trên thuật toán nâng cao",
-      "feature2": "Hệ thống đánh giá tương thích",
-      "feature3": "Phân tích hành vi và giao tiếp"
-    },
-    "step3": {
-      "title": "Nhận Ghép Đôi Đội",
-      "description": "Nhận đề xuất đồng đội tức thì dựa trên hồ sơ của bạn. Duyệt người chơi tương thích, kiểm tra thống kê và gửi yêu cầu kết nối. Hệ thống thông minh đảm bảo bạn được ghép với game thủ bổ sung phong cách chơi của bạn.",
-      "feature1": "Đề xuất đồng đội thông minh",
-      "feature2": "Hồ sơ người chơi chi tiết với thống kê",
-      "feature3": "Yêu cầu kết nối một cú nhấp chuột"
-    },
-    "step4": {
-      "title": "Chơi Cùng Nhau và Thắng Nhiều Hơn",
-      "description": "Sử dụng trò chuyện tích hợp để phối hợp, lên lịch phiên game và xây dựng tình bạn lâu dài. Tham gia cộng đồng xung quanh game yêu thích hoặc tạo của riêng bạn. Theo dõi hiệu suất đội và leo rank cùng nhau.",
-      "feature1": "Trò chuyện và thông báo thời gian thực",
-      "feature2": "Lên lịch phiên game",
-      "feature3": "Theo dõi hiệu suất đội"
-    },
-    "cta": "Bắt đầu tìm đồng đội ngay—miễn phí"
   },
   "global": {
     "nojs_banner": "JavaScript đã bị tắt. Một số tính năng tương tác có thể không hoạt động tối ưu."
@@ -1797,7 +1753,7 @@
       "index_title": "Blog Jynx | Mẹo và Hướng Dẫn Ghép Đội Gaming",
       "index_description": "Khám phá lời khuyên chuyên gia về ghép đội gaming, xây dựng cộng đồng và tìm đồng đội hoàn hảo. Hướng dẫn, chiến lược và thông tin chi tiết.",
       "og_title": "Blog Jynx - Mẹo Ghép Đội Gaming và Hướng Dẫn Cộng Đồng",
-      "og_description": "Hướng dẫn chuyên gia về ghép đội AI, cộng đồng gaming và tìm đồng đội hoàn hảo. Mẹo và chiến lược cho game thủ cạnh tranh.",
+      "og_description": "Hướng dẫn từ chuyên gia về ghép đội chơi game, cộng đồng và tìm đồng đội. Mẹo và chiến lược cho game thủ thi đấu.",
       "twitter_title": "Blog Jynx - Mẹo Ghép Đội Gaming và Hướng Dẫn Cộng Đồng",
       "twitter_description": "Hướng dẫn chuyên gia về ghép đội gaming và xây dựng cộng đồng."
     },
@@ -1850,7 +1806,8 @@
       "tags": "Thẻ :",
       "author": {
         "title": "Về Tác Giả",
-        "follow": "Theo dõi trên"
+        "follow": "Theo dõi trên",
+        "default_name": "Đội ngũ Jynx"
       },
       "related": {
         "title": "Bài Viết Liên Quan",
@@ -1867,7 +1824,7 @@
         "heading_mid": "Tham Gia Cùng Hàng Nghìn Game Thủ",
         "heading_final": "Bắt Đầu Hành Trình Gaming với Jynx",
         "tagline": "Sẵn sàng nâng cấp trải nghiệm gaming?",
-        "description": "Tải Jynx và kết nối với đồng đội tương thích trong vài phút"
+        "description": "Tải Jynx và tìm đồng đội cho các game bạn chơi"
       },
       "related_posts": "Bài Viết Liên Quan",
       "contextual_links": {
@@ -2076,12 +2033,12 @@
       "roles": "Vai trò",
       "queues": "Loại queue",
       "competitors": "Các công cụ LFG khác",
-      "tools": "Bản đồ công cụ LFG (2026)",
+      "tools": "Bản đồ công cụ LFG",
       "pain": "Điểm đau LFG riêng của từng game",
       "faq": "Câu hỏi thường gặp",
       "crosslinks": "Tài nguyên Jynx liên quan",
       "quick_answer": "LFG trong 60 giây",
-      "what_looks_like": "LFG nhìn như thế nào trong năm 2026",
+      "what_looks_like": "LFG ngày nay trông như thế nào",
       "key_stats": "Số liệu người chơi",
       "archetypes": "Dù bạn là kiểu người chơi nào",
       "faq_duo": "FAQ công cụ tìm duo",
@@ -2096,14 +2053,14 @@
     "cta": {
       "label": "Tải Jynx",
       "heading": "Tìm duo của bạn trên Jynx",
-      "sub": "Miễn phí. Bộ lọc rank, vai trò và khu vực.",
-      "subNoRoles": "Miễn phí. Bộ lọc rank và khu vực.",
-      "subNoRanks": "Miễn phí. Bộ lọc vai trò và khu vực.",
-      "subNeither": "Miễn phí. Bộ lọc khu vực.",
-      "subNoRegion": "Miễn phí. Bộ lọc rank và vai trò.",
-      "subNoRolesNoRegion": "Miễn phí. Bộ lọc rank.",
-      "subNoRanksNoRegion": "Miễn phí. Bộ lọc vai trò.",
-      "subNeitherNoRegion": "Miễn phí."
+      "sub": "Miễn phí. Lọc theo nền tảng, ngôn ngữ, rank, vai trò và khu vực.",
+      "subNoRoles": "Miễn phí. Lọc theo nền tảng, ngôn ngữ, rank và khu vực.",
+      "subNoRanks": "Miễn phí. Lọc theo nền tảng, ngôn ngữ, vai trò và khu vực.",
+      "subNeither": "Miễn phí. Lọc theo nền tảng, ngôn ngữ và khu vực.",
+      "subNoRegion": "Miễn phí. Lọc theo nền tảng, ngôn ngữ, rank và vai trò.",
+      "subNoRolesNoRegion": "Miễn phí. Lọc theo nền tảng, ngôn ngữ và rank.",
+      "subNoRanksNoRegion": "Miễn phí. Lọc theo nền tảng, ngôn ngữ và vai trò.",
+      "subNeitherNoRegion": "Miễn phí. Lọc theo nền tảng và ngôn ngữ."
     },
     "cta_final": {
       "label": "Tải Jynx",
@@ -2114,11 +2071,35 @@
       "rights": "Mọi quyền được bảo lưu."
     },
     "breadcrumb_duo": "Duo Finder",
-    "breadcrumb_guide": "Hướng dẫn LFG"
+    "breadcrumb_guide": "Hướng dẫn LFG",
+    "squad": {
+      "breadcrumb": "Squad Finder",
+      "section_why": "Vì sao chọn công cụ tìm squad này",
+      "heading_why": "Vì sao cần một công cụ tìm squad chuyên dụng",
+      "heading_faq": "FAQ công cụ tìm squad",
+      "cta_heading": "Tìm squad của bạn trên Jynx",
+      "cta_final_sub": "Tải Jynx và tìm squad của bạn ngay hôm nay."
+    },
+    "question": {
+      "quick_answer_duo": "Làm thế nào để tìm duo chơi {game}?",
+      "quick_answer_squad": "Làm thế nào để tìm squad chơi {game}?",
+      "why_duo": "Vì sao khó tìm duo chơi {game}?",
+      "why_squad": "Vì sao khó tìm squad chơi {game}?",
+      "archetypes": "Bạn là kiểu người chơi {game} nào?"
+    },
+    "party_rules": {
+      "heading": "Quy định lập nhóm và chơi chéo nền tảng của {game}",
+      "party_size": "Số người tối đa trong nhóm",
+      "rank_spread": "Chênh lệch rank cho phép",
+      "crossplay": "Chơi chéo nền tảng (cross-play)",
+      "source": "Nguồn",
+      "checked": "Ngày kiểm tra",
+      "note": "Đây là quy định của chính game, không phải bộ lọc của Jynx."
+    }
   },
   "games_section": {
     "title": "Tìm Game của bạn",
-    "sub": "Công cụ tìm duo và hướng dẫn LFG cho các game bạn chơi — tìm team nhanh hơn.",
+    "sub": "Công cụ tìm duo và squad cho các game bạn chơi — tìm team nhanh hơn.",
     "cta": "Tất cả game",
     "glossary_teaser": {
       "title": "Từ Bảng Thuật ngữ Gaming",
@@ -2126,8 +2107,13 @@
     }
   },
   "entity": {
-    "description": "Jynx là ứng dụng bạn đồng hành thế hệ mới cho game thủ. Bộ lọc rank, vai trò và khu vực theo từng game thay thế sảnh ngẫu nhiên — vuốt, ghép đôi và vào hàng với các duo và team phù hợp với những game bạn đã chơi, rồi trò chuyện trong phòng thoại native mà không rời ứng dụng. Miễn phí trên web, Windows, Mac, Android và iOS.",
-    "canonical_phrase": "ứng dụng bạn đồng hành thế hệ mới cho game thủ"
+    "description": "Jynx là ứng dụng bạn đồng hành thế hệ mới cho game thủ. Lọc người chơi theo game, nền tảng, ngôn ngữ, cùng rank tự khai, vai trò, khu vực nếu game có. Vuốt, ghép đôi, vào hàng cùng duo, team, rồi trò chuyện trong phòng thoại tích hợp sẵn. Miễn phí trên web, Windows, Mac, Android và iOS.",
+    "canonical_phrase": "ứng dụng bạn đồng hành thế hệ mới cho game thủ",
+    "what_is": {
+      "title": "Jynx là gì?",
+      "body": "Jynx là ứng dụng tìm đồng đội miễn phí dành cho game thủ. Bạn lọc người chơi theo game, nền tảng và ngôn ngữ, cùng rank tự khai, vai trò và khu vực với những game có các mục này, vuốt để ghép đôi, và trò chuyện trong phòng thoại tích hợp sẵn trên iOS, Android, Windows, Mac và web.",
+      "homonym": "Ứng dụng Jynx không phải là Pokémon Jynx, cũng không phải tướng Jinx trong League of Legends."
+    }
   },
   "consent": {
     "banner": {

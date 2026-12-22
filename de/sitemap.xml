@@ -114,8 +114,8 @@
     </image:image>
     <image:image>
       <image:loc>https://jynx.app/assets/images/splash/match-queue-mockup-display.webp</image:loc>
-      <image:caption>Intelligent matchmaking queue interface</image:caption>
-      <image:title>Jynx Smart Matchmaking System</image:title>
+      <image:caption>Jynx match queue: player profiles filtered by game, platform and language</image:caption>
+      <image:title>Jynx Match Queue</image:title>
     </image:image>
     <image:image>
       <image:loc>https://jynx.app/assets/images/splash/community-mockup-display.webp</image:loc>
@@ -136,7 +136,7 @@
 
   <url>
     <loc>https://jynx.app/de/privacy.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/privacy.html" />

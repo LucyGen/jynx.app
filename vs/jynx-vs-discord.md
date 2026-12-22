@@ -31,7 +31,7 @@ I am Arthur Bonvallet, co-founder of Jynx. I am obviously biased. To compensate 
 
 ## Head-to-head feature comparison — 16 features
 
-Every feature where the two products differ — including the rows where Jynx loses. Jynx column highlighted because this article is signed by a Jynx founder.
+The two products side by side, feature by feature — including the rows where Jynx loses. Jynx column highlighted because this article is signed by a Jynx founder.
 
 | Feature | Jynx | Discord LFG |
 | --- | --- | --- |
@@ -184,6 +184,6 @@ The core loop — matching, chat, voice rooms, communities, game sessions — is
 
 ## Try Jynx for yourself
 
-The fairest test of any matching app is your own gaming routine. Jynx is free for the full matching workflow — install, set up your profile, and see if compatibility-first matching beats the alternatives for the games you actually play.
+The fairest test of any matching app is your own gaming routine. Jynx is free to use — install it, set up your profile, filter for the games you actually play, and see whether it beats the alternatives.
 
 [Download Jynx](/download.html) [Read more from Jynx](/blog.html)

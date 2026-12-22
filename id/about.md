@@ -11,11 +11,17 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Mengubah gaming dari solo menjadi sosial
 
+## Apa itu Jynx?
+
+Jynx adalah aplikasi gratis untuk gamer yang mencari rekan tim. Anda memfilter pemain berdasarkan game, platform, dan bahasa, plus rank yang dideklarasikan, role, dan region di game yang memilikinya, match lewat swipe, dan ngobrol di ruang voice bawaan di iOS, Android, Windows, Mac, dan web.
+
+Aplikasi Jynx bukan Pokémon Jynx dan bukan Jinx, champion League of Legends.
+
 ## Kisah Kami
 
-Didirikan pada tahun 2024, Jynx lahir dari visi yang sederhana namun kuat: mengubah cara gamer terhubung dan bermain bersama. Kami memahami frustrasi membuang waktu gaming berharga untuk mencari rekan tim yang kompatibel atau kesulitan menemukan pemain yang sesuai dengan level skill dan gaya gaming Anda.
+Didirikan pada tahun 2024, Jynx lahir dari visi yang sederhana namun kuat: mengubah cara gamer terhubung dan bermain bersama. Kami tahu betapa menyebalkannya membuang waktu bermain yang berharga untuk mencari rekan tim yang selevel dan benar-benar ingin bermain dengan cara yang sama seperti Anda.
 
-Platform kami berfungsi sebagai jembatan antara pengalaman gaming solo dan team play yang memuaskan, memungkinkan Anda dengan cepat menemukan teman gaming sempurna berdasarkan level skill, gaya bermain, dan kepribadian.
+Jynx membawa Anda dari bermain sendirian ke bermain dalam tim. Anda memfilter pemain berdasarkan game, platform, dan bahasa, plus rank yang dideklarasikan, role, dan region di game yang memilikinya. Setiap profil menampilkan gaya bermain pemainnya, jadi Anda bisa membacanya sebelum match.
 
 ## Masalah yang Kami Selesaikan
 
@@ -26,13 +32,13 @@ Sebagai gamer sendiri, kami mengalami tantangan ini secara langsung:
 - Merasa terputus dari komunitas gaming yang lebih luas
 - Kesulitan membangun hubungan gaming yang langgeng
 
-Jynx mengatasi masalah-masalah ini dengan sistem matchmaking inovatif yang dirancang khusus untuk gamer, oleh gamer.
+Jynx mengatasi masalah-masalah ini dengan filter pemain, swipe untuk match, serta chat dan voice bawaan, dibuat oleh gamer, untuk gamer.
 
 ## Yang Membuat Jynx Berbeda
 
-- Antrean Match Berbasis ELO Algoritma matching canggih kami mempertimbangkan level skill (ELO) Anda untuk menghubungkan Anda dengan rekan tim dan lawan yang memberikan tingkat tantangan dan kompatibilitas yang tepat.
+- Antrean Match dengan Filter Sungguhan Swipe pemain yang sudah difilter berdasarkan game, platform, dan bahasa, plus rank yang dideklarasikan, role, dan region di game yang memilikinya. Baca dulu profilnya, lalu Anda yang memutuskan mau match dengan siapa.
 - Sistem Chat Global Tetap terhubung dengan komunitas gaming yang lebih luas melalui sistem chat global kami yang hidup, di mana Anda dapat membahas strategi, berbagi pengalaman, atau sekadar bergaul dengan sesama gamer.
-- Komunitas Berbasis Guild Temukan rumah gaming Anda dengan sistem "guild" unik kami. Bergabung dengan komunitas yang ada berdasarkan game favorit atau gaya bermain Anda, atau buat guild Anda sendiri dan menjadi pemimpin komunitas. Bangun reputasi Anda, bentuk budaya tim, dan kembangkan jaringan sekutu gaming Anda.
+- Komunitas Berbasis Guild Temukan rumah gaming Anda dengan sistem "guild" unik kami. Bergabung dengan komunitas yang ada berdasarkan game favorit Anda, atau buat guild Anda sendiri dan menjadi pemimpin komunitas. Bangun reputasi Anda, bentuk budaya tim, dan kembangkan jaringan sekutu gaming Anda.
 
 ## Pendiri Kami
 

@@ -33,8 +33,8 @@
     },
     {
       "id": "posibnik-matchmaking-ai-igri",
-      "title": "Повний посібник з ІІ-matchmaking для ігор",
-      "excerpt": "Дізнайтеся, як ІІ-matchmaking допомагає геймерам знаходити ідеальних тіммейтів на основі навичок, стилю гри та особистості. Повний посібник з порадами, інструментами та стратегіями.",
+      "title": "ШІ-матчмейкінг в іграх: що він уміє і чого не може знати",
+      "excerpt": "Що насправді робить ШІ-матчмейкінг в іграх: які дані він читає, чого не може знати про тіммейта, і чекліст, щоб зібрати сквад надовго.",
       "tags": [
         "AI",
         "matchmaking",
@@ -46,18 +46,18 @@
       "slug": "posibnik-matchmaking-ai-igri",
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/ai-gaming-matchmaking-guide/hero.webp",
-      "featured_image_alt": "Інтерфейс ІІ-matchmaking для ігор з показниками сумісності гравців",
-      "reading_time": 13,
+      "featured_image_alt": "Ілюстрація, на якій білий робот і геймер у шоломі з візором стоять обличчям одне до одного",
+      "reading_time": 15,
       "locale": "uk",
       "author": "jynx-team",
       "keywords": [
-        "matchmaking для ігор",
-        "знайти тіммейтів для ігор",
+        "ШІ-матчмейкінг в іграх",
+        "матчмейкінг в іграх",
+        "знайти тіммейтів",
         "альтернатива LFG",
-        "ІІ тіммейти",
-        "matchmaking на основі навичок"
+        "фільтри для пошуку тіммейтів"
       ]
     }
   ],
-  "generated_at": "content-abd74744f679"
+  "generated_at": "content-b86d3f7da7f9"
 }

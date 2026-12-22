@@ -9,7 +9,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 # Завантажити Jynx Безкоштовний LFG-Додаток для Ігрових Тіммейтів
 
-Матчте з сумісними тіммейтами та дуо для ваших ігор — безкоштовно на iOS, Android, Windows, Mac та вебі.
+Знаходьте тіммейтів та дуо для своїх ігор — безкоштовно на iOS, Android, Windows, Mac та у вебі.
 
 [Download Jynx on the App Store](https://apps.apple.com/ua/app/id6755744762?ct=download-hero&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero) [Завантажте Jynx у Mac App Store](https://apps.apple.com/ua/app/id6755744762?ct=download-hero-mac&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero-mac&platform=mac) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-hero) [Завантажте Jynx у Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download)
 
@@ -17,17 +17,17 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 ## Компаньйон-додаток для геймерів
 
-Jynx — компаньйон-додаток нового покоління для геймерів — безкоштовний LFG-додаток, що матчить вас із сумісними тіммейтами за грою, рангом і стилем гри, замість нескінченного гортання LFG-каналів.
+Jynx — компаньйон-додаток нового покоління для геймерів — безкоштовний LFG-додаток, де ви фільтруєте тіммейтів за грою, платформою та мовою, а також за заявленим рангом, роллю й регіоном, якщо вони є в грі, замість нескінченного гортання LFG-каналів.
 
 Оцінка 4,3 у Google Play в Бразилія (124 оцінок, 10K+ встановлень) · Новинка в App Store · станом на грудень 2026 р..
 
 ## Отримайте Jynx на iOS, Android, Windows, Mac або вебі
 
-Jynx доступний в усіх основних магазинах додатків і у вашому браузері — оберіть платформу і почніть підбір за лічені хвилини.
+Завантажте Jynx з App Store, Mac App Store, Google Play або Microsoft Store чи відкрийте його у браузері. Оберіть платформу і починайте свайпати.
 
-- Знаходьте тіммейтів на iOS Завантажте додаток, щоб знайти ігрових тіммейтів в App Store, і матчіться з гравцями, близькими до вашого рівня. Потрібен iOS 15.5 або новіший. [Download Jynx on the App Store](https://apps.apple.com/ua/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
-- Знайдіть своє дуо на Android Отримайте додаток пошуку дуо в Google Play і знайдіть ігрових друзів за лічені хвилини. Потрібен Android 8.0 або новіший. [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
-- Знаходьте тіммейтів на Windows Отримайте додаток пошуку дуо з Microsoft Store і знайдіть ігрових друзів за лічені хвилини. [Завантажте Jynx у Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
+- Знаходьте тіммейтів на iOS Завантажте додаток з App Store, щоб знаходити ігрових тіммейтів, і фільтруйте гравців за заявленим рангом у рейтингових іграх. Потрібен iOS 15.5 або новіший. [Download Jynx on the App Store](https://apps.apple.com/ua/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
+- Знайдіть своє дуо на Android Отримайте додаток пошуку дуо в Google Play і знайдіть тіммейтів для своїх ігор. Потрібен Android 7.0 або новіший. [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
+- Знаходьте тіммейтів на Windows Отримайте додаток пошуку дуо з Microsoft Store і знаходьте тіммейтів зі свого ПК. [Завантажте Jynx у Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
 - Знаходьте тіммейтів на Mac Отримайте додаток для Mac у Mac App Store і знайдіть ігрових друзів на своєму десктопі. Потрібен macOS 12.0 або новіший. [Завантажте Jynx у Mac App Store](https://apps.apple.com/ua/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
 - Грайте у вебі Відкрийте вебдодаток Jynx у браузері і почніть підбір одразу — без завантаження, без встановлення. Працює на десктопі та мобільних. [Грайте у вебі](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
@@ -51,11 +51,11 @@ Jynx доступний на iOS, Android, Windows, Mac та вебі — той
 
 ### Як завантажити Jynx?
 
-Завантажте Jynx з Apple App Store або Google Play, або грайте миттєво у вебі на web.jynx.app — без встановлення.
+Завантажте Jynx з App Store, Mac App Store, Google Play або Microsoft Store чи відкрийте його в браузері на web.jynx.app — там встановлення не потрібне.
 
 ### Які системні вимоги?
 
-Jynx вимагає iOS 15.5 або новіший для iPhone, macOS 12.0 або новіший для Mac та Android 8.0 або новіший для пристроїв Android.
+Jynx вимагає iOS 15.5 або новіший для iPhone, macOS 12.0 або новіший для Mac та Android 7.0 або новіший для пристроїв Android.
 
 ### Чи є Jynx APK для завантаження?
 

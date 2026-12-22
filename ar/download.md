@@ -9,7 +9,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 # نزّل Jynx تطبيق LFG المجاني لإيجاد رفاق اللعب
 
-طابق مع رفاق لعب وأفراد ديو متوافقين لألعابك — مجانًا على iOS وAndroid وWindows وMac والويب.
+اعثر على رفاق لعب وشركاء ديو للألعاب التي تلعبها — مجانًا على iOS وAndroid وWindows وMac والويب.
 
 [Download Jynx on the App Store](https://apps.apple.com/sa/app/id6755744762?ct=download-hero&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero) [نزّل Jynx من Mac App Store](https://apps.apple.com/sa/app/id6755744762?ct=download-hero-mac&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero-mac&platform=mac) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-hero) [نزّل Jynx من متجر Microsoft](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download)
 
@@ -17,17 +17,17 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 ## تطبيق الرفيق للاعبين
 
-Jynx هو تطبيق الرفيق الجيل التالي للاعبين — تطبيق LFG مجاني يطابقك مع رفاق لعب متوافقين حسب اللعبة والرتبة وأسلوب اللعب، بدل التمرير اللانهائي في قنوات LFG.
+Jynx هو تطبيق الرفيق الجيل التالي للاعبين — تطبيق LFG مجاني تصفّي فيه زملاء الفريق حسب اللعبة والمنصة واللغة، وكذلك حسب الرتبة المعلنة والدور والمنطقة في الألعاب التي تتيحها، بدل التمرير اللانهائي في قنوات LFG.
 
 مقيّم ٤٫٣ على Google Play في البرازيل (١٢٤ تقييمًا، 10K+ تثبيتًا) · جديد على App Store · حتى ديسمبر ٢٠٢٦.
 
 ## احصل على Jynx على iOS أو Android أو Windows أو Mac أو الويب
 
-Jynx متاح على كل متاجر التطبيقات الرئيسية وفي متصفحك — اختر منصتك وابدأ المطابقة في دقائق.
+احصل على Jynx من App Store أو Mac App Store أو Google Play أو Microsoft Store، أو افتحه في متصفحك. اختر منصتك وابدأ السحب.
 
-- اعثر على رفاق لعب على iOS نزّل التطبيق لإيجاد رفاق ألعاب من App Store وطابق مع لاعبين قرب مستوى مهارتك. يتطلب iOS 15.5 أو أحدث. [Download Jynx on the App Store](https://apps.apple.com/sa/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
-- اعثر على ديوك على Android احصل على تطبيق بحث الديو من Google Play وتعرّف على أصدقاء الألعاب في دقائق. يتطلب Android 8.0 أو أحدث. [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
-- اعثر على رفاق لعب على Windows احصل على تطبيق بحث الديو من متجر Microsoft وتعرّف على أصدقاء الألعاب في دقائق. [نزّل Jynx من متجر Microsoft](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
+- اعثر على رفاق لعب على iOS نزّل التطبيق من App Store للعثور على رفاق لعب، وصفِّ اللاعبين حسب الرتبة المعلنة في الألعاب التصنيفية. يتطلب iOS 15.5 أو أحدث. [Download Jynx on the App Store](https://apps.apple.com/sa/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
+- اعثر على شريك الديو على Android احصل على تطبيق بحث الديو من Google Play واعثر على زملاء للألعاب التي تلعبها. يتطلب Android 7.0 أو أحدث. [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
+- اعثر على رفاق لعب على Windows احصل على تطبيق بحث الديو من متجر Microsoft واعثر على زملاء من حاسوبك. [نزّل Jynx من متجر Microsoft](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
 - اعثر على رفاق لعب على Mac احصل على تطبيق Mac من Mac App Store وتعرّف على أصدقاء الألعاب من سطح مكتبك. يتطلب macOS 12.0 أو أحدث. [نزّل Jynx من Mac App Store](https://apps.apple.com/sa/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
 - العب على الويب افتح تطبيق Jynx على الويب في متصفحك وابدأ المطابقة فورًا — بدون تنزيل أو تثبيت. يعمل على الحاسوب والهاتف. [العب على الويب](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
@@ -51,11 +51,11 @@ Jynx متاح على iOS وAndroid وWindows وMac والويب — نفس ال�
 
 ### كيف أنزّل Jynx؟
 
-نزّل Jynx من Apple App Store أو Google Play، أو العب فورًا على الويب عبر web.jynx.app — دون تثبيت.
+نزّل Jynx من App Store أو Mac App Store أو Google Play أو Microsoft Store، أو افتحه في متصفحك عبر web.jynx.app — دون تثبيت.
 
 ### ما هي متطلبات النظام؟
 
-يتطلب Jynx إصدار iOS 15.5 أو أحدث لـ iPhone، وmacOS 12.0 أو أحدث لـ Mac، وAndroid 8.0 أو أحدث لأجهزة Android.
+يتطلب Jynx إصدار iOS 15.5 أو أحدث لـ iPhone، وmacOS 12.0 أو أحدث لـ Mac، وAndroid 7.0 أو أحدث لأجهزة Android.
 
 ### هل يوجد ملف APK لـ Jynx للتنزيل؟
 

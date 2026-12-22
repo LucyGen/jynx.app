@@ -9,7 +9,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 # Jynx ডাউনলোড করুন গেমিং সতীর্থদের জন্য ফ্রি LFG অ্যাপ
 
-আপনার গেমের জন্য মানানসই সতীর্থ ও ডুওদের সাথে ম্যাচ করুন — iOS, Android, Windows, Mac ও ওয়েবে ফ্রি।
+আপনার খেলা গেমগুলোর জন্য সতীর্থ ও ডুও খুঁজুন — iOS, Android, Windows, Mac ও ওয়েবে ফ্রি।
 
 [Download Jynx on the App Store](https://apps.apple.com/bd/app/id6755744762?ct=download-hero&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero) [Mac App Store-এ Jynx ডাউনলোড করুন](https://apps.apple.com/bd/app/id6755744762?ct=download-hero-mac&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero-mac&platform=mac) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-hero) [Microsoft Store-এ Jynx ডাউনলোড করুন](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download)
 
@@ -17,18 +17,18 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 ## গেমারদের কম্প্যানিয়ন অ্যাপ
 
-Jynx হলো গেমারদের জন্য নেক্সট-জেন কম্প্যানিয়ন অ্যাপ — একটি ফ্রি LFG অ্যাপ যা আপনাকে মানানসই সতীর্থদের সাথে মিলায় গেম, র্যাঙ্ক ও খেলার স্টাইল অনুযায়ী, অসীম LFG চ্যানেল স্ক্রলের বদলে।
+Jynx হলো গেমারদের জন্য নেক্সট-জেন কম্প্যানিয়ন অ্যাপ — একটি ফ্রি LFG অ্যাপ, যেখানে অসীম LFG চ্যানেল স্ক্রল করার বদলে আপনি সতীর্থ ফিল্টার করেন গেম, প্ল্যাটফর্ম ও ভাষা দিয়ে, আর গেমে থাকলে ঘোষিত র‍্যাঙ্ক, রোল ও রিজিওন দিয়েও।
 
 ব্রাজিল-এ Google Play-তে রেটিং ৪.৩ (১২৪ রেটিং, 10K+ ইনস্টল) · App Store-এ নতুন · ডিসেম্বর ২০২৬ অনুযায়ী।
 
 ## Jynx নিন iOS, Android, Windows, Mac বা ওয়েবে
 
-Jynx সব প্রধান অ্যাপ স্টোরেই এবং আপনার ব্রাউজারে উপলব্ধ — প্ল্যাটফর্ম বেছে নিন এবং মিনিটেই ম্যাচিং শুরু করুন।
+App Store, Mac App Store, Google Play বা Microsoft Store থেকে Jynx নিন, অথবা ব্রাউজারে খুলুন। প্ল্যাটফর্ম বেছে নিন এবং সোয়াইপ শুরু করুন।
 
-- iOS-এ সতীর্থ খুঁজুন App Store থেকে অ্যাপ ডাউনলোড করে গেমিং সতীর্থ খুঁজুন এবং আপনার দক্ষতার কাছাকাছি খেলোয়াড়দের সাথে ম্যাচ করুন। iOS 15.5 বা তার পরের প্রয়োজন। [Download Jynx on the App Store](https://apps.apple.com/bd/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
-- Android-এ আপনার ডুও খুঁজুন Google Play থেকে ডুও ফাইন্ডার অ্যাপ নিন এবং মিনিটেই গেমিং বন্ধুর সাথে পরিচিত হোন। Android 8.0 বা তার পরের প্রয়োজন। [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
-- Windows-এ সতীর্থ খুঁজুন Microsoft Store থেকে ডুও ফাইন্ডার অ্যাপ নিন এবং মিনিটেই গেমিং বন্ধুর সাথে পরিচিত হোন। [Microsoft Store-এ Jynx ডাউনলোড করুন](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
-- Mac-এ সতীর্থ খুঁজুন Mac App Store থেকে Mac অ্যাপ নিন এবং ডেস্কটপ থেকেই গেমিং বন্ধুদের সাথে পরিচিত হোন। macOS 12.0 বা তার পরের প্রয়োজন। [Mac App Store-এ Jynx ডাউনলোড করুন](https://apps.apple.com/bd/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
+- iOS-এ সতীর্থ খুঁজুন App Store থেকে অ্যাপ ডাউনলোড করে গেমিং সতীর্থ খুঁজুন, আর র‍্যাঙ্কড গেমে ঘোষিত র‍্যাঙ্ক দিয়ে খেলোয়াড় ফিল্টার করুন। iOS 15.5 বা তার পরের ভার্সন প্রয়োজন। [Download Jynx on the App Store](https://apps.apple.com/bd/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
+- Android-এ আপনার ডুও খুঁজুন Google Play থেকে ডুও ফাইন্ডার অ্যাপ নিন এবং আপনার খেলা গেমগুলোর জন্য সতীর্থ খুঁজুন। Android 7.0 বা তার পরের ভার্সন প্রয়োজন। [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
+- Windows-এ সতীর্থ খুঁজুন Microsoft Store থেকে ডুও ফাইন্ডার অ্যাপ নিন এবং আপনার PC থেকেই সতীর্থ খুঁজুন। [Microsoft Store-এ Jynx ডাউনলোড করুন](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
+- Mac-এ সতীর্থ খুঁজুন Mac App Store থেকে Mac অ্যাপ নিন এবং ডেস্কটপ থেকেই গেমিং বন্ধুদের সাথে পরিচিত হোন। macOS 12.0 বা তার পরের ভার্সন প্রয়োজন। [Mac App Store-এ Jynx ডাউনলোড করুন](https://apps.apple.com/bd/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
 - ওয়েবে খেলুন ব্রাউজারে Jynx ওয়েব অ্যাপ খুলে এখনই ম্যাচিং শুরু করুন — কোনো ডাউনলোড, কোনো ইনস্টল নেই। ডেস্কটপ ও মোবাইলে চলে। [ওয়েবে খেলুন](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
 ## একটি ফ্রি LFG অ্যাপ — ব্যবহারে ফ্রি, Jynx+ ঐচ্ছিক
@@ -51,11 +51,11 @@ Jynx উপলব্ধ iOS, Android, Windows, Mac ও ওয়েবে — �
 
 ### Jynx কীভাবে ডাউনলোড করব?
 
-Apple App Store বা Google Play থেকে Jynx ডাউনলোড করুন, বা web.jynx.app-এ ওয়েবেই তাৎক্ষণিক খেলুন — ইনস্টলের দরকার নেই।
+App Store, Mac App Store, Google Play বা Microsoft Store থেকে Jynx ডাউনলোড করুন, অথবা ব্রাউজারে web.jynx.app-এ খুলুন — ব্রাউজারে ইনস্টলের দরকার নেই।
 
 ### সিস্টেমের প্রয়োজনীয়তা কী?
 
-Jynx-এর জন্য iPhone-এ iOS 15.5 বা তার পরের, Mac-এ macOS 12.0 বা তার পরের, এবং Android ডিভাইসে Android 8.0 বা তার পরের প্রয়োজন।
+Jynx-এর জন্য iPhone-এ iOS 15.5 বা তার পরের, Mac-এ macOS 12.0 বা তার পরের, এবং Android ডিভাইসে Android 7.0 বা তার পরের ভার্সন প্রয়োজন।
 
 ### ডাউনলোডের জন্য Jynx APK আছে কি?
 
@@ -63,11 +63,11 @@ Jynx-এর জন্য iPhone-এ iOS 15.5 বা তার পরের, Mac-
 
 ### Mac-এর জন্য কি Jynx অ্যাপ আছে?
 
-হ্যাঁ। Mac-এর জন্য Jynx Mac App Store-এ উপলব্ধ, এবং macOS 12.0 বা তার পরের প্রয়োজন।
+হ্যাঁ। Mac-এর জন্য Jynx Mac App Store-এ উপলব্ধ, এবং macOS 12.0 বা তার পরের ভার্সন প্রয়োজন।
 
 চিরকাল বিনামূল্যে
 
-ক্ষতিকর নয়
+টক্সিসিটি নেই
 
 কমিউনিটি-চালিত
 

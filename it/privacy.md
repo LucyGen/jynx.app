@@ -3,15 +3,20 @@ title: "Informativa sulla Privacy Jynx | Come Proteggiamo i Tuoi Dati"
 description: "Scopri come Jynx protegge la tua privacy e gestisce i tuoi dati. La nostra informativa sulla privacy trasparente delinea le nostre pratiche, i tuoi diritti e le tue scelte."
 canonical: "https://jynx.app/it/privacy.html"
 locale: "it"
-dateModified: "2026-12-21"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
 # Informativa sulla Privacy
 
-Ultimo aggiornamento: 21 dicembre 2026
+Ultimo aggiornamento: 22 dicembre 2026
 
-Versione: 1.14
+Versione: 1.15
+
+### Modifiche nella Versione 1.15 (22 dicembre 2026)
+
+- Corregge la §5.2: gli altri giocatori sono suggeriti in base ai filtri che scegli e all'attività recente. Rimuove un riferimento all'abbinamento per stile di gioco, che l'app non effettua.
+- Corregge le §3.2 e §4.3: i dati di Riot Games sono mostrati sul tuo profilo, compilano il rank e la regione usati dai filtri di match e sono confrontati con i limiti impostati da sessioni e community.
 
 ### Modifiche nella Versione 1.14 (21 dicembre 2026)
 
@@ -135,7 +140,7 @@ Recuperiamo dalla Riot Games API (con il tuo consenso):
 - Statistiche campioni
 - Cronologia partite recente
 
-**Motivo della Raccolta:** Visualizzare il tuo profilo giocatore e migliorare l'abbinamento con altri giocatori.
+**Motivo della Raccolta:** Visualizzare il tuo profilo giocatore, compilare il rank e la regione usati dai filtri di match e verificare se rispetti i limiti impostati da una sessione o da una community.
 
 ### 3.3. Dati di Utilizzo e Tecnici
 
@@ -213,7 +218,7 @@ Utilizziamo Sentry per il tracciamento errori e performance. I dati raccolti inc
 
 ### 4.3. API di Riot Games
 
-Quando colleghi il tuo account Riot Games, recuperiamo le tue statistiche di gioco tramite l'API ufficiale di Riot Games. Questi dati sono utilizzati solo per visualizzare il tuo profilo e migliorare l'abbinamento.
+Quando colleghi il tuo account Riot Games, recuperiamo le tue statistiche di gioco tramite l'API ufficiale di Riot Games. Questi dati sono utilizzati solo per visualizzare il tuo profilo, compilare il rank e la regione usati dai filtri di match e verificare se rispetti i limiti impostati da una sessione o da una community.
 
 **Informativa Privacy Riot Games:** https://www.riotgames.com/en/privacy-notice
 
@@ -302,7 +307,7 @@ Utilizziamo i tuoi dati per:
 
 ### 2. Personalizzazione:
 
-- Raccomandare compagni compatibili (abbinamento basato su gioco, rank, stile)
+- Suggerire altri giocatori in base ai filtri che scegli (come gioco, piattaforma, lingua, età e, per alcuni giochi, il rank, il ruolo e la regione mostrati nei profili) e all'attività recente; la §5.11 descrive come vengono usate posizione e distanza
 - Visualizzare contenuti rilevanti
 
 ### 3. Comunicazione:

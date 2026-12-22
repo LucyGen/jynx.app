@@ -9,7 +9,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 # Scarica Jynx L'App LFG Gratuita per Compagni di Gaming
 
-Abbina compagni e duo compatibili per i tuoi giochi — gratis su iOS, Android, Windows, Mac e web.
+Trova compagni e duo per i giochi a cui giochi — gratis su iOS, Android, Windows, Mac e web.
 
 [Download Jynx on the App Store](https://apps.apple.com/it/app/id6755744762?ct=download-hero&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero) [Scarica Jynx sul Mac App Store](https://apps.apple.com/it/app/id6755744762?ct=download-hero-mac&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-hero-mac&platform=mac) [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-hero) [Scarica Jynx su Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download)
 
@@ -17,17 +17,17 @@ Abbina compagni e duo compatibili per i tuoi giochi — gratis su iOS, Android, 
 
 ## L'app companion per gamer
 
-Jynx è l'app companion di nuova generazione per gamer — un'app LFG gratuita che ti abbina a compagni compatibili per gioco, rank e stile di gioco, invece dello scorrimento infinito dei canali LFG.
+Jynx è l'app companion di nuova generazione per gamer — un'app LFG gratuita dove filtri i compagni per gioco, piattaforma e lingua, più rank dichiarato, ruolo e regione dove il gioco li prevede, invece di scorrere all'infinito i canali LFG.
 
 Valutata 4,3 su Google Play in Brasile (124 valutazioni, 10K+ installazioni) · Novità sull'App Store · aggiornato a dicembre 2026.
 
 ## Ottieni Jynx su iOS, Android, Windows, Mac o sul web
 
-Jynx è disponibile su tutti i principali store e nel tuo browser — scegli la tua piattaforma e inizia ad abbinarti in pochi minuti.
+Ottieni Jynx dall'App Store, dal Mac App Store, da Google Play o dal Microsoft Store, oppure aprila nel tuo browser. Scegli la tua piattaforma e inizia a fare swipe.
 
-- Trova compagni su iOS Scarica l'app dall'App Store e trova compagni di gaming, abbinandoti a giocatori vicino al tuo livello. Richiede iOS 15.5 o successivo. [Download Jynx on the App Store](https://apps.apple.com/it/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
-- Trova il tuo duo su Android Ottieni l'app trova-duo su Google Play e incontra amici gamer in pochi minuti. Richiede Android 8.0 o successivo. [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
-- Trova compagni su Windows Ottieni l'app trova-duo dal Microsoft Store e incontra amici gamer in pochi minuti. [Scarica Jynx su Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
+- Trova compagni su iOS Scarica l'app dall'App Store per trovare compagni di gioco e filtra i giocatori per rank dichiarato nei giochi con classificate. Richiede iOS 15.5 o successivo. [Download Jynx on the App Store](https://apps.apple.com/it/app/id6755744762?ct=download-ios&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-ios)
+- Trova il tuo duo su Android Ottieni l'app trova-duo su Google Play e trova compagni per i giochi a cui giochi. Richiede Android 7.0 o successivo. [Get it on Google Play - Download Jynx App](https://play.google.com/store/apps/details?id=app.jynx&referrer=utm_source%3Djynx%26utm_medium%3Dorganic%26utm_campaign%3Ddownload%26utm_content%3Ddownload-android)
+- Trova compagni su Windows Ottieni l'app trova-duo dal Microsoft Store e trova compagni dal tuo PC. [Scarica Jynx su Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct&cid=download-windows)
 - Trova compagni su Mac Ottieni l'app Mac dal Mac App Store e incontra amici gamer dal tuo desktop. Richiede macOS 12.0 o successivo. [Scarica Jynx sul Mac App Store](https://apps.apple.com/it/app/id6755744762?ct=download-macos&utm_source=jynx&utm_medium=organic&utm_campaign=download&utm_content=download-macos&platform=mac)
 - Gioca sul web Apri l'app web di Jynx nel tuo browser e inizia ad abbinarti subito — nessun download, nessuna installazione. Funziona su desktop e mobile. [Gioca sul web](https://web.jynx.app?utm_source=jynx.app&utm_medium=web&utm_campaign=download&utm_content=download-web)
 
@@ -51,11 +51,11 @@ Jynx è disponibile su iOS, Android, Windows, Mac e sul web — la stessa app ne
 
 ### Come faccio a scaricare Jynx?
 
-Scarica Jynx dall'App Store di Apple o da Google Play, oppure gioca subito sul web su web.jynx.app — senza installare nulla.
+Scarica Jynx dall'App Store, dal Mac App Store, da Google Play o dal Microsoft Store, oppure aprila nel tuo browser su web.jynx.app — nel browser non serve installare nulla.
 
 ### Quali sono i requisiti di sistema?
 
-Jynx richiede iOS 15.5 o successivo per iPhone, macOS 12.0 o successivo per Mac, e Android 8.0 o successivo per i dispositivi Android.
+Jynx richiede iOS 15.5 o successivo per iPhone, macOS 12.0 o successivo per Mac, e Android 7.0 o successivo per i dispositivi Android.
 
 ### Esiste un APK di Jynx da scaricare?
 

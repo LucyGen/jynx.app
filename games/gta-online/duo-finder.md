@@ -17,9 +17,9 @@ Author: [Antoine Haie](https://jynx.app/about.html)
 
 Game: GTA Online (Open-World Crime Sandbox)
 
-## Find your duo on Jynx
+## Find your squad on Jynx
 
-Free. Region filters.
+Free. Filter by platform, language, and region.
 
 Jynx is the companion app for the crew side of GTA Online: platform, language and region filters, with voice and a weekly session agreed in chat before the heist.
 
@@ -29,7 +29,7 @@ Jynx is the companion app for the crew side of GTA Online: platform, language an
 
 GTA Online's built-in heist fill is random: the phone's Quick Job menu seats you with whoever is free. To choose your heist crew, use an LFG board or app. Jynx brings GTA Online crews together by language and region. You can also filter by platform, as set on each profile. Voice and play times get settled in chat.
 
-## Why a purpose-built duo finder
+## Why a purpose-built squad finder
 
 - Heist leaders front every setup cost out of pocket, so a random who quits halfway through prep does not just waste your evening: they burn the cash you paid to open the finale.
 - Hosting rights are property-gated. No Kosatka means no Cayo Perico lobby, no Arcade means no Casino Heist, yet pickup posts never ask who actually owns the door the crew needs.
@@ -118,7 +118,7 @@ Re-enter through contact missions and a patient Casino Heist duo — short, chea
 4. **Set the cut before the finale loads** — Heist leaders control the payout split, and in the original heists members get paid per setup even when a finale wipes, so an unspoken cut is how crews end. State finale percentages and setup-payment expectations while the lobby fills. Money arguments dissolve more GTA crews than any griefer on an Oppressor Mk II ever will.
 5. **Lock platform, voice, and the clock first** — Logistics decide session quality before skill ever enters: platform, mic preference, and a realistic block of time. Prep-to-finale chains overflow short sessions, and cross-timezone crews misfire at the finale invite. Settle those three first, then talk about who can actually hit the vault.
 
-## Duo finder FAQ
+## Squad finder FAQ
 
 How do I find a heist crew in GTA Online?
 
@@ -158,6 +158,6 @@ Start with platform, because a crew has to share one. Set yours on your Jynx pro
 
 ## Stop solo-queueing
 
-Get Jynx and find your duo today.
+Get Jynx and find your squad today.
 
 [Download Jynx on the App Store](https://apps.apple.com/us/app/id6755744762?ct=game_per-game-duo-finder&utm_source=jynx.app&utm_medium=web&utm_campaign=game_per-game-duo-finder&utm_content=games-gta-online-duo-finder) [Get Jynx on Google Play](https://play.google.com/store/apps/details?id=app.jynx&hl=en&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dgame_per-game-duo-finder%26utm_content%3Dgames-gta-online-duo-finder) [Download Jynx on the Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct)

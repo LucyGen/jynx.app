@@ -3,15 +3,20 @@ title: "Jynx Privacy Policy | How We Protect Your Data"
 description: "Learn how Jynx protects your privacy and handles your data. Our transparent privacy policy outlines our practices, your rights, and your choices."
 canonical: "https://jynx.app/privacy.html"
 locale: "en"
-dateModified: "2026-12-21"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
 # Privacy Policy
 
-Last updated: December 21, 2026
+Last updated: December 22, 2026
 
-Version: 1.14
+Version: 1.15
+
+### Changes in Version 1.15 (December 22, 2026)
+
+- Corrects §5.2: other players are suggested using the filters you choose and recent activity. Removes a mention of play-style matching, which the app does not do.
+- Corrects §3.2 and §4.3: Riot Games data is shown on your profile, fills in the rank and region that match filters use, and is checked against the limits set by sessions and communities.
 
 ### Changes in Version 1.14 (December 21, 2026)
 
@@ -135,7 +140,7 @@ We retrieve from the Riot Games API (with your consent):
 - Champion statistics
 - Recent match history
 
-**Collection Reason:** Display your player profile and improve matching with other players.
+**Collection Reason:** Display your player profile, fill in the rank and region that match filters use, and check whether you meet the limits set by a session or community.
 
 ### 3.3. Usage and Technical Data
 
@@ -213,7 +218,7 @@ We use Sentry for error and performance tracking. Collected data includes:
 
 ### 4.3. Riot Games API
 
-When you link your Riot Games account, we retrieve your game statistics via the official Riot Games API. This data is used only to display your profile and improve matching.
+When you link your Riot Games account, we retrieve your game statistics via the official Riot Games API. This data is used only to display your profile, to fill in the rank and region that match filters use, and to check whether you meet the limits set by a session or community.
 
 **Riot Games Privacy Policy:** https://www.riotgames.com/en/privacy-notice
 
@@ -302,7 +307,7 @@ We use your data to:
 
 ### 2. Personalization:
 
-- Recommend compatible teammates (game-based, rank, style matching)
+- Suggest other players using the filters you choose (such as game, platform, language, age and, for some games, the rank, role and region shown on profiles) and recent activity; §5.11 describes how location and distance are used
 - Display relevant content
 
 ### 3. Communication (operational / transactional):

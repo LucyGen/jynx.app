@@ -3,15 +3,20 @@ title: "Chính Sách Bảo Mật Jynx | Cách Chúng Tôi Bảo Vệ Dữ Liệu
 description: "Tìm hiểu cách Jynx bảo vệ quyền riêng tư và xử lý dữ liệu của bạn. Chính sách bảo mật minh bạch của chúng tôi nêu rõ các biện pháp của chúng tôi, cùng quyền và lựa chọn của bạn."
 canonical: "https://jynx.app/vi/privacy.html"
 locale: "vi"
-dateModified: "2026-12-21"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
 # Chính Sách Bảo Mật
 
-Cập nhật lần cuối: 21 tháng 12 năm 2026
+Cập nhật lần cuối: 22 tháng 12 năm 2026
 
-Phiên bản: 1.14
+Phiên bản: 1.15
+
+### Thay đổi trong Phiên bản 1.15 (22 tháng 12 năm 2026)
+
+- Sửa §5.2: người chơi khác được gợi ý dựa trên các bộ lọc bạn chọn và hoạt động gần đây. Xóa nội dung nói về ghép đôi theo phong cách chơi, điều mà ứng dụng không thực hiện.
+- Sửa §3.2 và §4.3: dữ liệu Riot Games được hiển thị trên hồ sơ của bạn, điền rank và khu vực mà bộ lọc ghép đôi sử dụng, và được đối chiếu với các giới hạn do phiên chơi và cộng đồng đặt ra.
 
 ### Thay đổi trong Phiên bản 1.14 (21 tháng 12 năm 2026)
 
@@ -135,7 +140,7 @@ Chúng tôi lấy từ Riot Games API (với sự đồng ý của bạn):
 - Thống kê tướng
 - Lịch sử trận đấu gần đây
 
-**Lý Do Thu Thập:** Hiển thị hồ sơ người chơi của bạn và cải thiện việc ghép cặp với người chơi khác.
+**Lý Do Thu Thập:** Hiển thị hồ sơ người chơi của bạn, điền rank và khu vực mà bộ lọc ghép đôi sử dụng, và kiểm tra xem bạn có đáp ứng các giới hạn do phiên chơi hoặc cộng đồng đặt ra hay không.
 
 ### 3.3. Dữ Liệu Sử Dụng và Kỹ Thuật
 
@@ -213,7 +218,7 @@ Chúng tôi sử dụng Sentry để theo dõi lỗi và hiệu suất. Dữ li�
 
 ### 4.3. Riot Games API
 
-Khi bạn liên kết tài khoản Riot Games, chúng tôi lấy thống kê game của bạn qua Riot Games API chính thức. Dữ liệu này chỉ được sử dụng để hiển thị hồ sơ của bạn và cải thiện việc ghép cặp.
+Khi bạn liên kết tài khoản Riot Games, chúng tôi lấy thống kê game của bạn qua Riot Games API chính thức. Dữ liệu này chỉ được sử dụng để hiển thị hồ sơ của bạn, điền rank và khu vực mà bộ lọc ghép đôi sử dụng, và kiểm tra xem bạn có đáp ứng các giới hạn do phiên chơi hoặc cộng đồng đặt ra hay không.
 
 **Chính Sách Bảo Mật Riot Games:** https://www.riotgames.com/en/privacy-notice
 
@@ -302,7 +307,7 @@ Chúng tôi sử dụng dữ liệu của bạn để:
 
 ### 2. Cá Nhân Hóa:
 
-- Đề xuất đồng đội tương thích (dựa trên game, rank, phong cách)
+- Gợi ý người chơi khác dựa trên các bộ lọc bạn chọn (như game, nền tảng, ngôn ngữ, độ tuổi và, đối với một số game, cả rank, vai trò và khu vực hiển thị trên hồ sơ) và hoạt động gần đây; §5.11 mô tả cách sử dụng vị trí và khoảng cách
 - Hiển thị nội dung liên quan
 
 ### 3. Giao Tiếp (vận hành / giao dịch):

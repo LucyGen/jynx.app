@@ -19,17 +19,17 @@ Game: Fortnite (Battle Royale)
 
 ## Find your duo on Jynx
 
-Free. Rank filters.
+Free. Filter by platform, language, and rank.
 
 From Bronze fill games to Unreal endgames, the Jynx companion app keeps your Fortnite party matched — ranked tier, language, and platform filtered, with your mode and input stated up front.
 
 [Download Jynx on the App Store](https://apps.apple.com/us/app/id6755744762?ct=game_per-game-duo-finder&utm_source=jynx.app&utm_medium=web&utm_campaign=game_per-game-duo-finder&utm_content=games-fortnite-duo-finder) [Get Jynx on Google Play](https://play.google.com/store/apps/details?id=app.jynx&hl=en&listing=fortnite_duo_finder&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dgame_per-game-duo-finder%26utm_content%3Dgames-fortnite-duo-finder) [Download Jynx on the Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct)
 
-## LFG in 60 seconds
+## How do I find a duo for Fortnite?
 
 To find a Fortnite duo, trio or squad, skip random fill and pick teammates before you queue. Jynx filters Fortnite teammates on the ranked ladder from Bronze to Unreal, plus language. Each player states their own rank. You can also filter by platform, as set on each profile; write your mode and input in your bio.
 
-## Why a purpose-built duo finder
+## Why is it hard to find a duo for Fortnite?
 
 - Build and Zero Build still play like different games, and Epic's ranked leaderboard page shows them sharing Ranked progress (Epic's help page still describes them as separate) — so a Diamond earned in Build's box-fights can sit on a Zero Build profile and a tier match can hide a complete aim mismatch; state which mode you actually earned your rank in.
 - Cross-platform with cross-input means a controller player on PS5 (aim assist) and a KBM PC player (no aim assist) bring asymmetric strengths — say which you play on up front.
@@ -74,7 +74,7 @@ Source: [Jynx (aggregated app data)](/stats/duo-index-br.html#methodology-duo-pl
 
 Last verified: 2026-12-06
 
-## Whatever kind of player you are
+## What kind of Fortnite player are you?
 
 ### You build teams to climb
 

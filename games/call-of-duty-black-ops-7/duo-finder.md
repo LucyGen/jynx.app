@@ -17,9 +17,9 @@ Author: [Antoine Haie](https://jynx.app/about.html)
 
 Game: Call of Duty: Black Ops 7 (First-Person Shooter)
 
-## Find your duo on Jynx
+## Find your squad on Jynx
 
-Free. Rank and region filters.
+Free. Filter by platform, language, rank, and region.
 
 Jynx works as a companion app beside Black Ops 7: filter teammates by platform, declared rank from Bronze to Top 250, language, and region, then agree on Zombies, Endgame, or multiplayer in chat before anyone readies up.
 
@@ -29,7 +29,7 @@ Jynx works as a companion app beside Black Ops 7: filter teammates by platform, 
 
 Black Ops 7 has no single LFG queue: Zombies and Endgame squads hold up to four, 6v6 parties hold up to six, and Ranked Play's final season opened September 17, 2026. Jynx filters Black Ops 7 teammates on the Ranked Play ladder from Bronze to Top 250, plus language and region. Filter by platform too, as set on each profile.
 
-## Why a purpose-built duo finder
+## Why a purpose-built squad finder
 
 - Black Ops 7 is three games behind one launcher. A Zombies player hunting a main-quest crew, an Endgame squad pushing deeper into Avalon, and a 6v6 party all type the same three letters, LFG, and mean three different evenings.
 - Squad Fill completes a Zombies squad of up to four, but it cannot tell a high-round Survival grinder from someone who wants the Rex Infernus Main Quest. Directed Mode on that map even caps the match at round 15, so the wrong assumption ends the night early.
@@ -93,7 +93,7 @@ Catch up in the order the game opened up. Endgame has been available to every Bl
 4. **Date your Ranked Play rank** — The ladder ran from Bronze to Top 250 and its final season was Season 06. When you state a rank, add the season it comes from: a Crimson finish in the three-week sprint and a Crimson finish in Season 02 describe different amounts of play.
 5. **Try a new squad in Directed Mode first** — Directed Mode shows the Main Quest steps on screen, and on Rex Infernus it caps the match at round 15. It is a short, low-cost way to learn whether four people listen to each other before you spend a long Standard attempt on the same quest.
 
-## Duo finder FAQ
+## Squad finder FAQ
 
 Is there a party finder or LFG in Black Ops 7?
 
@@ -130,6 +130,6 @@ On console, yes. Activision's edition notes say a PlayStation Plus or Game Pass 
 
 ## Stop solo-queueing
 
-Get Jynx and find your duo today.
+Get Jynx and find your squad today.
 
 [Download Jynx on the App Store](https://apps.apple.com/us/app/id6755744762?ct=game_per-game-duo-finder&utm_source=jynx.app&utm_medium=web&utm_campaign=game_per-game-duo-finder&utm_content=games-call-of-duty-black-ops-7-duo-finder) [Get Jynx on Google Play](https://play.google.com/store/apps/details?id=app.jynx&hl=en&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dgame_per-game-duo-finder%26utm_content%3Dgames-call-of-duty-black-ops-7-duo-finder) [Download Jynx on the Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct)

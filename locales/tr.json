@@ -1,23 +1,22 @@
 {
   "meta": {
     "title": "Jynx: Oyun Eşleştirme Uygulaması | LFG Takım Arkadaşları Bul",
-    "description": "Jynx'in akıllı eşleştirmesiyle mükemmel oyun takım arkadaşlarınızı bulun. Yetenek, rol ve oyun tarzına göre eşleşin, topluluklara katılın ve artık yalnız oynamayı bırakın.",
-    "keywords": "oyun eşleştirme uygulaması, akıllı eşleştirme, oyun takım arkadaşları bul, oyun sosyal platformu, LFG alternatifi, oyun takımı bulucu, rekabetçi oyun, oyun topluluğu, espor eşleştirme, League of Legends takım arkadaşları, Valorant eşleştirme",
-    "og_title": "Jynx - Akıllı Oyun Eşleştirme Uygulaması | Oyun Sosyalleşiyor",
-    "og_description": "Akıllı eşleştirmeyle mükemmel oyun takımınızı bulun. Artık yalnız oynamayı bırakın.",
+    "description": "Jynx'te takım arkadaşı bulun: oyuna, platforma ve dile, desteklenen oyunlarda beyan edilen rütbeye, role ve bölgeye göre filtreleyin. Eşleşin, sesli odada konuşun.",
+    "og_title": "Jynx: Oyun Eşleştirme Uygulaması | Oyun Sosyalleşiyor",
+    "og_description": "Oynadığınız oyunlar için duo ve kadro bulun. Oyuna, platforma ve dile göre filtreleyin, kaydırarak eşleşin, sonra aynı uygulamada konuşun.",
     "og_image_alt": "Jynx Oyun Eşleştirme Platformu - Mükemmel Takımınızı Bulun",
-    "twitter_title": "Jynx - Akıllı Oyun Eşleştirme Uygulaması | Oyun Sosyalleşiyor",
-    "twitter_description": "Akıllı eşleştirmeyle mükemmel oyun takımınızı bulun. Artık yalnız oynamayı bırakın.",
+    "twitter_title": "Jynx: Oyun Eşleştirme Uygulaması | Oyun Sosyalleşiyor",
+    "twitter_description": "Oynadığınız oyunlar için duo ve kadro bulun. Oyuna, platforma ve dile göre filtreleyin, kaydırarak eşleşin, sonra aynı uygulamada konuşun.",
     "twitter_image_alt": "Jynx Oyun Eşleştirme Platformu"
   },
   "about": {
     "meta": {
       "title": "Jynx Hakkında | Oyuncular Tarafından Geliştirilen Oyun Sosyal Platformu",
       "description": "Jynx hakkında daha fazla bilgi edinin. Oyuncular tarafından kurulan oyun topluluk platformu, solo oyunu sosyal bir deneyime dönüştürür ve takım arkadaşları bulmanıza yardımcı olur.",
-      "og_title": "Jynx Hakkında - Oyunu Sosyalleştiren Ekip",
+      "og_title": "Jynx Hakkında: Takım Arkadaşı Bulma Uygulamasının Ekibi",
       "og_description": "Oyun topluluğunu yeniden tanımlama tutkusuyla birleşmiş ekiple tanışın. Misyonumuzu, vizyonumuzu ve oyunu herkes için daha bağlantılı ve keyifli hale getirme yolculuğumuzu keşfedin.",
       "og_image_alt": "Jynx Ekibi ve Platform Genel Bakış",
-      "twitter_title": "Jynx Hakkında - Oyunu Sosyalleştiren Ekip",
+      "twitter_title": "Jynx Hakkında: Takım Arkadaşı Bulma Uygulamasının Ekibi",
       "twitter_description": "Oyuncular tarafından oyuncular için kuruldu. Jynx'in misyonunu öğrenin.",
       "twitter_image_alt": "Jynx Platformu Hakkında"
     },
@@ -25,8 +24,8 @@
     "subtitle": "Oyunu solo'dan sosyale dönüştürmek",
     "story": {
       "title": "Hikayemiz",
-      "p1": "2024'te kurulan Jynx, basit ama güçlü bir vizyondan doğdu: oyuncuların bağlanma ve birlikte oynama şeklini dönüştürmek. Değerli oyun zamanınızı uyumlu takım arkadaşları aramak için harcamanın veya yetenek seviyeniz ve oyun tarzınıza uyan oyuncular bulmakta zorlanmanın hayal kırıklığını anlıyoruz.",
-      "p2": "Platformumuz, solo oyun deneyimleri ile tatmin edici takım oyunu arasında köprü görevi görüyor ve yetenek seviyesine, oyun tarzına ve kişiliğe göre mükemmel oyun arkadaşlarınızı hızlıca bulmanıza olanak tanıyor."
+      "p1": "2024'te kurulan Jynx, basit ama güçlü bir vizyondan doğdu: oyuncuların bağlanma ve birlikte oynama şeklini dönüştürmek. Değerli oyun zamanınızı, sizin seviyenizde olan ve gerçekten sizin gibi oynamak isteyen takım arkadaşları arayarak harcamanın ne kadar can sıkıcı olduğunu biliyoruz.",
+      "p2": "Jynx sizi solo oyundan bir takıma taşır. Oyuncuları oyuna, platforma ve dile göre, oyunda varsa beyan edilen rütbeye, role ve bölgeye göre de filtrelersiniz. Her profil oyuncunun oyun tarzını gösterir; böylece eşleşmeden önce okuyabilirsiniz."
     },
     "problem": {
       "title": "Çözdüğümüz Sorun",
@@ -37,7 +36,7 @@
         "disconnected": "Daha geniş oyun topluluğundan kopuk hissetmek",
         "relationships": "Kalıcı oyun ilişkileri kurmakta zorlanmak"
       },
-      "conclusion": "Jynx bu sorunları özellikle oyuncular için, oyuncular tarafından tasarlanmış yenilikçi eşleştirme sistemleriyle ele alıyor."
+      "conclusion": "Jynx bu sorunları oyuncu filtreleri, kaydırarak eşleşme ve yerleşik sohbet ile sesli iletişimle ele alıyor; oyuncular tarafından, oyuncular için yapıldı."
     },
     "founders": {
       "title": "Kurucularımız",
@@ -55,8 +54,8 @@
     "features": {
       "title": "Jynx'i Farklı Kılan Nedir",
       "elo": {
-        "title": "ELO Tabanlı Eşleşme Kuyruğu",
-        "description": "Sofistike eşleştirme algoritmamız, sizi doğru düzeyde zorluk ve uyumluluk sağlayan takım arkadaşları ve rakiplerle bağlamak için yetenek seviyenizi (ELO) dikkate alır."
+        "title": "Gerçek Filtreli Eşleşme Kuyruğu",
+        "description": "Oyuna, platforma ve dile, oyunda varsa beyan edilen rütbeye, role ve bölgeye göre filtrelenen oyuncular arasında kaydırın. Önce profili okursunuz, sonra kiminle eşleşeceğinize siz karar verirsiniz."
       },
       "chat": {
         "title": "Küresel Sohbet Sistemi",
@@ -64,13 +63,13 @@
       },
       "guilds": {
         "title": "Lonca Tabanlı Topluluklar",
-        "description": "Benzersiz 'lonca' sistemimizle oyun evinizi bulun. Favori oyunlarınıza veya oyun tarzlarınıza göre mevcut topluluklara katılın veya kendi loncanızı oluşturup topluluk lideri olun. İtibarınızı oluşturun, takım kültürünüzü kurun ve oyun müttefiklerinizi ağınızı büyütün."
+        "description": "Benzersiz 'lonca' sistemimizle oyun evinizi bulun. Favori oyunlarınıza göre mevcut topluluklara katılın veya kendi loncanızı oluşturup topluluk lideri olun. İtibarınızı oluşturun, takım kültürünüzü kurun ve oyun müttefiklerinizden oluşan ağınızı büyütün."
       }
     },
     "for_everyone": {
       "title": "Her Oyuncu İçin",
       "p1": "Eğlenceli arkadaşlar arayan sıradan bir oyuncu veya turnuva oyunu için ciddi takım arkadaşları arayan rekabetçi bir oyuncu olun, Jynx herkese kapılarını açıyor. Platformumuz tüm oyun türleri, türler ve platformlardaki toplulukları destekler.",
-      "p2": "Favori oyunun için bir topluluk görmüyor musun? Bir tane oluştur ve kurucu lideri ol! Jynx'te, oyuncuların kendi alanlarını oluşturma ve besleme gücüne inanıyoruz."
+      "p2": "Favori oyununuz için bir topluluk görmüyor musunuz? Bir tane oluşturun ve kurucu lideri olun! Jynx'te, oyuncuların kendi alanlarını oluşturma ve besleme gücüne inanıyoruz."
     },
     "mission": {
       "title": "Misyonumuz",
@@ -149,7 +148,12 @@
       "twitter_image_alt": "Gizlilik Politikası"
     },
     "title": "Gizlilik Politikası",
-    "last_updated": "Son güncelleme: 21 Aralık 2026",
+    "last_updated": "Son güncelleme: 22 Aralık 2026",
+    "changelog_v115": {
+      "title": "Sürüm 1.15'teki Değişiklikler (22 Aralık 2026)",
+      "i1": "§5.2'yi düzeltir: diğer oyuncular, seçtiğiniz filtrelere ve son etkinliğe göre önerilir. Uygulamada bulunmayan, oyun tarzına göre eşleştirmeye ilişkin bir ifadeyi kaldırır.",
+      "i2": "§3.2 ve §4.3'ü düzeltir: Riot Games verileri profilinizde gösterilir, eşleşme filtrelerinin kullandığı rütbe ve bölgeyi doldurur ve oturumların ve toplulukların koyduğu sınırlarla karşılaştırılır."
+    },
     "changelog_v114": {
       "title": "Sürüm 1.14'teki Değişiklikler (21 Aralık 2026)",
       "i1": "Google Cloud / Firebase'e ilişkin §9 maddesini yeniden yazar: sözleşme tarafı olan tüzel kişiyi ve LGPD Mad. 33 dayanağını belirtir, veri konumlarını listeler.",
@@ -158,7 +162,7 @@
       "i4": "§11'e, veri işleyici değişikliklerinin nasıl duyurulduğuna ilişkin bir paragraf ekler.",
       "i5": "§9'daki, veri işleyici listesiyle artık örtüşmeyen tarihsel bir notu kaldırır."
     },
-    "version": "Versiyon: 1.14",
+    "version": "Versiyon: 1.15",
     "intro": {
       "title": "1. Giriş",
       "p1": "Jynx (\"biz\", \"bizim\", \"uygulama\"), oyuncuların bağlanmasına, takım kurmasına ve birlikte oynamasına olanak tanıyan sosyal bir oyun platformudur.",
@@ -225,7 +229,7 @@
         "stats": "Şampiyon istatistikleri",
         "matches": "Son maç geçmişi",
         "reason_label": "Toplama Nedeni:",
-        "reason": "Oyuncu profilinizi göstermek ve diğer oyuncularla eşleştirmeyi iyileştirmek."
+        "reason": "Oyuncu profilinizi göstermek, eşleşme filtrelerinin kullandığı rütbe ve bölgeyi doldurmak ve bir oturumun veya topluluğun koyduğu sınırlara uyup uymadığınızı kontrol etmek."
       },
       "technical": {
         "title": "3.3. Kullanım ve Teknik Veriler",
@@ -310,7 +314,7 @@
       },
       "riot": {
         "title": "4.3. Riot Games API",
-        "p1": "Riot Games hesabınızı bağladığınızda, resmi Riot Games API'si aracılığıyla oyun istatistiklerinizi alırız. Bu veriler yalnızca profilinizi görüntülemek ve eşleştirmeyi iyileştirmek için kullanılır.",
+        "p1": "Riot Games hesabınızı bağladığınızda, resmi Riot Games API'si aracılığıyla oyun istatistiklerinizi alırız. Bu veriler yalnızca profilinizi görüntülemek, eşleşme filtrelerinin kullandığı rütbe ve bölgeyi doldurmak ve bir oturumun veya topluluğun koyduğu sınırlara uyup uymadığınızı kontrol etmek için kullanılır.",
         "policy_label": "Riot Games Gizlilik Politikası:",
         "policy": "https://www.riotgames.com/tr/privacy-notice"
       },
@@ -389,7 +393,7 @@
       },
       "personalization": {
         "title": "2. Kişiselleştirme:",
-        "matching": "Uyumlu takım arkadaşları önermek (oyun tabanlı, rütbe, tarz eşleştirme)",
+        "matching": "Seçtiğiniz filtrelere (oyun, platform, dil, yaş ve bazı oyunlarda profillerde gösterilen rütbe, rol ve bölge gibi) ve son etkinliğe göre başka oyuncular önermek; konum ve mesafenin nasıl kullanıldığı §5.11'de açıklanır",
         "content": "İlgili içeriği göstermek"
       },
       "communication": {
@@ -1292,17 +1296,11 @@
   },
   "features": {
     "title": "Birlikte Daha İyi Oyun",
-    "subtitle": "Modern oyuncular için tasarlanmış akıllı oyun topluluğu araçları",
-    "description": "Boşluğa bağırmayı bırakın. Jynx, oyun tercihleri, oyun tarzları ve yetenek seviyesine göre takım arkadaşlarını akıllıca eşleştirerek solo oyunu sosyal bir deneyime dönüştürür",
-    "destination": "Bul, eşleş ve tek yerde konuş: Jynx, eşleştirmeyi yerleşik sesli odalarla birleştirir; kadro aynı uygulama içinde kurulur ve oynar.",
+    "description": "Boşluğa bağırmayı bırakın. Jynx solo oyunu sosyal bir deneyime dönüştürür: filtrelerinizi ayarlayın, oyunlarınızı oynayan kişiler arasında kaydırın ve birlikte kuyruğa girmek istediklerinizle eşleşin.",
+    "destination": "Takım arkadaşı bulun, eşleşin ve konuşun, hepsi tek yerde: Jynx, eşleştirmeyi yerleşik sesli odalarla birleştirir; kadro aynı uygulama içinde kurulur ve oynar.",
     "cards": {
-      "scheduling": {
-        "title": "Akıllı Eşleştirme",
-        "description": "Saniyeler içinde mükemmel oyun takımınızı bulun - yetenek seviyenize, oyun tarzınıza ve programınıza uyan oyuncular"
-      },
       "finder": {
-        "title": "Topluluk Keşfi",
-        "description": "İlgi alanlarınıza ve oyun tarzınıza mükemmel şekilde uyan oyun topluluklarını keşfedin"
+        "title": "Topluluk Keşfi"
       },
       "communication": {
         "title": "Gerçek Zamanlı İletişim",
@@ -1312,16 +1310,12 @@
         "title": "Oyun Oturumları",
         "description": "Oyun gecelerinizi önceden planlayın ve bir daha asla takım arkadaşı aramayla uğraşmayın"
       }
-    },
-    "title_seo": "Akıllı Eşleştirme ile Birlikte Daha İyi Oyun"
+    }
   },
   "gaming_sections": {
     "intelligent_matchmaking": {
-      "title": "Akıllı Eşleştirme",
-      "subtitle": "Saniyeler içinde mükemmel oyun takım arkadaşlarınızı bulun. Yetenek seviyesi, oyun tarzı ve tercih ettiğiniz rollere göre eşleşin. Artık LFG spamı yok.",
-      "title_seo": "Akıllı Oyun Eşleştirme",
-      "subtitle_header": "Yetenek Seviyenize ve Oyun Tarzınıza Uyan Takım Arkadaşları Bulun",
-      "subtitle_seo": "Akıllı eşleştirme algoritmalarımız, oyun profilinizi, yetenek seviyenizi (ELO), tercih ettiğiniz oyun tarzınızı ve müsaitliğinizi analiz ederek saniyeler içinde mükemmel oyun takımınızı bulur. Artık sonsuz LFG gönderilerine göz atmak veya boş lobiler de beklemek yok. Sistemimizin çalışmasına izin verin ve otomatik olarak uyumlu takım arkadaşlarıyla bağlantı kurun."
+      "title": "Kaydırarak Eşleşin",
+      "subtitle": "Önce profili okuyun: beyan edilen rütbe, roller, oyun tarzı ve genelde oynanan saatler. Birlikte oynamak istediklerinizi sağa kaydırın. Onlar da sağa kaydırırsa sohbete başlayabilirsiniz. Artık LFG spamı yok."
     },
     "community_building": {
       "title": "Topluluk Oluşturma",
@@ -1332,7 +1326,7 @@
     },
     "global_chat": {
       "title": "Küresel Sohbet",
-      "subtitle": "Küresel sohbet aracılığıyla dünya genelindeki oyuncularla gerçek zamanlı konuşmalara katılın. ELO'nuzla öne çıkın, kişiliğinize ve enerjinize uyan takım arkadaşları bulun.",
+      "subtitle": "Küresel sohbette dünyanın dört bir yanından oyuncularla gerçek zamanlı konuşun. Ne oynadığınızı söyleyin, enerjisini sevdiğiniz insanlarla tanışın ve sohbeti oradan sürdürün.",
       "title_seo": "Gerçek Zamanlı Oyun Sohbeti ve İletişim",
       "subtitle_header": "Dünya Çapında Binlerce Oyuncuyla Bağlantı Kurun"
     },
@@ -1349,11 +1343,9 @@
   },
   "solution": {
     "title": "Jynx Solo Oyunu Sosyal Deneyime Nasıl Dönüştürür",
-    "description": "Akıllı platformumuz sizi gerçek oyun tercihlerinize göre mükemmel oyun arkadaşlarınızla bağlar ve her eşleşmenin daha iyi bir oyun deneyimine yol açmasını sağlar.",
     "benefits": {
       "scheduling": "Herkesin müsaitliğiyle uyumlu oyun seansları planlayın",
-      "time": "Uyumlu takım arkadaşları aramak için saatler tasarruf edin",
-      "playstyle": "İletişim tarzınızı ve oyun yaklaşımınızı paylaşan oyuncularla bağlantı kurun"
+      "time": "Uyumlu takım arkadaşları aramak için saatler tasarruf edin"
     }
   },
   "collaborative": {
@@ -1383,7 +1375,7 @@
       "default": "Beklenmeyen bir hata oluştu. Lütfen tekrar deneyin."
     },
     "submitting": "Gönderiliyor...",
-    "success": "Aramıza hoş geldin! Kaydolduğun için teşekkürler.",
+    "success": "Aramıza hoş geldiniz! Kaydolduğunuz için teşekkürler.",
     "error": "Bir şeyler yanlış gitti. Lütfen tekrar deneyin."
   },
   "feedback": {
@@ -1478,19 +1470,19 @@
       "title": "Jynx'i İndirin - Oyun Sosyal Platformu ve LFG Uygulaması",
       "description": "Jynx'i iPhone, Android, Windows, Mac veya tarayıcınızda indirin. Oyuncularla bağlantı kurun, takım arkadaşları bulun, topluluklara katılın ve kadronuzla eşleşin.",
       "og_title": "Jynx Uygulamasını İndirin - Oyun Kadronuzu Bulun",
-      "og_description": "Jynx uygulamasını iOS, Android, Windows, Mac veya web'de edinin. Yapay zekâ eşleştirmesiyle uyumlu takım arkadaşları bulmaya başlayın.",
+      "og_description": "Jynx uygulamasını iOS, Android, Windows, Mac veya web'de edinin. Oyuncuları oyuna, platforma ve dile göre filtreleyin, takım arkadaşlarınızı bulun.",
       "og_image_alt": "Jynx Oyun Uygulamasını İndirin",
       "twitter_title": "Jynx Uygulamasını İndirin - Oyun Kadronuzu Bulun",
       "twitter_description": "Jynx uygulamasını iOS, Android, Windows, Mac veya web'de edinin. Bugün takım arkadaşları bulmaya başlayın.",
       "twitter_image_alt": "Jynx Mobil Uygulaması"
     },
     "hero": {
-      "subtitle": "Tüm cihazlarda mevcut. Takım arkadaşlarınızla her zaman her yerde bağlantıda kalın.",
+      "subtitle": "Oyuncularla bağlantı kurun, takım arkadaşları bulun, topluluklara katılın",
       "title_line1": "Jynx",
       "title_line2": "Oyun Sosyal Platformu",
       "h1_line1": "Jynx'i İndirin",
       "h1_line2": "Oyun Takım Arkadaşları için Ücretsiz LFG Uygulaması",
-      "tagline": "Oyunlarınız için uyumlu takım arkadaşlarıyla ve duo'larla eşleşin — iOS, Android, Windows, Mac ve web'de ücretsiz.",
+      "tagline": "Oynadığınız oyunlar için takım arkadaşları ve duo'lar bulun — iOS, Android, Windows, Mac ve web'de ücretsiz.",
       "web_cta": "Ya da anında web'de oynayın"
     },
     "store": {
@@ -1511,8 +1503,7 @@
       "copy_link": "Bağlantıyı Kopyala"
     },
     "info": {
-      "title": "Oyun Deneyiminizi Dönüştürün",
-      "description": "Jynx, oyun tercihlerine, oyun tarzlarına ve topluluk ilgi alanlarına göre oyuncuları akıllıca bağlayarak solo oyunu sosyal bir deneyime dönüştürür. Mükemmel oyun takımınızı bulun ve bir daha asla yalnız oynamayın."
+      "title": "Oyun Deneyiminizi Dönüştürün"
     },
     "js_messages": {
       "share_twitter": "Jynx'e göz atın - solo oyunu sosyal deneyimlere dönüştüren oyun sosyal platformu! 🎮",
@@ -1553,18 +1544,18 @@
     },
     "intro": {
       "title": "Oyuncuların yardımcı uygulaması",
-      "description": "Jynx, oyuncuların yeni nesil yardımcı uygulamasıdır — sonsuz LFG kanalı kaydırmak yerine oyun, rütbe ve oyun tarzına göre uyumlu takım arkadaşlarıyla eşleştiren ücretsiz bir LFG uygulaması."
+      "description": "Jynx, oyuncuların yeni nesil yardımcı uygulamasıdır — sonsuz LFG kanallarını kaydırmak yerine takım arkadaşlarını oyuna, platforma ve dile göre, oyunda varsa beyan edilen rütbeye, role ve bölgeye göre de filtrelediğiniz ücretsiz bir LFG uygulaması."
     },
     "install": {
       "title": "Jynx'i iOS, Android, Windows, Mac veya web'de edinin",
-      "subtitle": "Jynx, tüm büyük uygulama mağazalarında ve tarayıcınızda mevcuttur — platformunuzu seçin ve dakikalar içinde eşleşmeye başlayın.",
+      "subtitle": "Jynx'i App Store, Mac App Store, Google Play veya Microsoft Store'dan edinin ya da tarayıcınızda açın. Platformunuzu seçin ve kaydırmaya başlayın.",
       "ios": {
         "title": "iOS'ta takım arkadaşları bulun",
-        "description": "Uygulamayı App Store'dan indirin, oyun takım arkadaşları bulun ve yetenek seviyenize yakın oyuncularla eşleşin. iOS 15.5 veya üstü gerekir."
+        "description": "Oyun takım arkadaşları bulmak için uygulamayı App Store'dan indirin ve rütbeli oyunlarda oyuncuları beyan edilen rütbeye göre filtreleyin. iOS 15.5 veya üstü gerekir."
       },
       "android": {
         "title": "Android'de duo'nuzu bulun",
-        "description": "Duo bulucu uygulamayı Google Play'den edinin ve dakikalar içinde oyun arkadaşlarıyla tanışın. Android 8.0 veya üstü gerekir."
+        "description": "Duo bulucu uygulamayı Google Play'den edinin ve oynadığınız oyunlar için takım arkadaşları bulun. Android 7.0 veya üstü gerekir."
       },
       "web": {
         "title": "Web'de oynayın",
@@ -1573,7 +1564,7 @@
       },
       "windows": {
         "title": "Windows'ta takım arkadaşları bulun",
-        "description": "Duo bulucu uygulamayı Microsoft Store'dan edinin ve dakikalar içinde oyun arkadaşlarıyla tanışın."
+        "description": "Duo bulucu uygulamayı Microsoft Store'dan edinin ve bilgisayarınızdan takım arkadaşları bulun."
       },
       "macos": {
         "title": "Mac'te takım arkadaşları bulun",
@@ -1596,11 +1587,11 @@
       },
       "how": {
         "q": "Jynx'i nasıl indiririm?",
-        "a": "Jynx'i Apple App Store'dan veya Google Play'den indirin ya da web.jynx.app adresinde web'de anında oynayın — kurulum gerekmez."
+        "a": "Jynx'i App Store, Mac App Store, Google Play veya Microsoft Store'dan indirin ya da tarayıcınızda web.jynx.app adresinde açın — tarayıcıda kurulum gerekmez."
       },
       "requirements": {
         "q": "Sistem gereksinimleri nelerdir?",
-        "a": "Jynx, iPhone için iOS 15.5 veya üstünü, Mac için macOS 12.0 veya üstünü, Android cihazlar için Android 8.0 veya üstünü gerektirir."
+        "a": "Jynx, iPhone için iOS 15.5 veya üstünü, Mac için macOS 12.0 veya üstünü, Android cihazlar için Android 7.0 veya üstünü gerektirir."
       },
       "apk": {
         "q": "İndirilebilecek bir Jynx APK'sı var mı?",
@@ -1615,7 +1606,7 @@
   "comparisons": {
     "cta_download": "Jynx'i İndirin",
     "cta_more": "Jynx'ten daha fazlasını okuyun",
-    "cta_paragraph": "Bir eşleştirme uygulaması için en dürüst test, kendi oyun rutininizdir. Jynx, tam eşleştirme akışı için ücretsizdir — kurun, profilinizi oluşturun ve uyumluluk-öncelikli eşleştirmenin, gerçekten oynadığınız oyunlar için alternatiflerini geçip geçmeyeceğini görün.",
+    "cta_paragraph": "Bir eşleştirme uygulaması için en dürüst test, kendi oyun rutininizdir. Jynx ücretsiz kullanılır — kurun, profilinizi oluşturun, gerçekten oynadığınız oyunlara göre filtreleyin ve alternatiflerini geçip geçmediğini görün.",
     "hub_label": "Karşılaştırmalar",
     "label_by": "Yazan:",
     "label_category": "Kategori:",
@@ -1639,27 +1630,28 @@
     "table_heading_best": "Ana karşılaştırma tablosu — {apps} uygulama × {features} özellik",
     "table_heading_vs": "Karşı karşıya özellik karşılaştırması — {features} özellik",
     "table_intro_best": "Her özellik, her rakip için puanlandı. Jynx sütunu vurgulanmıştır, çünkü makale editoryal olarak bir Jynx kurucusu tarafından imzalanmıştır — sonuçlara varmadan önce aşağıdaki \"Jynx'in kaybettiği yerler\" bölümünü okuyun.",
-    "table_intro_vs": "İki ürünün ayrıştığı her özellik — Jynx'in kaybettiği satırlar dâhil. Jynx sütunu vurgulanmıştır, çünkü bu makale bir Jynx kurucusu tarafından imzalanmıştır.",
-    "who_picks_format": "{name} kimin için doğru seçim"
+    "table_intro_vs": "İki ürün yan yana, özellik özellik — Jynx'in kaybettiği satırlar dâhil. Jynx sütunu vurgulanmıştır, çünkü bu makale bir Jynx kurucusu tarafından imzalanmıştır.",
+    "who_picks_format": "{name} kimin için doğru seçim",
+    "label_if": "Eğer:"
   },
   "comparison": {
     "title": "Tüm döngü, tek uygulamada.",
-    "intro": "Kaydırın, eşleşin ve konuşmaya başlayın. Sesli odalar ve sohbet, kadronuzu bulduğunuz aynı uygulamada yaşar — ikinci bir uygulama yok, sunucu gezinmesi yok, bir aramaya katılmak için bağlantı paylaşımı yok.",
+    "intro": "Kaydırın, eşleşin ve sohbet edin; ikiniz de istediğinizde konuşun. Sesli odalar ve sohbet, kadronuzu bulduğunuz aynı uygulamada yer alır — ikinci bir uygulama yok, sunucu gezinmesi yok, bir aramaya katılmak için bağlantı paylaşımı yok.",
     "table": {
       "feature": "Özellik",
-      "lfg": "LFG Forumlari",
-      "match_to_voice": "Tek Dokunuşta Eşleşme → Sesli Oda",
+      "lfg": "Geleneksel LFG",
+      "match_to_voice": "Tek Uygulamada Eşleşme, Sohbet ve Sesli Arama (eşleştiğiniz kişi aramalarınıza izin verdikten sonra)",
       "native_voice_chat": "Yerleşik Sesli Sohbet — grup odaları, bire bir aramalar, her zaman açık Chill Room'lar",
       "screen_share": "Sesli Odalarda Ekran Paylaşımı",
       "play_now_matchmaking": "Hemen Oyna — Anında Eşleştirme",
       "smart_team_builder": "Akıllı Takım Kurucu",
       "game_session_matchmaking": "Oyun Oturumları — oyunu planlayın ve düzenleyin",
-      "elo_matching": "ELO Tabanlı Eşleştirme",
+      "elo_matching": "Beyan Edilen Rütbeye Göre Filtre",
       "community_search": "Topluluk Arama ve Keşif",
       "chat": "Yerleşik Sohbet",
       "tournaments": "Turnuva Organizasyonu",
       "integration": "Oyuncu Profili Entegrasyonu",
-      "discovery": "Topluluk Keşfi",
+      "discovery": "Tinder Tarzı Oyuncu Keşfi",
       "gaming_focused": "Oyun Odaklı",
       "price": "Fiyat",
       "yes": "Evet",
@@ -1669,7 +1661,6 @@
       "manual_posts": "Manuel Gönderiler",
       "basic": "Temel",
       "by_game_skill": "Oyun, Rütbe ve Dile Göre",
-      "on_computer_only": "Sadece Bilgisayarda",
       "servers": "Önce bir sunucu bulun",
       "teams": "Takımlar",
       "advanced": "Gelişmiş",
@@ -1681,18 +1672,16 @@
       "free_varies": "Ücretsiz + Değişir"
     },
     "roadmap_note": "Yol haritasında: Sesli Odalarda Ekran Paylaşımı, Oyuncu Profili Entegrasyonu ve Akıllı Takım Kurucu — otomatik kurulmuş, dengeli takımlar",
-    "footnote": "Karşılaştırma Kasım 2026 itibarıyladır. Discord ve Geleneksel LFG, herkesin erişebildiği özelliklerini yansıtır; Jynx sütunu Jynx uygulamasının yeteneklerini yansıtır.",
+    "footnote": "Karşılaştırma Aralık 2026 itibarıyladır. Discord ve Geleneksel LFG, herkesin erişebildiği özelliklerini yansıtır; Jynx sütunu Jynx uygulamasının yeteneklerini yansıtır.",
     "cta": {
-      "title": "Farkı Deneyimlemeye Hazır mısınız?",
-      "description": "Jynx AI eşleştirme ile mükemmel takımlarını bulan dünya çapındaki oyunculara katılın",
-      "button": "AI ile Eşleşmeye Başlayın - Sonsuza Kadar Ücretsiz"
+      "title": "Farkı Deneyimlemeye Hazır mısınız?"
     },
-    "vs_link": "Tam dökümü mü istiyorsunuz? Kurucularımızın yazdığı karşı karşıya analizi okuyun: <a href=\"/vs/jynx-vs-discord.html\">Jynx vs Discord LFG</a> — 16 özellik, Jynx'in kaybettiği yerlerle birlikte."
+    "vs_link": "Tam dökümü mü istiyorsunuz? Kurucumuzun yazdığı karşı karşıya analizi okuyun: <a href=\"/vs/jynx-vs-discord.html\">Jynx vs Discord LFG</a> — 16 özellik, Jynx'in kaybettiği yerlerle birlikte."
   },
   "personas": {
     "main_title": "JYNX KİMLER İÇİN",
-    "subtitle_prefix": "EŞLEŞTİĞİMİZ",
-    "subtitle_highlight": "OYUNCU TİPLERİ",
+    "subtitle_prefix": "UYGULAMAYI",
+    "subtitle_highlight": "BU OYUNCULAR İÇİN YAPTIK",
     "type_badge": "Oyuncu tipi",
     "persona1": {
       "quote": "ELO'mda tutarlı takım arkadaşları bulmak, saatlerce Discord'da spam yapmak anlamına gelmemeli. İletişim kuran, zamanında gelen ve gerçekten ana rollerini oynayan oyunculara ihtiyacım var.",
@@ -1735,57 +1724,24 @@
     "cta_button": "Bizimle iletişime geçin!",
     "q1": {
       "question": "Oyuncuların takım arkadaşı bulması için Tinder benzeri bir uygulama var mı?",
-      "answer": "Evet, artık zamanı geldi. Geleneksel LFG bozuk — LFG kanallarında spam yapıyorsunuz, 3 gün önceki subreddit'lerde paylaşım yapıyorsunuz ve dilinizi konuşan, sizin rütbenizde oynayan birinin tam siz çevrimiçi olduğunuzda gerçekten aktif olmasını umuyorsunuz. Bu bir sistem değil, zamanınızla kumar oynamak.<br><br>Jynx gerçekten önemli olana göre filtreleme yapmanızı sağlar: benzer yetenek seviyeleri, roller, dil ve ortak oyun tercihleri. Kriterlerinize uyan potansiyel takım arkadaşlarını inceler ve garip soğuk mesajlaşmayı atlarsınız.<br><br>Fark ne mi? Birinin yanıt vermesini umarak boşluğa bağırmıyorsunuz. Yalnızca rütbenize uyan, dilinizi konuşan ve oyunlarınızı oynayan kişileri görüyorsunuz. Sohbette 'LFG' spam yapmak için daha az zaman, gerçekten tekrar takım kurmak isteyeceğiniz insanlarla oyun içinde daha fazla zaman. Ve ikiniz de sağa kaydırdığınızda sesli oda bir dokunuş uzağınızda — uygulamanın içinde."
+      "answer": "Evet: Jynx, oyun takım arkadaşı bulmak için kaydırarak eşleşilen bir uygulamadır. Oyuncuları oyuna, platforma ve dile göre, oyunda varsa beyan edilen rütbeye, role ve bölgeye göre de filtrelersiniz. İkiniz de sağa kaydırdığınızda sohbet edebilirsiniz; eşleştiğiniz kişi aramalarınıza izin verdikten sonra birbirinizi sesli arayabilirsiniz. iOS, Android, Windows, Mac ve web'de çalışır."
     },
     "q2": {
       "question": "Çevrimiçi oyuncularla nasıl tanışılır ve oyun arkadaş grubu nasıl oluşturulur?",
-      "answer": "Oyuncu bulmak kolay. DOĞRU oyuncuları bulmak herkesin başarısız olduğu nokta.<br><br>Oynadığınızda müsait olan, dilinizde iletişim kuran ve yetenek seviyenize uyan takım arkadaşlarına ihtiyacınız var. Bu fazla istemek değil — bu asgari gereklilik.<br><br><strong>Gerçekten işe yarayan şey:</strong><br><strong>• Taahhüt etmeden önce filtreleyin</strong> — Bağlanmadan önce istatistikler, müsaitlik ve oyun tarzı içeren oyuncu profillerine göz atın<br><strong>• Uyumluluğu önceliklendirin</strong> — Saat dilimi, sıralama ve iletişim tarzı sadece aynı oyunu oynamaktan daha önemlidir<br><strong>• Kademeli olarak oluşturun</strong> — Anlamlı bağlantıların kurulmasının daha zor olduğu dev topluluklara katılmak yerine 2-3 sağlam takım arkadaşı bulmaya odaklanın<br><br>'LFG' spam yapmaya ve yanıt beklemeye zorlayan platformlardan kaçının. Zamanınız bundan daha değerli."
+      "answer": "Jynx gibi bir uygulamayla başlayın: oyuncuları oyuna, platforma ve dile göre filtreleyin, sonra kaydırın. Her profil oyun tarzını ve genelde oynanan saatleri gösterir; eşleşmeden önce okuyabilirsiniz. Birlikte oynamaktan keyif aldığınız iki üç kişiyle bağı koparmayın ve grubun yeniden buluşması için birlikte bir oyun oturumu planlayın."
     },
     "q3": {
       "question": "League of Legends ve Valorant'ta sıralı oyunlar için takım arkadaşları nasıl bulunur?",
-      "answer": "İyi sıralı takım arkadaşları bulmak miktar değil, uyumlulukla ilgilidir. İletişim kurmayan, ilk kanından sonra öfkelenerek çıkan veya rahat olmadıkları rolleri oynayan rastgele oyuncularla oynamak LP'nize ve akıl sağlığınıza mal olur.<br><br>Sıralı takım arkadaşlarında aranacaklar:<br><strong>• Gerçek rütbe</strong> — Gerçekten ELO'nuzda olduklarından emin olun (smurf veya boost değil)<br><strong>• Rol uyumluluğu</strong> — Kuyruğa girmeden önce şampiyon havuzlarını ve tercih ettikleri rolleri kontrol edin<br><strong>• Tutarlı müsaitlik</strong> — Sıralı tırmanma düzenli oyun gerektirir — benzer programlara sahip kişiler bulun<br><strong>• İletişim tarzı</strong> — Bazı oyuncular komuta vermeyi tercih eder, diğerleri minimum sohbet ister. Bunu önceden eşleştirin.<br><br>En iyi yaklaşım? Gerçek rütbe ve rol filtreleri olan platformları kullanın — filtre, sohbetten önce gelir. Şampiyon seçiminde dodge yapmak için daha az, tırmanmak için daha fazla zaman harcarsınız. <a href=\"/blog/league-of-legends-teammate-guide.html\">League takım arkadaşı bulma rehberini biz yazdık</a> — ve işte <a href=\"/tr/blog/yapay-zeka-oyun-eslestirme-rehberi.html\">yapay zekâ eşleştirmenin perde arkasında nasıl çalıştığı</a>."
+      "answer": "Jynx'te League of Legends veya Valorant'ı seçin, ardından oyuncuları beyan edilen rütbeye, role, bölgeye ve dile göre filtreleyin. Oyuncular rütbelerini kendileri beyan eder; bu yüzden kuyruğa girmeden önce sohbette rütbelerinizi karşılaştırın ve oyunun grup kurallarını kontrol edin. <a href=\"/blog/league-of-legends-teammate-guide.html\">League of Legends takım arkadaşı rehberimizi</a> ve <a href=\"/tr/blog/yapay-zeka-oyun-eslestirme-rehberi.html\">oyun eşleştirmede yapay zekâ rehberimizi</a> okuyun."
     },
     "q4": {
       "question": "Oyun takım arkadaşları bulmak için Discord'a en iyi alternatifler nelerdir?",
-      "answer": "Discord ZATEN sahip olduğunuz takım arkadaşlarıyla sohbet etmek için harikadır. Yenilerini bulmak için mi? Yanlış araç.<br><br>İşte gerçek: 10.000 üyeli bir sunucuda 'LFG' göndermek, mesajınızın dakikalar içinde gömülmesi anlamına gelir. Ulaşmadan önce yetenek seviyesine, role veya oyun tarzına göre filtreleme yapmanın hiçbir yolu yoktur. Ve en önemlisi — tüm işi siz yapıyorsunuz. Kanalları spam yapıyorsunuz, yabancılara DM atıyorsunuz, birinin yanıt vermesini umuyorsunuz.<br><br><strong>Gerçekten ihtiyacınız olan keşif için tasarlanmış bir platformdur:</strong><br><strong>• Oyuncu profilleri</strong> — Mesajlaşmadan ÖNCE birinin sıralamasını, programını ve tercih ettiği rolleri görün<br><strong>• Akıllı filtreleme</strong> — Önemli kriterlere göre arama yapın (dil, bölge, yetenek seviyesi)<br><strong>• Aktif eşleştirme</strong> — Boşluğa bağırmak yerine öneriler alın<br><br>Jynx bu döngüyü tek uygulamada kapatır: eşleşin ve sesli bir odayı birlikte açın — grup, bire bir veya her zaman açık bir Chill Room — kaydırmayla başlayan sohbetten asla çıkmadan. <a href=\"/blog/where-to-find-gaming-teams.html\">Oyun takımı nerede bulunur — rehberimize göz atın</a>. Tam karşılaştırma için kurucularımızın yazdığı <a href=\"/vs/jynx-vs-discord.html\">Jynx vs Discord LFG</a> analizini okuyun — Discord'un kazandığı yerler dâhil 16 özellik."
+      "answer": "Jynx, yeni takım arkadaşları bulmak için yapılmış bir Discord alternatifidir: bir LFG kanalına ilan yazmak yerine oyuncuları oyuna, platforma ve dile göre filtrelersiniz. Discord, zaten sahip olduğunuz bir grup için iyi bir yuva olmaya devam ediyor. <a href=\"/blog/where-to-find-gaming-teams.html\">Oyun takımı nerede bulunur</a> rehberimize ve kurucumuzun yazdığı <a href=\"/vs/jynx-vs-discord.html\">Jynx vs Discord LFG karşılaştırmasına</a> göz atın."
     },
     "q5": {
       "question": "Ücretsiz oyun eşleştirme uygulamaları ve platformları var mı?",
       "answer": "Evet. Jynx ücretsiz kullanılır: hesabınız, eşleştirme, sohbet ve topluluklar hiçbir şeye mal olmaz; beğeniler, kaydırma, geri sarma ve sohbet isteklerinde günlük limitler vardır.<br><br>İsteğe bağlı Jynx+ planları — Basic, Classic ve Elite — bu limitleri kaldırır ve daha fazlasını ekler; iki ek paket herhangi bir katmanla birleşir.<br><br>Her avantajı yan yana görmek için <a href=\"/feature/subscription-tiers.html\">Jynx+ planları</a> sayfasına bakın."
     }
-  },
-  "how_it_works": {
-    "title": "Akıllı Oyun Eşleştirme Nasıl Çalışır",
-    "subtitle": "4 basit adımda mükemmel oyun takımınızı bulun",
-    "step1": {
-      "title": "Oyun Profilinizi Oluşturun",
-      "description": "Bize oyun tercihlerinizi anlatın: favori oyunlarınız, yetenek seviyeniz (ELO), oyun tarzınız (agresif, defansif, destek), tercih ettiğiniz roller ve ne zaman oynadığınız. Otomatik sıralama doğrulaması için Riot Games hesabınızı bağlayın.",
-      "feature1": "League of Legends ve Valorant hesaplarını bağlayın",
-      "feature2": "Oyun programınızı ayarlayın",
-      "feature3": "Tercih ettiğiniz iletişim tarzını seçin"
-    },
-    "step2": {
-      "title": "Sistemimiz Profilinizi Analiz Eder",
-      "description": "Akıllı eşleştirme algoritmalarımız benzersiz oyuncu profilinizi oluşturmak için oyun verilerinizi, oyun modellerinizi ve tercihlerinizi işler. Sistem, eşleşme kalitesini zaman içinde iyileştirmek için etkileşimlerinizden öğrenir.",
-      "feature1": "Gelişmiş algoritma tabanlı eşleştirme",
-      "feature2": "Uyumluluk puanlama sistemi",
-      "feature3": "Davranış ve iletişim analizi"
-    },
-    "step3": {
-      "title": "Takım Eşleştirmelerinizi Alın",
-      "description": "Profilinize göre anında takım arkadaşı önerileri alın. Uyumlu oyuncuları inceleyin, istatistiklerini kontrol edin ve bağlantı istekleri gönderin. Akıllı sistemimiz sizi oyun tarzınızı tamamlayan oyuncularla eşleştirmenizi garanti eder.",
-      "feature1": "Akıllı takım arkadaşı önerileri",
-      "feature2": "İstatistiklerle detaylı oyuncu profilleri",
-      "feature3": "Tek tıkla bağlantı istekleri"
-    },
-    "step4": {
-      "title": "Birlikte Oynayın ve Daha Fazla Kazanın",
-      "description": "Koordinasyon için yerleşik sohbeti kullanın, oyun seansları planlayın ve uzun vadeli arkadaşlıklar kurun. Favori oyunlarınız etrafındaki topluluklara katılın veya kendi topluluğunuzu oluşturun. Takımınızın performansını takip edin ve birlikte sıralamayı tırmanın.",
-      "feature1": "Gerçek zamanlı sohbet ve bildirimler",
-      "feature2": "Oyun seansı planlaması",
-      "feature3": "Takım performansı takibi"
-    },
-    "cta": "Şimdi takım arkadaşları bulmaya başlayın — ücretsiz"
   },
   "global": {
     "nojs_banner": "Bu site, tüm özellikler için JavaScript gerektirir. En iyi deneyim için lütfen etkinleştirin."
@@ -1797,7 +1753,7 @@
       "index_title": "Jynx Blog | Oyun Eşleştirme İpuçları ve Kılavuzları",
       "index_description": "Oyun eşleştirme, topluluk oluşturma ve mükemmel takım arkadaşları bulma konusunda uzman ipuçlarını keşfedin. Kılavuzlar, stratejiler ve içgörüler.",
       "og_title": "Jynx Blog - Oyun Eşleştirme İpuçları ve Topluluk Kılavuzları",
-      "og_description": "Yapay zeka eşleştirme, oyun toplulukları ve mükemmel takım arkadaşları bulma konusunda uzman kılavuzları. Rekabetçi oyuncular için ipuçları ve stratejiler.",
+      "og_description": "Oyun eşleştirme, topluluklar ve takım arkadaşı bulma konusunda uzman kılavuzları. Rekabetçi oyuncular için ipuçları ve stratejiler.",
       "twitter_title": "Jynx Blog - Oyun Eşleştirme İpuçları ve Topluluk Kılavuzları",
       "twitter_description": "Oyun eşleştirme ve topluluk oluşturma konusunda uzman kılavuzları."
     },
@@ -1850,7 +1806,8 @@
       "tags": "Etiketler :",
       "author": {
         "title": "Yazar Hakkında",
-        "follow": "Takip Et"
+        "follow": "Takip Et",
+        "default_name": "Jynx Ekibi"
       },
       "related": {
         "title": "İlgili Makaleler",
@@ -1867,11 +1824,11 @@
         "heading_mid": "Binlerce Oyuncuya Katılın",
         "heading_final": "Jynx ile Oyun Yolculuğunuza Başlayın",
         "tagline": "Oyun deneyiminizi yükseltmeye hazır mısınız?",
-        "description": "Jynx'i indirin ve dakikalar içinde uyumlu takım arkadaşlarıyla bağlantı kurun"
+        "description": "Jynx'i indirin ve oynadığınız oyunlar için takım arkadaşları bulun"
       },
       "related_posts": "İlgili Makaleler",
       "contextual_links": {
-        "heading": "Ilgili rehberler"
+        "heading": "İlgili rehberler"
       }
     },
     "reading_progress": {
@@ -2076,12 +2033,12 @@
       "roles": "Roller",
       "queues": "Kuyruk türleri",
       "competitors": "Diğer LFG araçları",
-      "tools": "LFG araçları manzarası (2026)",
+      "tools": "LFG araçları manzarası",
       "pain": "Oyuna özel LFG sorun noktaları",
       "faq": "Sık sorulan sorular",
       "crosslinks": "İlgili Jynx kaynakları",
       "quick_answer": "60 saniyede LFG",
-      "what_looks_like": "LFG 2026'da nasıl görünüyor",
+      "what_looks_like": "LFG bugün nasıl görünüyor",
       "key_stats": "Oyuncu sayıları",
       "archetypes": "Hangi tipte oyuncu olursanız olun",
       "faq_duo": "Duo bulucu SSS",
@@ -2096,14 +2053,14 @@
     "cta": {
       "label": "Jynx'i Edinin",
       "heading": "Jynx'te duo'nuzu bulun",
-      "sub": "Ücretsiz. Rütbe, rol ve bölge filtreleri.",
-      "subNoRoles": "Ücretsiz. Rütbe ve bölge filtreleri.",
-      "subNoRanks": "Ücretsiz. Rol ve bölge filtreleri.",
-      "subNeither": "Ücretsiz. Bölge filtreleri.",
-      "subNoRegion": "Ücretsiz. Rütbe ve rol filtreleri.",
-      "subNoRolesNoRegion": "Ücretsiz. Rütbe filtreleri.",
-      "subNoRanksNoRegion": "Ücretsiz. Rol filtreleri.",
-      "subNeitherNoRegion": "Ücretsiz."
+      "sub": "Ücretsiz. Platform, dil, rütbe, rol ve bölge filtreleri.",
+      "subNoRoles": "Ücretsiz. Platform, dil, rütbe ve bölge filtreleri.",
+      "subNoRanks": "Ücretsiz. Platform, dil, rol ve bölge filtreleri.",
+      "subNeither": "Ücretsiz. Platform, dil ve bölge filtreleri.",
+      "subNoRegion": "Ücretsiz. Platform, dil, rütbe ve rol filtreleri.",
+      "subNoRolesNoRegion": "Ücretsiz. Platform, dil ve rütbe filtreleri.",
+      "subNoRanksNoRegion": "Ücretsiz. Platform, dil ve rol filtreleri.",
+      "subNeitherNoRegion": "Ücretsiz. Platform ve dil filtreleri."
     },
     "cta_final": {
       "label": "Jynx'i Edinin",
@@ -2114,11 +2071,35 @@
       "rights": "Tüm hakları saklıdır."
     },
     "breadcrumb_duo": "Duo Bulucu",
-    "breadcrumb_guide": "LFG Rehberi"
+    "breadcrumb_guide": "LFG Rehberi",
+    "squad": {
+      "breadcrumb": "Squad Bulucu",
+      "section_why": "Bu squad bulucu neden",
+      "heading_why": "Neden amaca özel bir squad bulucu",
+      "heading_faq": "Squad bulucu SSS",
+      "cta_heading": "Jynx'te squad'ınızı bulun",
+      "cta_final_sub": "Jynx'i edinin ve bugün squad'ınızı bulun."
+    },
+    "question": {
+      "quick_answer_duo": "{game} için duo nasıl bulunur?",
+      "quick_answer_squad": "{game} için squad nasıl bulunur?",
+      "why_duo": "{game} için duo bulmak neden zor?",
+      "why_squad": "{game} için squad bulmak neden zor?",
+      "archetypes": "Nasıl bir {game} oyuncususunuz?"
+    },
+    "party_rules": {
+      "heading": "{game}: grup kuralları ve çapraz oyun",
+      "party_size": "Grup boyutu sınırı",
+      "rank_spread": "İzin verilen rütbe farkı",
+      "crossplay": "Çapraz oyun (cross-play)",
+      "source": "Kaynak",
+      "checked": "Kontrol tarihi",
+      "note": "Bunlar oyunun kendi kurallarıdır, Jynx filtreleri değildir."
+    }
   },
   "games_section": {
     "title": "Oyununuzu Bulun",
-    "sub": "Oynadığınız oyunlar için duo bulucular ve LFG rehberleri — kadronuza daha hızlı ulaşın.",
+    "sub": "Oynadığınız oyunlar için duo ve kadro bulucular — takımınıza daha hızlı ulaşın.",
     "cta": "Tüm oyunlar",
     "glossary_teaser": {
       "title": "Oyun Sözlüğü'nden",
@@ -2126,8 +2107,13 @@
     }
   },
   "entity": {
-    "description": "Jynx, oyuncuların yeni nesil yardımcı uygulamasıdır. Oyun başına rütbe, rol ve bölge filtreleri lobi ruletini tarihe gömer — kaydırın, eşleşin ve oynadığınız oyunlara uyan duo'lar ve kadrolarla kuyruğa girin; ardından uygulamadan çıkmadan yerleşik sesli odalarda konuşun. Web, Windows, Mac, Android ve iOS'ta ücretsiz.",
-    "canonical_phrase": "oyuncular için yeni nesil yardımcı uygulama"
+    "description": "Jynx, oyuncuların yeni nesil yardımcı uygulamasıdır. Oyuncuları oyuna, platforma ve dile göre, oyunda varsa beyan edilen rütbeye, role ve bölgeye göre de filtreleyin. Kaydırın, eşleşin, duo'lar ve kadrolarla kuyruğa girin; ardından uygulamadan çıkmadan yerleşik sesli odalarda konuşun. Web, Windows, Mac, Android ve iOS'ta ücretsiz.",
+    "canonical_phrase": "oyuncular için yeni nesil yardımcı uygulama",
+    "what_is": {
+      "title": "Jynx nedir?",
+      "body": "Jynx, oyuncular için ücretsiz bir takım arkadaşı bulma uygulamasıdır. Oyuncuları oyuna, platforma ve dile göre, oyunda varsa beyan edilen rütbeye, role ve bölgeye göre de filtreler, kaydırarak eşleşir ve iOS, Android, Windows, Mac ve web'de yerleşik sesli odalarda konuşursunuz.",
+      "homonym": "Jynx uygulaması ne Pokémon olan Jynx'tir ne de League of Legends şampiyonu Jinx."
+    }
   },
   "consent": {
     "banner": {

@@ -19,7 +19,7 @@ Game: Free Fire (Mobile Battle Royale)
 
 ## Find your duo on Jynx
 
-Free. Rank and region filters.
+Free. Filter by platform, language, rank, and region.
 
 Jynx works as the companion app beside Free Fire itself: declared rank from Bronze to Grandmaster, language, and region, filtered before you invite, so you read a profile first instead of asking a whole chat who is online.
 

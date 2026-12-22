@@ -17,9 +17,9 @@ Author: [Arthur Bonvallet](https://jynx.app/about.html)
 
 Game: ARC Raiders (Extraction Shooter)
 
-## Find your duo on Jynx
+## Find your squad on Jynx
 
-Free. Rank, role, and region filters.
+Free. Filter by platform, language, rank, role, and region.
 
 Jynx is a companion app for ARC Raiders squads: find teammates by platform, declared Trials rank, role, language and region, then invite them from the Social menu and head Topside.
 
@@ -29,7 +29,7 @@ Jynx is a companion app for ARC Raiders squads: find teammates by platform, decl
 
 ARC Raiders squads hold up to three Raiders, and the only built-in matchmaking for teammates is random squad fill. Jynx filters ARC Raiders teammates by declared Trials rank from Rookie I to Cantina Legend, role (Scout, Assault, Engineer), language, and region. The three roles are Jynx profile roles, not in-game classes. A platform filter applies too.
 
-## Why a purpose-built duo finder
+## Why a purpose-built squad finder
 
 - Three is the ceiling. Embark's launch guide says you go in alone or as a squad of up to 3 players, so a fourth friend always waits for the next raid and a regular group has to rotate seats instead of adding one.
 - Matchmaking reads how your squad behaves. Playstyle is tracked separately for Solo, Duo and Trio rounds since update 1.36.0, and Embark says every member contributes to the squad's profile, so the people you invite shape the sessions you land in.
@@ -93,7 +93,7 @@ Look over the revamped skill tree before your first serious run, since Embark ch
 4. **Decide on voice before the raid** — On PS5 the in-game voice chat and a PlayStation Party cannot be used at the same time. Pick one: party chat for a private squad, or in-game voice if you also want proximity chat with the Raiders you meet.
 5. **Start as a duo, then add the third** — Duos are matched with other duos where possible, which makes them the calmest way to learn a new partner's habits. Add a third Raider once you agree on loadouts, loot splits and when to extract.
 
-## Duo finder FAQ
+## Squad finder FAQ
 
 How big is a squad in ARC Raiders?
 
@@ -134,6 +134,6 @@ Platform, declared Trials rank, role, language and region. Ranks are self-report
 
 ## Stop solo-queueing
 
-Get Jynx and find your duo today.
+Get Jynx and find your squad today.
 
 [Download Jynx on the App Store](https://apps.apple.com/us/app/id6755744762?ct=game_per-game-duo-finder&utm_source=jynx.app&utm_medium=web&utm_campaign=game_per-game-duo-finder&utm_content=games-arc-raiders-duo-finder) [Get Jynx on Google Play](https://play.google.com/store/apps/details?id=app.jynx&hl=en&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dgame_per-game-duo-finder%26utm_content%3Dgames-arc-raiders-duo-finder) [Download Jynx on the Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct)

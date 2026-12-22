@@ -17,19 +17,19 @@ Author: [Arthur Bonvallet](https://jynx.app/about.html)
 
 Game: Helldivers 2 (Co-op Shooter)
 
-## Find your duo on Jynx
+## Find your squad on Jynx
 
-Free. Role filters.
+Free. Filter by platform, language, and role.
 
 Jynx is a companion app for Helldivers 2 squads: find divers by platform, role and language, swap friend codes, and drop as a planned four instead of a Quickplay draw.
 
 [Download Jynx on the App Store](https://apps.apple.com/us/app/id6755744762?ct=game_per-game-duo-finder&utm_source=jynx.app&utm_medium=web&utm_campaign=game_per-game-duo-finder&utm_content=games-helldivers-2-duo-finder) [Get Jynx on Google Play](https://play.google.com/store/apps/details?id=app.jynx&hl=en&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dgame_per-game-duo-finder%26utm_content%3Dgames-helldivers-2-duo-finder) [Download Jynx on the Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct)
 
-## LFG in 60 seconds
+## How do I find a squad for Helldivers 2?
 
 Helldivers 2 squads hold up to four players, and the game's own matchmaking, Quickplay and the SOS Beacon, brings random divers. Jynx filters Helldivers 2 squadmates by role (Anti-Tank, Crowd Control, Support, Scout, Generalist) and language. A platform filter applies too. There is no rank filter, because the game has no ranked ladder.
 
-## Why a purpose-built duo finder
+## Why is it hard to find a squad for Helldivers 2?
 
 - Friendly fire is permanent. Arrowhead's help page says it is a core part of the design and cannot be turned off, so a careless stranger's airstrike or turret kills you as surely as the enemy does. Who you dive with matters more here than in most co-op shooters.
 - The harder difficulties are tuned for co-op, in Arrowhead's own words, and patch 7.1.0 made some missions more intense for lobbies of three and four. A squad that never discussed who brings anti-armor and who clears the swarm finds out on the ground.
@@ -50,7 +50,7 @@ Helldivers 2 squads hold up to four players, and the game's own matchmaking, Qui
 
 Last verified: 2026-12-22
 
-## Whatever kind of player you are
+## What kind of Helldivers 2 player are you?
 
 ### You build teams to climb
 
@@ -92,7 +92,7 @@ Restart a few difficulties below where you stopped and relearn each enemy factio
 4. **Close the lobby when you have a plan** — A game set to Invite only is hidden from the Galactic War Map and cannot be joined uninvited. Open up on purpose instead: throwing an SOS Beacon makes the lobby public for the rest of that mission.
 5. **Talk about friendly fire first** — It cannot be turned off, so make calling stratagems a squad habit: say what you are throwing and where before it lands. A partner who does that on a low difficulty will do it when the mission gets hard.
 
-## Duo finder FAQ
+## Squad finder FAQ
 
 How many players are in a Helldivers 2 squad?
 
@@ -133,6 +133,6 @@ Role, language and platform. There is no rank filter because the game has no ran
 
 ## Stop solo-queueing
 
-Get Jynx and find your duo today.
+Get Jynx and find your squad today.
 
 [Download Jynx on the App Store](https://apps.apple.com/us/app/id6755744762?ct=game_per-game-duo-finder&utm_source=jynx.app&utm_medium=web&utm_campaign=game_per-game-duo-finder&utm_content=games-helldivers-2-duo-finder) [Get Jynx on Google Play](https://play.google.com/store/apps/details?id=app.jynx&hl=en&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dgame_per-game-duo-finder%26utm_content%3Dgames-helldivers-2-duo-finder) [Download Jynx on the Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct)

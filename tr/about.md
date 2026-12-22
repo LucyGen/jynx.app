@@ -11,11 +11,17 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Oyunu solo'dan sosyale dönüştürmek
 
+## Jynx nedir?
+
+Jynx, oyuncular için ücretsiz bir takım arkadaşı bulma uygulamasıdır. Oyuncuları oyuna, platforma ve dile göre, oyunda varsa beyan edilen rütbeye, role ve bölgeye göre de filtreler, kaydırarak eşleşir ve iOS, Android, Windows, Mac ve web'de yerleşik sesli odalarda konuşursunuz.
+
+Jynx uygulaması ne Pokémon olan Jynx'tir ne de League of Legends şampiyonu Jinx.
+
 ## Hikayemiz
 
-2024'te kurulan Jynx, basit ama güçlü bir vizyondan doğdu: oyuncuların bağlanma ve birlikte oynama şeklini dönüştürmek. Değerli oyun zamanınızı uyumlu takım arkadaşları aramak için harcamanın veya yetenek seviyeniz ve oyun tarzınıza uyan oyuncular bulmakta zorlanmanın hayal kırıklığını anlıyoruz.
+2024'te kurulan Jynx, basit ama güçlü bir vizyondan doğdu: oyuncuların bağlanma ve birlikte oynama şeklini dönüştürmek. Değerli oyun zamanınızı, sizin seviyenizde olan ve gerçekten sizin gibi oynamak isteyen takım arkadaşları arayarak harcamanın ne kadar can sıkıcı olduğunu biliyoruz.
 
-Platformumuz, solo oyun deneyimleri ile tatmin edici takım oyunu arasında köprü görevi görüyor ve yetenek seviyesine, oyun tarzına ve kişiliğe göre mükemmel oyun arkadaşlarınızı hızlıca bulmanıza olanak tanıyor.
+Jynx sizi solo oyundan bir takıma taşır. Oyuncuları oyuna, platforma ve dile göre, oyunda varsa beyan edilen rütbeye, role ve bölgeye göre de filtrelersiniz. Her profil oyuncunun oyun tarzını gösterir; böylece eşleşmeden önce okuyabilirsiniz.
 
 ## Çözdüğümüz Sorun
 
@@ -26,13 +32,13 @@ Oyuncular olarak, zorlukları ilk elden deneyimledik:
 - Daha geniş oyun topluluğundan kopuk hissetmek
 - Kalıcı oyun ilişkileri kurmakta zorlanmak
 
-Jynx bu sorunları özellikle oyuncular için, oyuncular tarafından tasarlanmış yenilikçi eşleştirme sistemleriyle ele alıyor.
+Jynx bu sorunları oyuncu filtreleri, kaydırarak eşleşme ve yerleşik sohbet ile sesli iletişimle ele alıyor; oyuncular tarafından, oyuncular için yapıldı.
 
 ## Jynx'i Farklı Kılan Nedir
 
-- ELO Tabanlı Eşleşme Kuyruğu Sofistike eşleştirme algoritmamız, sizi doğru düzeyde zorluk ve uyumluluk sağlayan takım arkadaşları ve rakiplerle bağlamak için yetenek seviyenizi (ELO) dikkate alır.
+- Gerçek Filtreli Eşleşme Kuyruğu Oyuna, platforma ve dile, oyunda varsa beyan edilen rütbeye, role ve bölgeye göre filtrelenen oyuncular arasında kaydırın. Önce profili okursunuz, sonra kiminle eşleşeceğinize siz karar verirsiniz.
 - Küresel Sohbet Sistemi Stratejileri tartışabileceğiniz, deneyimleri paylaşabileceğiniz veya sadece diğer oyuncularla takılabileceğiniz canlı küresel sohbet sistemimiz aracılığıyla daha geniş oyun topluluğuyla bağlantıda kalın.
-- Lonca Tabanlı Topluluklar Benzersiz 'lonca' sistemimizle oyun evinizi bulun. Favori oyunlarınıza veya oyun tarzlarınıza göre mevcut topluluklara katılın veya kendi loncanızı oluşturup topluluk lideri olun. İtibarınızı oluşturun, takım kültürünüzü kurun ve oyun müttefiklerinizi ağınızı büyütün.
+- Lonca Tabanlı Topluluklar Benzersiz 'lonca' sistemimizle oyun evinizi bulun. Favori oyunlarınıza göre mevcut topluluklara katılın veya kendi loncanızı oluşturup topluluk lideri olun. İtibarınızı oluşturun, takım kültürünüzü kurun ve oyun müttefiklerinizden oluşan ağınızı büyütün.
 
 ## Kurucularımız
 
@@ -43,7 +49,7 @@ Jynx bu sorunları özellikle oyuncular için, oyuncular tarafından tasarlanmı
 
 Eğlenceli arkadaşlar arayan sıradan bir oyuncu veya turnuva oyunu için ciddi takım arkadaşları arayan rekabetçi bir oyuncu olun, Jynx herkese kapılarını açıyor. Platformumuz tüm oyun türleri, türler ve platformlardaki toplulukları destekler.
 
-Favori oyunun için bir topluluk görmüyor musun? Bir tane oluştur ve kurucu lideri ol! Jynx'te, oyuncuların kendi alanlarını oluşturma ve besleme gücüne inanıyoruz.
+Favori oyununuz için bir topluluk görmüyor musunuz? Bir tane oluşturun ve kurucu lideri olun! Jynx'te, oyuncuların kendi alanlarını oluşturma ve besleme gücüne inanıyoruz.
 
 ## Misyonumuz
 

@@ -33,8 +33,8 @@
     },
     {
       "id": "ai-gaming-matchmaking-guide",
-      "title": "AI Gaming Matchmaking: The Complete Guide for 2026",
-      "excerpt": "How AI gaming matchmaking finds teammates by skill, playstyle, schedule, and personality—plus its history, privacy rules, and a practical checklist to build a squad that lasts.",
+      "title": "AI Gaming Matchmaking: What It Does and What It Can't Know",
+      "excerpt": "What AI gaming matchmaking really does: the data it reads, what it cannot know about a teammate, and a checklist to build a squad that lasts.",
       "tags": [
         "AI",
         "matchmaking",
@@ -46,8 +46,8 @@
       "slug": "ai-gaming-matchmaking-guide",
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/ai-gaming-matchmaking-guide/hero.webp",
-      "featured_image_alt": "AI-powered gaming matchmaking interface showing player compatibility scores",
-      "reading_time": 16,
+      "featured_image_alt": "Illustration of a white robot and a gamer in a visor headset facing each other",
+      "reading_time": 15,
       "locale": "en",
       "author": "jynx-team",
       "keywords": [
@@ -55,7 +55,7 @@
         "gaming matchmaking",
         "find gaming teammates",
         "LFG alternative",
-        "compatibility matching"
+        "teammate filters"
       ]
     },
     {
@@ -174,7 +174,7 @@
     {
       "id": "gaming-matchmaking-algorithms-explained",
       "title": "Gaming Matchmaking Algorithms: How They Really Work",
-      "excerpt": "How gaming matchmaking algorithms actually work, from ELO and MMR ratings to team balancing, and what skill versus personality matching predicts about your teammates.",
+      "excerpt": "How gaming matchmaking algorithms actually work, from ELO and MMR ratings to team balancing, and what skill and personality matching can each tell you about your teammates.",
       "tags": [
         "matchmaking",
         "algorithms",
@@ -189,7 +189,7 @@
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/gaming-matchmaking-algorithms-explained/hero.webp",
       "featured_image_alt": "Visual representation of matchmaking algorithm calculations",
-      "reading_time": 10,
+      "reading_time": 11,
       "locale": "en",
       "author": "jynx-team",
       "keywords": [
@@ -344,7 +344,7 @@
     {
       "id": "overwatch-2-team-synergies",
       "title": "Overwatch 2 Team Synergies: Tank-Support Combinations",
-      "excerpt": "Tank-support combinations that hold in any Overwatch 2 patch: composition families, ultimate economy, counter-swaps, and why a stacked five-stack still goes on losing streaks.",
+      "excerpt": "Tank-support combinations built to outlast an Overwatch 2 patch: composition families, ultimate economy, counter-swaps, and why a stacked five-stack can still go on losing streaks.",
       "tags": [
         "overwatch-2",
         "team-synergy",
@@ -359,7 +359,7 @@
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/overwatch-2-team-synergies/hero.webp",
       "featured_image_alt": "Overwatch 2 tank and support heroes working together",
-      "reading_time": 12,
+      "reading_time": 13,
       "locale": "en",
       "author": "jynx-team",
       "keywords": [
@@ -402,7 +402,7 @@
     {
       "id": "rocket-league-chemistry-vs-skill",
       "title": "Rocket League Team Chemistry vs Raw Mechanical Skill",
-      "excerpt": "Why coordinated Rocket League teams with average mechanics beat solo-queue stars, and how to find a 2v2 partner whose rotation, boost and comms habits match yours.",
+      "excerpt": "Why coordinated Rocket League teams with average mechanics can beat solo-queue stars, and how to find a 2v2 partner whose rotation, boost and comms habits match yours.",
       "tags": [
         "rocket-league",
         "team-chemistry",
@@ -18114,5 +18114,5 @@
       "short_name": "Zula"
     }
   ],
-  "generated_at": "content-9f15485bdce5"
+  "generated_at": "content-84c7498bf061"
 }

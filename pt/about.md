@@ -11,11 +11,17 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Transformando gaming de solo para social
 
+## O que é o Jynx?
+
+O Jynx é um app gratuito para gamers acharem teammates. Você filtra jogadores por jogo, plataforma e idioma, mais rank declarado, função e região quando o jogo tem, dá match por swipe e conversa em salas de voz no próprio app, no iOS, Android, Windows, Mac e na web.
+
+O app Jynx não é o Pokémon Jynx nem a campeã Jinx, de League of Legends.
+
 ## Nossa História
 
-Fundada em 2024, Jynx nasceu de uma visão simples mas poderosa: transformar como gamers se conectam e jogam juntos. Entendemos a frustração de desperdiçar tempo de jogo precioso procurando companheiros compatíveis ou lutando para encontrar jogadores que correspondam ao seu nível de habilidade e estilo de jogo.
+Fundado em 2024, o Jynx nasceu de uma visão simples, mas poderosa: transformar a forma como os gamers se conectam e jogam juntos. A gente conhece a frustração de perder um tempo precioso de jogo procurando teammates do seu nível que realmente queiram jogar do mesmo jeito que você.
 
-Nossa plataforma serve como ponte entre experiências de jogo solo e jogo em equipe gratificante, permitindo que você encontre rapidamente seus teammates perfeitos com base em nível de habilidade, estilo de jogo e personalidade.
+Com o Jynx, você sai do solo e entra em um time. Você filtra jogadores por jogo, plataforma e idioma, mais rank declarado, função e região quando o jogo tem. Cada perfil mostra o estilo de jogo da pessoa, então dá para ler antes do match.
 
 ## O Problema que Estamos Resolvendo
 
@@ -26,13 +32,13 @@ Como gamers nós mesmos, experimentamos os desafios em primeira mão:
 - Sentir-se desconectado da comunidade gaming mais ampla
 - Lutar para construir relacionamentos gaming duradouros
 
-Jynx aborda esses pontos problemáticos com sistemas de matchmaking inovadores projetados especificamente para gamers, por gamers.
+O Jynx encara esses problemas com filtros de jogadores, match por swipe, chat e voz no próprio app, tudo feito por gamers, para gamers.
 
 ## O Que Torna Jynx Diferente
 
-- Fila de Partida Baseada em ELO Nosso sofisticado algoritmo de correspondência considera seu nível de habilidade (ELO) para conectá-lo com companheiros e oponentes que fornecem o nível certo de desafio e compatibilidade.
+- Fila de Match com Filtros de Verdade Dê swipe em jogadores filtrados por jogo, plataforma e idioma, mais rank declarado, função e região quando o jogo tem. Primeiro você lê o perfil, depois decide com quem dar match.
 - Sistema de Chat Global Mantenha-se conectado com a comunidade gaming mais ampla através de nosso vibrante sistema de chat global, onde você pode discutir estratégias, compartilhar experiências ou simplesmente passar tempo com outros gamers.
-- Comunidades Baseadas em Guildas Encontre seu lar gaming com nosso sistema único de "guilda". Junte-se a comunidades existentes baseadas em seus jogos favoritos ou estilos de jogo, ou crie sua própria guilda e torne-se um líder da comunidade. Construa sua reputação, estabeleça sua cultura de equipe e expanda sua rede de aliados gaming.
+- Comunidades Baseadas em Guildas Encontre seu lar gaming com nosso sistema único de "guilda". Junte-se a comunidades existentes baseadas em seus jogos favoritos, ou crie sua própria guilda e torne-se um líder da comunidade. Construa sua reputação, estabeleça sua cultura de equipe e expanda sua rede de aliados gaming.
 
 ## Nossos Fundadores
 

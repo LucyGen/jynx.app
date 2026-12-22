@@ -17,19 +17,19 @@ Author: [Antoine Haie](https://jynx.app/about.html)
 
 Game: Call of Duty: Warzone (Battle Royale)
 
-## Find your duo on Jynx
+## Find your squad on Jynx
 
-Free. Rank filters.
+Free. Filter by platform, language, and rank.
 
 Jynx is a companion app for Warzone squads: filter players by platform, declared rank from Bronze to Top 250, and language, settle duo, trio, or quad in chat, and drop into Battle Royale or Resurgence with people you picked.
 
 [Download Jynx on the App Store](https://apps.apple.com/us/app/id6755744762?ct=game_per-game-duo-finder&utm_source=jynx.app&utm_medium=web&utm_campaign=game_per-game-duo-finder&utm_content=games-call-of-duty-warzone-duo-finder) [Get Jynx on Google Play](https://play.google.com/store/apps/details?id=app.jynx&hl=en&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dgame_per-game-duo-finder%26utm_content%3Dgames-call-of-duty-warzone-duo-finder) [Download Jynx on the Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct)
 
-## LFG in 60 seconds
+## How do I find a squad for Call of Duty: Warzone?
 
 Warzone squads run from Solos to Quads, in Battle Royale on Hajin and in Resurgence on Zodiac and Rebirth Island. Jynx filters Warzone teammates by declared rank from Bronze to Top 250, plus language. You can also filter by platform, PlayStation, Xbox, Switch, or PC, as set on each profile; that filter does not know cross-play rules.
 
-## Why a purpose-built duo finder
+## Why is it hard to find a squad for Call of Duty: Warzone?
 
 - Warzone splits its players four ways before a match starts: Solos, Duos, Trios, and Quads are separate playlists, and the sizes on offer vary by mode and map. A duo that wants Trios needs exactly one more player, not two.
 - Battle Royale and Resurgence reward opposite habits. In Resurgence an eliminated player redeploys while a squadmate is alive, which pays for aggression; in Battle Royale an elimination means a 1v1 in the Gulag, which pays for patience. A teammate tuned for one can sink a squad in the other.
@@ -52,7 +52,7 @@ Warzone squads run from Solos to Quads, in Battle Royale on Hajin and in Resurge
 
 Last verified: 2026-12-22
 
-## Whatever kind of player you are
+## What kind of Call of Duty: Warzone player are you?
 
 ### You build teams to climb
 
@@ -94,7 +94,7 @@ Relearn in this order: a Casual playlist to meet the new gear with less at stake
 4. **Set your platform and filter by it** — Since Season 1 the game runs on PlayStation 5, Xbox Series X|S, Nintendo Switch 2, and PC, and no longer on PlayStation 4 or Xbox One. Set your platform on your Jynx profile and filter teammates by platform; players who have not set one still appear, so confirm the console in chat before the invite.
 5. **Give your rank a date** — The last ranked ladder ran from Bronze to Top 250, with Silver starting at 900 SR and Iridescent at 10,000 SR when the mode launched in February 2026. Add the season to the rank you state, because the Season 1 notes list no ranked playlist to climb in.
 
-## Duo finder FAQ
+## Squad finder FAQ
 
 How many players are in a Warzone squad?
 
@@ -131,6 +131,6 @@ Three routes. In the game, playlists group players by mode and squad size, and p
 
 ## Stop solo-queueing
 
-Get Jynx and find your duo today.
+Get Jynx and find your squad today.
 
 [Download Jynx on the App Store](https://apps.apple.com/us/app/id6755744762?ct=game_per-game-duo-finder&utm_source=jynx.app&utm_medium=web&utm_campaign=game_per-game-duo-finder&utm_content=games-call-of-duty-warzone-duo-finder) [Get Jynx on Google Play](https://play.google.com/store/apps/details?id=app.jynx&hl=en&referrer=utm_source%3Djynx.app%26utm_medium%3Dweb%26utm_campaign%3Dgame_per-game-duo-finder%26utm_content%3Dgames-call-of-duty-warzone-duo-finder) [Download Jynx on the Microsoft Store](https://apps.microsoft.com/detail/9p1fxhd42q3b?mode=direct)

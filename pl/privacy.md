@@ -3,15 +3,20 @@ title: "Polityka Prywatności Jynx | Jak Chronimy Twoje Dane"
 description: "Dowiedz się, jak Jynx chroni twoją prywatność i przetwarza twoje dane. Przejrzysta polityka prywatności opisuje nasze praktyki, twoje prawa i możliwości wyboru."
 canonical: "https://jynx.app/pl/privacy.html"
 locale: "pl"
-dateModified: "2026-12-21"
+dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
 # Polityka Prywatności
 
-Ostatnia aktualizacja: 21 grudnia 2026
+Ostatnia aktualizacja: 22 grudnia 2026
 
-Wersja: 1.14
+Wersja: 1.15
+
+### Zmiany w wersji 1.15 (22 grudnia 2026)
+
+- Poprawia §5.2: inni gracze są proponowani na podstawie wybranych przez ciebie filtrów i ostatniej aktywności. Usuwa wzmiankę o dopasowaniu według stylu gry; takiego dopasowania aplikacja nie wykonuje.
+- Poprawia §3.2 i §4.3: dane z Riot Games są wyświetlane na twoim profilu, uzupełniają rangę i region, z których korzystają filtry dopasowań, i są porównywane z limitami ustalonymi przez sesje i społeczności.
 
 ### Zmiany w wersji 1.14 (21 grudnia 2026)
 
@@ -135,7 +140,7 @@ Pobieramy z API Riot Games (za twoją zgodą):
 - Statystyki bohaterów
 - Ostatnią historię meczów
 
-**Powód Gromadzenia:** Wyświetlanie twojego profilu gracza i poprawa dopasowywania z innymi graczami.
+**Powód Gromadzenia:** Wyświetlanie twojego profilu gracza, uzupełnianie rangi i regionu, z których korzystają filtry dopasowań, oraz sprawdzanie, czy mieścisz się w limitach ustalonych przez sesję lub społeczność.
 
 ### 3.3. Dane Użytkowania i Techniczne
 
@@ -213,7 +218,7 @@ Korzystamy z Sentry do śledzenia błędów i wydajności. Gromadzone dane obejm
 
 ### 4.3. API Riot Games
 
-Gdy łączysz swoje konto Riot Games, pobieramy twoje statystyki gry przez oficjalne API Riot Games. Te dane są wykorzystywane wyłącznie do wyświetlania twojego profilu i poprawy dopasowywania.
+Gdy łączysz swoje konto Riot Games, pobieramy twoje statystyki gry przez oficjalne API Riot Games. Te dane są wykorzystywane wyłącznie do wyświetlania twojego profilu, uzupełniania rangi i regionu, z których korzystają filtry dopasowań, oraz sprawdzania, czy mieścisz się w limitach ustalonych przez sesję lub społeczność.
 
 **Polityka Prywatności Riot Games:** https://www.riotgames.com/en/privacy-notice
 
@@ -302,7 +307,7 @@ Wykorzystujemy twoje dane do:
 
 ### 2. Personalizacji:
 
-- Rekomendacji kompatybilnych kolegów (dopasowanie na podstawie gry, rangi, stylu)
+- Proponowania innych graczy na podstawie wybranych przez ciebie filtrów (takich jak gra, platforma, język, wiek, a w niektórych grach ranga, rola i region widoczne w profilach) oraz ostatniej aktywności; sposób użycia lokalizacji i odległości opisuje §5.11
 - Wyświetlania odpowiednich treści
 
 ### 3. Komunikacji:

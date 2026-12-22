@@ -4,8 +4,8 @@
   "posts": [
     {
       "id": "ai-gaming-matchmaking-guide",
-      "title": "AI-संचालित Gaming Matchmaking की संपूर्ण गाइड",
-      "excerpt": "जानें कैसे AI-संचालित matchmaking गेमर्स को उनके skill, playstyle और personality के आधार पर परफेक्ट teammates खोजने में मदद करता है। टिप्स, टूल्स और strategies के साथ संपूर्ण गाइड।",
+      "title": "AI गेमिंग मैचमेकिंग: क्या कर सकती है, क्या नहीं जान सकती",
+      "excerpt": "AI गेमिंग मैचमेकिंग असल में क्या करती है: वह कौन सा डेटा पढ़ती है, टीममेट के बारे में क्या नहीं जान सकती, और टिकने वाला स्क्वाड बनाने की चेकलिस्ट।",
       "tags": [
         "AI",
         "matchmaking",
@@ -17,16 +17,16 @@
       "slug": "ai-gaming-matchmaking-guide",
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/ai-gaming-matchmaking-guide/hero.webp",
-      "featured_image_alt": "AI-संचालित gaming matchmaking इंटरफेस जो player compatibility scores दिखा रहा है",
-      "reading_time": 17,
+      "featured_image_alt": "आमने-सामने खड़े सफेद रोबोट और वाइज़र हेडसेट पहने गेमर का इलस्ट्रेशन",
+      "reading_time": 18,
       "locale": "hi",
       "author": "jynx-team",
       "keywords": [
-        "gaming matchmaking",
-        "gaming teammates खोजें",
-        "LFG alternative",
-        "AI teammates",
-        "skill-based matchmaking"
+        "AI गेमिंग मैचमेकिंग",
+        "AI gaming matchmaking",
+        "गेमिंग मैचमेकिंग",
+        "gaming teammates कैसे खोजें",
+        "LFG का विकल्प"
       ]
     },
     {
@@ -59,5 +59,5 @@
       ]
     }
   ],
-  "generated_at": "content-e1c0910d6196"
+  "generated_at": "content-e158f37fb835"
 }

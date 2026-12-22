@@ -4,29 +4,29 @@
   "posts": [
     {
       "id": "guida-matchmaking-ia-gaming",
-      "title": "La Guida Completa al Matchmaking Gaming Basato su IA",
-      "excerpt": "Scopri come il matchmaking basato su IA aiuta i giocatori a trovare compagni di squadra perfetti in base a skill, stile di gioco e personalità. Guida completa con consigli, strumenti e strategie.",
+      "title": "Matchmaking con IA nei giochi: cosa fa e cosa non può sapere",
+      "excerpt": "Cosa fa davvero il matchmaking con IA: i dati che legge, quello che non può sapere di un compagno e una checklist per creare una squadra che dura.",
       "tags": [
-        "AI",
+        "IA",
         "matchmaking",
         "gaming",
         "LFG",
-        "teammates"
+        "compagni di squadra"
       ],
       "category": "matchmaking",
       "slug": "guida-matchmaking-ia-gaming",
       "date_published": "2025-10-28T10:00:00Z",
       "featured_image": "/assets/images/blog/featured/ai-gaming-matchmaking-guide/hero.webp",
-      "featured_image_alt": "Interfaccia di matchmaking gaming basato su IA che mostra punteggi di compatibilità tra giocatori",
-      "reading_time": 15,
+      "featured_image_alt": "Illustrazione di un robot bianco e di un gamer con visore, uno di fronte all'altro",
+      "reading_time": 17,
       "locale": "it",
       "author": "jynx-team",
       "keywords": [
-        "matchmaking gaming",
-        "trovare compagni di squadra gaming",
+        "matchmaking con IA",
+        "matchmaking nei giochi",
+        "trovare compagni di gioco",
         "alternativa LFG",
-        "compagni di squadra IA",
-        "matchmaking basato sulle abilità"
+        "filtri per trovare compagni"
       ]
     },
     {
@@ -59,5 +59,5 @@
       ]
     }
   ],
-  "generated_at": "content-188a951ecb90"
+  "generated_at": "content-66a57e0ea94f"
 }

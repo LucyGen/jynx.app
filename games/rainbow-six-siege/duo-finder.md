@@ -19,7 +19,7 @@ Game: Rainbow Six Siege (Tactical Shooter)
 
 ## Find your duo on Jynx
 
-Free. Rank, role, and region filters.
+Free. Filter by platform, language, rank, role, and region.
 
 Siege deserves a companion app that speaks its language: rank range you set to the squad window, roles from Hard Breach to Roamer slotted together, language and region aligned — with the fifth found before the queue turns a squad of four away.
 

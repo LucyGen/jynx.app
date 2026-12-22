@@ -11,11 +11,17 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 Transforming gaming from solo to social
 
+## What is Jynx?
+
+Jynx is a free teammate-finding app for gamers. You filter players by game, platform, and language, plus declared rank, role, and region where the game has them, match by swiping, and talk in built-in voice rooms on iOS, Android, Windows, Mac, and the web.
+
+Jynx the app is not the Pokémon Jynx and not the League of Legends champion Jinx.
+
 ## Our Story
 
-Founded in 2024, Jynx was born from a simple yet powerful vision: to transform how gamers connect and play together. We understand the frustration of wasting precious gaming time searching for compatible teammates or struggling to find players who match your skill level and gaming style.
+Founded in 2024, Jynx was born from a simple yet powerful vision: to transform how gamers connect and play together. We know the frustration of wasting precious gaming time searching for teammates at your level who actually want to play the way you do.
 
-Our platform serves as the bridge between solo gaming experiences and fulfilling team play, allowing you to quickly find your perfect teammates based on skill level, playing style, and personality.
+Jynx takes you from solo play to a team. You filter players by game, platform, and language, plus declared rank, role, and region where the game has them. Each profile shows the player's play style, so you can read it before you match.
 
 ## The Problem We're Solving
 
@@ -26,13 +32,13 @@ As gamers ourselves, we've experienced the challenges firsthand:
 - Feeling disconnected from the broader gaming community
 - Struggling to build lasting gaming relationships
 
-Jynx addresses these pain points with innovative matchmaking systems designed specifically for gamers, by gamers.
+Jynx tackles these problems with player filters, swipe matching, and built-in chat and voice, made by gamers, for gamers.
 
 ## What Makes Jynx Different
 
-- ELO-Based Match Queue Our sophisticated matching algorithm considers your skill level (ELO) to connect you with teammates and opponents who provide the right level of challenge and compatibility.
+- Match Queue With Real Filters Swipe through players filtered by game, platform, and language, plus declared rank, role, and region where the game has them. You read the profile first, then you decide who to match with.
 - Global Chat System Stay connected with the broader gaming community through our vibrant global chat system, where you can discuss strategies, share experiences, or simply hang out with fellow gamers.
-- Guild-Based Communities Find your gaming home with our unique "guild" system. Join existing communities based on your favorite games or playing styles, or create your own guild and become a community leader. Build your reputation, establish your team culture, and grow your network of gaming allies.
+- Guild-Based Communities Find your gaming home with our unique "guild" system. Join existing communities based on your favorite games, or create your own guild and become a community leader. Build your reputation, establish your team culture, and grow your network of gaming allies.
 
 ## Our Founders
 

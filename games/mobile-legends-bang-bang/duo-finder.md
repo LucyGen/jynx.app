@@ -19,7 +19,7 @@ Game: Mobile Legends: Bang Bang (Mobile MOBA)
 
 ## Find your duo on Jynx
 
-Free. Rank, role, and region filters.
+Free. Filter by platform, language, rank, role, and region.
 
 Jynx is a companion app built for the Land of Dawn queue: declared rank, lane role, language, and region filtered before you press start, so an MLBB duo can grow toward a full five.
 

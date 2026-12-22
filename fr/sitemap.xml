@@ -114,8 +114,8 @@
     </image:image>
     <image:image>
       <image:loc>https://jynx.app/assets/images/splash/match-queue-mockup-display.webp</image:loc>
-      <image:caption>Intelligent matchmaking queue interface</image:caption>
-      <image:title>Jynx Smart Matchmaking System</image:title>
+      <image:caption>Jynx match queue: player profiles filtered by game, platform and language</image:caption>
+      <image:title>Jynx Match Queue</image:title>
     </image:image>
     <image:image>
       <image:loc>https://jynx.app/assets/images/splash/community-mockup-display.webp</image:loc>
@@ -136,7 +136,7 @@
 
   <url>
     <loc>https://jynx.app/fr/privacy.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/privacy.html" />
@@ -297,7 +297,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/honor-of-kings/" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/honor-of-kings/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/honor-of-kings/" />
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -393,7 +393,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/r6/" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/r6/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/fr/trouver-des-joueurs/r6/" />
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -477,7 +477,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/najti-igrokov/wow/" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/oyuncu-bul/wow/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/find-players/wow/" />
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -659,7 +659,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/boty-lfg-discord/" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/discord/discord-lfg-botlari/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/discord/discord-lfg-bots/" />
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -673,7 +673,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/lyubitelskij-kibersport/sozdat-kibersportivnuyu-komandu/" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/amator-espor/espor-takimi-kurma/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/amateur-esports/build-your-own-team/" />
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -687,7 +687,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/sozdat-kanal-lfg/" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/discord/lfg-kanali-olusturma/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/discord/create-lfg-channel/" />
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -770,7 +770,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/soobschestvo/odinakovoe-vremya-igry/" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/topluluk/ayni-saatlerde-oyuncu-bulma/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/community/same-schedule-gamers/" />
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -854,7 +854,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/ranked/rangi-honor-of-kings/" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/ranked/honor-of-kings-rutbeleri/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-guides/honor-of-kings-ranks/" />
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1008,7 +1008,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-lol/" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/discord/lol-discord-sunuculari/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/discord/lol-discord-servers/" />
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1050,7 +1050,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-r6/" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/discord/r6-discord-sunuculari/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/discord/r6-discord-servers/" />
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1064,7 +1064,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/discord/servery-discord-najti-igrokov/" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/discord/oyuncu-bulma-discord-sunuculari/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/discord/discord-servers-find-players/" />
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1120,7 +1120,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://jynx.app/ru/blog/soobschestvo/komandnaya-igra/" />
     <xhtml:link rel="alternate" hreflang="tr" href="https://jynx.app/tr/blog/topluluk/takim-calismasi/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/community/teamwork/" />
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
