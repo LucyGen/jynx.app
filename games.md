@@ -32,14 +32,14 @@ To find teammates by game, pick your game below. Jynx is a free LFG app and team
 - [ARC Raiders LFG: Find Teammates for Duo and Trio Raids](/games/arc-raiders/duo-finder.html) ARC Raiders squads stop at three and the game offers only random fill. Find teammates by platform, declared Trials rank, role, language and region before you go Topside.
 - [Helldivers 2 LFG: Find Teammates for a Four-Player Squad](/games/helldivers-2/duo-finder.html) Helldivers 2 is built for four-player co-op, and its own matchmaking is random. Find squadmates by platform, role and language, then swap friend codes and dive together.
 - [GTA Online LFG: Find a Heist Crew by Language and Region](/games/gta-online/duo-finder.html) Find GTA Online heist teammates before the setup is paid for: filter crews by platform, language and region, then agree voice and a session time in chat.
-- [Free Fire Duo Finder: Match by Rank and Region](/games/free-fire/duo-finder.html) BR squads and Clash Squad fours form fast when everyone's ladder number, language, and region line up. Jynx pairs Free Fire squads on the ranked ladder from Bronze to Grandmaster.
-- [Brawl Stars Duo Finder: Find Teammates for Ranked Trios](/games/brawl-stars/duo-finder.html) Ranked trios hold together when your teammates share your rank band, cover a missing Brawler class, and play at your hours. Jynx pairs Brawl Stars players from Bronze to Pro.
-- [Wild Rift Duo Finder: Partners Inside the Premade Rank Window](/games/wild-rift/duo-finder.html) Wild Rift only seats a duo whose tiers share a row in Riot's premade table. Jynx pairs Wild Rift players by rank, lane, region and language.
-- [Mobile Legends Find Team: Duos and Fives by Rank and Lane](/games/mobile-legends-bang-bang/duo-finder.html) Land of Dawn Ranked takes premades of 1, 2, 3 or 5 — four is refused. Jynx matches Mobile Legends players by lane role, rank tier from Warrior to Mythical Immortal, language, and region.
+- [Free Fire LFG & Duo Finder: Find a Duo Partner or Squad by Rank and Region](/games/free-fire/duo-finder.html) Looking for Free Fire teammates? Jynx is a free LFG app: filter players by declared rank, Bronze to Grandmaster, plus language and region, and find a duo partner or a squad.
+- [Brawl Stars LFG & Team Finder: Find Teammates for Ranked Duos and Trios](/games/brawl-stars/duo-finder.html) Looking for Brawl Stars teammates? Jynx is a free LFG app for adults (18+): filter players by declared Ranked tier from Bronze to Pro, Brawler class, and language for duos and trios.
+- [Wild Rift LFG & Duo Finder: Find Teammates by Rank, Lane and Region](/games/wild-rift/duo-finder.html) Looking for Wild Rift teammates? Ranked seats a duo only when Riot's premade table lists one player's tier in the other's row; Jynx filters players by declared rank, lane, region and language.
+- [Mobile Legends LFG & Team Finder: Find a Team or Duo by Rank and Lane](/games/mobile-legends-bang-bang/duo-finder.html) Looking for Mobile Legends teammates? Community guides list Ranked parties of 1, 2, 3 or 5, never four. Jynx filters MLBB players by lane role, declared rank, language, and region.
 
-## Browse every game the app supports
+## Browse the game directory
 
-- [The Jynx game directory](/galaxy.html) The full active catalog — every game with its own reference page, grouped by category.
+- [The Jynx game directory](/galaxy.html) Games on Jynx grouped by category, each with its own reference page.
 
 ## Every Jynx community, in one place
 
@@ -53,11 +53,11 @@ To find teammates by game, pick your game below. Jynx is a free LFG app and team
 
 Is there an app to find teammates for games?
 
-Yes. Jynx is a free LFG app built to find gaming teammates. You pick a game, then filter players by platform, language, and, where the game has them in the app, a declared rank range, role, and region. Each profile shows the player's play style, so you can read it before you invite; voice and session times you agree in chat. Accounts are 18+. Jynx runs on iOS, Android, Mac, and the web.
+Yes. Jynx is a free LFG app built to find gaming teammates. You pick a game, then filter players by platform, language, and, where the game has them in the app, a declared rank range, role, and region. Each profile shows the player's play style, so you can read it before you invite; voice and session times you agree in chat. Accounts are 18+. Jynx runs on iOS, Android, Windows, Mac, and the web.
 
 How do I find a duo for my game?
 
-Start with the game, not the channel. Pick your game's page here, whether that is Fortnite, Warzone, Apex Legends, Valorant, Rocket League, or Marvel Rivals, and set the filters Jynx has for it: your platform and language, plus, where the game has them, a declared rank range set to the window your queue accepts, a role, and a region. Read a profile before you invite, and agree on voice and a session time in chat.
+Start with the game, not the channel. Pick your game's page here, whether that is Fortnite, Warzone, Apex Legends, Valorant, Rocket League, or Marvel Rivals, then set the filters in the Jynx app: your platform and language, plus, where the game has them, a declared rank range set to the window your queue accepts, a role, and a region. Read a profile before you invite, and agree on voice and a session time in chat.
 
 Can I find teammates on my platform: PlayStation, Xbox, PC, Switch, or mobile?
 

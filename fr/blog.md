@@ -17,21 +17,31 @@ Page 1 of 1
 
 ## Tous les guides
 
+[Communauté Publié le 22 novembre 2026 · Mis à jour le 22 décembre 2026Comment trouver des amis gamers et se faire des amis sur les jeux vidéoComment se faire des amis sur les jeux vidéo : où chercher, quoi dire, comment passer de partenaire de jeu à ami, même si vous êtes introverti. Équipe Jynx3 min de lecture](/fr/blog/communaute/amis-gamers/)
+
+[Communauté Publié le 31 octobre 2026 · Mis à jour le 22 décembre 2026Trouver des joueurs adultes (30 ans et plus) pour jouer sans prise de têteComment trouver des joueurs adultes et sans prise de tête pour jouer le soir ? Critères, communautés et réflexes pour éviter les lobbies toxiques. Équipe Jynx2 min de lecture](/fr/blog/communaute/joueurs-adultes/)
+
+[Classé et rangs Publié le 30 novembre 2026 · Mis à jour le 22 décembre 2026Rangs Brawl Stars : comment fonctionne le mode classéLe mode classé de Brawl Stars se débloque à 5 000 trophées. Les 22 rangs de Bronze à Pro, les brawlers de niveau 11 demandés, les bannissements et la fin de saison. Équipe Jynx5 min de lecture](/fr/blog/guides-ranked/rangs-brawl-stars/)
+
 [Classé et rangs Publié le 22 novembre 2026 · Mis à jour le 22 décembre 2026Rangs Fortnite : la liste complète et comment on progresseTous les rangs Fortnite dans l'ordre, de Bronze à Unreal, leurs divisions, le rang le plus haut (Légendes Unreal) et comment débloquer le mode classé. Équipe Jynx5 min de lecture](/fr/blog/guides-ranked/rangs-fortnite/)
 
-[Classé et rangs Publié le 30 novembre 2026 · Mis à jour le 21 décembre 2026Rangs Brawl Stars : comment fonctionne le mode classéLe mode classé de Brawl Stars se débloque à 5 000 trophées. Les 22 rangs de Bronze à Pro, les brawlers de niveau 11 demandés, les bannissements et la fin de saison. Équipe Jynx5 min de lecture](/fr/blog/guides-ranked/rangs-brawl-stars/)
+[Discord Publié le 30 novembre 2026 · Mis à jour le 22 décembre 2026Serveur Discord Apex : trouver une communauté francophone activeServeur Discord Apex Legends FR : pourquoi Google trompe, comment repérer un serveur francophone actif et rédiger une annonce de trio par plateforme et classe. Équipe Jynx4 min de lecture](/fr/blog/discord/serveurs-discord-apex/)
+
+[Discord Publié le 22 novembre 2026 · Mis à jour le 22 décembre 2026Serveur Discord CS2 FR : comment bien choisirQuel serveur Discord CS2 FR choisir ? Critères (Premier, FACEIT, modération, trade), bonnes annonces LFG et limites de Discord pour trouver un 5-stack. Équipe Jynx4 min de lecture](/fr/blog/discord/serveurs-discord-cs2/)
+
+[Discord Publié le 22 novembre 2026 · Mis à jour le 22 décembre 2026Serveur Discord Fortnite FR : comment bien le choisirQuel serveur Discord Fortnite FR choisir ? Types (officiel, communautaire, scrims, créatif), critères pour le repérer, signaux d'alerte et limites du duo. Équipe Jynx4 min de lecture](/fr/blog/discord/serveurs-discord-fortnite/)
+
+[Discord Publié le 30 novembre 2026 · Mis à jour le 22 décembre 2026Serveur Discord Warzone FR : comment trouver le bonServeur Discord Warzone FR : les serveurs visibles dans Google, les annuaires, une méthode pour vérifier l'activité et une annonce LFG prête pour duo ou squad. Équipe Jynx5 min de lecture](/fr/blog/discord/serveurs-discord-warzone/)
+
+[Classé et rangs Publié le 22 novembre 2026 · Mis à jour le 22 décembre 2026Solo queue vs duo queue : que choisir en ranked ?Solo queue vs duo queue : avantages, limites, règles de duo en classé sur LoL, choix du partenaire et cas où rester en solo. Le guide pour bien décider. Équipe Jynx4 min de lecture](/fr/blog/guides-ranked/solo-queue-vs-duo-queue/)
 
 [Classé et rangs Publié le 30 novembre 2026 · Mis à jour le 21 décembre 2026Rangs Free Fire : l'ordre des paliers et comment monterLes 10 rangs Free Fire de Bronze à Grandmaster et le suivant à chaque étape : Platine V mène à Diamant I, Diamant V à Héroïque. BR classé et Escouade de combat. Équipe Jynx8 min de lecture](/fr/blog/guides-ranked/rangs-free-fire/)
-
-[Communauté Publié le 22 novembre 2026 · Mis à jour le 15 décembre 2026Comment trouver des amis gamers et se faire des amis sur les jeux vidéoComment se faire des amis sur les jeux vidéo : où chercher, quoi dire, comment passer de partenaire de jeu à ami, même si vous êtes introverti. Équipe Jynx3 min de lecture](/fr/blog/communaute/amis-gamers/)
 
 [Discord Publié le 22 novembre 2026 · Mis à jour le 15 décembre 2026Meilleur bot LFG Discord : comparatif et limitesQuel bot LFG Discord choisir ? LFG Hub, Apollo, Sesh et Raid-Helper comparés, leurs limites, et quand passer à une app dédiée comme Jynx pour vos soirées. Équipe Jynx4 min de lecture](/fr/blog/discord/bots-lfg-discord/)
 
 [Esport amateur Publié le 22 novembre 2026 · Mis à jour le 15 décembre 2026Comment créer sa team esport : les étapes pour une équipe amateurComment créer sa team esport : objectif, jeu, recrutement, rôles, identité, Discord, scrims, tournois et repères prudents sur l'association. Équipe Jynx4 min de lecture](/fr/blog/esport-amateur/creer-sa-team/)
 
 [Discord Publié le 22 novembre 2026 · Mis à jour le 15 décembre 2026Créer un salon LFG sur Discord : guide pas à pasCréer un salon LFG sur Discord en 6 étapes : type de salon, permissions, règles, modèle de message, rôles à mentionner et bot optionnel contre le ménage. Équipe Jynx4 min de lecture](/fr/blog/discord/creer-salon-lfg/)
-
-[Communauté Publié le 31 octobre 2026 · Mis à jour le 15 décembre 2026Trouver des joueurs adultes (30 ans et plus) pour jouer sans prise de têteComment trouver des joueurs adultes et sans prise de tête pour jouer le soir ? Critères, communautés et réflexes pour éviter les lobbies toxiques. Équipe Jynx2 min de lecture](/fr/blog/communaute/joueurs-adultes/)
 
 [Communauté Publié le 31 octobre 2026 · Mis à jour le 15 décembre 2026Jouer avec des gens qui ont les mêmes horaires que vousComment trouver des coéquipiers qui jouent aux mêmes heures que vous ? Méthode en 5 étapes et applis qui affichent les disponibilités avant de se contacter. Équipe Jynx2 min de lecture](/fr/blog/communaute/memes-horaires/)
 
@@ -53,21 +63,11 @@ Page 1 of 1
 
 [Classé et rangs Publié le 31 octobre 2026 · Mis à jour le 15 décembre 2026Le SBMM, c'est quoi et pourquoi ça vous agace ?Le SBMM (skill-based matchmaking) oppose des joueurs de niveau proche : définition, jeux concernés, cas de Warzone, lien avec le MMR et nos conseils. Équipe Jynx4 min de lecture](/fr/blog/guides-ranked/sbmm/)
 
-[Discord Publié le 30 novembre 2026 · Mis à jour le 15 décembre 2026Serveur Discord Apex : trouver une communauté francophone activeServeur Discord Apex Legends FR : pourquoi Google trompe, comment repérer un serveur francophone actif et rédiger une annonce de trio par plateforme et classe. Équipe Jynx4 min de lecture](/fr/blog/discord/serveurs-discord-apex/)
-
-[Discord Publié le 22 novembre 2026 · Mis à jour le 15 décembre 2026Serveur Discord CS2 FR : comment bien choisirQuel serveur Discord CS2 FR choisir ? Critères (Premier, FACEIT, modération, trade), bonnes annonces LFG et limites de Discord pour trouver un 5-stack. Équipe Jynx3 min de lecture](/fr/blog/discord/serveurs-discord-cs2/)
-
-[Discord Publié le 22 novembre 2026 · Mis à jour le 15 décembre 2026Serveur Discord Fortnite FR : comment bien le choisirQuel serveur Discord Fortnite FR choisir ? Types (officiel, communautaire, scrims, créatif), critères pour le repérer, signaux d'alerte et limites du duo. Équipe Jynx4 min de lecture](/fr/blog/discord/serveurs-discord-fortnite/)
-
 [Discord Publié le 22 novembre 2026 · Mis à jour le 15 décembre 2026Serveurs Discord R6 : comment choisir celui qui vous convientDiscord R6 : comment choisir un serveur Rainbow Six Siege (règles, modération, salons LFG, plateforme), éviter les pièges et trouver des mates fiables. Équipe Jynx3 min de lecture](/fr/blog/discord/serveurs-discord-r6/)
 
 [Discord Publié le 22 novembre 2026 · Mis à jour le 15 décembre 2026Les meilleurs serveurs Discord pour trouver des joueurs (et comment les choisir)Quel serveur Discord choisir pour trouver des joueurs ? Annuaires utiles, critères pour trier, annonce LFG efficace et limites de Discord (novembre 2026). Équipe Jynx6 min de lecture](/fr/blog/discord/serveurs-discord-trouver-des-joueurs/)
 
 [Discord Publié le 22 novembre 2026 · Mis à jour le 15 décembre 2026Discord Valorant : comment choisir son serveurDiscord Valorant : choisir un serveur sûr et actif, lier son compte Riot à Discord, utiliser les salons LFG par rang et rôle, et connaître les limites. Équipe Jynx3 min de lecture](/fr/blog/discord/serveurs-discord-valorant/)
-
-[Discord Publié le 30 novembre 2026 · Mis à jour le 15 décembre 2026Serveur Discord Warzone FR : comment trouver le bonServeur Discord Warzone FR : les serveurs visibles dans Google, les annuaires, une méthode pour vérifier l'activité et une annonce LFG prête pour duo ou squad. Équipe Jynx4 min de lecture](/fr/blog/discord/serveurs-discord-warzone/)
-
-[Classé et rangs Publié le 22 novembre 2026 · Mis à jour le 15 décembre 2026Solo queue vs duo queue : que choisir en ranked ?Solo queue vs duo queue : avantages, limites, règles de duo en classé sur LoL, choix du partenaire et cas où rester en solo. Guide novembre 2026. Équipe Jynx4 min de lecture](/fr/blog/guides-ranked/solo-queue-vs-duo-queue/)
 
 [Communauté Publié le 22 novembre 2026 · Mis à jour le 15 décembre 2026Teamwork en jeu vidéo : comment jouer vraiment en équipeTeamwork en jeu vidéo : communication, rôles, calls, gestion de la frustration et débrief. Les habitudes concrètes pour gagner ensemble. Novembre 2026. Équipe Jynx4 min de lecture](/fr/blog/communaute/teamwork/)
 

@@ -1,15 +1,15 @@
 ---
-title: "Wild Rift Duo Finder: Rank Window, Lanes & Region"
-description: "Find a Wild Rift duo inside Riot's premade rank window: Iron to Challenger, every lane plus fill, region and language. A free companion app."
+title: "Wild Rift LFG & Duo Finder: Find Teammates by Rank"
+description: "Wild Rift LFG app: find a duo inside Riot's premade rank window by declared tier (Iron to Challenger), lane, region and language. Free on iOS and Android."
 canonical: "https://jynx.app/games/wild-rift/duo-finder.html"
 locale: "en"
 dateModified: "2026-12-22"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
-# Wild Rift Duo Finder: Partners Inside the Premade Rank Window
+# Wild Rift LFG & Duo Finder: Find Teammates by Rank, Lane and Region
 
-Wild Rift only seats a duo whose tiers share a row in Riot's premade table. Jynx pairs Wild Rift players by rank, lane, region and language.
+Looking for Wild Rift teammates? Ranked seats a duo only when Riot's premade table lists one player's tier in the other's row; Jynx filters players by declared rank, lane, region and language.
 
 Last updated December 22, 2026
 
@@ -27,112 +27,110 @@ A Wild Rift party is only as good as its row in Riot's premade table, so Jynx ac
 
 ## LFG in 60 seconds
 
-Wild Rift seats a duo only when both tiers share a row in Riot's premade table: Gold pairs with Silver through Platinum, Diamond IV–III stops at Diamond, Challenger partners only Challenger. Jynx filters Wild Rift duos by tier from Iron to Challenger, Baron/Jungle/Mid/Dragon/Support lane plus fill, region, and language. Brazilian searches peak at midnight BRT.
+To find a Wild Rift duo for ranked, start from Riot's premade table: Gold pairs with Silver through Platinum, Diamond IV–III stops at Diamond, and Diamond II–I can add a Master. Jynx filters Wild Rift duos by tier from Iron to Challenger, Baron/Jungle/Mid/Dragon/Support lane plus fill, region, and language.
 
 ## Why a purpose-built duo finder
 
 - A group of exactly four cannot queue ranked: Wild Rift seats solos, duos, trios and five-stacks only, so the four-friend group either breaks into pairs for the night or hunts a fifth who clears the looser five-stack table.
-- Diamond cuts the duo table in half — Diamond IV–III partners stop at Diamond, while Diamond II–I may bring a Master — so a pair one division apart can be blocked this week and legal the next.
-- Position preference asks every player to order all five lanes, and each lane holds one player; two Mid-first friends in the same party keep landing in their lower choices, as Riot's own support article warns.
-- There are no placement games and, from Silver upward, every defeat costs a Ranked Mark unless a Loss Shield absorbs it — a duo that tilts together stops earning Fortitude and bleeds Marks on both accounts.
-- Brazilian demand runs late: Jynx data shows Wild Rift players' duo-search likes peaking at 00:00 BRT with 21:00 nearly level, so anyone signing off before nine misses the busiest stretch of the night.
+- Diamond splits the duo table in two — Diamond IV–III partners stop at Diamond, while Diamond II–I may bring a Master — so a Master and a Diamond III friend are refused today and legal again after one division promotion.
+- Position preference has each player put the five lanes in order, and each lane holds one player; when two Mid-first friends share a party, someone lands in an off-choice, as Riot's own support article warns.
+- There are no placement games and, from Silver upward, a defeat normally costs a Ranked Mark. Since patch 7.2 the Ranked Energy system can shrink or cancel that loss after an exceptional individual game, so a duo that tilts together tends to pay on both accounts.
 
 ## Player numbers
 
-94,381duo-search likes from Brazilian Wild Rift players across the window
+94,381duo-search likes from Wild Rift players in Brazil across the window
 
-active duo-search on Jynx among Wild Rift players, Aug–Oct window
-
-Source: [Jynx (aggregated app data)](/stats/duo-index-br.html#methodology-br-duo-timing-per-game)
-
-(as of 2026-10-14)
-
-6,148duo-search likes at 00:00 from Wild Rift players — the game's peak hour (BRT)
-
-active duo-search on Jynx among Wild Rift players, Aug–Oct window
+Brazil only: active duo-search on Jynx among Wild Rift players, Aug–Oct window
 
 Source: [Jynx (aggregated app data)](/stats/duo-index-br.html#methodology-br-duo-timing-per-game)
 
 (as of 2026-10-14)
 
-6,080duo-search likes at 21:00 from Wild Rift players — the runner-up hour (BRT)
+6,148duo-search likes at 00:00 Brasília time from Wild Rift players in Brazil — the game's peak hour in that market
 
-active duo-search on Jynx among Wild Rift players, Aug–Oct window
+Brazil only: active duo-search on Jynx among Wild Rift players, Aug–Oct window
 
 Source: [Jynx (aggregated app data)](/stats/duo-index-br.html#methodology-br-duo-timing-per-game)
 
 (as of 2026-10-14)
 
-## Where Wild Rift duos form in 2026
+6,080duo-search likes at 21:00 Brasília time from Wild Rift players in Brazil — the runner-up hour in that market
+
+Brazil only: active duo-search on Jynx among Wild Rift players, Aug–Oct window
+
+Source: [Jynx (aggregated app data)](/stats/duo-index-br.html#methodology-br-duo-timing-per-game)
+
+(as of 2026-10-14)
+
+## Where Wild Rift duos form
 
 |  | In-game invite / Party Finder | Reddit / Discord LFG | Jynx |
 | --- | --- | --- | --- |
-| Premade rank table respected | Checked only when the party queues | Self-reported tiers | Filters on declared rank, Iron to Challenger |
-| Lane fit for both players | Each player orders five lanes alone | Free-text tags only | Role filter covers all five lanes plus fill |
+| Premade rank table respected | Applied when the party queues for ranked | Tiers are self-reported | Filters on declared rank, Iron to Challenger |
+| Lane fit for both players | Each player orders the five lanes | Written in the post or shown as a self-picked tag | Role filter covers all five lanes plus fill |
 | Four-player groups | Sent to Normal PvP | Recruit a fifth by hand | Search for the missing fifth by rank and lane |
-| Region and language | Server region only | Mixed channels | Both filtered before the invite |
-| Brazilian peak-hour data | None | None | Duo-search timing from Jynx data (peak 00:00 BRT) |
+| Region and language | Riot's help article mentions neither as a filter | Depends on the server or thread | Both filtered before the invite |
 
-Last verified: 2026-12-15
+Last verified: 2026-12-22
 
 ## Whatever kind of player you are
 
 ### You build teams to climb
 
-You want a ranked trio or a full five, and Wild Rift allows either — never four. The duo/trio table and the five-stack table differ, so a roster legal at five turns illegal the moment two members drop out for a quick trio night, and Diamond division lines shift beneath you every promotion.
+You want a ranked trio or a full five, and Wild Rift allows either — never four. The duo/trio table and the five-stack table differ, so a roster legal at five can turn illegal when two members drop out for a quick trio night, and moving from Diamond III to Diamond II changes who may join you.
 
-Jynx narrows candidates by tier, lane, region and language, so you can scout a Dragon Lane main for your Support or a fifth for a stalled four-stack and see their declared tier before you check it against Riot's table. Champion pools and shot-calling habits stay a chat conversation.
+Jynx narrows candidates by tier, lane, region and language: scout a Dragon Lane main for your Support or a fifth for a stalled four-stack, and see their declared tier before you check it against Riot's table. Champion pools and shot-calling habits stay a chat conversation.
 
-Build the core around the narrower duo/trio table rather than the five-stack one, so two or three regulars can still queue on nights when the others are offline. Recheck everyone's division after each Diamond promotion before weekend sessions.
+Build the core around the narrower duo/trio table rather than the five-stack one, so two or three regulars can still queue on nights when the others are offline. Recheck everyone's division after each promotion inside Diamond before weekend sessions.
 
 ### You play for the people
 
 Your favourite Wild Rift nights happen in AAA ARAM or whatever rotating mode is live — URF, Arena — where nobody counts Marks. The trouble is that the people you laughed with disappear once the lobby closes, and phone-only friends rarely keep matching schedules long enough to become regulars.
 
-On Jynx, set language and region first, which matters on a phone more than anywhere: a Brazilian player who also plays at 21:00 is far easier to keep than a stranger twelve time zones away — say your hours on your profile. Add the people you click with and the group stays reachable between events.
+On Jynx, set language and region first, which matters on a phone more than anywhere: someone in your own region who is online when you are is far easier to keep than a stranger twelve time zones away — say your hours on your profile. Add the people you click with and the group stays reachable between events.
 
-Keep the opening week to ARAM, Co-Op vs AI warm-ups and the current rotating mode. When the group wants stakes, remember ranked takes three or five players, so either trim the circle to a trio or recruit two more.
+Keep the opening week to ARAM, Co-Op vs AI warm-ups and the current rotating mode. When the group wants stakes, remember ranked never takes four: a trio can queue as it is, while a group of four either splits into pairs or finds a fifth.
 
 ### You grind alone — until you don't have to
 
-You queue alone because mobile matches fit into the gaps of a day and a partner sounds like a timetable. Yet solo position preference still drops you into a low-ranked lane choice, and from Silver upward every unshielded loss peels a Mark off progress you built in short sessions.
+You queue alone because mobile matches fit into the gaps of a day and a partner sounds like a timetable. Yet solo position preference can still drop you into a low-ranked lane choice, and from Silver upward a loss can peel a Mark off progress you built in short sessions.
 
 Jynx keeps the commitment small: one partner whose main lane complements yours, found by rank, lane and language, for the evenings you actually want company. Nothing forces voice or a fixed schedule, and solo stays one tap away whenever the climb needs silence.
 
-Pick someone whose first-choice lane is your last choice; the matchmaker then rarely has to bump either of you. Protect Fortitude by stopping after two straight defeats together instead of chasing lost Marks with tilted thumbs.
+Pick someone whose first-choice lane is your last choice, so the two of you never compete for one slot. Stop after two straight defeats together instead of chasing lost Marks with tilted thumbs.
 
 ### You're coming back after a break
 
 You open the app after several seasons and the ladder may not match your memory: eleven tiers from Iron up to Sovereign, Emerald wedged between Platinum and Diamond, AAA ARAM now permanent, and a premade table with rows you never studied. Old friends have uninstalled and nobody recalls your former tier.
 
-Jynx pairs you by the tier you declare on your Jynx profile today — check it in-game first, not the badge you remember — and with players at that tier in your region and language. A patient partner turns the first rusty week into practice instead of a string of Marks lost alone.
+Jynx filters on the tier each player declares, so check yours in-game first instead of trusting the badge you remember, set it on your profile, then look for players at that tier in your region and language. A patient partner turns the first rusty week into practice instead of a string of Marks lost alone.
 
 With no placement games, your first ranked match counts at once. Spend a few evenings in Normal PvP, ARAM and Co-Op vs AI relearning the roster, then return to ranked beside one steady partner; Iron and Bronze defeats cost no Marks while you rebuild.
 
 ## How to lock in a Wild Rift duo for a whole season
 
-1. **Order the five lanes as a pair** — Position preference makes each of you rank every lane. Agree the order before queuing — one of you puts Dragon Lane first, the other Support — so the matchmaker never has to split two players who asked for the same slot.
+1. **Order the five lanes as a pair** — Position preference lets each of you rank the five lanes. Agree the order before queuing — one of you puts Dragon Lane first, the other Support — so the two of you never compete for the same slot.
 2. **Read the Diamond division line** — At Diamond IV–III a duo cannot include a Master; at Diamond II–I it can. Compare both current divisions on the day you plan to queue rather than the rank either of you remembers from last week.
 3. **Park the fourth friend in Normal PvP** — Ranked refuses four-player parties. When the group stalls at four, play Normal PvP or ARAM together and recruit a fifth whose tier fits the wider five-stack table before switching back to ranked.
-4. **Queue when Brazil queues** — Jynx data puts the Brazilian Wild Rift duo-search peak at midnight, with 21:00 almost level and the pre-dawn hours quietest. A partner who can stay on through that late window overlaps the busiest stretch of searches.
+4. **Settle play hours in chat** — Play hours are not a Jynx filter. Region and language narrow the pool to people you can actually queue and talk with; after that, compare your usual evenings in chat before you plan a ranked climb as a pair.
 
 ## Duo finder FAQ
 
 Can I duo with a friend one tier above me in Wild Rift?
 
-Usually, when the tiers touch. Iron and Bronze players can add Silver, a Silver can add Gold, Gold covers Silver to Platinum, and Platinum covers Gold to Emerald. Higher up the table tightens: Diamond IV–III cannot party with a Master. Jynx shows candidates by declared rank, so you can stay inside the window before sending an invite.
+In ranked, usually yes. Iron and Bronze players can add Silver, a Silver can add Gold, Gold covers Silver to Platinum, and Platinum covers Gold to Emerald. Higher up the table tightens: Diamond IV–III cannot party with a Master. Jynx shows candidates by declared rank, so you can stay inside the window before sending an invite.
 
 Who can a Challenger or Sovereign player duo with?
 
-In duo or trio ranked, a Challenger may only party with other Challengers, while a Sovereign player may bring a Challenger or another Sovereign. The Jynx rank filter tops out at Challenger, so players at the summit should set Challenger and confirm each other's exact tier over chat before queuing.
+In a duo or trio, Riot's table lets a Challenger party only with Challengers, while a Sovereign may bring a Challenger or another Sovereign. Since patch 7.2, every 40 Marks from Sovereign upward counts as one major rank, and a duo or trio may span only one. The Jynx rank filter stops at Challenger, so compare exact Marks in chat.
 
 What should a Wild Rift duo finder filter on?
 
 The things the game itself enforces or exposes: a rank inside the premade table, a lane that complements yours, region, and language. Jynx filters on rank, lane, region and language; agree the full lane order, champion pools, voice habits and play hours in chat before your first ranked game as a pair.
 
-When do Brazilian players look for Wild Rift duos?
+Does Jynx verify Wild Rift ranks?
 
-Late. Between August and October, Jynx recorded 94,381 duo-search likes from Brazilian players who list Wild Rift; the busiest hour was 00:00 BRT with 6,148, and 21:00 followed at 6,080. The pre-dawn hours are the quietest, so an evening schedule overlaps the most active searchers.
+No. The tier on a Jynx profile is self-declared, from Iron to Challenger, and other players filter on it. The game itself applies the premade table when your party queues, so compare current tiers in chat before sending the invite. The Jynx ladder stops at Challenger: Sovereign players select Challenger and say so in their bio.
 
 ## Related Jynx resources
 

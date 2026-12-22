@@ -36,7 +36,7 @@ Does Overwatch 2 have LFG? Not in the game: the Looking for Group browser was re
 - Role queue runs lopsided: two Damage slots absorb the biggest player share, so Damage queues tend to run longer than Support queues — the client shows an estimated wait per role, and a duo mixing roles can check both before locking in.
 - The in-game Looking for Group browser died with the October 2022 client swap, so Overwatch teammate search has no native surface at all — just Discord channels, stat trackers, and word of mouth.
 - 5v5 Role Queue fields exactly one Tank; two Tank mains who duo force one off-role, which makes role-aware pairing the difference between a synergy duo and a queue-time penalty.
-- December 2026 splits the population four ways: 5v5 Role Queue, 6v6 Open Queue, Stadium's league ladder, and a 6v6 Role Queue test running to January 4 — so 'Competitive player' no longer names one queue.
+- Competitive splits the population: 5v5 Role Queue, 6v6 Open Queue, and Stadium's own league ladder — so 'Competitive player' no longer names one queue.
 
 ## Player numbers
 
@@ -85,7 +85,7 @@ Quick Play fills lobbies with muted randos who scatter at the first lost fight, 
 
 A Jynx profile displays its owner's play style, so laid-back players who queue for laughs can spot each other instead of drifting into try-hard lobbies, and the language and region filters keep the voice chat in one tongue and the group in one region. The friends you keep from a good night stay one message away.
 
-Run the weekly session through Quick Play and Mystery Heroes while the group gels — arcade modes cycle heroes and maps fast enough to keep chat alive. The December 6v6 Role Queue test fits a six-friend night, then graduate to 5v5 Competitive once the group can field a full 1-2-2 without arguing over tank.
+Run the weekly session through Quick Play and Mystery Heroes while the group gels — arcade modes cycle heroes and maps fast enough to keep chat alive. 6v6 Open Queue puts six on a team, which suits a six-friend night; graduate to 5v5 Competitive once the group can field a full 1-2-2 without arguing over tank.
 
 ### You grind alone — until you don't have to
 

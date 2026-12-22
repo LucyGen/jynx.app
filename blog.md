@@ -51,11 +51,25 @@ Page 1 of 1
 
 ## All guides
 
+[Community Published on November 22, 2026 · Updated on December 22, 2026How to find gamer friends and make friends in video gamesHow to make friends playing video games: where to look, what to say, and how to go from gaming partner to friend, even if you're an introvert. Jynx Team3 min read](/blog/community/make-gamer-friends/)
+
+[Community Published on October 31, 2026 · Updated on December 22, 2026Find adult gamers (30 and over) to play with, without the dramaHow do you find adult, easygoing gamers to play with in the evening? The criteria, communities and habits that help you steer clear of toxic lobbies. Jynx Team2 min read](/blog/community/adult-gamers/)
+
 [Ranked & ranks Published on November 30, 2026 · Updated on December 22, 2026Brawl Stars ranks: how ranked mode worksRanked mode in Brawl Stars unlocks at 5,000 trophies. The 22 ranks from Bronze to Pro, the Power Level 11 brawlers you need, bans, and the end of the season. Jynx Team5 min read](/blog/ranked-guides/brawl-stars-ranks/)
 
 [Ranked & ranks Published on November 22, 2026 · Updated on December 22, 2026Fortnite ranks: the full list and how you progressAll the Fortnite ranks in order, from Bronze to Unreal: their divisions, the highest rank (Unreal Legends) and how to unlock ranked mode in Fortnite. Jynx Team5 min read](/blog/ranked-guides/fortnite-ranks/)
 
 [Ranked & ranks Published on November 30, 2026 · Updated on December 22, 2026Free Fire ranks: the order of tiers and how to climbThe Free Fire rank list: 10 ranks from Bronze to Grandmaster and what comes after each. Platinum V leads to Diamond I, Diamond V to Heroic. BR and Clash Squad. Jynx Team7 min read](/blog/ranked-guides/free-fire-ranks/)
+
+[Discord Published on November 30, 2026 · Updated on December 22, 2026Apex Discord server: find an active English-speaking communityApex Legends Discord server in English: why Google misleads you, how to spot an active English-speaking server and write a trio post by platform and class. Jynx Team4 min read](/blog/discord/apex-legends-discord-server/)
+
+[Discord Published on November 22, 2026 · Updated on December 22, 2026CS2 Discord servers in English: how to choose the right oneWhich English CS2 Discord server should you pick? Criteria (Premier, FACEIT, moderation, skin trading), good LFG posts and Discord's limits for finding a 5-stack. Jynx Team3 min read](/blog/discord/cs2-discord-servers/)
+
+[Discord Published on November 22, 2026 · Updated on December 22, 2026Fortnite Discord server in English: how to choose the right oneWhich Fortnite Discord server in English? Types (official, community, scrims, creative), criteria to spot a good one, red flags and the limits for finding a duo. Jynx Team4 min read](/blog/discord/fortnite-discord-servers/)
+
+[Discord Published on November 30, 2026 · Updated on December 22, 2026Warzone Discord server in English: how to find the right oneWarzone Discord server in English: the servers visible in Google, the directories, a method to check activity and a ready LFG post for a duo or squad. Jynx Team4 min read](/blog/discord/warzone-discord-servers/)
+
+[Ranked & ranks Published on November 22, 2026 · Updated on December 22, 2026Solo queue vs duo queue: which to choose in ranked?Solo queue vs duo queue: the advantages, the limits, the duo rules in LoL ranked play, how to choose a partner and when to stay solo. A guide to help you decide. Jynx Team4 min read](/blog/ranked-guides/solo-queue-vs-duo-queue/)
 
 [Ranked & ranks Published on November 22, 2026 · Updated on December 21, 2026CS2 ranks: Premier, competitive grades and CS Rating tiersCS2 ranks explained: the Premier mode CS Rating and its colors, 18 competitive grades per map, Faceit and ESEA in brief, and how to find teammates. Jynx Team4 min read](/blog/ranked-guides/cs2-ranks/)
 
@@ -69,12 +83,6 @@ Page 1 of 1
 
 [Ranked & ranks Published on October 31, 2026 · Updated on December 21, 2026What is SBMM, and why does it annoy you?SBMM (skill-based matchmaking) pits players of similar skill against each other: definition, games that use it, the Warzone case, its link to MMR and our tips. Jynx Team4 min read](/blog/ranked-guides/sbmm/)
 
-[Discord Published on November 30, 2026 · Updated on December 21, 2026Apex Discord server: find an active English-speaking communityApex Legends Discord server in English: why Google misleads you, how to spot an active English-speaking server and write a trio post by platform and class. Jynx Team3 min read](/blog/discord/apex-legends-discord-server/)
-
-[Discord Published on November 22, 2026 · Updated on December 21, 2026CS2 Discord servers in English: how to choose the right oneWhich English CS2 Discord server should you pick? Criteria (Premier, FACEIT, moderation, skin trading), good LFG posts and Discord's limits for finding a 5-stack. Jynx Team3 min read](/blog/discord/cs2-discord-servers/)
-
-[Discord Published on November 22, 2026 · Updated on December 21, 2026Fortnite Discord server in English: how to choose the right oneWhich Fortnite Discord server in English? Types (official, community, scrims, creative), criteria to spot a good one, red flags and the limits for finding a duo. Jynx Team4 min read](/blog/discord/fortnite-discord-servers/)
-
 [Discord Published on November 22, 2026 · Updated on December 21, 2026Best LoL Discord server: how to choose oneWhich is the best LoL Discord server? Choice criteria (roles, EUW, moderation, 18+), how to use LFG channels, and Discord's limits for ranked duo. Jynx Team3 min read](/blog/discord/lol-discord-servers/)
 
 [Discord Published on December 5, 2026 · Updated on December 21, 2026Marvel Rivals Discord server in English: where to find your teammatesMarvel Rivals Discord server in English: official server, English-speaking communities, in-game Discord account linking and an LFG post that fits the group rules. Jynx Team6 min read](/blog/discord/marvel-rivals-discord-servers/)
@@ -87,21 +95,13 @@ Page 1 of 1
 
 [Discord Published on November 22, 2026 · Updated on December 21, 2026Valorant Discord: how to choose your serverValorant Discord: choose a safe and active server, link your Riot account to Discord, use the LFG channels by rank and role, and know Discord's limits. Jynx Team3 min read](/blog/discord/valorant-discord-servers/)
 
-[Discord Published on November 30, 2026 · Updated on December 21, 2026Warzone Discord server in English: how to find the right oneWarzone Discord server in English: the servers visible in Google, the directories, a method to check activity and a ready LFG post for a duo or squad. Jynx Team4 min read](/blog/discord/warzone-discord-servers/)
-
-[Ranked & ranks Published on November 22, 2026 · Updated on December 21, 2026Solo queue vs duo queue: which to choose in ranked?Solo queue vs duo queue: the advantages, the limits, the duo rules in LoL ranked play, how to choose a partner and when to stay solo. November 2026 guide. Jynx Team4 min read](/blog/ranked-guides/solo-queue-vs-duo-queue/)
-
 [Community Published on November 22, 2026 · Updated on December 21, 2026Teamwork in video games: how to really play as a teamTeamwork in video games: communication, roles, calls, managing frustration and the debrief. The concrete habits to win together. November 2026. Jynx Team4 min read](/blog/community/teamwork/)
-
-[Community Published on November 22, 2026 · Updated on December 16, 2026How to find gamer friends and make friends in video gamesHow to make friends playing video games: where to look, what to say, and how to go from gaming partner to friend, even if you're an introvert. Jynx Team3 min read](/blog/community/make-gamer-friends/)
 
 [Discord Published on November 22, 2026 · Updated on December 16, 2026Best Discord LFG bot: comparison and limitsWhich Discord LFG bot to pick? LFG Hub, Apollo, Sesh and Raid-Helper compared, their limits, and when to move to a dedicated app like Jynx for your game nights. Jynx Team4 min read](/blog/discord/discord-lfg-bots/)
 
 [Amateur esports Published on November 22, 2026 · Updated on December 16, 2026How to start an esports team: the steps for an amateur teamHow to start an esports team: goal, game, recruiting, roles, identity, Discord, scrims, tournaments and careful pointers on setting up a non-profit. Jynx Team4 min read](/blog/amateur-esports/build-your-own-team/)
 
 [Discord Published on November 22, 2026 · Updated on December 16, 2026Create an LFG channel on Discord: step-by-step guideCreate an LFG channel on Discord in 6 steps: channel type, permissions, rules, message template, roles to ping and an optional bot to handle the cleanup. Jynx Team4 min read](/blog/discord/create-lfg-channel/)
-
-[Community Published on October 31, 2026 · Updated on December 16, 2026Find adult gamers (30 and over) to play with, without the dramaHow do you find adult, easygoing gamers to play with in the evening? The criteria, communities and habits that help you steer clear of toxic lobbies. Jynx Team2 min read](/blog/community/adult-gamers/)
 
 [Community Published on October 31, 2026 · Updated on December 16, 2026How to avoid toxic players in rankedMute, report, pick the right mode and the right partner: 6 habits to avoid toxic players in ranked and protect your rank as much as your morale. Jynx Team2 min read](/blog/community/toxic-players/)
 

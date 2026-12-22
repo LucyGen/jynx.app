@@ -96,14 +96,14 @@ Quer a análise completa? Leia o comparativo escrito pelo fundador: [Jynx vs Dis
 
 Duo finders e guias LFG para os jogos que você joga — ache sua equipe mais rápido.
 
-- [Free FireRank da temporada, idioma e região em comum: é assim que squad de BR e quarteto de Contra Squad (Clash Squad) se fecham no Jynx, do Bronze ao Desafiante (Grandmaster).](/pt/games/free-fire/duo-finder.html)
+- [Free FireFiltre por rank declarado, idioma e região e feche seu squad de BR ou seu quarteto de Contra Squad (Clash Squad) no Jynx, do Bronze ao Desafiante (Grandmaster).](/pt/games/free-fire/duo-finder.html)
 - [ValorantSem roleta de rank gap: o Jynx filtra duos de Valorant pelo tier de rank declarado, função de agente, região e idioma — do Ferro ao Radiante.](/pt/games/valorant/duo-finder.html)
 - [League of LegendsSem desperdiçar LP: o Jynx pareia duos de Lol pela faixa de rank que você ajusta à janela da fila, rota, região do servidor e idioma — o ADC do seu Suporte, ou o contrário.](/pt/games/league-of-legends/duo-finder.html)
 - [Counter-Strike 2Sem chutar rank: o Jynx filtra parceiro de CS2 pela ladder competitiva da Valve, de Prata I (Silver I) a Global Elite, mais idioma e região — com o nível da segunda ladder declarado junto do rank.](/pt/games/cs2/duo-finder.html)
 - [Rainbow Six SiegeAche duo pra ranqueada Solo/Duo ou feche o five da Flex: o Jynx filtra jogadores de Siege por rank declarado do Cobre ao Campeão, role de Hard Breach a Roamer, idioma e região.](/pt/games/rainbow-six-siege/duo-finder.html)
-- [Brawl StarsTrio de ranqueada só dura quando o rank está na mesma faixa, as classes se completam e o horário bate. O Jynx junta jogadores de Brawl Stars do Bronze ao Pro.](/pt/games/brawl-stars/duo-finder.html)
-- [Mobile Legends: Bang BangNa ranqueada da Land of Dawn, premade de 1, 2, 3 ou 5 joga — de 4, não. No Jynx, duo de Mobile Legends se acha por rota, rank, idioma e região; o pico de busca no Brasil é às 22h.](/pt/games/mobile-legends-bang-bang/duo-finder.html)
-- [League of Legends: Wild RiftO Wild Rift só coloca na fila um duo cujos tiers dividem a mesma linha da tabela de grupo da Riot. O Jynx junta jogadores por rank, rota, região e idioma.](/pt/games/wild-rift/duo-finder.html)
+- [Brawl StarsTrio de ranqueada só dura quando o rank está na mesma faixa, as classes se completam e o horário bate. No Jynx, app para maiores de 18, você acha jogadores de Brawl Stars do Bronze ao Pro.](/pt/games/brawl-stars/duo-finder.html)
+- [Mobile Legends: Bang BangOs guias da comunidade listam premade de 1, 2, 3 ou 5 na ranqueada — de 4, não. No Jynx, você acha duo de Mobile Legends por rota, rank declarado, idioma e região.](/pt/games/mobile-legends-bang-bang/duo-finder.html)
+- [League of Legends: Wild RiftNa ranqueada, o Wild Rift só aceita um duo quando o tier de um aparece na linha do outro na tabela de grupo da Riot. O Jynx filtra jogadores por rank declarado, rota, região e idioma.](/pt/games/wild-rift/duo-finder.html)
 
 [Todos os jogos](/pt/procurar-duo.html)
 

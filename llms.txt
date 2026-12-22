@@ -137,8 +137,8 @@ Jynx is the next-gen companion app for gamers. It solves the #1 problem in onlin
 - [/compare/reddit-lfg/](https://jynx.app/compare/reddit-lfg/): Reddit LFG or Jynx: where to find teammates?
 - [/compare/seek-team/](https://jynx.app/compare/seek-team/): Jynx or Seek Team: an esports team or teammates?
 - [/compare/steam/](https://jynx.app/compare/steam/): How to find players on Steam: methods, limits and an alternative
-- [/pt/vs/jynx-vs-discord.html](https://jynx.app/pt/vs/jynx-vs-discord.html): Jynx vs Discord LFG: comparação honesta 2026 (pt)
-- [/vs/jynx-vs-discord.html](https://jynx.app/vs/jynx-vs-discord.html): Jynx vs Discord LFG: Honest Head-to-Head 2026
+- [/pt/vs/jynx-vs-discord.html](https://jynx.app/pt/vs/jynx-vs-discord.html): Jynx vs Discord LFG: comparação honesta (pt)
+- [/vs/jynx-vs-discord.html](https://jynx.app/vs/jynx-vs-discord.html): Jynx vs Discord LFG: Honest Head-to-Head
 
 ### Rank guides
 

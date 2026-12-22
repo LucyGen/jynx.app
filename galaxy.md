@@ -1,6 +1,6 @@
 ---
 title: "Game Directory: Browse Every Game & Find Teammates"
-description: "Browse the Jynx game directory and find teammates for any game with the rank, role, region, and language filters it supports. Free on web, mobile, and Mac."
+description: "Browse the Jynx game directory and find teammates for any game by platform and language, plus rank where it has one. Free on mobile, Windows, Mac, and web."
 canonical: "https://jynx.app/galaxy.html"
 locale: "en"
 dateModified: "2026-12-22"
@@ -9,7 +9,7 @@ generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 
 # Every game on Jynx, one directory
 
-From tactical shooters and battle royales to racing, rhythm, and horror — browse the full catalog and jump straight to the duo finder or game page for whatever you queue. Rank, role, region, language, and playstyle filters — whichever each game supports — start on its page.
+From tactical shooters and battle royales to racing, rhythm, and horror — browse the catalog and jump straight to the duo finder or game page for whatever you queue. In the app, every game filters by platform and language, and many add declared rank, role, or region.
 
 - 1050 games
 - 14 categories
@@ -20,15 +20,15 @@ Search all 1050 games by name or browse by category — every listing links to a
 
 The flagship games, each with its own Jynx duo finder.
 
-[![Counter-Strike 2 key art banner](/assets/images/games/counter-strike-2/counter-strike-2-banner-640.webp)Counter-Strike 2Valve's tactical shooter, five-on-five: Jynx filters CS2 teammates on Valve's competitive ladder from Silver I to Global Elite, plus language, region, and playstyle. Bring the callouts — your duo brings theirs.](/games/counter-strike-2/catalog.html) [Open the Counter-Strike 2 duo finder](/games/cs2/duo-finder.html)
+[![Counter-Strike 2 key art banner](/assets/images/games/counter-strike-2/counter-strike-2-banner-640.webp)Counter-Strike 2Valve's tactical shooter, five-on-five: Jynx filters CS2 teammates on Valve's competitive ladder from Silver I to Global Elite, plus language and region. Bring the callouts — your duo brings theirs.](/games/counter-strike-2/catalog.html) [Open the Counter-Strike 2 duo finder](/games/cs2/duo-finder.html)
 
-[![Fortnite key art banner](/assets/images/games/fortnite/fortnite-banner-640.webp)FortniteEpic's battle royale, before the drop: Jynx filters Fortnite teammates on the ranked ladder from Bronze to Unreal, plus language and playstyle. Duos and squads both start here.](/games/fortnite/catalog.html) [Open the Fortnite duo finder](/games/fortnite/duo-finder.html)
+[![Fortnite key art banner](/assets/images/games/fortnite/fortnite-banner-640.webp)FortniteEpic's battle royale, before the drop: Jynx filters Fortnite teammates on the ranked ladder from Bronze to Unreal, plus language. Duos and squads both start here.](/games/fortnite/catalog.html) [Open the Fortnite duo finder](/games/fortnite/duo-finder.html)
 
 [![GTA Online key art banner](/assets/images/games/gta-online/gta-online-banner-640.webp)GTA OnlineLos Santos runs on crews — and the grind runs on the regulars. Jynx brings GTA Online crews together by language and region, so you can line up the next lobby before you host it.](/games/gta-online/catalog.html) [Open the GTA Online duo finder](/games/gta-online/duo-finder.html)
 
-[![Marvel Rivals key art banner](/assets/images/games/marvel-rivals/marvel-rivals-banner-640.webp)Marvel RivalsThe hero shooter moves fast and resets every season: Jynx filters Marvel Rivals stacks on the ranked ladder from Bronze to One Above All, Vanguard/Duelist/Strategist role, language, and playstyle. Full teams, duos, and everything between.](/games/marvel-rivals/catalog.html) [Open the Marvel Rivals duo finder](/games/marvel-rivals/duo-finder.html)
+[![Marvel Rivals key art banner](/assets/images/games/marvel-rivals/marvel-rivals-banner-640.webp)Marvel RivalsThe hero shooter moves fast and resets every season: Jynx filters Marvel Rivals stacks on the ranked ladder from Bronze to One Above All, Vanguard/Duelist/Strategist role, and language. Full teams, duos, and everything between.](/games/marvel-rivals/catalog.html) [Open the Marvel Rivals duo finder](/games/marvel-rivals/duo-finder.html)
 
-[![Rainbow Six Siege key art banner](/assets/images/games/rainbow-six-siege/rainbow-six-siege-banner-640.webp)Rainbow Six SiegeSiege is a tactical puzzle with fixed seats: Jynx filters Siege stacks on the ranked ladder from Copper to Champion, playstyle roles from Hard Breach to Roamer, language, and region. Agree on how seriously you take ranked before the first match.](/games/rainbow-six-siege/catalog.html) [Open the Rainbow Six Siege duo finder](/games/rainbow-six-siege/duo-finder.html)
+[![Rainbow Six Siege key art banner](/assets/images/games/rainbow-six-siege/rainbow-six-siege-banner-640.webp)Rainbow Six SiegeSiege is a tactical puzzle with fixed seats: Jynx filters Siege stacks on the ranked ladder from Copper to Champion, roles from Hard Breach to Roamer, language, and region. Agree on how seriously you take ranked before the first match.](/games/rainbow-six-siege/catalog.html) [Open the Rainbow Six Siege duo finder](/games/rainbow-six-siege/duo-finder.html)
 
 ## Top 25 games for finding a duo — Jynx data, Brazil
 
@@ -298,7 +298,7 @@ Action on Jynx spans run-and-gun roguelites, co-op shooters, and everything that
 
 ## FPS
 
-Shooters are Jynx's deepest bench: tactical five-on-five, hero shooters, extraction, and arena classics all live here. What they share is a matching problem — rank windows and role fills decide lobbies — and the per-game duo finders filter for the ranks and roles each game supports. Open a title, check the filters the app supports for it, and queue with someone whose rank matches yours.
+Shooters are one of Jynx's deepest benches: tactical five-on-five, hero shooters, extraction, and arena classics all live here. What they share is a matching problem — rank windows and role fills decide lobbies — and each duo finder names the rank and role filters its game has. Pick a title in the app, set the filters it supports, and look for someone whose declared rank is near yours.
 
 - [![Alan Wake game icon — FPS](/assets/images/games/alan-wake/alan-wake-cover-96.webp)Alan Wake](/games/alan-wake/catalog.html)
 - [![ARC Raiders game icon — FPS](/assets/images/games/arc-raiders/arc-raiders-cover-96.webp)ARC Raiders](/games/arc-raiders/catalog.html)
@@ -483,7 +483,7 @@ Shooters are Jynx's deepest bench: tactical five-on-five, hero shooters, extract
 
 ## Sandbox
 
-Sandbox games are where Jynx players go to build, drift, and cause low-stakes chaos together. From blocky survival servers to open-world roleplay, the cluster rewards a regular crew: someone to split the grind, staff the base, or drive the getaway car. Every title here links to its Jynx page, so you can find people who play the same game in your language and region.
+Sandbox games are where Jynx players go to build, drift, and cause low-stakes chaos together. From blocky survival servers to open-world roleplay, the cluster rewards a regular crew: someone to split the grind, staff the base, or drive the getaway car. Every title here links to its Jynx page; in the app you filter its players by language and platform, plus region where the game has it.
 
 - [![7 Days to Die game icon — Sandbox](/assets/images/games/7-days-to-die/7-days-to-die-cover-96.webp)7 Days to Die](/games/7-days-to-die/catalog.html)
 - [![A Date with Death game icon — Sandbox](/assets/images/games/a-date-with-death/a-date-with-death-cover-96.webp)A Date with Death](/games/a-date-with-death/catalog.html)
@@ -735,7 +735,7 @@ RPGs on Jynx are the long-haul games: character builders, turn-based classics, a
 
 ## Strategy
 
-Strategy games on Jynx run from classic real-time legacies to grand campaigns, auto-battlers, deck ladders, and social deduction. The cluster's matching problem is patience: you need opponents and allies who commit to long sessions, agree on the ruleset, and don't quit at the first setback. Find sparring partners, a co-op campaign table, or a regular ladder rival — with the region and language filters each game supports.
+Strategy games on Jynx run from classic real-time legacies to grand campaigns, auto-battlers, deck ladders, and social deduction. The cluster's matching problem is patience: you need opponents and allies who commit to long sessions, agree on the ruleset, and don't quit at the first setback. Find sparring partners, a co-op campaign table, or a regular ladder rival — filter by language and platform, and by region where the game has it.
 
 - [![Age of Empires II: Definitive Edition game icon — Strategy](/assets/images/games/age-of-empires-2/age-of-empires-2-cover-96.webp)Age of Empires II: Definitive Edition](/games/age-of-empires-2/catalog.html)
 - [![Age of Empires III: Definitive Edition game icon — Strategy](/assets/images/games/age-of-empires-3/age-of-empires-3-cover-96.webp)Age of Empires III: Definitive Edition](/games/age-of-empires-3/catalog.html)
@@ -824,7 +824,7 @@ Strategy games on Jynx run from classic real-time legacies to grand campaigns, a
 
 ## MMORPG
 
-MMORPGs and shared-world RPGs punish solo play the slowest way possible: everything worth having is behind a group. This cluster gathers the big persistent worlds plus the hunting and loot games that orbit them, from raid rosters to three-player hunt parties. Jynx helps you find party members with the language and region filters each game supports, so the raid roster speaks your language.
+MMORPGs and shared-world RPGs punish solo play the slowest way possible: everything worth having is behind a group. This cluster gathers the big persistent worlds plus the hunting and loot games that orbit them, from raid rosters to three-player hunt parties. Jynx helps you look for party members with language and platform filters, plus region where the game has it, so you can search for raiders who speak your language.
 
 - [![AdventureQuest 3D game icon — MMORPG](/assets/images/games/adventure-quest-3d/adventure-quest-3d-cover-96.webp)AdventureQuest 3D](/games/adventure-quest-3d/catalog.html)
 - [![Aion game icon — MMORPG](/assets/images/games/aion/aion-cover-96.webp)Aion](/games/aion/catalog.html)
@@ -898,7 +898,7 @@ MMORPGs and shared-world RPGs punish solo play the slowest way possible: everyth
 
 ## Fighting
 
-Fighting games are a one-on-one genre with a full lobby's worth of people behind it: sparring partners, lab mates, tournament teammates, and the co-op brawlers for off nights. This cluster spans the household franchises and the anime crossovers alike. Where a game has a rank filter, Jynx matches you with players at the rank you declare; how long the set runs is up to the two of you.
+Fighting games are a one-on-one genre with a full lobby's worth of people behind it: sparring partners, lab mates, tournament teammates, and the co-op brawlers for off nights. This cluster spans the household franchises and the anime crossovers alike. Where a game has a rank filter, you filter players by the rank they declare; how long the set runs is up to the two of you.
 
 - [![2XKO game icon — Fighting](/assets/images/games/2xko/2xko-cover-96.webp)2XKO](/games/2xko/catalog.html)
 - [![Absolum game icon — Fighting](/assets/images/games/absolum/absolum-cover-96.webp)Absolum](/games/absolum/catalog.html)
@@ -962,7 +962,7 @@ Fighting games are a one-on-one genre with a full lobby's worth of people behind
 
 ## Racing
 
-Racing on Jynx covers sim rigs, arcade circuits, open-world cruises, and the truck cabs everyone secretly loves. Some of it is pure solo flow, but the best of it needs people: co-drivers, convoy nights, clean-lobby etiquette, and rivals who come back week after week. Browse the cluster, open a game's page, and line up drivers with the filters it supports, then settle the rivalry on track.
+Racing on Jynx covers sim rigs, arcade circuits, open-world cruises, and the truck cabs everyone secretly loves. Some of it is pure solo flow, but the best of it needs people: co-drivers, convoy nights, clean-lobby etiquette, and rivals who come back week after week. Browse the cluster, pick a game in the app, and line up drivers with the filters it supports, then settle the rivalry on track.
 
 - [![American Truck Simulator game icon — Racing](/assets/images/games/american-truck-simulator/american-truck-simulator-cover-96.webp)American Truck Simulator](/games/american-truck-simulator/catalog.html)
 - [![Asphalt Legends Unite game icon — Racing](/assets/images/games/asphalt-legends-unite/asphalt-legends-unite-cover-96.webp)Asphalt Legends Unite](/games/asphalt-legends-unite/catalog.html)
@@ -1020,7 +1020,7 @@ Racing on Jynx covers sim rigs, arcade circuits, open-world cruises, and the tru
 
 ## Mobile
 
-Mobile on Jynx is its own scene, not a footnote: battle-royale headliners, MOBA ports, card climbers, and sports titles built for a phone first. The cluster's filters cover what mobile queues care about — region and language, wherever a game supports them. Find a duo for the rank push, or a squad for the evening session, straight from your pocket.
+Mobile on Jynx is its own scene, not a footnote: battle-royale headliners, MOBA ports, card climbers, and sports titles built for a phone first. Language and platform filters work for every game here; declared rank, role, and region apply where a game has them. Find a duo for the rank push, or a squad for the evening session, straight from your pocket.
 
 - [![Avakin Life game icon — Mobile](/assets/images/games/avakin-life/avakin-life-cover-96.webp)Avakin Life](/games/avakin-life/catalog.html)
 - [![Block Strike game icon — Mobile](/assets/images/games/block-strike/block-strike-cover-96.webp)Block Strike](/games/block-strike/catalog.html)
@@ -1067,7 +1067,7 @@ Mobile on Jynx is its own scene, not a footnote: battle-royale headliners, MOBA 
 
 ## Horror
 
-Horror games are strictly better with a voice you trust on the other end — and considerably funnier when everything goes wrong. The cluster gathers cooperative frights, asymmetric hunts, and the classics people still compare notes on. Find a crew with the language and region filters each game supports, then settle in chat who gets to be the one who gets caught.
+Horror games are strictly better with a voice you trust on the other end — and considerably funnier when everything goes wrong. The cluster gathers cooperative frights, asymmetric hunts, and the classics people still compare notes on. Look for a crew with the language and platform filters, plus region where the game has it, then settle in chat who gets to be the one who gets caught.
 
 - [![Alien: Isolation game icon — Horror](/assets/images/games/alien-isolation/alien-isolation-cover-96.webp)Alien: Isolation](/games/alien-isolation/catalog.html)
 - [![Alone in the Dark: The New Nightmare game icon — Horror](/assets/images/games/alone-in-the-dark-the-new-nightmare/alone-in-the-dark-the-new-nightmare-cover-96.webp)Alone in the Dark: The New Nightmare](/games/alone-in-the-dark-the-new-nightmare/catalog.html)
@@ -1100,7 +1100,7 @@ Horror games are strictly better with a voice you trust on the other end — and
 
 ## Sports
 
-Sports titles never run out of opponents — they run out of good ones. This cluster spans football pitches, courts, rinks, rings, and the odd fishing boat, with the ranked ladders and club modes that keep seasons competitive. Jynx matches you with rivals and clubmates through the region and language filters each game supports, so you can fill club nights and head-to-head leagues.
+Sports titles never run out of opponents — they run out of good ones. This cluster spans football pitches, courts, rinks, rings, and the odd fishing boat, with the ranked ladders and club modes that keep seasons competitive. On Jynx you filter rivals and clubmates by language and platform, plus region where the game has it, then plan club nights and head-to-head leagues in chat.
 
 - [![8 Ball Pool game icon — Sports](/assets/images/games/8ball-pool/8ball-pool-cover-96.webp)8 Ball Pool](/games/8ball-pool/catalog.html)
 - [![Call of the Wild: The Angler game icon — Sports](/assets/images/games/call-of-the-wild-the-angler/call-of-the-wild-the-angler-cover-96.webp)Call of the Wild: The Angler](/games/call-of-the-wild-the-angler/catalog.html)
@@ -1132,7 +1132,7 @@ Sports titles never run out of opponents — they run out of good ones. This clu
 
 ## Battle Royale
 
-Battle royale is a squad game wearing a solo costume: the drop, the loot route, and the final-circle discipline all depend on who lands beside you. From the genre's biggest names to their mobile variants, this cluster matches duos, trios, and full stacks with the rank, region, and language filters each game supports — then you agree the drop and the loot route before the bus leaves.
+Battle royale is a squad game wearing a solo costume: the drop, the loot route, and the final-circle discipline all depend on who lands beside you. From the genre's biggest names to their mobile variants, this cluster is for duos, trios, and full stacks. Filter by language and platform, plus declared rank and region where the game has them — then you agree the drop and the loot route before the bus leaves.
 
 - [![Apex Legends game icon — Battle Royale](/assets/images/games/apex-legends/apex-legends-cover-96.webp)Apex Legends](/games/apex-legends/catalog.html)
 - [![Blood Strike game icon — Battle Royale](/assets/images/games/blood-strike/blood-strike-cover-96.webp)Blood Strike](/games/blood-strike/catalog.html)
@@ -1156,7 +1156,7 @@ Battle royale is a squad game wearing a solo costume: the drop, the loot route, 
 
 ## Rhythm
 
-Rhythm games turn score-chasing into a team sport: community tournaments, co-op charts, and the friendly rivalry of someone else's high score on your screen. From long-running PC legends to anime-licensed favorites and finger-breaking platformers, this cluster is where rhythm players find a regular partner — the duo who makes practice feel like a set, not a chore. Open a game's page to see which filters it supports.
+Rhythm games turn score-chasing into a team sport: community tournaments, co-op charts, and the friendly rivalry of someone else's high score on your screen. From long-running PC legends to anime-licensed favorites and finger-breaking platformers, this cluster is where rhythm players find a regular partner — the duo who makes practice feel like a set, not a chore. Pick a game in the app to see which filters it supports.
 
 - [![anime music quiz game icon — Rhythm](/assets/images/games/anime-music-quiz/anime-music-quiz-cover-96.webp)anime music quiz](/games/anime-music-quiz/catalog.html)
 - [![Beatblock game icon — Rhythm](/assets/images/games/beatblock/beatblock-cover-96.webp)Beatblock](/games/beatblock/catalog.html)
@@ -1198,15 +1198,15 @@ Download Jynx and find teammates for any game in this galaxy — the filters eac
 
 ### What is the Jynx game directory?
 
-It's the full index of games on Jynx — every title the app supports, grouped by category and searchable by name. Each listing points to that game's Jynx page or duo finder, where matching happens on the rank, role, region, language, and playstyle filters that game supports. Browse here when you want a partner but haven't picked a game.
+It's the index of games on Jynx, grouped by category and searchable by name. A game added to the app recently may not be listed yet. Each listing opens that game's Jynx page. In the app, you filter its players by platform, language, and whichever of declared rank, role, and region that game supports.
 
 ### How do I find teammates for a specific game?
 
-Search for your game or open its category, then follow the link to its duo finder or game page. There you filter by the options the app supports for that game — rank range, roles, region, language — and match from there. The directory is the map; the per-game page is where pairs happen.
+Search for your game or open its category, then follow the link to its duo finder or game page. In the app, pick that game and filter by platform and language, plus declared rank, role, and region where the game has them. The directory is the map; the app is where pairs happen.
 
 ### Is Jynx free to use?
 
-Yes — Jynx is free on the web, on Android, on iOS, and on Mac. You can browse the whole directory, open any game's page, and start matching without paying. There is no paywall between you and the core matching filters: browse, filter, and invite for free, then talk in the app when a match accepts.
+Yes — Jynx is free on iOS, Android, Windows, Mac, and the web. You can browse the whole directory, open any game's page, and start matching without paying. There is no paywall between you and the core matching filters: browse, filter, and invite for free, then talk in the app when a match accepts.
 
 ### Which games get a dedicated duo finder?
 
@@ -1214,18 +1214,18 @@ Yes — Jynx is free on the web, on Android, on iOS, and on Mac. You can browse 
 
 ### Where does the game information come from?
 
-Game data comes from IGDB.com and other public sources, including descriptions, genres, platforms, and release details. The matchmaking side — rank ladders, roles, supported filters — comes from the Jynx app itself, so each page lists only the filters the app ships for that game. The catalog refreshes as titles update.
+Game data comes from IGDB.com and other public sources, including descriptions, genres, platforms, and release details. The rank ladders and roles on a page come from the Jynx app itself, and the app shows only the filters it has for that game. The catalog refreshes as titles update.
 
 ### Does every game support rank filtering?
 
-No, and that's the point of the directory: the filters each page lists are the ones the Jynx app actually ships for that game — no more, no less. Ranked shooters expose their rank ladder; sandbox and horror titles may filter by language or region instead.
+No. Pick a game in the Jynx app and it shows only the filters it has for that game. Ranked shooters expose their rank ladder; many sandbox and horror titles have none. Language and platform filters work for every game. Platform is the one set on a profile; players with none set still appear.
 
 ### Can I use Jynx on my phone?
 
-You can — Jynx runs on the web and ships native apps for Android, iOS, and Mac, so you can browse the directory, filter a category, and send invites from your phone between matches. Your profile, rank, and matches stay in sync across devices: start a search on desktop, finish it from your pocket.
+You can — Jynx runs on the web and ships native apps for iOS, Android, Windows, and Mac, so you can browse the directory, filter a category, and send invites from your phone between matches. Your profile, rank, and matches stay in sync across devices: start a search on desktop, finish it from your pocket.
 
 ### How is this different from Discord LFG channels?
 
-A Discord channel is one crowded feed: serious and casual players mix, and posts go stale in minutes. Jynx puts the filter first — rank, role, region, language — then attaches the voice room to the match itself, so you talk in the same app you matched in.
+A Discord channel is one crowded feed: serious and casual players mix, and posts go stale in minutes. Jynx puts the filter first — platform and language, plus declared rank, role, and region where the game has them — then attaches the voice room to the match itself, so you talk in the same app you matched in.
 
 Game data provided by IGDB.com

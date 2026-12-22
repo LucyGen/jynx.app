@@ -96,7 +96,7 @@ Duo finders and LFG guides for the games you play — find your squad faster.
 - [Rainbow Six SiegeFind Rainbow Six Siege teammates for Ranked Solo/Duo or a Flex five-stack: search by declared rank from Copper to Champion, roles from Hard Breach to Roamer, language, and region.](/games/rainbow-six-siege/duo-finder.html)
 - [ValorantFind Valorant teammates inside the party rules ranked enforces: Jynx filters duos on declared rank tier, Duelist/Initiator/Controller/Sentinel role, region, and language, Iron through Radiant.](/games/valorant/duo-finder.html)
 - [League of LegendsFind a League of Legends duo the Solo/Duo queue will seat: Jynx filters LoL duos by declared ladder rank, role, server region, and language, from Iron to Challenger.](/games/league-of-legends/duo-finder.html)
-- [Free FireBR squads and Clash Squad fours form fast when everyone's ladder number, language, and region line up. Jynx pairs Free Fire squads on the ranked ladder from Bronze to Grandmaster.](/games/free-fire/duo-finder.html)
+- [Free FireLooking for Free Fire teammates? Jynx is a free LFG app: filter players by declared rank, Bronze to Grandmaster, plus language and region, and find a duo partner or a squad.](/games/free-fire/duo-finder.html)
 
 [All games](/games.html)
 
@@ -157,10 +157,10 @@ No spam. We'll only contact you with important Jynx news and updates.
 
 Guides and comparisons to **find teammates**: by your game, your rank, or your playstyle.
 
-- [Esports team: find one or build your own](/esports-team-finder/) Amateur esports team: how to find a team that is recruiting, build your own, and learn what teams expect from an applicant. November 2026 guide.
+- [Esports team: find one or build your own](/esports-team-finder/) Amateur esports team: how to find a team that is recruiting, build your own, and learn what teams expect from an applicant. A clear, practical guide.
 - [Tinder for gamers: swipe to find teammates](/tinder-for-gamers/) A Tinder for gamers that helps you find teammates, not a romantic partner: swipe, match, voice room and gaming sessions, everything in a single app.
 - [The best alternatives to Discord for finding players](/compare/discord-alternatives/) Discord isn't enough to find you teammates? Discover 5 alternatives for finding players: dedicated apps, team recruitment sites and LFG bots.
 - [Jynx or Discord LFG: which should you choose to find players?](/compare/discord-lfg/) Discord LFG or a dedicated app to find teammates? Compare the search, the displayed skill level and the way you organize your games with Jynx.
-- [The best apps to find gaming teammates: LFG apps compared](/compare/best-apps-to-meet-gamers/) Which app should you use to find gaming teammates? Jynx, GameTree, Teamplay.gg, GamerLink, Player 2, Discord LFG and more, compared and checked in late 2026.
+- [The best apps to find gaming teammates: LFG apps compared](/compare/best-apps-to-meet-gamers/) Which app should you use to find gaming teammates? Jynx, GameTree, Teamplay.gg, GamerLink, Player 2, Discord LFG and more, compared side by side.
 
 [Compare all ways to find players](/compare/)
