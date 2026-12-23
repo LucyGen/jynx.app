@@ -1201,13 +1201,13 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://jynx.app/hi/blog.html" />
     <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/blog.html" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/blog.html" />
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://jynx.app/fr/blog.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog.html" />
@@ -1227,6 +1227,21 @@
       <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/blog.html" />
       <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/blog.html" />
       <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog.html" />
+  </url>
+  <url>
+    <loc>https://jynx.app/fr/blog/jouer-en-classe-avec-un-ami-regles-par-jeu.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/ranked-party-rules-by-game.html" />
+      <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/jouer-en-classe-avec-un-ami-regles-par-jeu.html" />
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/jogar-ranqueada-com-amigo-regras-por-jogo.html" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-party-rules-by-game.html" />
+    <image:image>
+      <image:loc>https://jynx.app/assets/images/blog/featured/skill-vs-personality-matchmaking/hero.webp</image:loc>
+      <image:caption>Illustration d&apos;une personne casquée vue de face, avec d&apos;autres joueurs derrière dans une lumière rouge</image:caption>
+      <image:title>Jouer en classé avec un ami : les règles de groupe par jeu</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://jynx.app/fr/blog/ps5-lfg-recherche-de-groupe-playstation-xbox.html</loc>

@@ -1,7 +1,36 @@
 {
   "locale": "fr",
-  "post_count": 1,
+  "post_count": 2,
   "posts": [
+    {
+      "id": "jouer-en-classe-avec-un-ami-regles-par-jeu",
+      "title": "Jouer en classé avec un ami : les règles de groupe par jeu",
+      "excerpt": "Taille de groupe, écart de rang et cross-play en classé, jeu par jeu, avec la source officielle de chaque règle et que faire quand un ami est hors limite.",
+      "tags": [
+        "ranked",
+        "matchmaking",
+        "duo-queue",
+        "crossplay",
+        "valorant",
+        "league-of-legends",
+        "team-finding"
+      ],
+      "category": "matchmaking",
+      "slug": "jouer-en-classe-avec-un-ami-regles-par-jeu",
+      "date_published": "2026-12-23T10:00:00Z",
+      "featured_image": "/assets/images/blog/featured/skill-vs-personality-matchmaking/hero.webp",
+      "featured_image_alt": "Illustration d'une personne casquée vue de face, avec d'autres joueurs derrière dans une lumière rouge",
+      "reading_time": 18,
+      "locale": "fr",
+      "author": "jynx-team",
+      "keywords": [
+        "écart de rang classé",
+        "règles de groupe en classé",
+        "duo queue écart de rang",
+        "jouer à quatre en classé",
+        "valorant classé avec un ami"
+      ]
+    },
     {
       "id": "ps5-lfg-recherche-de-groupe-playstation-xbox",
       "title": "La PS5 a-t-elle un LFG ? Trouver des joueurs sur PS5 et Xbox",
@@ -32,5 +61,5 @@
       ]
     }
   ],
-  "generated_at": "content-046cbfbcab0d"
+  "generated_at": "content-93223eeaa7d5"
 }

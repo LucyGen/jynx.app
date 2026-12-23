@@ -1,7 +1,36 @@
 {
   "locale": "pt",
-  "post_count": 7,
+  "post_count": 8,
   "posts": [
+    {
+      "id": "jogar-ranqueada-com-amigo-regras-por-jogo",
+      "title": "Jogar ranqueada com amigo: regras de grupo de cada jogo",
+      "excerpt": "Tamanho de grupo, diferença de rank e crossplay na ranqueada, jogo por jogo, com a fonte oficial de cada regra e o que fazer se o amigo está fora do limite.",
+      "tags": [
+        "ranked",
+        "matchmaking",
+        "duo-queue",
+        "crossplay",
+        "valorant",
+        "league-of-legends",
+        "team-finding"
+      ],
+      "category": "matchmaking",
+      "slug": "jogar-ranqueada-com-amigo-regras-por-jogo",
+      "date_published": "2026-12-23T10:00:00Z",
+      "featured_image": "/assets/images/blog/featured/skill-vs-personality-matchmaking/hero.webp",
+      "featured_image_alt": "Ilustração de uma pessoa de headset olhando para a frente, com outros jogadores atrás em luz vermelha",
+      "reading_time": 17,
+      "locale": "pt",
+      "author": "jynx-team",
+      "keywords": [
+        "diferença de rank ranqueada",
+        "regras de grupo ranqueada",
+        "duo ranqueada diferença de elo",
+        "ranqueada com quatro jogadores",
+        "valorant ranqueada com amigo"
+      ]
+    },
     {
       "id": "ps5-tem-lfg-achar-time-playstation-xbox",
       "title": "PS5 tem LFG? Como achar time no PlayStation e no Xbox",
@@ -204,5 +233,5 @@
       ]
     }
   ],
-  "generated_at": "content-62d1daa13413"
+  "generated_at": "content-2a229d477a2f"
 }

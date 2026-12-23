@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://jynx.app/pt/blog.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
       <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog.html" />
@@ -24,6 +24,21 @@
       <xhtml:link rel="alternate" hreflang="bn" href="https://jynx.app/bn/blog.html" />
       <xhtml:link rel="alternate" hreflang="ar" href="https://jynx.app/ar/blog.html" />
       <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog.html" />
+  </url>
+  <url>
+    <loc>https://jynx.app/pt/blog/jogar-ranqueada-com-amigo-regras-por-jogo.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+      <xhtml:link rel="alternate" hreflang="en" href="https://jynx.app/blog/ranked-party-rules-by-game.html" />
+      <xhtml:link rel="alternate" hreflang="fr" href="https://jynx.app/fr/blog/jouer-en-classe-avec-un-ami-regles-par-jeu.html" />
+      <xhtml:link rel="alternate" hreflang="pt-BR" href="https://jynx.app/pt/blog/jogar-ranqueada-com-amigo-regras-por-jogo.html" />
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://jynx.app/blog/ranked-party-rules-by-game.html" />
+    <image:image>
+      <image:loc>https://jynx.app/assets/images/blog/featured/skill-vs-personality-matchmaking/hero.webp</image:loc>
+      <image:caption>Ilustração de uma pessoa de headset olhando para a frente, com outros jogadores atrás em luz vermelha</image:caption>
+      <image:title>Jogar ranqueada com amigo: regras de grupo de cada jogo</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://jynx.app/pt/blog/ps5-tem-lfg-achar-time-playstation-xbox.html</loc>

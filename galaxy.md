@@ -1174,7 +1174,7 @@ Rhythm games turn score-chasing into a team sport: community tournaments, co-op 
 
 ## MOBA
 
-MOBAs are Jynx's home turf: five-player games where a duo that communicates beats a stack of strangers every time. The cluster spans the genre's giants and their mobile offshoots, with rank windows, role fills, and lane chemistry as the matching problem. Find a partner for the climb with the rank and role filters each game supports — surviving a losing streak is on the two of you.
+MOBAs are Jynx's home turf: five-player games where a duo that communicates beats a stack of strangers every time. The cluster spans the genre's giants and their mobile offshoots, with rank windows and role fills as the matching problem. Find a partner for the climb with the rank and role filters each game supports — surviving a losing streak is on the two of you.
 
 - [![Arena of Valor game icon — MOBA](/assets/images/games/arena-of-valor/arena-of-valor-cover-96.webp)Arena of Valor](/games/arena-of-valor/catalog.html)
 - [![Astro Arena game icon — MOBA](/assets/images/games/astro-arena/astro-arena-cover-96.webp)Astro Arena](/games/astro-arena/catalog.html)

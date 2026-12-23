@@ -1,6 +1,6 @@
 ---
 title: "Smurf Account: How to Spot One, Rules and Bans"
-description: "A smurf account is a low-ranked second account run by a skilled player. See each publisher's rule and penalty: Riot Games, Ubisoft, Fortnite and Rivals."
+description: "A smurf account is a low-ranked second account run by a skilled player. See the rules and barriers of Riot Games, Ubisoft, Blizzard, Epic and NetEase."
 canonical: "https://jynx.app/glossary/smurf-account.html"
 locale: "en"
 dateModified: "2026-12-22"
@@ -32,8 +32,9 @@ A smurf account is a second account that a skilled player uses at a rank below t
 | Riot Games (League of Legends, Valorant) | Owning multiple accounts, in itself, is okay. Using an alternate account to gain competitive advantage is not. Buying, selling or transferring accounts violates the Terms of Service. | Penalties scale with the severity of the offense and the player's history, and a penalty may be applied to the alt account as well. | [Riot Games: Community Pact](https://www.riotgames.com/en/community-pact) |
 | Riot Games ([Valorant](/games/valorant/duo-finder.html) Competitive) | An account must be at least Account Level 20 before it gains access to Competitive. | A new account cannot enter ranked play right away. | [Riot Games Support: VALORANT Competitive Mode FAQ](https://support.riotgames.com/en-us/valorant/gameplay/valorant-competitive-mode-faq) |
 | Ubisoft ([Rainbow Six Siege](/games/rainbow-six-siege/duo-finder.html) Ranked) | Ranked requires Clearance Level 30, lowered from 50 with the Solo/Duo and Flex update. | A new account has to level up before it can queue for Ranked. | [Ubisoft: Dev Blog, Ranked Solo/Duo and Ranked Flex (December 4, 2026)](https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/374ks7gA7HjpWypiMzxzWp/dev-blog-ranked-soloduo-and-ranked-flex) |
+| Blizzard ([Overwatch](/games/overwatch-2/duo-finder.html) Competitive Play) | Competitive Play unlocks after 50 wins, raised from 20 in the update of May 12, 2026. | A new account has to win matches before it can enter ranked play. | [Blizzard: Overwatch patch notes, May 2026](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/5/) |
 | Epic Games ([Fortnite](/games/fortnite/duo-finder.html) tournaments) | One entry, with one Epic account, per event session. Extra entries with additional or secondary accounts are expressly prohibited. The account cannot have been purchased, gifted or transferred from another player. | The rules apply to competitive events. Breaking them exposes the player to the penalties of the event rules. | [Fortnite: Competitive Master Rules](https://www.fortnite.com/competitive/rules-guidelines/rules-library/fortnite-competitive-master-rules) |
-| NetEase ([Marvel Rivals](/games/marvel-rivals/duo-finder.html) tournaments) | The Ignite 2026 rules name smurfing as a violation: playing matches with other participants' accounts, or getting others to do so. | The rule applies to official tournaments. We found no smurf-specific rule for the ranked ladder in official announcements. | [Marvel Rivals Ignite 2026: official tournament rules (PDF)](https://www.marvelrivals.com/Marvel_Rivals_Ignite_2026_Rules_Preseason_&_Stage1_2026.3.13_V1.0.pdf) |
+| NetEase ([Marvel Rivals](/games/marvel-rivals/duo-finder.html) tournaments) | The Ignite 2026 rules name smurfing as a violation: playing matches with other participants' accounts, or getting others to do so. | The rule applies to official tournaments. We found no smurf-specific rule for the ranked ladder in official announcements. | [Marvel Rivals Ignite 2026: official tournament rules v2.0 (PDF)](https://www.marvelrivals.com/Marvel_Rivals_Ignite_2026_Rules_Stage1_2026.5.9_V2.0.pdf) |
 
 Last verified: December 22, 2026
 
@@ -65,6 +66,10 @@ Siege slows new accounts down with a level gate: Ranked requires Clearance Level
 
 Squad rules also limit what a smurf can do in a party: squad members cannot be more than 3 ranks apart, or 2 ranks for players in Diamond and above.
 
+## Smurf accounts in Overwatch
+
+Overwatch asks a new account for wins, not for a level: Competitive Play unlocks after 50 wins. Blizzard raised the number from 20 in the update of May 12, 2026. Stadium, a separate mode, has its own requirement for its competitive queue.
+
 ## Smurf accounts in Fortnite and Marvel Rivals
 
 In Fortnite, the written rule concerns tournaments. The Competitive Master Rules allow one entry with one Epic account per event session, prohibit extra entries with secondary accounts, and require an account that was not purchased, gifted or transferred.
@@ -78,6 +83,7 @@ Prefer teammates who play at their real level? Look for players by game on Jynx.
 - [Find a Valorant duo on Jynx](/games/valorant/duo-finder.html)
 - [Find a League of Legends duo on Jynx](/games/league-of-legends/duo-finder.html)
 - [Find a Rainbow Six Siege duo on Jynx](/games/rainbow-six-siege/duo-finder.html)
+- [Find an Overwatch 2 duo on Jynx](/games/overwatch-2/duo-finder.html)
 - [Find a Fortnite duo on Jynx](/games/fortnite/duo-finder.html)
 - [Find a Marvel Rivals duo on Jynx](/games/marvel-rivals/duo-finder.html)
 
@@ -97,7 +103,7 @@ It depends on the publisher and on how the account is used. Riot Games says owni
 
 ### How do games slow smurf accounts down?
 
-Many ranked modes are closed to brand-new accounts. Valorant requires Account Level 20 for Competitive, and Rainbow Six Siege requires Clearance Level 30 for Ranked. Riot also says it is the game's responsibility to place alternate accounts accurately.
+Many ranked modes are closed to brand-new accounts. Valorant requires Account Level 20 for Competitive, Rainbow Six Siege requires Clearance Level 30 for Ranked, and Overwatch requires 50 wins for Competitive Play. Riot also says it is the game's responsibility to place accounts accurately.
 
 ### Is a smurf account the same as an alt account?
 
@@ -119,8 +125,9 @@ Smurf ID is another way to say smurf account, common in mobile game communities:
 - [Riot Games: Community Pact](https://www.riotgames.com/en/community-pact)
 - [Riot Games Support: VALORANT Competitive Mode FAQ](https://support.riotgames.com/en-us/valorant/gameplay/valorant-competitive-mode-faq)
 - [Ubisoft: Dev Blog, Ranked Solo/Duo and Ranked Flex (December 4, 2026)](https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/374ks7gA7HjpWypiMzxzWp/dev-blog-ranked-soloduo-and-ranked-flex)
+- [Blizzard: Overwatch patch notes, May 2026](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/5/)
 - [Fortnite: Competitive Master Rules](https://www.fortnite.com/competitive/rules-guidelines/rules-library/fortnite-competitive-master-rules)
-- [Marvel Rivals Ignite 2026: official tournament rules (PDF)](https://www.marvelrivals.com/Marvel_Rivals_Ignite_2026_Rules_Preseason_&_Stage1_2026.3.13_V1.0.pdf)
+- [Marvel Rivals Ignite 2026: official tournament rules v2.0 (PDF)](https://www.marvelrivals.com/Marvel_Rivals_Ignite_2026_Rules_Stage1_2026.5.9_V2.0.pdf)
 
 [← Back to glossary](/glossary.html)
 

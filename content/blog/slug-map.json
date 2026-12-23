@@ -1,6 +1,36 @@
 {
   "posts": [
     {
+      "slug": "jogar-ranqueada-com-amigo-regras-por-jogo",
+      "en_slug": "ranked-party-rules-by-game",
+      "title": "Jogar ranqueada com amigo: regras de grupo de cada jogo",
+      "translated_slugs": {
+        "en": "ranked-party-rules-by-game",
+        "fr": "jouer-en-classe-avec-un-ami-regles-par-jeu",
+        "pt": "jogar-ranqueada-com-amigo-regras-por-jogo"
+      }
+    },
+    {
+      "slug": "jouer-en-classe-avec-un-ami-regles-par-jeu",
+      "en_slug": "ranked-party-rules-by-game",
+      "title": "Jouer en classé avec un ami : les règles de groupe par jeu",
+      "translated_slugs": {
+        "en": "ranked-party-rules-by-game",
+        "fr": "jouer-en-classe-avec-un-ami-regles-par-jeu",
+        "pt": "jogar-ranqueada-com-amigo-regras-por-jogo"
+      }
+    },
+    {
+      "slug": "ranked-party-rules-by-game",
+      "en_slug": "ranked-party-rules-by-game",
+      "title": "Ranked Party Rules by Game: Can You Queue With Friends?",
+      "translated_slugs": {
+        "en": "ranked-party-rules-by-game",
+        "fr": "jouer-en-classe-avec-un-ami-regles-par-jeu",
+        "pt": "jogar-ranqueada-com-amigo-regras-por-jogo"
+      }
+    },
+    {
       "slug": "does-ps5-have-lfg",
       "en_slug": "does-ps5-have-lfg",
       "title": "Does PS5 Have LFG? Find Teammates on PlayStation and Xbox",

@@ -1,7 +1,36 @@
 {
   "locale": "en",
-  "post_count": 1068,
+  "post_count": 1069,
   "posts": [
+    {
+      "id": "ranked-party-rules-by-game",
+      "title": "Ranked Party Rules by Game: Can You Queue With Friends?",
+      "excerpt": "Party size limits, rank gaps and cross-play in ranked, game by game, with the official source for each rule and what to do when a friend is out of range.",
+      "tags": [
+        "ranked",
+        "matchmaking",
+        "duo-queue",
+        "crossplay",
+        "valorant",
+        "league-of-legends",
+        "team-finding"
+      ],
+      "category": "matchmaking",
+      "slug": "ranked-party-rules-by-game",
+      "date_published": "2026-12-23T10:00:00Z",
+      "featured_image": "/assets/images/blog/featured/skill-vs-personality-matchmaking/hero.webp",
+      "featured_image_alt": "Illustration of a player in a headset facing the viewer, with other players behind in red light",
+      "reading_time": 15,
+      "locale": "en",
+      "author": "jynx-team",
+      "keywords": [
+        "can i play ranked with my friend",
+        "ranked rank restrictions",
+        "duo queue rank difference",
+        "can a 4 stack play ranked",
+        "valorant ranked party rules"
+      ]
+    },
     {
       "id": "does-ps5-have-lfg",
       "title": "Does PS5 Have LFG? Find Teammates on PlayStation and Xbox",
@@ -18114,5 +18143,5 @@
       "short_name": "Zula"
     }
   ],
-  "generated_at": "content-57c81fd7be53"
+  "generated_at": "content-7995cb10230f"
 }

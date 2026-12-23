@@ -3,13 +3,15 @@ title: "Blog Jynx | Dicas e Guias de Matchmaking Gaming"
 description: "Descubra dicas de especialistas sobre matchmaking gaming, construção de comunidades e encontrar companheiros perfeitos. Guias, estratégias e insights."
 canonical: "https://jynx.app/pt/blog.html"
 locale: "pt"
-dateModified: "2026-12-22"
+dateModified: "2026-12-23"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
 # Guias e Dicas de Matchmaking Gaming
 
 Insights especializados para encontrar companheiros, construir comunidades e dominar gaming competitivo
+
+[![Ilustração de uma pessoa de headset olhando para a frente, com outros jogadores atrás em luz vermelha](../assets/images/blog/featured/skill-vs-personality-matchmaking/hero-1200.webp)Matchmaking e IA 23 de dezembro de 2026Jogar ranqueada com amigo: regras de grupo de cada jogoTamanho de grupo, diferença de rank e crossplay na ranqueada, jogo por jogo, com a fonte oficial de cada regra e o que fazer se o amigo está fora do limite. Equipe Jynx17 min de leitura](/pt/blog/jogar-ranqueada-com-amigo-regras-por-jogo.html)
 
 [![Cena isométrica em pixel art com consoles e controles de várias plataformas](../assets/images/blog/featured/cross-platform-gaming-barriers/hero-1200.webp)Jogos Sociais 22 de dezembro de 2026PS5 tem LFG? Como achar time no PlayStation e no XboxO PS5 não tem um Procurando por Grupo como o Xbox. Veja o que o PlayStation oferece no lugar, onde fica o LFG do Xbox e como achar time nos dois consoles. Equipe Jynx16 min de leitura](/pt/blog/ps5-tem-lfg-achar-time-playstation-xbox.html)
 

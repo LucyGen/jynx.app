@@ -3,13 +3,15 @@ title: "Blog Jynx | Conseils et Guides de Matchmaking Gaming"
 description: "Découvrez des conseils d'experts sur le matchmaking gaming, la création de communautés et la recherche de coéquipiers parfaits. Guides, stratégies et insights."
 canonical: "https://jynx.app/fr/blog.html"
 locale: "fr"
-dateModified: "2026-12-22"
+dateModified: "2026-12-23"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
 # Guides et Conseils Matchmaking Gaming
 
 Conseils d'experts pour trouver des coéquipiers, construire des communautés et maîtriser le gaming compétitif
+
+[![Illustration d'une personne casquée vue de face, avec d'autres joueurs derrière dans une lumière rouge](../assets/images/blog/featured/skill-vs-personality-matchmaking/hero-1200.webp)Matchmaking et IA 23 décembre 2026Jouer en classé avec un ami : les règles de groupe par jeuTaille de groupe, écart de rang et cross-play en classé, jeu par jeu, avec la source officielle de chaque règle et que faire quand un ami est hors limite. Équipe Jynx18 min de lecture](/fr/blog/jouer-en-classe-avec-un-ami-regles-par-jeu.html)
 
 [![Scène isométrique en pixel art avec des consoles et des manettes de plusieurs plateformes](../assets/images/blog/featured/cross-platform-gaming-barriers/hero-1200.webp)Jouer ensemble 22 décembre 2026La PS5 a-t-elle un LFG ? Trouver des joueurs sur PS5 et XboxLa PS5 n'a pas de Recherche de groupe comme la Xbox. Ce que PlayStation propose à la place, où se trouve le LFG Xbox et comment trouver des joueurs. Équipe Jynx16 min de lecture](/fr/blog/ps5-lfg-recherche-de-groupe-playstation-xbox.html)
 

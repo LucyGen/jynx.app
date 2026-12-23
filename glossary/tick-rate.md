@@ -17,11 +17,11 @@ Updated December 22, 2026
 
 ## Definition
 
-Tick rate is how many times per second a game server updates its authoritative game state. Counter-Strike 2 launched with a sub-tick architecture to remove tick rate as a bottleneck; Valorant runs at 128 ticks per second; the Apex Legends developers said in 2021 that their servers run at 20 Hz. Higher tick rate means lower input-to-result delay and more accurate hit registration.
+Tick rate is how many times per second a game server updates its authoritative game state. Riot Games built Valorant for 128-tick servers; the Apex Legends developers said in 2021 that their servers run at 20 Hz. Valve lists tick-rate-independent gameplay among the features of Counter-Strike 2. With a higher tick rate, less time passes before the server processes what you did.
 
 ## Example
 
-"I switched from 64-tick to 128-tick CS servers and the difference is night and day." The higher update rate produces more responsive feedback.
+"I switched from 64-tick to 128-tick servers in CS:GO and the difference is night and day." The player feels that the higher update rate responds faster.
 
 ## Frequently asked questions
 
@@ -42,6 +42,12 @@ It matters most in fast shooters. The server checks positions and shots more oft
 - [ping](/glossary/ping.html)
 - [latency](/glossary/latency.html)
 - [lag](/glossary/lag.html)
+
+## Sources
+
+- [Riot Games: VALORANT's 128-Tick Servers](https://www.riotgames.com/en/news/valorants-128-tick-servers)
+- [EA and Respawn: Apex Legends developer deep dive into servers and netcode](https://www.ea.com/en/games/apex-legends/apex-legends/news/servers-netcode-developer-deep-dive)
+- [Valve: Counter-Strike 2 on Steam](https://store.steampowered.com/app/730/CounterStrike_2/)
 
 [← Back to glossary](/glossary.html)
 

@@ -3,13 +3,15 @@ title: "Jynx Blog | Gaming Matchmaking Tips and Guides"
 description: "Discover expert tips on gaming matchmaking, building communities, and finding perfect teammates. Guides, strategies, and insights for gamers."
 canonical: "https://jynx.app/blog.html"
 locale: "en"
-dateModified: "2026-12-22"
+dateModified: "2026-12-23"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
 # Gaming Matchmaking Guides & Tips
 
 Expert insights on finding teammates, building communities, and mastering competitive gaming
+
+[![Illustration of a player in a headset facing the viewer, with other players behind in red light](/assets/images/blog/featured/skill-vs-personality-matchmaking/hero-1200.webp)Matchmaking & AI December 23, 2026Ranked Party Rules by Game: Can You Queue With Friends?Party size limits, rank gaps and cross-play in ranked, game by game, with the official source for each rule and what to do when a friend is out of range. Jynx Team15 min read](/blog/ranked-party-rules-by-game.html)
 
 [![Isometric pixel-art scene of game consoles and controllers from several platforms](/assets/images/blog/featured/cross-platform-gaming-barriers/hero-1200.webp)Social Gaming December 22, 2026Does PS5 Have LFG? Find Teammates on PlayStation and XboxPS5 has no Looking for Group board like Xbox. See what PlayStation offers instead, where Xbox LFG lives, and how to find teammates on both consoles. Jynx Team14 min read](/blog/does-ps5-have-lfg.html)
 
