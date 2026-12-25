@@ -158,3 +158,15 @@ Guidato dalla community
 Grazie per il tuo feedback!
 
 Niente spam. Ti contatteremo solo per notizie e aggiornamenti importanti su Jynx.
+
+## Trova giocatori in un altro modo
+
+Guide e confronti per **trovare compagni di squadra**: a seconda del tuo gioco, del tuo livello o del tuo modo di giocare.
+
+- [Team esport: trovare un team o formare il tuo](/it/team-esport/) Team esport amatoriale: trovare un team che recluta, formare il tuo e sapere cosa si aspettano i team da un candidato. Una guida chiara e concreta.
+- [Tinder dei gamer: swipe per trovare compagni di squadra](/it/tinder-gamer/) Un Tinder dei gamer per trovare compagni di squadra, non un partner sentimentale: swipe, match, chat vocale e sessioni di gioco, tutto in un'unica app.
+- [Le migliori alternative a Discord per trovare giocatori](/it/confronto/alternative-discord/) Discord non basta per trovare compagni di squadra? Scopri 5 alternative per cercare giocatori: app dedicate, siti di reclutamento per team e bot LFG.
+- [Jynx o Discord LFG: quale scegliere per trovare giocatori?](/it/confronto/discord-lfg/) Discord LFG o app dedicata per trovare compagni di squadra? Confronta la ricerca, il livello mostrato e l'organizzazione delle partite con Jynx.
+- [Le migliori app per incontrare gamer e trovare compagni di squadra](/it/confronto/migliori-app-trovare-compagni-gioco/) Quale app per incontrare gamer e trovare compagni di squadra? Jynx, GameTree, Teamplay.gg, GamerLink, Discord e altri, confrontati punto per punto.
+
+[Confronta tutte le soluzioni per trovare giocatori](/it/confronto/)

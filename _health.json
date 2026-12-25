@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "gitSha": "98c69f10bb36b88b3db3d4b5fa5c52f8c7307b41",
+  "gitSha": "1554d72af2c331ceec9accf8ea24d00ba870df80",
   "generatedFrom": [
     {
       "source": "games",
@@ -38,7 +38,7 @@
       }
     },
     "htmlPages": {
-      "main": 342,
+      "main": 472,
       "blog": 56,
       "games": 27,
       "glossary": 151,
@@ -50,16 +50,16 @@
         "fr": 85,
         "hi": 13,
         "id": 14,
-        "it": 13,
-        "ko": 13,
-        "pl": 13,
+        "it": 81,
+        "ko": 75,
+        "pl": 81,
         "pt": 98,
         "ru": 81,
         "tr": 81,
-        "uk": 13,
+        "uk": 81,
         "vi": 13
       },
-      "total": 1952
+      "total": 2218
     },
     "sitemaps": {
       "ar/blog-sitemap.xml": 3,
@@ -73,7 +73,7 @@
       "de/sitemap.xml": 75,
       "es/blog-sitemap.xml": 3,
       "es/sitemap.xml": 75,
-      "fr/sitemap.xml": 83,
+      "fr/sitemap.xml": 82,
       "games-sitemap.xml": 30,
       "glossary-sitemap.xml": 150,
       "hi/blog-sitemap.xml": 3,
@@ -81,11 +81,11 @@
       "id/blog-sitemap.xml": 4,
       "id/sitemap.xml": 7,
       "it/blog-sitemap.xml": 3,
-      "it/sitemap.xml": 7,
+      "it/sitemap.xml": 75,
       "ko/blog-sitemap.xml": 3,
-      "ko/sitemap.xml": 7,
+      "ko/sitemap.xml": 69,
       "pl/blog-sitemap.xml": 3,
-      "pl/sitemap.xml": 7,
+      "pl/sitemap.xml": 75,
       "pt/blog-sitemap.xml": 9,
       "pt/sitemap.xml": 75,
       "ru/blog-sitemap.xml": 3,
@@ -96,7 +96,7 @@
       "tr/blog-sitemap.xml": 3,
       "tr/sitemap.xml": 75,
       "uk/blog-sitemap.xml": 3,
-      "uk/sitemap.xml": 7,
+      "uk/sitemap.xml": 75,
       "vi/blog-sitemap.xml": 3,
       "vi/sitemap.xml": 7
     }
@@ -106,5 +106,5 @@
     "js": 26,
     "css": 27
   },
-  "distBytes": 168145101
+  "distBytes": 178632276
 }

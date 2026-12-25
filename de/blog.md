@@ -3,7 +3,7 @@ title: "Jynx Blog | Gaming-Matchmaking-Tipps und Anleitungen"
 description: "Entdecken Sie Expertentipps zu Gaming-Matchmaking, Community-Aufbau und der Suche nach perfekten Teamkollegen. Anleitungen, Strategien und Einblicke."
 canonical: "https://jynx.app/de/blog.html"
 locale: "de"
-dateModified: "2026-12-22"
+dateModified: "2026-12-23"
 generator: "jynx-md-siblings (scripts/generate-md-siblings.js)"
 ---
 
@@ -19,7 +19,39 @@ Page 1 of 1
 
 ## Alle Leitfäden
 
-[Ranked und Ränge Veröffentlicht am 30. November 2026 · Aktualisiert am 22. Dezember 2026Brawl-Stars-Ränge: So funktioniert der Ranked-Modus Jynx-Team5 Min. Lesezeit](/de/blog/ranked/brawl-stars-raenge/)
+[Community Veröffentlicht am 22. November 2026 · Aktualisiert am 23. Dezember 2026Wie du Gamer-Freunde findest und über Videospiele Freundschaften schließtWie du über Videospiele Freunde findest: wo du suchst, was du schreibst und wie aus einem Spielpartner ein Freund wird, auch wenn du introvertiert bist. Jynx-Team3 Min. Lesezeit](/de/blog/community/gamer-freunde/)
+
+[Discord Veröffentlicht am 22. November 2026 · Aktualisiert am 23. Dezember 2026Bester Discord-LFG-Bot: Vergleich und GrenzenWelchen Discord-LFG-Bot wählen? LFG Hub, Apollo, Sesh und Raid-Helper im Vergleich, ihre Grenzen und wann für deine Abende eine spezialisierte App wie Jynx passt. Jynx-Team4 Min. Lesezeit](/de/blog/discord/lfg-bots-discord/)
+
+[Amateur-Esport Veröffentlicht am 22. November 2026 · Aktualisiert am 23. Dezember 2026So gründest du ein Esport-Team: die Schritte für ein Amateur-TeamSo gründest du dein Esport-Team: Ziel, Spiel, Recruiting, Rollen, Identität, Discord, Scrims, Turniere und vorsichtige Hinweise rund um den Verein. Jynx-Team4 Min. Lesezeit](/de/blog/amateur-esport/esport-team-gruenden/)
+
+[Discord Veröffentlicht am 22. November 2026 · Aktualisiert am 23. Dezember 2026Einen LFG-Kanal auf Discord erstellen: Schritt für SchrittLFG-Kanal auf Discord erstellen in 6 Schritten: Kanaltyp, Berechtigungen, Regeln, Nachrichtenvorlage, Rollen zum Erwähnen und ein optionaler Bot fürs Aufräumen. Jynx-Team4 Min. Lesezeit](/de/blog/discord/lfg-kanal-erstellen/)
+
+[Community Veröffentlicht am 31. Oktober 2026 · Aktualisiert am 23. Dezember 2026Erwachsene Spieler (30 Jahre und älter) für entspanntes Zocken findenWie findest du erwachsene, unkomplizierte Spieler fürs Zocken am Abend? Kriterien, Communities und Gewohnheiten, um toxischen Lobbys auszuweichen. Jynx-Team2 Min. Lesezeit](/de/blog/community/erwachsene-spieler/)
+
+[Community Veröffentlicht am 31. Oktober 2026 · Aktualisiert am 23. Dezember 2026Mit Leuten spielen, die dieselben Spielzeiten wie du habenWie findest du Teamkollegen, die zu denselben Zeiten spielen wie du? Methode in 5 Schritten und Apps, die Verfügbarkeiten anzeigen, bevor ihr euch kontaktiert. Jynx-Team2 Min. Lesezeit](/de/blog/community/gleiche-spielzeiten/)
+
+[Ranked und Ränge Veröffentlicht am 30. November 2026 · Aktualisiert am 23. Dezember 2026Brawl-Stars-Ränge: So funktioniert der Ranked-ModusRanked in Brawl Stars schaltest du mit 5.000 Trophäen frei. Die 22 Ränge von Bronze bis Pro, die nötigen Brawler mit Powerlevel 11, die Banns und das Saisonende. Jynx-Team5 Min. Lesezeit](/de/blog/ranked/brawl-stars-raenge/)
+
+[Ranked und Ränge Veröffentlicht am 30. November 2026 · Aktualisiert am 23. Dezember 2026Honor-of-Kings-Ränge: Stufen, Sterne und SaisonendeDie Honor-of-Kings-Ränge von Bronze bis Großmeister, die Sterne pro Stufe, die Tapferkeitspunkte, die Stufen Mythisch bis Legende und das Saisonende. Jynx-Team5 Min. Lesezeit](/de/blog/ranked/honor-of-kings-raenge/)
+
+[Discord Veröffentlicht am 30. November 2026 · Aktualisiert am 23. Dezember 2026Apex-Discord-Server: Eine aktive deutschsprachige Community findenApex-Discord-Server DE: Warum Google täuscht, wie du einen aktiven deutschsprachigen Server erkennst und eine Trio-Anzeige nach Plattform und Klasse schreibst. Jynx-Team4 Min. Lesezeit](/de/blog/discord/apex-discord-server/)
+
+[Discord Veröffentlicht am 22. November 2026 · Aktualisiert am 23. Dezember 2026CS2-Discord-Server DE: So wählst du den richtigen ausWelchen CS2-Discord-Server DE wählen? Kriterien (Premier, FACEIT, Moderation, Trade), gute LFG-Anzeigen und die Grenzen von Discord, um einen 5-Stack aufzustellen. Jynx-Team3 Min. Lesezeit](/de/blog/discord/cs2-discord-server/)
+
+[Discord Veröffentlicht am 22. November 2026 · Aktualisiert am 23. Dezember 2026Fortnite-Discord-Server DE: So wählst du den richtigen ausWelchen Fortnite-Discord-Server DE wählen? Typen (offiziell, Community, Scrims, Kreativ), Kriterien, um ihn zu erkennen, Warnsignale und die Grenzen des Duos. Jynx-Team4 Min. Lesezeit](/de/blog/discord/fortnite-discord-server/)
+
+[Discord Veröffentlicht am 22. November 2026 · Aktualisiert am 23. Dezember 2026Bester LoL-Discord-Server: So wählst du den richtigen ausWelcher LoL-Discord-Server ist der beste? Kriterien (Rollen, EUW, Moderation, 18+), der Umgang mit LFG-Kanälen und die Grenzen von Discord für ein Duo im Ranked. Jynx-Team3 Min. Lesezeit](/de/blog/discord/lol-discord-server/)
+
+[Discord Veröffentlicht am 22. November 2026 · Aktualisiert am 23. Dezember 2026R6-Discord-Server: Wie wählst du den, der zu dir passtR6-Discord-Server: Woran erkennst du einen guten (Regeln, Moderation, LFG-Kanäle, Plattform), welche Fallen du vermeidest und wie du verlässliche Mates findest. Jynx-Team3 Min. Lesezeit](/de/blog/discord/r6-discord-server/)
+
+[Discord Veröffentlicht am 22. November 2026 · Aktualisiert am 23. Dezember 2026Die besten Discord-Server, um Spieler zu finden (und wie du sie auswählst)Welchen Discord-Server wählen, um Spieler zu finden? Nützliche Verzeichnisse, Auswahlkriterien, wirksame LFG-Anzeige und die Grenzen, die Discord hat. Jynx-Team6 Min. Lesezeit](/de/blog/discord/discord-server-spieler-finden/)
+
+[Discord Veröffentlicht am 30. November 2026 · Aktualisiert am 23. Dezember 2026Warzone-Discord-Server DE: So findest du den richtigenWarzone-Discord-Server DE: die Server, die Google anzeigt, die Verzeichnisse, ein Weg, die Aktivität zu prüfen, und eine fertige LFG-Anzeige für Duo oder Squad. Jynx-Team4 Min. Lesezeit](/de/blog/discord/warzone-discord-server/)
+
+[Ranked und Ränge Veröffentlicht am 22. November 2026 · Aktualisiert am 23. Dezember 2026Solo-Queue vs. Duo-Queue: Was solltest du im Ranked wählen?Solo-Queue vs. Duo-Queue: Vor- und Nachteile, Duo-Regeln im LoL-Ranked, Partnerwahl und Fälle, in denen Solo besser ist. Leitfaden für die richtige Entscheidung. Jynx-Team4 Min. Lesezeit](/de/blog/ranked/solo-queue-vs-duo-queue/)
+
+[Community Veröffentlicht am 22. November 2026 · Aktualisiert am 23. Dezember 2026Teamwork im Videospiel: So spielst du wirklich im TeamTeamwork im Videospiel: Kommunikation, Rollen, Calls, Umgang mit Frust und Debriefing. Die konkreten Gewohnheiten, um zusammen zu gewinnen. Der Praxisleitfaden. Jynx-Team4 Min. Lesezeit](/de/blog/community/teamwork/)
 
 [Ranked und Ränge Veröffentlicht am 22. November 2026 · Aktualisiert am 22. Dezember 2026Fortnite-Ränge: die komplette Liste und wie du vorankommstAlle Fortnite-Ränge der Reihe nach von Bronze bis Unreal, ihre Divisionen, der höchste Rang in Fortnite (Unreal Legends) und wie du Ranked freischaltest. Jynx-Team5 Min. Lesezeit](/de/blog/ranked/fortnite-raenge/)
 
@@ -29,21 +61,7 @@ Page 1 of 1
 
 [Ranked und Ränge Veröffentlicht am 30. November 2026 · Aktualisiert am 22. Dezember 2026Wild-Rift-Ränge: die elf Stufen und die Ranked-MarkenDie 11 Ränge in Wild Rift von Eisen bis Sovereign, die Ranked-Marken je Division, die Gruppenregeln im Ranked und die Unterschiede zu LoL auf dem PC. Jynx-Team5 Min. Lesezeit](/de/blog/ranked/wild-rift-raenge/)
 
-[Community Veröffentlicht am 22. November 2026 · Aktualisiert am 16. Dezember 2026Wie du Gamer-Freunde findest und über Videospiele Freundschaften schließt Jynx-Team3 Min. Lesezeit](/de/blog/community/gamer-freunde/)
-
-[Discord Veröffentlicht am 22. November 2026 · Aktualisiert am 16. Dezember 2026Bester Discord-LFG-Bot: Vergleich und Grenzen Jynx-Team4 Min. Lesezeit](/de/blog/discord/lfg-bots-discord/)
-
-[Amateur-Esport Veröffentlicht am 22. November 2026 · Aktualisiert am 16. Dezember 2026So gründest du ein Esport-Team: die Schritte für ein Amateur-Team Jynx-Team4 Min. Lesezeit](/de/blog/amateur-esport/esport-team-gruenden/)
-
-[Discord Veröffentlicht am 22. November 2026 · Aktualisiert am 16. Dezember 2026Einen LFG-Kanal auf Discord erstellen: Schritt für Schritt Jynx-Team4 Min. Lesezeit](/de/blog/discord/lfg-kanal-erstellen/)
-
-[Community Veröffentlicht am 31. Oktober 2026 · Aktualisiert am 16. Dezember 2026Erwachsene Spieler (30 Jahre und älter) für entspanntes Zocken finden Jynx-Team2 Min. Lesezeit](/de/blog/community/erwachsene-spieler/)
-
-[Community Veröffentlicht am 31. Oktober 2026 · Aktualisiert am 16. Dezember 2026Mit Leuten spielen, die dieselben Spielzeiten wie du haben Jynx-Team2 Min. Lesezeit](/de/blog/community/gleiche-spielzeiten/)
-
 [Ranked und Ränge Veröffentlicht am 22. November 2026 · Aktualisiert am 16. Dezember 2026CS2-Ränge: Premier, Competitive-Ränge und CS-Rating-StufenCS2-Ränge erklärt: CS Rating im Premier-Modus mit seinen Farben, 18 Competitive-Ränge pro Map, FACEIT und ESEA in Kürze, und wie du Teamkollegen findest. Jynx-Team4 Min. Lesezeit](/de/blog/ranked/cs2-raenge/)
-
-[Ranked und Ränge Veröffentlicht am 30. November 2026 · Aktualisiert am 16. Dezember 2026Honor-of-Kings-Ränge: Stufen, Sterne und Saisonende Jynx-Team5 Min. Lesezeit](/de/blog/ranked/honor-of-kings-raenge/)
 
 [Ranked und Ränge Veröffentlicht am 22. November 2026 · Aktualisiert am 16. Dezember 2026LoL-Ränge: alle Stufen, Divisionen und Ranked-QueuesKomplette Liste der LoL-Ränge der Reihe nach, von Eisen bis Herausforderer: 10 Stufen, Divisionen IV bis I, Solo/Duo- und Flex-Queue und erlaubte Ränge im Duo. Jynx-Team4 Min. Lesezeit](/de/blog/ranked/lol-raenge/)
 
@@ -55,25 +73,7 @@ Page 1 of 1
 
 [Ranked und Ränge Veröffentlicht am 31. Oktober 2026 · Aktualisiert am 16. Dezember 2026SBMM: Was ist das und warum nervt es dich?SBMM (skill-based matchmaking) stellt Spieler mit ähnlichem Niveau gegeneinander: Definition, betroffene Spiele, der Fall Warzone, Bezug zum MMR und unsere Tipps. Jynx-Team4 Min. Lesezeit](/de/blog/ranked/sbmm/)
 
-[Discord Veröffentlicht am 30. November 2026 · Aktualisiert am 16. Dezember 2026Apex-Discord-Server: Eine aktive deutschsprachige Community finden Jynx-Team3 Min. Lesezeit](/de/blog/discord/apex-discord-server/)
-
-[Discord Veröffentlicht am 22. November 2026 · Aktualisiert am 16. Dezember 2026CS2-Discord-Server DE: So wählst du den richtigen aus Jynx-Team3 Min. Lesezeit](/de/blog/discord/cs2-discord-server/)
-
-[Discord Veröffentlicht am 22. November 2026 · Aktualisiert am 16. Dezember 2026Fortnite-Discord-Server DE: So wählst du den richtigen aus Jynx-Team4 Min. Lesezeit](/de/blog/discord/fortnite-discord-server/)
-
-[Discord Veröffentlicht am 22. November 2026 · Aktualisiert am 16. Dezember 2026R6-Discord-Server: Wie wählst du den, der zu dir passt Jynx-Team3 Min. Lesezeit](/de/blog/discord/r6-discord-server/)
-
-[Discord Veröffentlicht am 22. November 2026 · Aktualisiert am 16. Dezember 2026Die besten Discord-Server, um Spieler zu finden (und wie du sie auswählst) Jynx-Team5 Min. Lesezeit](/de/blog/discord/discord-server-spieler-finden/)
-
 [Discord Veröffentlicht am 22. November 2026 · Aktualisiert am 16. Dezember 2026Valorant auf Discord: So wählst du deinen ServerValorant-Discord-Server: einen sicheren und aktiven wählen, dein Riot-Konto mit Discord verbinden, LFG-Kanäle nach Rang und Rolle nutzen und die Grenzen kennen. Jynx-Team3 Min. Lesezeit](/de/blog/discord/valorant-discord-server/)
-
-[Discord Veröffentlicht am 30. November 2026 · Aktualisiert am 16. Dezember 2026Warzone-Discord-Server DE: So findest du den richtigen Jynx-Team4 Min. Lesezeit](/de/blog/discord/warzone-discord-server/)
-
-[Ranked und Ränge Veröffentlicht am 22. November 2026 · Aktualisiert am 16. Dezember 2026Solo-Queue vs. Duo-Queue: Was solltest du im Ranked wählen? Jynx-Team4 Min. Lesezeit](/de/blog/ranked/solo-queue-vs-duo-queue/)
-
-[Community Veröffentlicht am 22. November 2026 · Aktualisiert am 16. Dezember 2026Teamwork im Videospiel: So spielst du wirklich im Team Jynx-Team4 Min. Lesezeit](/de/blog/community/teamwork/)
-
-[Discord Veröffentlicht am 22. November 2026 · Aktualisiert am 15. Dezember 2026Bester LoL-Discord-Server: So wählst du den richtigen aus Jynx-Team3 Min. Lesezeit](/de/blog/discord/lol-discord-server/)
 
 [Discord Veröffentlicht am 5. Dezember 2026 · Aktualisiert am 15. Dezember 2026Marvel-Rivals-Discord-Server DE: Wo du deine Teamkollegen findestMarvel-Rivals-Discord-Server DE: offizieller Server, deutschsprachige Communities, Discord-Konto im Spiel verknüpfen und LFG-Anzeige passend zu den Gruppenregeln. Jynx-Team6 Min. Lesezeit](/de/blog/discord/marvel-rivals-discord-server/)
 

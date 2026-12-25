@@ -163,10 +163,10 @@ Spam yok. Yalnızca önemli Jynx haberleri ve güncellemeleriyle iletişime geç
 
 Oyununuza, seviyenize veya oyun tarzınıza göre **takım arkadaşı bulmak** için rehberler ve karşılaştırmalar.
 
-- [Espor takımı: bir takım bulun ya da kendi takımınızı kurun](/tr/espor-takimi/)
-- [Oyuncuların Tinder'ı: takım arkadaşı bulmak için kaydırın](/tr/oyuncularin-tinderi/)
-- [Oyuncu Bulmak İçin En İyi Discord Alternatifleri](/tr/karsilastirma/discord-alternatifleri/)
-- [Jynx veya Discord LFG: Oyuncu bulmak için hangisini seçmelisiniz?](/tr/karsilastirma/discord-lfg/)
-- [Oyuncularla tanışmak ve takım arkadaşı bulmak için en iyi uygulamalar](/tr/karsilastirma/oyuncularla-tanisma-uygulamalari/)
+- [Espor takımı: bir takım bulun ya da kendi takımınızı kurun](/tr/espor-takimi/) Amatör espor takımı: oyuncu alan bir takım bulun, kendi takımınızı kurun ve takımların bir adaydan ne beklediğini öğrenin. Net ve somut bir rehber.
+- [Oyuncuların Tinder'ı: takım arkadaşı bulmak için kaydırın](/tr/oyuncularin-tinderi/) Oyuncuların Tinder'ı takım arkadaşı bulmak içindir, romantik partner için değil: kaydırma, eşleşme, sesli oda ve oyun oturumları, hepsi tek bir uygulamada.
+- [Oyuncu bulmak için en iyi Discord alternatifleri](/tr/karsilastirma/discord-alternatifleri/) Discord, takım arkadaşı bulmak için yeterli değil mi? Oyuncu aramak için 5 alternatifi keşfedin: özel uygulamalar, takım alım siteleri ve LFG botları.
+- [Jynx veya Discord LFG: Oyuncu bulmak için hangisini seçmelisiniz?](/tr/karsilastirma/discord-lfg/) Discord LFG mi, takım arkadaşları bulmak için özel bir uygulama mı? Jynx ile oyuncu arama, görüntülenen seviye ve maç organizasyonunu karşılaştırın.
+- [Oyuncularla tanışmak ve takım arkadaşı bulmak için en iyi uygulamalar](/tr/karsilastirma/oyuncularla-tanisma-uygulamalari/) Oyuncularla tanışmak ve takım arkadaşı bulmak için hangi uygulama? Jynx, GameTree, Teamplay.gg, GamerLink, Discord ve diğerleri, madde madde karşılaştırıldı.
 
 [Oyuncu bulmak için tüm çözümleri karşılaştırın](/tr/karsilastirma/)

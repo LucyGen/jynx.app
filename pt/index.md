@@ -170,10 +170,10 @@ Sem spam. Só entraremos em contato com novidades importantes sobre o Jynx.
 
 Guias e comparativos para **encontrar companheiros de squad**: pelo seu jogo, seu nível ou seu jeito de jogar.
 
-- [Time de esports: achar um time ou montar o seu](/pt/time-esports/)
-- [Tinder dos gamers: dê swipe para achar companheiros de jogo](/pt/tinder-gamers/)
-- [As melhores alternativas ao Discord para encontrar jogadores](/pt/comparativo/alternativas-discord/)
-- [Jynx ou Discord LFG: qual escolher para encontrar jogadores?](/pt/comparativo/discord-lfg/)
-- [Os melhores apps para conhecer gamers e encontrar companheiros de squad](/pt/comparativo/melhores-apps-conhecer-gamers/)
+- [Time de esports: achar um time ou montar o seu](/pt/time-esports/) Time de esports amador: como achar um time que está recrutando, montar o seu e saber o que os times esperam de um candidato. Um guia claro e concreto.
+- [Tinder dos gamers: dê swipe para achar companheiros de jogo](/pt/tinder-gamers/) Um Tinder de gamers para achar companheiros de jogo, e não um parceiro amoroso: swipe, match, sala de voz e sessões de jogo, tudo dentro de um só app.
+- [As melhores alternativas ao Discord para encontrar jogadores](/pt/comparativo/alternativas-discord/) O Discord não basta para encontrar companheiros de squad? Veja 5 alternativas para procurar jogadores: apps dedicados, sites de recrutamento e bots de LFG.
+- [Jynx ou Discord LFG: qual escolher para encontrar jogadores?](/pt/comparativo/discord-lfg/) Discord LFG ou um aplicativo dedicado para achar companheiros de squad? Compare a busca, o nível exibido e a organização das partidas com a Jynx.
+- [Os melhores apps para conhecer gamers e encontrar companheiros de squad](/pt/comparativo/melhores-apps-conhecer-gamers/) Qual app para conhecer gamers e encontrar companheiros de squad? Jynx, GameTree, Teamplay.gg, GamerLink, Discord e outros, comparados ponto por ponto.
 
 [Comparar todas as soluções para encontrar jogadores](/pt/comparativo/)

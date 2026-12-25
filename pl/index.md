@@ -158,3 +158,15 @@ Tworzone przez społeczność
 Dzięki za twoją opinię!
 
 Żadnego spamu. Kontaktujemy się tylko z ważnymi wiadomościami i aktualizacjami Jynx.
+
+## Znajdź graczy w inny sposób
+
+Poradniki i porównania, dzięki którym **znajdziesz współgraczy** — w zależności od gry, poziomu lub stylu grania.
+
+- [Drużyna esportowa: jak znaleźć drużynę albo założyć własną](/pl/druzyna-esportowa/) Amatorska drużyna esportowa: jak znaleźć drużynę, która rekrutuje, założyć własną i wiedzieć, czego drużyna oczekuje od kandydata. Jasny i konkretny poradnik.
+- [Tinder dla graczy: przesuwaj i znajdź współgraczy](/pl/tinder-dla-graczy/) Tinder dla graczy do szukania współgraczy, a nie partnera romantycznego: przesuwanie, dopasowanie, rozmowa głosowa i sesje gry, wszystko w jednej aplikacji.
+- [Najlepsze alternatywy dla Discorda do szukania graczy](/pl/porownanie/alternatywy-discord/) Discord nie wystarcza do znalezienia współgraczy? Poznaj 5 alternatyw do szukania graczy: dedykowane aplikacje, serwisy rekrutacyjne i boty LFG.
+- [Jynx czy Discord LFG: co wybrać, żeby znaleźć graczy?](/pl/porownanie/discord-lfg/) Discord LFG czy dedykowana aplikacja do szukania współgraczy? Porównaj z Jynx wyszukiwanie, wyświetlany poziom gracza i sposób organizowania partii.
+- [Najlepsze aplikacje do poznawania graczy i znajdowania współgraczy](/pl/porownanie/najlepsze-aplikacje-poznawanie-graczy/) Która aplikacja do poznawania graczy i znajdowania współgraczy? Jynx, GameTree, Teamplay.gg, GamerLink, Discord i inne, porównane punkt po punkcie.
+
+[Porównaj wszystkie sposoby na znajdowanie graczy](/pl/porownanie/)
